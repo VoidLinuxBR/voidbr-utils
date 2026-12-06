@@ -1,0 +1,104 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-keyboard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-keyboard\n"
+"POT-Creation-Date: 2026-12-06 08:44-0400\n"
+"PO-Revision-Date: 2026-12-06 08:44-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-keyboard:58
+msgid "Grava o teclado do console e o teclado gráfico no /etc/rc.conf"
+msgstr "コンソールキーボードとグラフィックキーボードを /etc/rc.conf に記録します"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "Uso:"
+msgstr "使用法:"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "opções"
+msgstr "オプション"
+
+#: usr/local/bin/voidbr-keyboard:120
+msgid ""
+"Grava o KEYMAP e o teclado gráfico equivalente no /etc/rc.conf (requer root)"
+msgstr "KEYMAP および同等のグラフィカル キーボードを /etc/rc.conf に書き込みます (root が必要です)"
+
+#: usr/local/bin/voidbr-keyboard:121
+msgid "Mostra o teclado gravado no /etc/rc.conf"
+msgstr "/etc/rc.confに保存されているキーボードを表示します"
+
+#: usr/local/bin/voidbr-keyboard:122
+msgid "Só mostra a conversão do KEYMAP, sem gravar nada"
+msgstr "何も記録せずに、KEYMAP 変換のみを表示します。"
+
+#: usr/local/bin/voidbr-keyboard:123
+msgid "Usa o /etc/rc.conf dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "DIR 内の /etc/rc.conf を使用する（例：インストールされるシステム）"
+
+#: usr/local/bin/voidbr-keyboard:124
+msgid "Não mostra mensagens"
+msgstr "メッセージを表示しない"
+
+#: usr/local/bin/voidbr-keyboard:125
+msgid "Mostra a versão"
+msgstr "バージョンを表示"
+
+#: usr/local/bin/voidbr-keyboard:126
+msgid "Mostra esta ajuda"
+msgstr "このヘルプを表示"
+
+#: usr/local/bin/voidbr-keyboard:128
+msgid ""
+"Teclados que não estão na tabela de conversão ficam com o KEYMAP gravado e "
+"as linhas XKB_ vazias."
+msgstr "変換テーブルにないキーボードには、KEYMAP が記録され、XKB_ 行が空になります。"
+
+#: usr/local/bin/voidbr-keyboard:129
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "質問がありますか？グループに投稿してください: %s"
+
+#: usr/local/bin/voidbr-keyboard:143
+msgid "Tabela de conversão não encontrada: %s"
+msgstr "変換表が見つかりません: %s"
+
+#: usr/local/bin/voidbr-keyboard:189
+msgid "Arquivo não encontrado: %s"
+msgstr "ファイルが見つかりません: %s"
+
+#: usr/local/bin/voidbr-keyboard:197
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: sem teclado gráfico equivalente"
+msgstr "KEYMAP '%s' は変換テーブルにありません：対応するグラフィカルキーボードがありません"
+
+#: usr/local/bin/voidbr-keyboard:207
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "%s に書き込む許可がありません（root で実行してください）"
+
+#: usr/local/bin/voidbr-keyboard:210
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: as linhas XKB_ ficam vazias"
+msgstr "KEYMAP '%s' は変換テーブルにありません: XKB_ 行が空です"
+
+#: usr/local/bin/voidbr-keyboard:219
+msgid "Teclado gravado em %s: %s"
+msgstr "%s に記録されたキーボード: %s"
+
+#: usr/local/bin/voidbr-keyboard:235
+msgid "Opção --root precisa de um diretório"
+msgstr "オプション --root にはディレクトリが必要です"
+
+#: usr/local/bin/voidbr-keyboard:249
+msgid "Opção inválida: %s (veja --help)"
+msgstr "無効なオプション: %s (--help を参照)"
+
+#: usr/local/bin/voidbr-keyboard:258
+msgid "Informe o KEYMAP (veja --help)"
+msgstr "KEYMAP を指定してください（--help を参照）」"

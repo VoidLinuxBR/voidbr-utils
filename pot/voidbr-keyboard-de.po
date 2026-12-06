@@ -1,0 +1,104 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-keyboard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-keyboard\n"
+"POT-Creation-Date: 2026-12-06 08:44-0400\n"
+"PO-Revision-Date: 2026-12-06 08:44-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-keyboard:58
+msgid "Grava o teclado do console e o teclado gráfico no /etc/rc.conf"
+msgstr "Speichert die Konsolentastatur und die grafische Tastatur in /etc/rc.conf"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "Uso:"
+msgstr "Verwendung:"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "opções"
+msgstr "Optionen"
+
+#: usr/local/bin/voidbr-keyboard:120
+msgid ""
+"Grava o KEYMAP e o teclado gráfico equivalente no /etc/rc.conf (requer root)"
+msgstr "Schreibt KEYMAP und eine entsprechende grafische Tastatur in /etc/rc.conf (erfordert Root)"
+
+#: usr/local/bin/voidbr-keyboard:121
+msgid "Mostra o teclado gravado no /etc/rc.conf"
+msgstr "Zeigt die im /etc/rc.conf aufgezeichnete Tastatur"
+
+#: usr/local/bin/voidbr-keyboard:122
+msgid "Só mostra a conversão do KEYMAP, sem gravar nada"
+msgstr "Zeigt nur die Umwandlung des KEYMAP an, ohne etwas zu speichern"
+
+#: usr/local/bin/voidbr-keyboard:123
+msgid "Usa o /etc/rc.conf dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "Verwenden Sie /etc/rc.conf im DIR (z. B.: System, das installiert wird)"
+
+#: usr/local/bin/voidbr-keyboard:124
+msgid "Não mostra mensagens"
+msgstr "Zeigt keine Nachrichten an"
+
+#: usr/local/bin/voidbr-keyboard:125
+msgid "Mostra a versão"
+msgstr "zeige die Version"
+
+#: usr/local/bin/voidbr-keyboard:126
+msgid "Mostra esta ajuda"
+msgstr "zeige diese Hilfe"
+
+#: usr/local/bin/voidbr-keyboard:128
+msgid ""
+"Teclados que não estão na tabela de conversão ficam com o KEYMAP gravado e "
+"as linhas XKB_ vazias."
+msgstr "Tastaturen, die nicht in der Umrechnungstabelle stehen, behalten das gespeicherte KEYMAP und die leeren XKB_ Zeilen."
+
+#: usr/local/bin/voidbr-keyboard:129
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "Zweifel? Beitrag in der Gruppe: %s"
+
+#: usr/local/bin/voidbr-keyboard:143
+msgid "Tabela de conversão não encontrada: %s"
+msgstr "Umrechnungstabelle nicht gefunden: %s"
+
+#: usr/local/bin/voidbr-keyboard:189
+msgid "Arquivo não encontrado: %s"
+msgstr "Datei nicht gefunden: %s"
+
+#: usr/local/bin/voidbr-keyboard:197
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: sem teclado gráfico equivalente"
+msgstr "KEYMAP '%s' ist nicht in der Umrechnungstabelle: keine äquivalente grafische Tastatur"
+
+#: usr/local/bin/voidbr-keyboard:207
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "Keine Berechtigung zum Schreiben in %s (als Root ausführen)"
+
+#: usr/local/bin/voidbr-keyboard:210
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: as linhas XKB_ ficam vazias"
+msgstr "KEYMAP '%s' ist nicht in der Umrechnungstabelle: die XKB-Zeilen bleiben leer"
+
+#: usr/local/bin/voidbr-keyboard:219
+msgid "Teclado gravado em %s: %s"
+msgstr "Tastatur aufgezeichnet in %s: %s"
+
+#: usr/local/bin/voidbr-keyboard:235
+msgid "Opção --root precisa de um diretório"
+msgstr "Die Option --root benötigt ein Verzeichnis"
+
+#: usr/local/bin/voidbr-keyboard:249
+msgid "Opção inválida: %s (veja --help)"
+msgstr "Ungültige Option: %s (siehe --help)"
+
+#: usr/local/bin/voidbr-keyboard:258
+msgid "Informe o KEYMAP (veja --help)"
+msgstr "Geben Sie die KEYMAP ein (siehe --help)"

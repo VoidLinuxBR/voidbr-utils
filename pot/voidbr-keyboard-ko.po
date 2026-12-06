@@ -1,0 +1,104 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-keyboard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-keyboard\n"
+"POT-Creation-Date: 2026-12-06 08:44-0400\n"
+"PO-Revision-Date: 2026-12-06 08:44-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-keyboard:58
+msgid "Grava o teclado do console e o teclado gráfico no /etc/rc.conf"
+msgstr "콘솔 키보드와 그래픽 키보드를 /etc/rc.conf에 기록합니다"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "Uso:"
+msgstr "사용:"
+
+#: usr/local/bin/voidbr-keyboard:116
+msgid "opções"
+msgstr "옵션"
+
+#: usr/local/bin/voidbr-keyboard:120
+msgid ""
+"Grava o KEYMAP e o teclado gráfico equivalente no /etc/rc.conf (requer root)"
+msgstr "/etc/rc.conf에 KEYMAP 및 이에 상응하는 그래픽 키보드를 씁니다(루트 필요)."
+
+#: usr/local/bin/voidbr-keyboard:121
+msgid "Mostra o teclado gravado no /etc/rc.conf"
+msgstr "/etc/rc.conf에 저장된 키보드를 표시합니다."
+
+#: usr/local/bin/voidbr-keyboard:122
+msgid "Só mostra a conversão do KEYMAP, sem gravar nada"
+msgstr "아무것도 녹음하지 않고 KEYMAP 변환만 표시합니다."
+
+#: usr/local/bin/voidbr-keyboard:123
+msgid "Usa o /etc/rc.conf dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "DIR 내에서 /etc/rc.conf를 사용하십시오(예: 설치 중인 시스템)."
+
+#: usr/local/bin/voidbr-keyboard:124
+msgid "Não mostra mensagens"
+msgstr "메시지를 표시하지 않습니다"
+
+#: usr/local/bin/voidbr-keyboard:125
+msgid "Mostra a versão"
+msgstr "버전을 보여주다"
+
+#: usr/local/bin/voidbr-keyboard:126
+msgid "Mostra esta ajuda"
+msgstr "이 도움말을 보여 줘"
+
+#: usr/local/bin/voidbr-keyboard:128
+msgid ""
+"Teclados que não estão na tabela de conversão ficam com o KEYMAP gravado e "
+"as linhas XKB_ vazias."
+msgstr "변환 표에 없는 키보드는 저장된 KEYMAP을 유지하고 XKB_ 행은 비어 있습니다."
+
+#: usr/local/bin/voidbr-keyboard:129
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "의심이 듭니까? 그룹의 게시물: %s"
+
+#: usr/local/bin/voidbr-keyboard:143
+msgid "Tabela de conversão não encontrada: %s"
+msgstr "변환 테이블을 찾을 수 없음: %s"
+
+#: usr/local/bin/voidbr-keyboard:189
+msgid "Arquivo não encontrado: %s"
+msgstr "파일을 찾을 수 없습니다: %s"
+
+#: usr/local/bin/voidbr-keyboard:197
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: sem teclado gráfico equivalente"
+msgstr "KEYMAP '%s'은 변환 테이블에 없습니다: 해당하는 그래픽 키보드가 없습니다"
+
+#: usr/local/bin/voidbr-keyboard:207
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "%s에 기록할 권한이 없습니다 (루트로 실행하세요)"
+
+#: usr/local/bin/voidbr-keyboard:210
+msgid ""
+"KEYMAP '%s' não está na tabela de conversão: as linhas XKB_ ficam vazias"
+msgstr "KEYMAP '%s' 변환 테이블에 없습니다: XKB_ 줄이 비어 있습니다"
+
+#: usr/local/bin/voidbr-keyboard:219
+msgid "Teclado gravado em %s: %s"
+msgstr "%s에 기록된 키보드: %s"
+
+#: usr/local/bin/voidbr-keyboard:235
+msgid "Opção --root precisa de um diretório"
+msgstr "--root 옵션에는 디렉터리가 필요합니다."
+
+#: usr/local/bin/voidbr-keyboard:249
+msgid "Opção inválida: %s (veja --help)"
+msgstr "잘못된 옵션: %s (--help 참조)"
+
+#: usr/local/bin/voidbr-keyboard:258
+msgid "Informe o KEYMAP (veja --help)"
+msgstr "KEYMAP를 입력하세요 (--help 참조)"
