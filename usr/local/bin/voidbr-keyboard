@@ -1,0 +1,271 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-keyboard
+#  Grava o teclado do sistema no /etc/rc.conf: o teclado do console
+#  (KEYMAP) e o teclado gráfico equivalente (XKB_LAYOUT, XKB_MODEL,
+#  XKB_VARIANT, XKB_OPTIONS), convertido pela tabela oficial do systemd
+#  (kbd-model-map). Usado pelo live (boot), pelo void-install e lido
+#  pelos ambientes gráficos do VoidBR (Mango etc.)
+#  Void Linux / VoidBR focused
+#  Created: dom 06 dez 2026 07:01:47 -04
+#  Altered: dom 06 dez 2026 07:01:47 -04
+#  Updated: dom 06 dez 2026 07:01:47 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-keyboard
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+#system
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261206"
+declare APPDESC
+APPDESC="$(gettext "Grava o teclado do console e o teclado gráfico no /etc/rc.conf")"
+declare TELEGRAM_URL="https://t.me/voidlinux_br"
+
+# caminhos (podem ser sobrescritos por variável de ambiente para testes)
+: "${KBD_MODEL_MAP:=/usr/share/voidbr-keyboard/kbd-model-map}"
+
+declare ROOT=""      # --root DIR: grava no rc.conf de outro sistema (ex.: o que está sendo instalado)
+declare -i QUIET=0   # --quiet: sem mensagens, só o código de saída
+
+# valores do teclado (preenchidos por sh_xkb_from_keymap)
+declare XKB_LAYOUT="" XKB_MODEL="" XKB_VARIANT="" XKB_OPTIONS=""
+
+#=============================================================================
+# cores / mensagens
+#=============================================================================
+set_varcolors() {
+	if [[ -t 1 ]] && command -v tput >/dev/null 2>&1 && tput colors &>/dev/null; then
+		reset=$(tput sgr0)
+		bold=$(tput bold)
+		red=$(tput bold)$(tput setaf 196)
+		green=$(tput bold)$(tput setaf 2)
+		yellow=$(tput bold)$(tput setaf 3)
+		blue=$(tput setaf 27)
+		cyan=$(tput setaf 6)
+		orange=$(tput setaf 202)
+		gray=$(tput setaf 8)
+		white=$(tput setaf 15)
+	else
+		reset="" bold="" red="" green="" yellow="" blue="" cyan="" orange="" gray="" white=""
+	fi
+	tick="${white}[${green}✓${white}]${reset}"
+	cross="${white}[${red}✗${white}]${reset}"
+	warn_sign="${white}[${yellow}⚠${white}]${reset}"
+	info_sign="${white}[${cyan}➜${white}]${reset}"
+}
+
+msg() { ((QUIET)) || echo -e "${info_sign} ${*}${reset}"; }
+log_ok() { ((QUIET)) || echo -e "${tick} ${*}${reset}"; }
+log_warn() { ((QUIET)) || echo -e "${warn_sign} ${yellow}${*}${reset}" >&2; }
+log_err() { echo -e "${cross} ${*}${reset}" >&2; }
+die() {
+	log_err "${red}${*}"
+	exit 1
+}
+
+sh_version() {
+	cat <<-EOF
+		${bold}${cyan}${APP} v${_VERSION_}${reset}
+		${APPDESC}
+		${orange}Copyright (c) 2019-2026,${reset} Vilmar Catafesta <vcatafesta@gmail.com>
+		${orange}Copyright (c) 2019-2026,${reset} VoidBR Development Team <https://github.com/voidlinuxbr>
+	EOF
+}
+
+sh_usage() {
+	cat <<-EOF
+		$(sh_version)
+
+		${bold}$(gettext "Uso:")${reset} ${APP} [$(gettext "opções")] <KEYMAP>
+		       ${APP} --show [--root DIR]
+		       ${APP} --xkb <KEYMAP>
+
+		  ${green}<KEYMAP>${reset}        $(gettext "Grava o KEYMAP e o teclado gráfico equivalente no /etc/rc.conf (requer root)")
+		  ${green}-s, --show${reset}      $(gettext "Mostra o teclado gravado no /etc/rc.conf")
+		  ${green}-x, --xkb${reset}       $(gettext "Só mostra a conversão do KEYMAP, sem gravar nada")
+		  ${green}-r, --root${reset} DIR  $(gettext "Usa o /etc/rc.conf dentro de DIR (ex.: sistema sendo instalado)")
+		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
+		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
+		  ${green}-h, --help${reset}      $(gettext "Mostra esta ajuda")
+
+		$(gettext "Teclados que não estão na tabela de conversão ficam com o KEYMAP gravado e as linhas XKB_ vazias.")
+		$(printf "$(gettext "Dúvidas? Poste no grupo: %s")" "${cyan}${TELEGRAM_URL}${reset}")
+	EOF
+}
+
+#=============================================================================
+# conversão KEYMAP -> XKB (tabela kbd-model-map do systemd)
+#=============================================================================
+# Colunas: consolelayout xlayout xmodel xvariant xoptions bcp47 ("-" = vazio).
+# Se o KEYMAP aparecer mais de uma vez (ex.: dvorak), vale a primeira linha.
+# Retorna 0 se encontrou, 1 se o KEYMAP não está na tabela.
+sh_xkb_from_keymap() {
+	local keymap="$1" line
+	XKB_LAYOUT="" XKB_MODEL="" XKB_VARIANT="" XKB_OPTIONS=""
+
+	[[ -r "$KBD_MODEL_MAP" ]] || die "$(printf "$(gettext "Tabela de conversão não encontrada: %s")" "$KBD_MODEL_MAP")"
+
+	line=$(awk -v k="$keymap" '!/^[[:space:]]*#/ && $1 == k { print $2, $3, $4, $5; exit }' "$KBD_MODEL_MAP")
+	[[ -z "$line" ]] && return 1
+
+	read -r XKB_LAYOUT XKB_MODEL XKB_VARIANT XKB_OPTIONS <<<"$line"
+	[[ "$XKB_LAYOUT" == "-" ]] && XKB_LAYOUT=""
+	[[ "$XKB_MODEL" == "-" ]] && XKB_MODEL=""
+	[[ "$XKB_VARIANT" == "-" ]] && XKB_VARIANT=""
+	[[ "$XKB_OPTIONS" == "-" ]] && XKB_OPTIONS=""
+	return 0
+}
+
+#=============================================================================
+# rc.conf
+#=============================================================================
+# sh_rcconf_set <arquivo> <variável> <valor>
+# Troca a linha "VAR=..." (ou "#VAR=...") pelo valor novo; se não existir, acrescenta no fim.
+sh_rcconf_set() {
+	local file="$1" var="$2" value="$3" newline
+
+	if [[ "$var" == KEYMAP ]]; then
+		newline="${var}=${value}"
+	else
+		newline="${var}=\"${value}\""
+	fi
+
+	if grep -q "^#\?${var}=" "$file"; then
+		# só a primeira ocorrência; as demais (se houver) viram comentário para não brigar
+		awk -v v="$var" -v nl="$newline" '
+			$0 ~ "^#?" v "=" { if (!done) { print nl; done = 1 } else { print "#" $0 } ; next }
+			{ print }
+		' "$file" >"${file}.voidbr-keyboard" && cat "${file}.voidbr-keyboard" >"$file"
+		rm -f "${file}.voidbr-keyboard"
+	else
+		printf '%s\n' "$newline" >>"$file"
+	fi
+}
+
+sh_rcconf_file() {
+	printf '%s/etc/rc.conf' "${ROOT%/}"
+}
+
+sh_show() {
+	local file
+	file=$(sh_rcconf_file)
+	[[ -r "$file" ]] || die "$(printf "$(gettext "Arquivo não encontrado: %s")" "$file")"
+	grep -E '^(KEYMAP|XKB_LAYOUT|XKB_MODEL|XKB_VARIANT|XKB_OPTIONS)=' "$file"
+	return 0
+}
+
+sh_print_xkb() {
+	local keymap="$1"
+	if ! sh_xkb_from_keymap "$keymap"; then
+		log_warn "$(printf "$(gettext "KEYMAP '%s' não está na tabela de conversão: sem teclado gráfico equivalente")" "$keymap")"
+	fi
+	printf 'KEYMAP=%s\nXKB_LAYOUT="%s"\nXKB_MODEL="%s"\nXKB_VARIANT="%s"\nXKB_OPTIONS="%s"\n' \
+		"$keymap" "$XKB_LAYOUT" "$XKB_MODEL" "$XKB_VARIANT" "$XKB_OPTIONS"
+}
+
+sh_set() {
+	local keymap="$1" file
+	file=$(sh_rcconf_file)
+
+	[[ -w "$file" ]] || die "$(printf "$(gettext "Sem permissão para gravar em %s (rode como root)")" "$file")"
+
+	if ! sh_xkb_from_keymap "$keymap"; then
+		log_warn "$(printf "$(gettext "KEYMAP '%s' não está na tabela de conversão: as linhas XKB_ ficam vazias")" "$keymap")"
+	fi
+
+	sh_rcconf_set "$file" KEYMAP "$keymap"
+	sh_rcconf_set "$file" XKB_LAYOUT "$XKB_LAYOUT"
+	sh_rcconf_set "$file" XKB_MODEL "$XKB_MODEL"
+	sh_rcconf_set "$file" XKB_VARIANT "$XKB_VARIANT"
+	sh_rcconf_set "$file" XKB_OPTIONS "$XKB_OPTIONS"
+
+	log_ok "$(printf "$(gettext "Teclado gravado em %s: %s")" "$file" "$keymap${XKB_LAYOUT:+ -> ${XKB_LAYOUT}${XKB_VARIANT:+ (${XKB_VARIANT})}}")"
+}
+
+#=============================================================================
+# main
+#=============================================================================
+main() {
+	local action="set" keymap=""
+
+	set_varcolors
+
+	while (($#)); do
+		case "$1" in
+		-s | --show) action="show" ;;
+		-x | --xkb) action="xkb" ;;
+		-r | --root)
+			[[ -n "${2:-}" ]] || die "$(gettext "Opção --root precisa de um diretório")"
+			ROOT="$2"
+			shift
+			;;
+		--root=*) ROOT="${1#--root=}" ;;
+		-q | --quiet) QUIET=1 ;;
+		-V | --version)
+			sh_version
+			exit 0
+			;;
+		-h | --help)
+			sh_usage
+			exit 0
+			;;
+		-*) die "$(printf "$(gettext "Opção inválida: %s (veja --help)")" "$1")" ;;
+		*) keymap="$1" ;;
+		esac
+		shift
+	done
+
+	case "$action" in
+	show) sh_show ;;
+	xkb)
+		[[ -n "$keymap" ]] || die "$(gettext "Informe o KEYMAP (veja --help)")"
+		sh_print_xkb "$keymap"
+		;;
+	set)
+		[[ -n "$keymap" ]] || {
+			sh_usage
+			exit 1
+		}
+		sh_set "$keymap"
+		;;
+	esac
+}
+
+main "$@"
