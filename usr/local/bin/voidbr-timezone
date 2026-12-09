@@ -1,0 +1,263 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-timezone
+#  Troca o fuso horário do sistema: grava TIMEZONE no /etc/rc.conf (lido
+#  pelo runit no boot) e aponta o /etc/localtime para o fuso, para valer
+#  na hora. Aceita o nome completo (America/Porto_Velho) ou parte dele
+#  (porto_velho, "porto velho"): se só um fuso combinar, usa esse.
+#  Void Linux / VoidBR focused
+#  Created: ter 08 dez 2026 22:26:01 -04
+#  Altered: ter 08 dez 2026 22:26:01 -04
+#  Updated: ter 08 dez 2026 22:26:01 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-timezone
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+#system
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261208"
+declare APPDESC
+APPDESC="$(gettext "Troca o fuso horário do sistema")"
+declare TELEGRAM_URL="https://t.me/voidlinux_br"
+
+declare ROOT=""    # --root DIR: grava em outro sistema (ex.: o que está sendo instalado)
+declare -i QUIET=0 # --quiet: sem mensagens, só o código de saída
+
+#=============================================================================
+# cores / mensagens
+#=============================================================================
+set_varcolors() {
+	if [[ -t 1 ]] && command -v tput >/dev/null 2>&1 && tput colors &>/dev/null; then
+		reset=$(tput sgr0)
+		bold=$(tput bold)
+		red=$(tput bold)$(tput setaf 196)
+		green=$(tput bold)$(tput setaf 2)
+		yellow=$(tput bold)$(tput setaf 3)
+		cyan=$(tput setaf 6)
+		orange=$(tput setaf 202)
+		white=$(tput setaf 15)
+	else
+		reset="" bold="" red="" green="" yellow="" cyan="" orange="" white=""
+	fi
+	tick="${white}[${green}✓${white}]${reset}"
+	cross="${white}[${red}✗${white}]${reset}"
+	warn_sign="${white}[${yellow}⚠${white}]${reset}"
+	info_sign="${white}[${cyan}➜${white}]${reset}"
+}
+
+msg() { ((QUIET)) || echo -e "${info_sign} ${*}${reset}"; }
+log_ok() { ((QUIET)) || echo -e "${tick} ${*}${reset}"; }
+log_warn() { ((QUIET)) || echo -e "${warn_sign} ${yellow}${*}${reset}" >&2; }
+log_err() { echo -e "${cross} ${*}${reset}" >&2; }
+die() {
+	log_err "${red}${*}"
+	exit 1
+}
+
+sh_version() {
+	cat <<-EOT
+		${bold}${cyan}${APP} v${_VERSION_}${reset}
+		${APPDESC}
+		${orange}Copyright (c) 2019-2026,${reset} Vilmar Catafesta <vcatafesta@gmail.com>
+		${orange}Copyright (c) 2019-2026,${reset} VoidBR Development Team <https://github.com/voidlinuxbr>
+	EOT
+}
+
+sh_usage() {
+	cat <<-EOT
+		$(sh_version)
+
+		${bold}$(gettext "Uso:")${reset} ${APP} [$(gettext "opções")] <$(gettext "FUSO")>
+		       ${APP} --show [--root DIR]
+		       ${APP} --list [$(gettext "TEXTO")]
+
+		  ${green}<$(gettext "FUSO")>${reset}          $(gettext "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho")
+		  ${green}-s, --show${reset}      $(gettext "Mostra o fuso atual")
+		  ${green}-l, --list${reset}      $(gettext "Lista os fusos (só os que contêm TEXTO, se informado)")
+		  ${green}-r, --root${reset} DIR  $(gettext "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)")
+		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
+		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
+		  ${green}-h, --help${reset}      $(gettext "Mostra esta ajuda")
+
+		$(printf "$(gettext "Dúvidas? Poste no grupo: %s")" "${cyan}${TELEGRAM_URL}${reset}")
+	EOT
+}
+
+#=============================================================================
+# fusos
+#=============================================================================
+sh_file() { printf '%s%s' "${ROOT%/}" "$1"; }
+
+# todos os fusos válidos: os do zone1970.tab (um por região) + UTC
+sh_zones() {
+	local tab
+	tab=$(sh_file /usr/share/zoneinfo/zone1970.tab)
+	[[ -r "$tab" ]] || die "$(printf "$(gettext "Arquivo não encontrado: %s (instale o pacote tzdata)")" "$tab")"
+	{
+		awk -F'\t' '!/^#/ && NF >= 3 { print $3 }' "$tab"
+		echo UTC
+	} | sort -u
+}
+
+# sh_valid <fuso>: existe um arquivo de fuso com esse nome?
+sh_valid() {
+	[[ "$1" =~ ^[A-Za-z0-9_+./-]+$ && "$1" != *..* ]] || return 1
+	[[ -f "$(sh_file "/usr/share/zoneinfo/$1")" ]]
+}
+
+# sh_find <texto>: fusos cujo nome contém o texto (espaço = _, sem diferenciar maiúsculas)
+sh_find() {
+	local q="${1// /_}"
+	sh_zones | grep -iF -- "$q"
+}
+
+sh_conf_set() {
+	local file="$1" var="$2" newline="$2=$3"
+	if grep -q "^#\?${var}=" "$file"; then
+		awk -v v="$var" -v nl="$newline" '
+			$0 ~ "^#?" v "=" { if (!done) { print nl; done = 1 } else { print "#" $0 } ; next }
+			{ print }
+		' "$file" >"${file}.voidbr-timezone" && cat "${file}.voidbr-timezone" >"$file"
+		rm -f "${file}.voidbr-timezone"
+	else
+		printf '%s\n' "$newline" >>"$file"
+	fi
+}
+
+sh_show() {
+	local rc lt tz=""
+	rc=$(sh_file /etc/rc.conf)
+	lt=$(sh_file /etc/localtime)
+	[[ -r "$rc" ]] && tz=$(sed -n -E 's/^TIMEZONE="?([^"]*)"?.*/\1/p' "$rc" | head -n1)
+	printf 'TIMEZONE=%s\n' "${tz:-?}"
+	if [[ -L "$lt" ]]; then
+		printf '/etc/localtime -> %s\n' "$(readlink "$lt")"
+	fi
+	[[ -z "$ROOT" ]] && printf '%s %s\n' "$(gettext "Hora atual:")" "$(date)"
+	return 0
+}
+
+sh_list() {
+	if [[ -n "${1:-}" ]]; then
+		sh_find "$1"
+	else
+		sh_zones
+	fi
+}
+
+sh_set() {
+	local want="$1" tz rc lt
+	local -a found=()
+
+	if sh_valid "$want"; then
+		tz="$want"
+	else
+		mapfile -t found < <(sh_find "$want")
+		case ${#found[@]} in
+		0) die "$(printf "$(gettext "Fuso '%s' não encontrado (veja: %s --list)")" "$want" "$APP")" ;;
+		1) tz="${found[0]}" ;;
+		*)
+			log_err "$(printf "$(gettext "Mais de um fuso combina com '%s'. Escolha um:")" "$want")"
+			printf '  %s\n' "${found[@]}" >&2
+			exit 1
+			;;
+		esac
+	fi
+
+	rc=$(sh_file /etc/rc.conf)
+	lt=$(sh_file /etc/localtime)
+	[[ -w "$rc" ]] || die "$(printf "$(gettext "Sem permissão para gravar em %s (rode como root)")" "$rc")"
+
+	sh_conf_set "$rc" TIMEZONE "$tz"
+	ln -sfn "/usr/share/zoneinfo/$tz" "$lt"
+
+	log_ok "$(printf "$(gettext "Fuso horário gravado: %s")" "$tz")"
+	if [[ -z "$ROOT" ]]; then
+		msg "$(printf "$(gettext "Hora atual: %s")" "$(TZ="$tz" date)")"
+		msg "$(gettext "Programas já abertos podem precisar ser reabertos para mostrar a hora nova.")"
+	fi
+}
+
+#=============================================================================
+# main
+#=============================================================================
+main() {
+	local action="set" arg=""
+
+	set_varcolors
+
+	while (($#)); do
+		case "$1" in
+		-s | --show) action="show" ;;
+		-l | --list) action="list" ;;
+		-r | --root)
+			[[ -n "${2:-}" ]] || die "$(gettext "Opção --root precisa de um diretório")"
+			ROOT="$2"
+			shift
+			;;
+		--root=*) ROOT="${1#--root=}" ;;
+		-q | --quiet) QUIET=1 ;;
+		-V | --version)
+			sh_version
+			exit 0
+			;;
+		-h | --help)
+			sh_usage
+			exit 0
+			;;
+		-*) die "$(printf "$(gettext "Opção inválida: %s (veja --help)")" "$1")" ;;
+		*) arg="${arg:+$arg }$1" ;;
+		esac
+		shift
+	done
+
+	case "$action" in
+	show) sh_show ;;
+	list) sh_list "$arg" ;;
+	set)
+		[[ -n "$arg" ]] || {
+			sh_usage
+			exit 1
+		}
+		sh_set "$arg"
+		;;
+	esac
+}
+
+main "$@"

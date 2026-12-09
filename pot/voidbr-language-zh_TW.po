@@ -1,0 +1,139 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-language package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-language\n"
+"POT-Creation-Date: 2026-12-08 22:29-0400\n"
+"PO-Revision-Date: 2026-12-08 22:29-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-language:56
+msgid "Troca o idioma do sistema (/etc/locale.conf)"
+msgstr "變更系統語言（/etc/locale.conf）"
+
+#: usr/local/bin/voidbr-language:123
+msgid "Uso:"
+msgstr "用法："
+
+#: usr/local/bin/voidbr-language:123
+msgid "opções"
+msgstr "選項"
+
+#: usr/local/bin/voidbr-language:123 usr/local/bin/voidbr-language:127 usr/local/bin/voidbr-language:247
+msgid "IDIOMA"
+msgstr "語言"
+
+#: usr/local/bin/voidbr-language:127
+msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
+msgstr "啟用語言並寫入 /etc/locale.conf（需要 root）。例如：en_US、es_ES、pt_BR"
+
+#: usr/local/bin/voidbr-language:128
+msgid "Mostra o idioma gravado no /etc/locale.conf"
+msgstr "顯示 /etc/locale.conf 中設定的語言"
+
+#: usr/local/bin/voidbr-language:129
+msgid "Lista os idiomas do VoidBR"
+msgstr "列出 VoidBR 的語言"
+
+#: usr/local/bin/voidbr-language:130
+msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
+msgstr "同時將鍵盤改為該語言的預設配置，不再詢問"
+
+#: usr/local/bin/voidbr-language:131
+msgid "Não troca o teclado e não pergunta"
+msgstr "不變更鍵盤，也不詢問"
+
+#: usr/local/bin/voidbr-language:132
+msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "使用 DIR 中的系統（例如正在安裝的系統）"
+
+#: usr/local/bin/voidbr-language:133
+msgid "Não mostra mensagens"
+msgstr "不顯示訊息"
+
+#: usr/local/bin/voidbr-language:134
+msgid "Mostra a versão"
+msgstr "顯示版本"
+
+#: usr/local/bin/voidbr-language:135
+msgid "Mostra esta ajuda"
+msgstr "顯示此說明"
+
+#: usr/local/bin/voidbr-language:137
+msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
+msgstr "時區不會隨語言變更：請使用 voidbr-timezone 變更。"
+
+#: usr/local/bin/voidbr-language:138
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "有疑問？請在群組中提問：%s"
+
+#: usr/local/bin/voidbr-language:195 usr/local/bin/voidbr-language:238
+msgid "Arquivo não encontrado: %s"
+msgstr "找不到檔案：%s"
+
+#: usr/local/bin/voidbr-language:197
+msgid "Idioma '%s' não existe no glibc (veja %s)"
+msgstr "glibc 中沒有語言 '%s'（請見 %s）"
+
+#: usr/local/bin/voidbr-language:206
+msgid "Ativando o idioma %s no sistema..."
+msgstr "正在系統中啟用語言 %s..."
+
+#: usr/local/bin/voidbr-language:211
+msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
+msgstr "執行失敗：xbps-reconfigure -f glibc-locales"
+
+#: usr/local/bin/voidbr-language:247
+msgid "TECLADO"
+msgstr "鍵盤"
+
+#: usr/local/bin/voidbr-language:247
+msgid "NOME"
+msgstr "名稱"
+
+#: usr/local/bin/voidbr-language:258
+msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
+msgstr "glibc 的其他語言也可以使用（完整清單見 /etc/default/libc-locales）。"
+
+#: usr/local/bin/voidbr-language:280
+msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
+msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置：%s）"
+
+#: usr/local/bin/voidbr-language:286
+msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
+msgstr "同時將鍵盤從 %s 改為 %s（該語言的預設配置）嗎？[y/N]"
+
+#: usr/local/bin/voidbr-language:287
+msgid "Teclado mantido."
+msgstr "鍵盤維持不變。"
+
+#: usr/local/bin/voidbr-language:291
+msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
+msgstr "鍵盤維持不變。要使用該語言的預設配置：sudo voidbr-keyboard %s"
+
+#: usr/local/bin/voidbr-language:307 usr/local/bin/voidbr-language:309
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "沒有寫入 %s 的權限（請以 root 執行）"
+
+#: usr/local/bin/voidbr-language:320
+msgid "Idioma gravado em %s: %s"
+msgstr "語言已寫入 %s：%s"
+
+#: usr/local/bin/voidbr-language:322
+msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
+msgstr "登出後重新登入（或重新啟動）即可使用新語言。"
+
+#: usr/local/bin/voidbr-language:340
+msgid "Opção --root precisa de um diretório"
+msgstr "選項 --root 需要一個目錄"
+
+#: usr/local/bin/voidbr-language:354
+msgid "Opção inválida: %s (veja --help)"
+msgstr "無效選項：%s（請見 --help）"

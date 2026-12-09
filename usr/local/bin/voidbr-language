@@ -1,0 +1,373 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-language
+#  Troca o idioma do sistema: ativa o idioma no glibc (libc-locales) e
+#  grava LANG, LANGUAGE e LC_ALL no /etc/locale.conf. Sugere o teclado
+#  padrão do idioma (gravado pelo voidbr-keyboard) e pergunta antes de
+#  trocar. Não mexe no fuso horário (veja voidbr-timezone).
+#  Void Linux / VoidBR focused
+#  Created: ter 08 dez 2026 22:26:01 -04
+#  Altered: ter 08 dez 2026 22:26:01 -04
+#  Updated: ter 08 dez 2026 22:26:01 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-language
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+#system
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261208"
+declare APPDESC
+APPDESC="$(gettext "Troca o idioma do sistema (/etc/locale.conf)")"
+declare TELEGRAM_URL="https://t.me/voidlinux_br"
+
+declare ROOT=""       # --root DIR: grava em outro sistema (ex.: o que está sendo instalado)
+declare -i QUIET=0    # --quiet: sem mensagens, só o código de saída
+declare KBD_MODE="ask" # ask | yes | no: troca do teclado junto com o idioma
+
+# Idiomas do VoidBR (os mesmos do menu de boot da ISO):
+# locale|teclado padrão (KEYMAP)|nome no próprio idioma
+declare -a LANGS=(
+	"pt_BR|br-abnt2|Português (Brasil)"
+	"en_US|us|English (US)"
+	"es_ES|es|Español"
+	"it_IT|it|Italiano"
+	"de_DE|de-latin1|Deutsch"
+	"fr_FR|fr-latin1|Français"
+	"ru_RU|ru|Русский"
+	"zh_CN|us|简体中文"
+	"zh_TW|us|繁體中文"
+	"ja_JP|jp106|日本語"
+	"ko_KR|us|한국어"
+)
+
+#=============================================================================
+# cores / mensagens
+#=============================================================================
+set_varcolors() {
+	if [[ -t 1 ]] && command -v tput >/dev/null 2>&1 && tput colors &>/dev/null; then
+		reset=$(tput sgr0)
+		bold=$(tput bold)
+		red=$(tput bold)$(tput setaf 196)
+		green=$(tput bold)$(tput setaf 2)
+		yellow=$(tput bold)$(tput setaf 3)
+		cyan=$(tput setaf 6)
+		orange=$(tput setaf 202)
+		white=$(tput setaf 15)
+	else
+		reset="" bold="" red="" green="" yellow="" cyan="" orange="" white=""
+	fi
+	tick="${white}[${green}✓${white}]${reset}"
+	cross="${white}[${red}✗${white}]${reset}"
+	warn_sign="${white}[${yellow}⚠${white}]${reset}"
+	info_sign="${white}[${cyan}➜${white}]${reset}"
+}
+
+msg() { ((QUIET)) || echo -e "${info_sign} ${*}${reset}"; }
+log_ok() { ((QUIET)) || echo -e "${tick} ${*}${reset}"; }
+log_warn() { ((QUIET)) || echo -e "${warn_sign} ${yellow}${*}${reset}" >&2; }
+log_err() { echo -e "${cross} ${*}${reset}" >&2; }
+die() {
+	log_err "${red}${*}"
+	exit 1
+}
+
+sh_version() {
+	cat <<-EOT
+		${bold}${cyan}${APP} v${_VERSION_}${reset}
+		${APPDESC}
+		${orange}Copyright (c) 2019-2026,${reset} Vilmar Catafesta <vcatafesta@gmail.com>
+		${orange}Copyright (c) 2019-2026,${reset} VoidBR Development Team <https://github.com/voidlinuxbr>
+	EOT
+}
+
+sh_usage() {
+	cat <<-EOT
+		$(sh_version)
+
+		${bold}$(gettext "Uso:")${reset} ${APP} [$(gettext "opções")] <$(gettext "IDIOMA")>
+		       ${APP} --show [--root DIR]
+		       ${APP} --list
+
+		  ${green}<$(gettext "IDIOMA")>${reset}        $(gettext "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR")
+		  ${green}-s, --show${reset}      $(gettext "Mostra o idioma gravado no /etc/locale.conf")
+		  ${green}-l, --list${reset}      $(gettext "Lista os idiomas do VoidBR")
+		  ${green}-k, --keyboard${reset}  $(gettext "Troca também o teclado para o padrão do idioma, sem perguntar")
+		  ${green}-n, --no-keyboard${reset} $(gettext "Não troca o teclado e não pergunta")
+		  ${green}-r, --root${reset} DIR  $(gettext "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)")
+		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
+		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
+		  ${green}-h, --help${reset}      $(gettext "Mostra esta ajuda")
+
+		$(gettext "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone.")
+		$(printf "$(gettext "Dúvidas? Poste no grupo: %s")" "${cyan}${TELEGRAM_URL}${reset}")
+	EOT
+}
+
+#=============================================================================
+# idiomas
+#=============================================================================
+# sh_normalize <texto>: en, en_US, en-US, en_US.UTF-8, en_US.utf8 -> en_US
+# (só o código curto, como "en", é procurado na tabela do VoidBR)
+sh_normalize() {
+	local in="${1%%.*}" entry
+	in="${in//-/_}"
+	if [[ "$in" =~ ^[a-zA-Z]{2,3}$ ]]; then
+		for entry in "${LANGS[@]}"; do
+			[[ "${entry%%_*}" == "${in,,}" ]] && {
+				printf '%s' "${entry%%|*}"
+				return 0
+			}
+		done
+	fi
+	if [[ "$in" =~ ^([a-zA-Z]{2,3})_([a-zA-Z]{2})(@.*)?$ ]]; then
+		printf '%s_%s%s' "${BASH_REMATCH[1],,}" "${BASH_REMATCH[2]^^}" "${BASH_REMATCH[3]}"
+		return 0
+	fi
+	printf '%s' "$in"
+}
+
+# sh_lang_keymap <locale>: teclado padrão do idioma (vazio se não estiver na tabela)
+sh_lang_keymap() {
+	local entry
+	for entry in "${LANGS[@]}"; do
+		[[ "${entry%%|*}" == "$1" ]] && {
+			entry="${entry#*|}"
+			printf '%s' "${entry%%|*}"
+			return 0
+		}
+	done
+	return 1
+}
+
+sh_file() { printf '%s%s' "${ROOT%/}" "$1"; }
+
+# o idioma está compilado no sistema? (locale -a / localedef usam "pt_BR.utf8")
+sh_is_compiled() {
+	local want="${1}.utf8"
+	if [[ -n "$ROOT" ]]; then
+		chroot "$ROOT" locale -a 2>/dev/null | grep -qix "$want"
+	else
+		locale -a 2>/dev/null | grep -qix "$want"
+	fi
+}
+
+# sh_enable <locale>: descomenta a linha em libc-locales e recompila se precisar
+sh_enable() {
+	local loc="$1" file need=0
+	file=$(sh_file /etc/default/libc-locales)
+
+	[[ -r "$file" ]] || die "$(printf "$(gettext "Arquivo não encontrado: %s")" "$file")"
+	grep -qE "^#?[[:space:]]*${loc}\.UTF-8[[:space:]]+UTF-8" "$file" ||
+		die "$(printf "$(gettext "Idioma '%s' não existe no glibc (veja %s)")" "$loc" "$file")"
+
+	if grep -qE "^#[[:space:]]*${loc}\.UTF-8[[:space:]]+UTF-8" "$file"; then
+		sed -i -E "s/^#[[:space:]]*(${loc}\.UTF-8[[:space:]]+UTF-8)/\1/" "$file"
+		need=1
+	fi
+	sh_is_compiled "$loc" || need=1
+
+	if ((need)); then
+		msg "$(printf "$(gettext "Ativando o idioma %s no sistema...")" "$loc")"
+		if [[ -n "$ROOT" ]]; then
+			xbps-reconfigure -r "$ROOT" -f glibc-locales >/dev/null 2>&1
+		else
+			xbps-reconfigure -f glibc-locales >/dev/null 2>&1
+		fi || die "$(gettext "Falha ao rodar: xbps-reconfigure -f glibc-locales")"
+	fi
+}
+
+# sh_conf_set <arquivo> <variável> <valor>: troca VAR= (ou #VAR=) ou acrescenta no fim
+sh_conf_set() {
+	local file="$1" var="$2" newline="$2=$3"
+	if grep -q "^#\?${var}=" "$file"; then
+		awk -v v="$var" -v nl="$newline" '
+			$0 ~ "^#?" v "=" { if (!done) { print nl; done = 1 } else { print "#" $0 } ; next }
+			{ print }
+		' "$file" >"${file}.voidbr-language" && cat "${file}.voidbr-language" >"$file"
+		rm -f "${file}.voidbr-language"
+	else
+		printf '%s\n' "$newline" >>"$file"
+	fi
+}
+
+# valor de VAR em um arquivo VAR=valor (sem aspas)
+sh_conf_get() {
+	[[ -r "$1" ]] || return 0
+	sed -n -E "s/^${2}=\"?([^\"]*)\"?.*/\1/p" "$1" | head -n1
+}
+
+sh_show() {
+	local file
+	file=$(sh_file /etc/locale.conf)
+	[[ -r "$file" ]] || die "$(printf "$(gettext "Arquivo não encontrado: %s")" "$file")"
+	grep -E '^(LANG|LANGUAGE|LC_[A-Z]+)=' "$file"
+	return 0
+}
+
+sh_list() {
+	local entry loc kmap name cur
+	cur=$(sh_conf_get "$(sh_file /etc/locale.conf)" LANG)
+	cur="${cur%%.*}"
+	printf '  %-6s  %-10s  %s\n' "$(gettext "IDIOMA")" "$(gettext "TECLADO")" "$(gettext "NOME")"
+	for entry in "${LANGS[@]}"; do
+		IFS='|' read -r loc kmap name <<<"$entry"
+		# o nome fica por último: alinhar texto em chinês/japonês por printf desalinha
+		if [[ "$loc" == "$cur" ]]; then
+			printf '%s %-6s  %-10s  %s\n' "${green}*${reset}" "$loc" "$kmap" "$name"
+		else
+			printf '  %-6s  %-10s  %s\n' "$loc" "$kmap" "$name"
+		fi
+	done
+	echo
+	printf '%s\n' "$(gettext "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales).")"
+}
+
+# pergunta sim/não pela regra de "sim" do idioma atual (locale yesexpr); padrão: não
+sh_ask_yes() {
+	local resp yes
+	# "s"/"y" valem sempre (a pergunta sai em pt_BR quando a sessão está sem idioma)
+	yes=$(locale yesexpr 2>/dev/null)
+	yes="${yes:+(${yes})|}^[sSyY]"
+	read -r -p "$1 " resp </dev/tty || return 1
+	[[ "$resp" =~ $yes ]]
+}
+
+sh_keyboard() {
+	local loc="$1" kmap cur rcconf kbd="${VOIDBR_KEYBOARD:-/usr/local/bin/voidbr-keyboard}"
+	kmap=$(sh_lang_keymap "$loc") || return 0
+	rcconf=$(sh_file /etc/rc.conf)
+	cur=$(sh_conf_get "$rcconf" KEYMAP)
+	[[ "$cur" == "$kmap" ]] && return 0
+	[[ "$KBD_MODE" == no ]] && return 0
+
+	if [[ ! -x "$kbd" ]]; then
+		log_warn "$(printf "$(gettext "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)")" "$kmap")"
+		return 0
+	fi
+
+	if [[ "$KBD_MODE" == ask ]]; then
+		if [[ -t 0 ]] && { : </dev/tty; } 2>/dev/null; then
+			sh_ask_yes "$(printf "$(gettext "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]")" "${cur:-?}" "$kmap")" || {
+				msg "$(gettext "Teclado mantido.")"
+				return 0
+			}
+		else
+			msg "$(printf "$(gettext "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s")" "$kmap")"
+			return 0
+		fi
+	fi
+
+	local -a opts=()
+	[[ -n "$ROOT" ]] && opts+=(--root "$ROOT")
+	((QUIET)) && opts+=(--quiet)
+	"$kbd" "${opts[@]}" "$kmap"
+}
+
+sh_set() {
+	local loc="$1" file
+	file=$(sh_file /etc/locale.conf)
+
+	if [[ -e "$file" ]]; then
+		[[ -w "$file" ]] || die "$(printf "$(gettext "Sem permissão para gravar em %s (rode como root)")" "$file")"
+	else
+		[[ -w "$(dirname "$file")" ]] || die "$(printf "$(gettext "Sem permissão para gravar em %s (rode como root)")" "$file")"
+		printf 'LC_COLLATE=C\n' >"$file"
+	fi
+
+	sh_enable "$loc"
+
+	sh_conf_set "$file" LANG "${loc}.UTF-8"
+	sh_conf_set "$file" LANGUAGE "$loc"
+	sh_conf_set "$file" LC_ALL "${loc}.UTF-8"
+	grep -q '^LC_COLLATE=' "$file" || sh_conf_set "$file" LC_COLLATE C
+
+	log_ok "$(printf "$(gettext "Idioma gravado em %s: %s")" "$file" "$loc")"
+	sh_keyboard "$loc"
+	msg "$(gettext "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma.")"
+}
+
+#=============================================================================
+# main
+#=============================================================================
+main() {
+	local action="set" loc=""
+
+	set_varcolors
+
+	while (($#)); do
+		case "$1" in
+		-s | --show) action="show" ;;
+		-l | --list) action="list" ;;
+		-k | --keyboard) KBD_MODE="yes" ;;
+		-n | --no-keyboard) KBD_MODE="no" ;;
+		-r | --root)
+			[[ -n "${2:-}" ]] || die "$(gettext "Opção --root precisa de um diretório")"
+			ROOT="$2"
+			shift
+			;;
+		--root=*) ROOT="${1#--root=}" ;;
+		-q | --quiet) QUIET=1 ;;
+		-V | --version)
+			sh_version
+			exit 0
+			;;
+		-h | --help)
+			sh_usage
+			exit 0
+			;;
+		-*) die "$(printf "$(gettext "Opção inválida: %s (veja --help)")" "$1")" ;;
+		*) loc="$1" ;;
+		esac
+		shift
+	done
+
+	case "$action" in
+	show) sh_show ;;
+	list) sh_list ;;
+	set)
+		[[ -n "$loc" ]] || {
+			sh_usage
+			exit 1
+		}
+		sh_set "$(sh_normalize "$loc")"
+		;;
+	esac
+}
+
+main "$@"
