@@ -298,6 +298,9 @@ msgstr "バッテリー %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "バッテリー %i%% · 充電中"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "VoidBR へようこそ！"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "おかえりなさい！現在 %s です"
 
@@ -523,6 +526,12 @@ msgstr "タイムゾーンを設定しています..."
 msgid "Definindo nome da máquina..."
 msgstr "ホスト名を設定しています..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "LVM ボリュームグループ %s を無効にしています..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "暗号化ボリュームを無効にしています..."
+
 msgid "Desconectada"
 msgstr "未接続"
 
@@ -726,6 +735,9 @@ msgstr "手のひらによる誤クリックを防ぎます。"
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "ウィンドウを動かしたときの「ちらつき（ティアリング）」を防ぎます。"
+
+msgid "Executando %s"
+msgstr "%s を実行しています"
 
 msgid "Executar"
 msgstr "実行"
@@ -936,6 +948,12 @@ msgstr "セッションを指定してください（--help を参照）"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "乱数生成器を初期化しています..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "初期化が完了しました。ステージ 2 に移ります..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "グラフィカルインターフェースを起動しています..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "必要なパッケージを次のコマンドでインストールしてください:"
@@ -1334,6 +1352,9 @@ msgstr "おやすみモード: オン"
 msgid "Não troca o teclado e não pergunta"
 msgstr "キーボードは変更せず、確認もしない"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "上記のエラーのため続行できません。緊急シェルを起動します。"
+
 msgid "Nível de brilho"
 msgstr "明るさ"
 
@@ -1475,6 +1496,9 @@ msgstr "次のトラック"
 msgid "Próxima janela"
 msgstr "次のウィンドウ"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "準備ができたら exit と入力して起動を続行してください。"
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "押し続けたキーが 1 秒間に繰り返される回数です。"
 
@@ -1525,6 +1549,9 @@ msgstr "再起動"
 
 msgid "Relógio e calendário"
 msgstr "時計とカレンダー"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "ルートを読み取り専用で再マウントしています..."
 
 msgid "Reproduzir/Pausar"
 msgstr "再生/一時停止"
@@ -1992,6 +2019,9 @@ msgstr "以前の設定に戻す"
 
 msgid "Volume"
 msgstr "音量"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "暗号化ボリュームを閉じました: %s"
 
 msgid "Volume do som"
 msgstr "音量"

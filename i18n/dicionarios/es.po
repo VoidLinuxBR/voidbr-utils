@@ -298,6 +298,9 @@ msgstr "Batería %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "Batería %i%% · cargando"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "¡Bienvenido a VoidBR!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "¡Bienvenido de nuevo! Son las %s"
 
@@ -523,6 +526,12 @@ msgstr "Estableciendo la zona horaria..."
 msgid "Definindo nome da máquina..."
 msgstr "Estableciendo el nombre del equipo..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "Desactivando los grupos de volúmenes LVM %s..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "Desactivando volúmenes cifrados..."
+
 msgid "Desconectada"
 msgstr "Desconectada"
 
@@ -726,6 +735,9 @@ msgstr "Evita clics sin querer con la palma de la mano."
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "Evita el efecto de 'desgarro' al mover ventanas."
+
+msgid "Executando %s"
+msgstr "Ejecutando %s"
 
 msgid "Executar"
 msgstr "Ejecutar"
@@ -936,6 +948,12 @@ msgstr "Indique la sesión (vea --help)"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "Inicializando el generador aleatorio..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "Inicialización completa, entrando en la etapa 2..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "Iniciando la interfaz gráfica..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "Instale el paquete necesario con:"
@@ -1334,6 +1352,9 @@ msgstr "No molestar: ACTIVADO"
 msgid "Não troca o teclado e não pergunta"
 msgstr "No cambia el teclado y no pregunta"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "No se puede continuar debido a los errores anteriores; iniciando el shell de emergencia."
+
 msgid "Nível de brilho"
 msgstr "Brillo"
 
@@ -1475,6 +1496,9 @@ msgstr "Pista siguiente"
 msgid "Próxima janela"
 msgstr "Ventana siguiente"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "Cuando esté listo, escriba exit para continuar el arranque."
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Cuántas veces por segundo se repite la tecla mantenida."
 
@@ -1525,6 +1549,9 @@ msgstr "Reiniciar"
 
 msgid "Relógio e calendário"
 msgstr "Reloj y calendario"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "Remontando la raíz en solo lectura..."
 
 msgid "Reproduzir/Pausar"
 msgstr "Reproducir/Pausar"
@@ -1992,6 +2019,9 @@ msgstr "Volver a la configuración anterior"
 
 msgid "Volume"
 msgstr "Volumen"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "Volumen cifrado cerrado: %s"
 
 msgid "Volume do som"
 msgstr "Volumen"

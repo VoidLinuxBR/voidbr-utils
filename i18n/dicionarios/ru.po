@@ -298,6 +298,9 @@ msgstr "Батарея %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "Батарея %i%% · заряжается"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "Добро пожаловать в VoidBR!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "С возвращением! Сейчас %s"
 
@@ -523,6 +526,12 @@ msgstr "Установка часового пояса..."
 msgid "Definindo nome da máquina..."
 msgstr "Установка имени компьютера..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "Отключение групп томов LVM %s..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "Отключение зашифрованных томов..."
+
 msgid "Desconectada"
 msgstr "Отключена"
 
@@ -726,6 +735,9 @@ msgstr "Защищает от случайных нажатий ладонью."
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "Устраняет «разрывы» изображения при перемещении окон."
+
+msgid "Executando %s"
+msgstr "Выполняется %s"
 
 msgid "Executar"
 msgstr "Выполнить"
@@ -936,6 +948,12 @@ msgstr "Укажите сеанс (см. --help)"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "Инициализация генератора случайных чисел..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "Инициализация завершена, переход к этапу 2..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "Запуск графического интерфейса..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "Установите нужный пакет командой:"
@@ -1334,6 +1352,9 @@ msgstr "Не беспокоить: ВКЛЮЧЕНО"
 msgid "Não troca o teclado e não pergunta"
 msgstr "Не менять раскладку и не спрашивать"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "Продолжение невозможно из-за ошибок выше, запускается аварийная оболочка."
+
 msgid "Nível de brilho"
 msgstr "Яркость"
 
@@ -1475,6 +1496,9 @@ msgstr "Следующий трек"
 msgid "Próxima janela"
 msgstr "Следующее окно"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "Когда будете готовы, введите exit, чтобы продолжить загрузку."
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Сколько раз в секунду повторяется удерживаемая клавиша."
 
@@ -1525,6 +1549,9 @@ msgstr "Перезагрузить"
 
 msgid "Relógio e calendário"
 msgstr "Часы и календарь"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "Перемонтирование корня только для чтения..."
 
 msgid "Reproduzir/Pausar"
 msgstr "Воспроизведение/пауза"
@@ -1992,6 +2019,9 @@ msgstr "Вернуть прежние настройки"
 
 msgid "Volume"
 msgstr "Громкость"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "Зашифрованный том закрыт: %s"
 
 msgid "Volume do som"
 msgstr "Громкость"

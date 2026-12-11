@@ -298,6 +298,9 @@ msgstr "Akku %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "Akku %i%% · wird geladen"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "Willkommen bei VoidBR!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "Willkommen zurück! Es ist jetzt %s"
 
@@ -523,6 +526,12 @@ msgstr "Zeitzone wird gesetzt..."
 msgid "Definindo nome da máquina..."
 msgstr "Rechnername wird gesetzt..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "LVM-Volumegruppen %s werden deaktiviert..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "Verschlüsselte Volumes werden deaktiviert..."
+
 msgid "Desconectada"
 msgstr "Getrennt"
 
@@ -726,6 +735,9 @@ msgstr "Verhindert versehentliche Klicks mit dem Handballen."
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "Verhindert das „Tearing“ beim Verschieben von Fenstern."
+
+msgid "Executando %s"
+msgstr "%s wird ausgeführt"
 
 msgid "Executar"
 msgstr "Ausführen"
@@ -936,6 +948,12 @@ msgstr "Sitzung angeben (siehe --help)"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "Zufallsgenerator wird initialisiert..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "Initialisierung abgeschlossen, Stufe 2 wird gestartet..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "Grafische Oberfläche wird gestartet..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "Installieren Sie das benötigte Paket mit:"
@@ -1334,6 +1352,9 @@ msgstr "Nicht stören: AN"
 msgid "Não troca o teclado e não pergunta"
 msgstr "Tastatur nicht ändern und nicht fragen"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "Fortfahren wegen der obigen Fehler nicht möglich, Notfall-Shell wird gestartet."
+
 msgid "Nível de brilho"
 msgstr "Helligkeit"
 
@@ -1475,6 +1496,9 @@ msgstr "Nächster Titel"
 msgid "Próxima janela"
 msgstr "Nächstes Fenster"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "Wenn Sie bereit sind, geben Sie exit ein, um den Start fortzusetzen."
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Wie oft pro Sekunde eine gehaltene Taste wiederholt wird."
 
@@ -1525,6 +1549,9 @@ msgstr "Neu starten"
 
 msgid "Relógio e calendário"
 msgstr "Uhr und Kalender"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "Wurzeldateisystem wird schreibgeschützt eingehängt..."
 
 msgid "Reproduzir/Pausar"
 msgstr "Wiedergabe/Pause"
@@ -1992,6 +2019,9 @@ msgstr "Vorherige Einstellungen wiederherstellen"
 
 msgid "Volume"
 msgstr "Lautstärke"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "Verschlüsseltes Volume geschlossen: %s"
 
 msgid "Volume do som"
 msgstr "Lautstärke"

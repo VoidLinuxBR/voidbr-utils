@@ -298,6 +298,9 @@ msgstr "电池 %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "电池 %i%% · 正在充电"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "欢迎使用 VoidBR！"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "欢迎回来！现在是 %s"
 
@@ -523,6 +526,12 @@ msgstr "正在设置时区..."
 msgid "Definindo nome da máquina..."
 msgstr "正在设置主机名..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "正在停用 LVM 卷组 %s..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "正在停用加密卷..."
+
 msgid "Desconectada"
 msgstr "未连接"
 
@@ -726,6 +735,9 @@ msgstr "避免手掌误触点击。"
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "避免移动窗口时出现“撕裂”。"
+
+msgid "Executando %s"
+msgstr "正在运行 %s"
 
 msgid "Executar"
 msgstr "运行"
@@ -936,6 +948,12 @@ msgstr "请指定会话（参见 --help）"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "正在初始化随机数生成器..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "初始化完成，正在进入第 2 阶段..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "正在启动图形界面..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "请用以下命令安装所需的软件包："
@@ -1334,6 +1352,9 @@ msgstr "免打扰：已开启"
 msgid "Não troca o teclado e não pergunta"
 msgstr "不更改键盘，也不询问"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "由于上述错误无法继续，正在启动紧急 shell。"
+
 msgid "Nível de brilho"
 msgstr "亮度"
 
@@ -1475,6 +1496,9 @@ msgstr "下一曲"
 msgid "Próxima janela"
 msgstr "下一个窗口"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "准备好后，输入 exit 继续启动。"
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "按住按键时每秒重复的次数。"
 
@@ -1525,6 +1549,9 @@ msgstr "重启"
 
 msgid "Relógio e calendário"
 msgstr "时钟和日历"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "正在以只读方式重新挂载根分区..."
 
 msgid "Reproduzir/Pausar"
 msgstr "播放/暂停"
@@ -1992,6 +2019,9 @@ msgstr "恢复之前的设置"
 
 msgid "Volume"
 msgstr "音量"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "已关闭加密卷：%s"
 
 msgid "Volume do som"
 msgstr "音量"

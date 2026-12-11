@@ -298,6 +298,9 @@ msgstr "Battery %i%%"
 msgid "Bateria %i%% · carregando"
 msgstr "Battery %i%% · charging"
 
+msgid "Bem-vindo ao VoidBR!"
+msgstr "Welcome to VoidBR!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "Welcome back! It is now %s"
 
@@ -523,6 +526,12 @@ msgstr "Setting the time zone..."
 msgid "Definindo nome da máquina..."
 msgstr "Setting the hostname..."
 
+msgid "Desativando os grupos de volumes LVM %s..."
+msgstr "Deactivating LVM volume groups %s..."
+
+msgid "Desativando volumes criptografados..."
+msgstr "Deactivating encrypted volumes..."
+
 msgid "Desconectada"
 msgstr "Disconnected"
 
@@ -726,6 +735,9 @@ msgstr "Avoids accidental clicks with the palm of your hand."
 
 msgid "Evita o efeito de 'rasgo' ao mover janelas."
 msgstr "Avoids 'tearing' when moving windows."
+
+msgid "Executando %s"
+msgstr "Running %s"
 
 msgid "Executar"
 msgstr "Run"
@@ -936,6 +948,12 @@ msgstr "Specify the session (see --help)"
 
 msgid "Inicializando gerador aleatório..."
 msgstr "Seeding the random number generator..."
+
+msgid "Inicialização completa, entrando no estágio 2..."
+msgstr "Initialization complete, entering stage 2..."
+
+msgid "Iniciando a interface gráfica..."
+msgstr "Starting the graphical interface..."
 
 msgid "Instale o pacote necessário com:"
 msgstr "Install the required package with:"
@@ -1334,6 +1352,9 @@ msgstr "Do not disturb: ON"
 msgid "Não troca o teclado e não pergunta"
 msgstr "Do not change the keyboard and do not ask"
 
+msgid "Não é possível continuar devido aos erros acima, iniciando shell de emergência."
+msgstr "Cannot continue due to the errors above, starting emergency shell."
+
 msgid "Nível de brilho"
 msgstr "Brightness"
 
@@ -1475,6 +1496,9 @@ msgstr "Next track"
 msgid "Próxima janela"
 msgstr "Next window"
 
+msgid "Quando estiver pronto, digite exit para continuar a inicialização."
+msgstr "When ready, type exit to continue booting."
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "How many times per second a held key repeats."
 
@@ -1525,6 +1549,9 @@ msgstr "Restart"
 
 msgid "Relógio e calendário"
 msgstr "Clock and calendar"
+
+msgid "Remontando a raiz somente para leitura..."
+msgstr "Remounting root read-only..."
 
 msgid "Reproduzir/Pausar"
 msgstr "Play/pause"
@@ -1992,6 +2019,9 @@ msgstr "Revert to previous settings"
 
 msgid "Volume"
 msgstr "Volume"
+
+msgid "Volume criptografado fechado: %s"
+msgstr "Encrypted volume closed: %s"
 
 msgid "Volume do som"
 msgstr "Volume"
