@@ -28,11 +28,44 @@ msgstr "%d分鐘"
 msgid "%s (atual)"
 msgstr "%s（目前）"
 
+msgid "%s (copiada para a área de transferência)"
+msgstr "%s（已複製到剪貼簿）"
+
+msgid "%s não encontrado (pacote river)."
+msgstr "找不到 %s（river 套件）。"
+
+msgid "%s não encontrado: use o Padrão VoidBR para recriar."
+msgstr "找不到 %s：請用 VoidBR 預設重新建立。"
+
+msgid "0 é o normal do libinput."
+msgstr "0 是 libinput 的預設值。"
+
 msgid "0 é o padrão."
 msgstr "0 為預設值。"
 
+msgid "1 hora"
+msgstr "1 小時"
+
+msgid "1 minuto"
+msgstr "1 分鐘"
+
+msgid "10 minutos"
+msgstr "10 分鐘"
+
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% 為不透明背景；調低可透出桌布。"
+
+msgid "15 minutos"
+msgstr "15 分鐘"
+
+msgid "2 minutos"
+msgstr "2 分鐘"
+
+msgid "30 minutos"
+msgstr "30 分鐘"
+
+msgid "5 minutos"
+msgstr "5 分鐘"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "滑鼠碰到邊緣時列會出現，離開後隱藏。"
@@ -46,6 +79,9 @@ msgstr "無需點擊，滑鼠下方的視窗就會接收鍵盤輸入。"
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "單一視窗占滿整個螢幕。"
 
+msgid "A tela bloqueia também antes de suspender e por Super+L."
+msgstr "暫停前和按 Super+L 時也會鎖定畫面。"
+
 msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
 msgstr "開機時輸入密碼的畫面。對所有使用者生效，需要管理員密碼。"
 
@@ -54,6 +90,9 @@ msgstr "檔案"
 
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "在視窗中開啟主題，不會離開工作階段。關閉視窗即可返回。"
+
+msgid "Abrir aplicativos (fuzzel)"
+msgstr "開啟應用程式（fuzzel）"
 
 msgid "Abrir lançador de aplicativos"
 msgstr "開啟應用程式啟動器"
@@ -76,6 +115,9 @@ msgstr "設定時鐘的時間。輸入城市名稱的一部分以搜尋。"
 msgid "Ajustando relógio..."
 msgstr "正在校正時鐘..."
 
+msgid "Ajustar (mostra inteira)"
+msgstr "符合（顯示完整圖片）"
+
 msgid "Ajuste na tela"
 msgstr "螢幕調整"
 
@@ -90,6 +132,15 @@ msgstr ""
 "VoidBR 的 Enlightenment 調整：\n"
 "懸浮島列、外觀、桌布、\n"
 "模組和快速鍵。"
+
+msgid ""
+"Ajustes do River do VoidBR:\n"
+"barra, aparência, janelas, papel de parede,\n"
+"teclado, mouse e energia."
+msgstr ""
+"VoidBR 的 River 設定：\n"
+"列、外觀、視窗、桌布、\n"
+"鍵盤、滑鼠和電源。"
 
 msgid ""
 "Ajustes do Sway do VoidBR:\n"
@@ -148,8 +199,17 @@ msgstr "高度"
 msgid "Altura do dock"
 msgstr "Dock 高度"
 
+msgid "Amarelo"
+msgstr "黃色"
+
 msgid "Ambiente gráfico"
 msgstr "桌面環境"
+
+msgid "Ao passar o mouse por cima"
+msgstr "滑鼠懸停時"
+
+msgid "Apagar a tela depois de"
+msgstr "關閉螢幕的等待時間"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "外觀（GTK、圖示、游標）"
@@ -199,8 +259,14 @@ msgstr "檔案"
 msgid "Arquivos (Thunar)"
 msgstr "檔案（Thunar）"
 
+msgid "Arrumação (rivertile)"
+msgstr "版面配置（rivertile）"
+
 msgid "Atalhos"
 msgstr "快速鍵"
+
+msgid "Atalhos (do ~/.config/river/init)"
+msgstr "快速鍵（來自 ~/.config/river/init）"
 
 msgid "Atalhos com a tecla Super"
 msgstr "Super 鍵快速鍵"
@@ -210,6 +276,12 @@ msgstr "鍵盤快速鍵"
 
 msgid "Atalhos de teclado do VoidBR"
 msgstr "VoidBR 鍵盤快速鍵"
+
+msgid "Atalhos do River"
+msgstr "River 快速鍵"
+
+msgid "Atalhos do VoidBR River"
+msgstr "VoidBR River 快速鍵"
 
 msgid "Atalhos do VoidBR Sway"
 msgstr "VoidBR Sway 快速鍵"
@@ -244,6 +316,9 @@ msgstr "啟用 / 停用間距"
 msgid "Ativar/Desativar mudo"
 msgstr "靜音/取消靜音"
 
+msgid "Atraso para repetir a tecla"
+msgstr "按鍵重複延遲"
+
 msgid "Atualizações"
 msgstr "更新"
 
@@ -261,6 +336,9 @@ msgstr "增加 / 減少間距"
 
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "放大字型（Ctrl +）"
+
+msgid "Aumentar a área principal"
+msgstr "擴大主區域"
 
 msgid "Aumentar brilho"
 msgstr "提高亮度"
@@ -280,11 +358,23 @@ msgstr "縱向均勻分佈"
 msgid "Bandeja"
 msgstr "系統匣"
 
+msgid "Bandeja do sistema"
+msgstr "系統匣"
+
+msgid "Barra (Waybar)"
+msgstr "列（Waybar）"
+
 msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
 msgstr "labwc 的標題列、邊框和選單。VoidBR 預設為 VoidBR-Labwc（Tokyo Night）。"
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
+
+msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
+msgstr "列、外觀、視窗、桌布、鍵盤、滑鼠和電源"
+
+msgid "Barra, atalhos, cores, papel de parede, tela de bloqueio e menus voltam ao padrão do VoidBR, e na hora. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "列、快速鍵、顏色、桌布、鎖定畫面和選單立即還原為 VoidBR 預設。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
 
 msgid "Barra…"
 msgstr "列…"
@@ -319,6 +409,9 @@ msgstr "鎖定螢幕"
 msgid "Bloquear a tela (hyprlock)"
 msgstr "鎖定螢幕（hyprlock）"
 
+msgid "Bloquear a tela depois de"
+msgstr "鎖定畫面的等待時間"
+
 msgid "Bloquear tela"
 msgstr "鎖定螢幕"
 
@@ -328,8 +421,14 @@ msgstr "鎖定、登出、暫停、重新啟動或關機"
 msgid "Bloqueio de tela"
 msgstr "螢幕鎖定"
 
+msgid "Borda da janela em foco e tag atual na barra."
+msgstr "目前視窗的邊框和列上的目前標籤。"
+
 msgid "Bordas"
 msgstr "邊框"
+
+msgid "Bordas das janelas"
+msgstr "視窗邊框"
 
 msgid "Botão de aplicativos"
 msgstr "應用程式按鈕"
@@ -370,6 +469,15 @@ msgstr "左鍵：更換 VoidBR 色彩主題"
 msgid "Botões da janela"
 msgstr "視窗按鈕"
 
+msgid "Brilho da tela"
+msgstr "螢幕亮度"
+
+msgid "Buscar aplicativos..."
+msgstr "搜尋應用程式..."
+
+msgid "CPU e memória"
+msgstr "CPU 和記憶體"
+
 msgid "Cabeada"
 msgstr "有線"
 
@@ -409,6 +517,9 @@ msgstr "擷取一個顯示器"
 msgid "Captura de uma área"
 msgstr "擷取一個區域"
 
+msgid "Captura salva"
+msgstr "螢幕擷圖已儲存"
+
 msgid "Capturar a tela inteira"
 msgstr "擷取全螢幕"
 
@@ -423,6 +534,12 @@ msgstr "擷取視窗"
 
 msgid "Capturar uma área"
 msgstr "擷取區域"
+
+msgid "Capturar uma área da tela"
+msgstr "擷取螢幕區域"
+
+msgid "Capturar uma área e anotar"
+msgstr "擷取區域並加註"
 
 msgid "Capturar uma área e fazer anotações (satty)"
 msgstr "擷取區域並加上註解（satty）"
@@ -442,8 +559,14 @@ msgstr "正在載入核心模組..."
 msgid "Central VoidBR"
 msgstr "VoidBR 中心"
 
+msgid "Central de notificações"
+msgstr "通知中心"
+
 msgid "Centralizar"
 msgstr "置中"
+
+msgid "Centralizar (tamanho original)"
+msgstr "置中（原始大小）"
 
 msgid "Ciano"
 msgstr "青色"
@@ -457,8 +580,23 @@ msgstr "點擊圖片即可立即套用（按 Esc 關閉）"
 msgid "Clique ou pressione"
 msgstr "點擊或按"
 
+msgid "Clique para desligar"
+msgstr "按一下關閉"
+
+msgid "Clique para focar"
+msgstr "按一下聚焦"
+
+msgid "Clique para ligar"
+msgstr "按一下開啟"
+
 msgid "Clique para parar e salvar"
 msgstr "點擊以停止並儲存"
+
+msgid "Clique: aplicativos"
+msgstr "按一下：應用程式"
+
+msgid "Colada na borda (largura toda, sem cantos)"
+msgstr "貼邊（全寬，無圓角）"
 
 msgid "Com barra de título"
 msgstr "含標題列"
@@ -502,6 +640,9 @@ msgstr "音樂控制"
 msgid "Cor da janela em foco"
 msgstr "目前視窗顏色"
 
+msgid "Cor de destaque"
+msgstr "強調色"
+
 msgid "Cores atuais: %s"
 msgstr "目前顏色：%s"
 
@@ -538,6 +679,9 @@ msgstr "未連線"
 msgid "Desligado"
 msgstr "關閉"
 
+msgid "Desligado: a tela de bloqueio fica só com a cor de fundo."
+msgstr "關閉：鎖定畫面只顯示背景色。"
+
 msgid "Desligar"
 msgstr "關機"
 
@@ -559,11 +703,17 @@ msgstr "輸入密碼"
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "縮小字型（Ctrl -）"
 
+msgid "Diminuir a área principal"
+msgstr "縮小主區域"
+
 msgid "Diminuir brilho"
 msgstr "降低亮度"
 
 msgid "Diminuir volume"
 msgstr "降低音量"
+
+msgid "Direito: VoidBR River Tweaks"
+msgstr "右鍵：VoidBR River Tweaks"
 
 msgid "Discos"
 msgstr "磁碟"
@@ -693,6 +843,9 @@ msgstr "空白鍵"
 
 msgid "Espaço até as bordas"
 msgstr "到邊緣的間距"
+
+msgid "Espaço entre as janelas"
+msgstr "視窗間距"
 
 msgid "Espaços entre as janelas"
 msgstr "視窗間距"
@@ -883,11 +1036,20 @@ msgstr "錄影"
 msgid "Guardando a configuração atual…"
 msgstr "正在保存目前設定…"
 
+msgid "Guia de atalhos"
+msgstr "快速鍵指南"
+
+msgid "Hibernar"
+msgstr "休眠"
+
 msgid "Histórico apagado"
 msgstr "歷史記錄已清除"
 
 msgid "Histórico da área de transferência"
 msgstr "剪貼簿記錄"
+
+msgid "Histórico da área de transferência..."
+msgstr "剪貼簿記錄..."
 
 msgid "Hora atual:"
 msgstr "目前時間："
@@ -916,6 +1078,9 @@ msgstr "語言、鍵盤、時區和登入畫面"
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 懸浮島（浮動，圓角）"
 
+msgid "Ilha VoidBR: flutua 4 px longe da borda, com cantos arredondados."
+msgstr "VoidBR 島：離邊緣 4 px 懸浮，圓角。"
+
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "VoidBR 懸浮島：距邊緣 8 px 浮動，圓角，背景為調色盤顏色的半透明效果。"
 
@@ -943,6 +1108,9 @@ msgstr "%s 中的圖片（voidbr-wallpapers）。E 只使用 .edj：選取的圖
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "來自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的圖片。"
 
+msgid "Inatividade"
+msgstr "閒置"
+
 msgid "Informe a sessão (veja --help)"
 msgstr "請指定工作階段（請見 --help）"
 
@@ -967,14 +1135,26 @@ msgstr "網際網路"
 msgid "Invisível (só os ícones)"
 msgstr "隱形（僅圖示）"
 
+msgid "Ir para a tag (área de trabalho)"
+msgstr "前往標籤（工作區）"
+
+msgid "Ir para a tag 1 a 9"
+msgstr "前往標籤 1 到 9"
+
 msgid "Ir para a área de trabalho"
 msgstr "前往工作區"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "前往工作區 %s（空）"
 
+msgid "Janela anterior"
+msgstr "上一個視窗"
+
 msgid "Janela de ajuda de atalhos"
 msgstr "快速鍵說明視窗"
+
+msgid "Janela flutuante / encaixada"
+msgstr "視窗浮動 / 並排"
 
 msgid "Janela principal no centro"
 msgstr "主視窗置中"
@@ -1003,6 +1183,9 @@ msgstr "視窗"
 msgid "Janelas abertas"
 msgstr "開啟的視窗"
 
+msgid "Janelas novas entram"
+msgstr "新視窗位置"
+
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "視窗、島式列、外觀、桌布、鍵盤和工作區"
 
@@ -1023,6 +1206,9 @@ msgstr "應用程式啟動器（Rofi）"
 
 msgid "Laranja"
 msgstr "橘色"
+
+msgid "Largura da borda"
+msgstr "邊框寬度"
 
 msgid "Layout das áreas novas"
 msgstr "新工作區的版面"
@@ -1066,14 +1252,26 @@ msgstr "位置"
 msgid "Luz noturna"
 msgstr "夜間模式"
 
+msgid "Luz noturna e manter acordado"
+msgstr "夜間模式和保持喚醒"
+
 msgid "Luz noturna: ATIVADA"
 msgstr "夜間模式：已開啟"
 
 msgid "Luz noturna: desligada"
 msgstr "夜間模式：已關閉"
 
+msgid "Luz noturna: ligada (18:30 - 06:30)"
+msgstr "夜間模式：開啟（18:30 - 06:30）"
+
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "有多個時區符合 '%s'。請選擇一個："
+
+msgid "Mandar a janela para a tag"
+msgstr "將視窗傳送到標籤"
+
+msgid "Mandar a janela para a tag 1 a 9"
+msgstr "將視窗傳送到標籤 1 到 9"
 
 msgid "Mandar a janela para a área de trabalho"
 msgstr "將視窗傳送到工作區"
@@ -1118,6 +1316,9 @@ msgstr "截圖與錄影選單；錄影中：停止並儲存"
 msgid "Menu de desligar"
 msgstr "關機選單"
 
+msgid "Menu de energia (sair, desligar…)"
+msgstr "電源選單（登出、關機…）"
+
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR 選單（同右鍵）"
 
@@ -1135,6 +1336,12 @@ msgstr "最小化"
 
 msgid "Minimizar janela"
 msgstr "最小化視窗"
+
+msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · 讀取自 ~/.config/river/init · 按任意鍵關閉"
+
+msgid "Modo"
+msgstr "模式"
 
 msgid "Modo avião"
 msgstr "飛航模式"
@@ -1223,20 +1430,32 @@ msgstr "顯示桌面"
 msgid "Mostrar o nome ao trocar"
 msgstr "切換時顯示名稱"
 
+msgid "Mostrar ou ocultar este guia"
+msgstr "顯示或隱藏本指南"
+
 msgid "Mostrar senha"
 msgstr "顯示密碼"
 
 msgid "Mouse"
 msgstr "滑鼠"
 
+msgid "Mouse e touchpad"
+msgstr "滑鼠和觸控板"
+
 msgid "Mover Janelas"
 msgstr "移動視窗"
+
+msgid "Mover a janela (arrastar)"
+msgstr "移動視窗（拖曳）"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "將視窗移到工作區"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "將視窗移到另一個工作區"
+
+msgid "Mover e redimensionar"
+msgstr "移動和調整大小"
 
 msgid "Mover foco para a direita"
 msgstr "焦點右移"
@@ -1295,6 +1514,9 @@ msgstr "正在播放的媒體"
 msgid "Módulos"
 msgstr "模組"
 
+msgid "Módulos da direita"
+msgstr "右側模組"
+
 msgid "NOME"
 msgstr "名稱"
 
@@ -1310,6 +1532,9 @@ msgstr "瀏覽器"
 msgid "Navegador (Firefox)"
 msgstr "瀏覽器（Firefox）"
 
+msgid "Nenhum atalho encontrado em %s"
+msgstr "在 %s 中找不到快速鍵"
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "找不到任何已知模組。"
 
@@ -1322,17 +1547,29 @@ msgstr "%s 中沒有圖片"
 msgid "Neutro"
 msgstr "中性"
 
+msgid "No fim da pilha"
+msgstr "堆疊底部"
+
+msgid "No topo (vira a janela principal)"
+msgstr "頂部（成為主視窗）"
+
 msgid "Nomes"
 msgstr "名稱"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "已開啟的應用程式中，游標在下次登入時變更。"
 
+msgid "Notificações"
+msgstr "通知"
+
 msgid "Notificações ativas"
 msgstr "通知已開啟"
 
 msgid "Num Lock ligado ao entrar"
 msgstr "登入時開啟數字鎖定"
+
+msgid "Nunca"
+msgstr "永不"
 
 msgid "Não iniciada"
 msgstr "未啟動"
@@ -1364,6 +1601,9 @@ msgstr "編號和名稱（1:Web）"
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 按鈕、工作區、本應用程式的按鈕和電源按鈕始終留在列上。"
 
+msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
+msgstr "列上的 ☕ 按鈕（保持喚醒）開啟時，兩者都會暫停。"
+
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config 將還原為 Sway 原版：Sway 自己的快速鍵、視窗和 swaybar，不含 VoidBR 的。鍵盤、觸控板、游標和桌布保持不變。"
 
@@ -1378,6 +1618,12 @@ msgstr "配色方案 %s 不存在。可用選項：%s"
 
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "時區不會隨語言變更：請使用 voidbr-timezone 變更。"
+
+msgid "O init vira o exemplo do pacote river: sem barra, sem papel de parede, sem bloqueio de tela e com os atalhos originais (Super+Shift+Enter abre o terminal). Vale no próximo login. Para voltar, rode voidbr-river-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "init 將變為 river 套件的範例：沒有列、桌布和畫面鎖定，使用原始快速鍵（Super+Shift+Enter 開啟終端機）。下次登入時生效。要還原，請在終端機執行 voidbr-river-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+msgid "O menu VoidBR, as tags, o relógio e o botão de desligar ficam sempre."
+msgstr "VoidBR 選單、標籤、時鐘和電源按鈕始終保留。"
 
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "應用程式選單、工作區和電源按鈕始終留在列上。"
@@ -1394,6 +1640,9 @@ msgstr "Sway 拒絕了該設定，未做任何變更：\n"
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "主題 %s 不存在。可用主題：%s"
 
+msgid "Onde fica a janela principal; as outras se dividem no resto."
+msgstr "主視窗的位置；其他視窗分享剩餘空間。"
+
 msgid "Opacidade do fundo"
 msgstr "背景不透明度"
 
@@ -1409,8 +1658,17 @@ msgstr "電源選項"
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "圖示隨之放大；距邊緣的間隙為 8 px。"
 
+msgid "Outros"
+msgstr "其他"
+
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "glibc 的其他語言也可以使用（完整清單見 /etc/default/libc-locales）。"
+
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "已還原 %s 預設。備份在 %s"
+
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "已還原 %s 預設。備份在 %s（下次登入時生效）"
 
 msgid "Padrão do EFL (cinza)"
 msgstr "EFL 預設（灰色）"
@@ -1436,11 +1694,17 @@ msgstr "桌布…"
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "變更快速鍵：選單 ☰ → Enlightenment 設定 → 輸入 → 按鍵綁定。"
 
+msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
+msgstr "修改快速鍵：選單 ☰ → 編輯 River 的 init。下次登入時生效。"
+
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "變更系統鍵盤請用：sudo voidbr-keyboard <KEYMAP>"
 
 msgid "Passar para o próximo modo de janelas"
 msgstr "切換到下一個視窗佈局"
+
+msgid "Perfil %s gravado em %s"
+msgstr "設定檔 %s 已儲存到 %s"
 
 msgid "Perfil de energia"
 msgstr "電源設定檔"
@@ -1468,6 +1732,9 @@ msgstr "視窗堆疊"
 
 msgid "Pilha de janelas, como um baralho"
 msgstr "像一副牌一樣堆疊的視窗"
+
+msgid "Player de mídia"
+msgstr "媒體播放器"
 
 msgid "Posição e tamanho"
 msgstr "位置和大小"
@@ -1535,6 +1802,9 @@ msgstr "網路（NetworkManager）"
 msgid "Redimensionamento"
 msgstr "調整大小"
 
+msgid "Redimensionar a janela (arrastar)"
+msgstr "調整視窗大小（拖曳）"
+
 msgid "Redimensionar janela"
 msgstr "調整視窗大小"
 
@@ -1583,11 +1853,20 @@ msgstr "還原 Sway 預設？"
 msgid "Restaurar o padrão do labwc?"
 msgstr "還原 labwc 預設？"
 
+msgid "River original"
+msgstr "原版 River"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "滑鼠滾輪：切換佈局"
 
+msgid "Rolagem invertida, como no celular."
+msgstr "反向捲動，像手機一樣。"
+
 msgid "Rolagem natural"
 msgstr "自然捲動"
+
+msgid "Roxo"
+msgstr "紫色"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "登出後重新登入（或重新啟動）即可使用新語言。"
@@ -1600,6 +1879,9 @@ msgstr "登出 / 關機..."
 
 msgid "Sair / reiniciar / desligar"
 msgstr "登出 / 重新啟動 / 關機"
+
+msgid "Sair do River"
+msgstr "結束 River"
 
 msgid "Sair do Sway?"
 msgstr "結束 Sway？"
@@ -1657,6 +1939,9 @@ msgstr "無無線裝置"
 
 msgid "Sempre na barra"
 msgstr "始終在列上"
+
+msgid "Sempre segue o mouse"
+msgstr "始終跟隨滑鼠"
 
 msgid "Senha"
 msgstr "密碼"
@@ -1724,6 +2009,9 @@ msgstr "Super+1…0 切換到工作區；Super+Shift+1…0 帶著視窗一起移
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto. Os atalhos acompanham a quantidade."
 msgstr "Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。快速鍵隨數量更新。"
 
+msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
+msgstr "Super+Alt+H / Super+Alt+L 立即變更，不儲存。"
+
 msgid "Suspender"
 msgstr "暫停"
 
@@ -1742,6 +2030,9 @@ msgstr "僅關閉按鈕"
 msgid "Só o nome (Web)"
 msgstr "僅名稱（Web）"
 
+msgid "Só para touchpads."
+msgstr "僅限觸控板。"
+
 msgid "TECLADO"
 msgstr "鍵盤"
 
@@ -1751,8 +2042,14 @@ msgstr "文字"
 msgid "Tab alterna os campos · Enter entra"
 msgstr "Tab 切換欄位 · Enter 登入"
 
+msgid "Tags (áreas de trabalho)"
+msgstr "標籤（工作區）"
+
 msgid "Tamanho"
 msgstr "大小"
+
+msgid "Tamanho da área principal"
+msgstr "主區域大小"
 
 msgid "Tamanho do cursor"
 msgstr "游標大小"
@@ -1859,11 +2156,17 @@ msgstr "終端機（foot）"
 msgid "Tipo de sessão"
 msgstr "工作階段類型"
 
+msgid "Tocar para clicar"
+msgstr "輕觸點按"
+
 msgid "Todos"
 msgstr "全部"
 
 msgid "Toque para clicar"
 msgstr "輕觸點擊"
+
+msgid "Tornar a janela principal"
+msgstr "設為主視窗"
 
 msgid "Touchpad"
 msgstr "觸控板"
@@ -1889,6 +2192,18 @@ msgstr "同時將鍵盤改為該語言的預設配置，不再詢問"
 msgid "Trocar a posição da janela"
 msgstr "交換視窗位置"
 
+msgid "Trocar com a anterior"
+msgstr "與上一個交換"
+
+msgid "Trocar com a janela anterior"
+msgstr "與上一個視窗交換"
+
+msgid "Trocar com a próxima"
+msgstr "與下一個交換"
+
+msgid "Trocar com a próxima janela"
+msgstr "與下一個視窗交換"
+
 msgid "Trocar de área de trabalho"
 msgstr "切換工作區"
 
@@ -1910,11 +2225,17 @@ msgstr "視窗標題"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系統（例如正在安裝的系統）"
 
+msgid "Usar também na tela de bloqueio"
+msgstr "也用於鎖定畫面"
+
 msgid "Usar uma imagem minha no fundo"
 msgstr "使用我自己的圖片作為背景"
 
 msgid "Uso:"
 msgstr "用法："
+
+msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
+msgstr "用法：%s river|layout|papel|inatividade|barra|tudo|args"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -1925,6 +2246,13 @@ msgstr ""
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid ""
+"Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+msgstr ""
+"用法：voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
 
 msgid ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -1951,6 +2279,9 @@ msgstr "作用於所有工作區和所有顯示器。"
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
 
+msgid "Velocidade da repetição"
+msgstr "重複速度"
+
 msgid "Velocidade de repetição"
 msgstr "重複速度"
 
@@ -1972,6 +2303,9 @@ msgstr "鮮豔"
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "GTK 應用程式（Firefox、Gparted、本程式…）的外觀，由 E 套用。"
 
+msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
+msgstr "GTK 應用程式（Firefox、Thunar、本程式…）和鎖定畫面的外觀。"
+
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK 應用程式（Thunar、Firefox、本應用程式…）的外觀。也會透過 xsettingsd 作用於 X11 應用程式，並顯示在 nwg-look 中。"
 
@@ -1984,6 +2318,9 @@ msgstr "VoidBR"
 msgid "VoidBR (padrão)"
 msgstr "VoidBR（預設）"
 
+msgid "VoidBR River Tweaks (ajustes)"
+msgstr "VoidBR River Tweaks（設定）"
+
 msgid "VoidBR: status e central de controle"
 msgstr "VoidBR：狀態和控制中心"
 
@@ -1993,11 +2330,17 @@ msgstr "VoidBR：視窗標題"
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "恢復為原始 Enlightenment：使用 E 內建的列、主題和顏色，不含任何 VoidBR 內容。"
 
+msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
+msgstr "還原原版 River：river 套件的範例 init，沒有列、桌布或任何 VoidBR 的內容。"
+
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "恢復完整的 VoidBR 外觀：懸浮島列和 Dock、控制中心、Tokyo Night 配色。"
 
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "還原完整的 VoidBR 外觀：島式列、快速鍵、主題和 Tokyo Night 配色。"
+
+msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
+msgstr "還原完整的 VoidBR 外觀：島式列、Tokyo Night 配色、快速鍵和桌布。"
 
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "將 config 還原為 Sway 原版（Sway 自己的快速鍵、視窗和 swaybar，不含 VoidBR 的內容）。鍵盤、觸控板、游標和桌布保持不變。"
@@ -2013,6 +2356,9 @@ msgstr "正在還原 Sway 預設…"
 
 msgid "Voltando ao padrão do labwc…"
 msgstr "正在還原 labwc 預設…"
+
+msgid "Voltar ao River original?"
+msgstr "還原原版 River？"
 
 msgid "Voltar às configurações anteriores"
 msgstr "還原先前的設定"
@@ -2040,6 +2386,9 @@ msgstr "Wayland：XFCE 的 labwc environment；X11：setxkbmap"
 
 msgid "Web, Código, Chat"
 msgstr "Web, 程式碼, 聊天"
+
+msgid "Wi-Fi ou cabo; clique abre as conexões"
+msgstr "Wi-Fi 或有線；按一下開啟連線"
 
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "列小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
@@ -2083,8 +2432,23 @@ msgstr "列"
 msgid "bem colorido"
 msgstr "色彩豐富"
 
+msgid "botão direito"
+msgstr "右鍵"
+
+msgid "botão do meio"
+msgstr "中鍵"
+
+msgid "botão esquerdo"
+msgstr "左鍵"
+
 msgid "busca de apps, arquivos e janelas (Super+Espaço)"
 msgstr "搜尋應用程式、檔案和視窗（Super+空白鍵）"
+
+msgid "clique abre o htop"
+msgstr "按一下開啟 htop"
+
+msgid "clique abre o mixer, direito tira o som"
+msgstr "按一下開啟混音器，右鍵靜音"
 
 msgid "com som"
 msgstr "含聲音"
@@ -2095,6 +2459,9 @@ msgstr "顏色更濃烈"
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
 
+msgid "dois botões"
+msgstr "兩個按鈕"
+
 msgid "eco / equilibrado / desempenho"
 msgstr "省電 / 平衡 / 效能"
 
@@ -2103,6 +2470,9 @@ msgstr "eet 處理 %s 失敗：%s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "找不到 eet（efl 套件）。"
+
+msgid "energia"
+msgstr "電源"
 
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
 msgstr "找不到 enlightenment_wallpaper_gen 或 edje_cc"
@@ -2179,6 +2549,9 @@ msgstr "模組"
 msgid "música ou vídeo em reprodução"
 msgstr "正在播放的音樂或影片"
 
+msgid "música/vídeo tocando (some sozinho sem player)"
+msgstr "正在播放的音樂/影片（沒有播放器時自動隱藏）"
+
 msgid "nome da janela em foco no meio da barra"
 msgstr "在列中間顯示目前視窗名稱"
 
@@ -2240,10 +2613,16 @@ msgstr "密碼未確認"
 msgid "sessão"
 msgstr "工作階段"
 
+msgid "sino da central (Super+N)"
+msgstr "通知中心鈴鐺（Super+N）"
+
 msgid "somente tons de cinza"
 msgstr "僅灰階"
 
 msgid "só aparece em notebook"
+msgstr "僅在筆電上顯示"
+
+msgid "só aparece em notebooks"
 msgstr "僅在筆電上顯示"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
@@ -2261,8 +2640,17 @@ msgstr "Print 鍵"
 msgid "teclado"
 msgstr "鍵盤"
 
+msgid "teclado, mouse e bordas"
+msgstr "鍵盤、滑鼠和邊框"
+
+msgid "tela de bloqueio"
+msgstr "鎖定畫面"
+
 msgid "tema GTK"
 msgstr "GTK 主題"
+
+msgid "tema e ícones"
+msgstr "主題和圖示"
 
 msgid "toda a tela"
 msgstr "全螢幕"
@@ -2272,6 +2660,9 @@ msgstr "觸控板"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置：%s）"
+
+msgid "wlr-randr não respondeu (o River está rodando?)"
+msgstr "wlr-randr 沒有回應（River 在執行嗎？）"
 
 msgid "À direita"
 msgstr "右側"
@@ -2297,6 +2688,9 @@ msgstr "有視窗的上一個 / 下一個工作區"
 msgid "Área de transferência"
 msgstr "剪貼簿"
 
+msgid "Área principal"
+msgstr "主區域"
+
 msgid "Área útil com essa escala: %s × %s"
 msgstr "此縮放下的可用區域：%s × %s"
 
@@ -2318,6 +2712,9 @@ msgstr "圖示"
 msgid "Ícones (padrão VoidBR)"
 msgstr "圖示（VoidBR 預設）"
 
+msgid "Ícones dos apps e do lançador (fuzzel)."
+msgstr "應用程式和啟動器（fuzzel）的圖示。"
+
 msgid "área"
 msgstr "區域"
 
@@ -2330,11 +2727,17 @@ msgstr "圖示"
 msgid "ícones das janelas; clique alterna, botão do meio fecha"
 msgstr "視窗圖示；點擊切換，中鍵關閉"
 
+msgid "ícones de rede, Bluetooth etc."
+msgstr "網路、藍牙等圖示"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 設定：點擊桌面 → 設定 → 設定面板。"
 
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ 請先選擇一個主題。"
+
+msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
+msgstr "ℹ️ 已在編輯器中開啟 init。新快速鍵下次登入時生效。"
 
 msgid "ℹ️ Nada mudou."
 msgstr "ℹ️ 沒有任何變更。"
@@ -2357,11 +2760,29 @@ msgstr "⌨️ 套用鍵盤"
 msgid "⌨️ Teclado e touchpad"
 msgstr "⌨️ 鍵盤和觸控板"
 
+msgid "⌨️ Teclado, mouse e atalhos"
+msgstr "⌨️ 鍵盤、滑鼠和快速鍵"
+
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ 正在套用：%s…"
+
+msgid "⏳ Gravando os ajustes…"
+msgstr "⏳ 正在儲存設定…"
+
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ 正在把目前的檔案保存到 %s…"
+
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ 正在還原 VoidBR 設定…"
+
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 設定"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ 找不到 %s（voidbr-utils 套件）。"
+
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ 無法開啟編輯器：%s"
 
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 時區未變更：%s"
@@ -2384,11 +2805,17 @@ msgstr "⚠️ 找不到 sddm-greeter。"
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ 找不到 voidbr-sddm-theme（voidbr-sddm-themes 套件）。"
 
+msgid "✅ Aplicado: %s."
+msgstr "✅ 已套用：%s。"
+
 msgid "✅ Aplicado: %s. As janelas continuam abertas."
 msgstr "✅ 已套用：%s。視窗保持開啟。"
 
 msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
 msgstr "✅ 已套用：%s。Enlightenment 將重新啟動以載入（視窗保持開啟）。"
+
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ 已套用：%s。下次登入時生效。"
 
 msgid "✅ Aplicar"
 msgstr "✅ 套用"
@@ -2399,8 +2826,14 @@ msgstr "✅ 時區：%s。如果已開啟的程式仍顯示舊時間，請關閉
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 語言：%s。登出後重新登入，即可看到全部使用新語言。"
 
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ 已還原並套用 %s 預設。備份在 %s。"
+
 msgid "✅ Padrão %s restaurado. Backup em %s."
 msgstr "✅ 已還原 %s 預設。備份在 %s。"
+
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ 已還原 %s 預設；下次登入時生效。備份在 %s。"
 
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ 已還原設定檔「%s」。Enlightenment 正在重新啟動。"
@@ -2425,6 +2858,12 @@ msgstr "✔ 目前設定檔：%s"
 
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 目前設定檔：%s — Enlightenment 未執行：變更將在下次登入時生效。"
+
+msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 完成 — River 未執行：變更將在下次登入時生效。"
+
+msgid "✔ Pronto."
+msgstr "✔ 完成。"
 
 msgid "✔ Tema atual: %s."
 msgstr "✔ 目前主題：%s。"
@@ -2465,8 +2904,14 @@ msgstr "📂 選擇其他圖片…"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 正在複製預設設定檔…"
 
+msgid "📝 Editar o init do River"
+msgstr "📝 編輯 River 的 init"
+
 msgid "🔄 Reiniciando o Enlightenment…"
 msgstr "🔄 正在重新啟動 Enlightenment…"
+
+msgid "🔋 Energia"
+msgstr "🔋 電源"
 
 msgid "🔐 Aplicar na tela de login"
 msgstr "🔐 套用到登入畫面"
@@ -2482,6 +2927,9 @@ msgstr "🔐 登入畫面：正在等待管理員密碼…"
 
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 預設"
+
+msgid "🔵 Padrão River"
+msgstr "🔵 River 預設"
 
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway 預設"
