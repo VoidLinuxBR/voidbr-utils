@@ -14,126 +14,126 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:56
+#: usr/local/bin/voidbr-language:56
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "更改系统语言（/etc/locale.conf）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "Uso:"
 msgstr "用法："
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "opções"
 msgstr "选项"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:123 usr/local/bin/voidbr-language:127 usr/local/bin/voidbr-language:247
 msgid "IDIOMA"
 msgstr "语言"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127
+#: usr/local/bin/voidbr-language:127
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "启用语言并写入 /etc/locale.conf（需要 root）。例如：en_US、es_ES、pt_BR"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:128
+#: usr/local/bin/voidbr-language:128
 msgid "Mostra o idioma gravado no /etc/locale.conf"
 msgstr "显示 /etc/locale.conf 中设置的语言"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:129
+#: usr/local/bin/voidbr-language:129
 msgid "Lista os idiomas do VoidBR"
 msgstr "列出 VoidBR 的语言"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:130
+#: usr/local/bin/voidbr-language:130
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "同时将键盘改为该语言的默认布局，不再询问"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:131
+#: usr/local/bin/voidbr-language:131
 msgid "Não troca o teclado e não pergunta"
 msgstr "不更改键盘，也不询问"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:132
+#: usr/local/bin/voidbr-language:132
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系统（例如正在安装的系统）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:133
+#: usr/local/bin/voidbr-language:133
 msgid "Não mostra mensagens"
 msgstr "不显示消息"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:134
+#: usr/local/bin/voidbr-language:134
 msgid "Mostra a versão"
 msgstr "显示版本"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:135
+#: usr/local/bin/voidbr-language:135
 msgid "Mostra esta ajuda"
 msgstr "显示此帮助"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:137
+#: usr/local/bin/voidbr-language:137
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "时区不会随语言改变：请使用 voidbr-timezone 更改。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:138
+#: usr/local/bin/voidbr-language:138
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "有疑问？请在群组中提问：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:195 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:238
+#: usr/local/bin/voidbr-language:195 usr/local/bin/voidbr-language:238
 msgid "Arquivo não encontrado: %s"
 msgstr "未找到文件：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:197
+#: usr/local/bin/voidbr-language:197
 msgid "Idioma '%s' não existe no glibc (veja %s)"
 msgstr "glibc 中没有语言 '%s'（参见 %s）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:206
+#: usr/local/bin/voidbr-language:206
 msgid "Ativando o idioma %s no sistema..."
 msgstr "正在系统中启用语言 %s..."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:211
+#: usr/local/bin/voidbr-language:211
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "运行失败：xbps-reconfigure -f glibc-locales"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "TECLADO"
 msgstr "键盘"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "NOME"
 msgstr "名称"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:258
+#: usr/local/bin/voidbr-language:258
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "glibc 的其他语言也可以使用（完整列表见 /etc/default/libc-locales）。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:280
+#: usr/local/bin/voidbr-language:280
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "未找到 voidbr-keyboard：键盘未更改（该语言的默认布局：%s）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:286
+#: usr/local/bin/voidbr-language:286
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "同时将键盘从 %s 改为 %s（该语言的默认布局）吗？[y/N]"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:287
+#: usr/local/bin/voidbr-language:287
 msgid "Teclado mantido."
 msgstr "键盘保持不变。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:291
+#: usr/local/bin/voidbr-language:291
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "键盘保持不变。要使用该语言的默认布局：sudo voidbr-keyboard %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:307 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:309
+#: usr/local/bin/voidbr-language:307 usr/local/bin/voidbr-language:309
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "没有写入 %s 的权限（请以 root 运行）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:320
+#: usr/local/bin/voidbr-language:320
 msgid "Idioma gravado em %s: %s"
 msgstr "语言已写入 %s：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:322
+#: usr/local/bin/voidbr-language:322
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "注销后重新登录（或重启）即可使用新语言。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:340
+#: usr/local/bin/voidbr-language:340
 msgid "Opção --root precisa de um diretório"
 msgstr "选项 --root 需要一个目录"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:354
+#: usr/local/bin/voidbr-language:354
 msgid "Opção inválida: %s (veja --help)"
 msgstr "无效选项：%s（参见 --help）"

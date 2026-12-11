@@ -14,126 +14,126 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:56
+#: usr/local/bin/voidbr-language:56
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "システムの言語を変更 (/etc/locale.conf)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "Uso:"
 msgstr "使い方:"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "opções"
 msgstr "オプション"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:123 usr/local/bin/voidbr-language:127 usr/local/bin/voidbr-language:247
 msgid "IDIOMA"
 msgstr "言語"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127
+#: usr/local/bin/voidbr-language:127
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "言語を有効にして /etc/locale.conf に保存（root が必要）。例: en_US, es_ES, pt_BR"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:128
+#: usr/local/bin/voidbr-language:128
 msgid "Mostra o idioma gravado no /etc/locale.conf"
 msgstr "/etc/locale.conf に保存された言語を表示"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:129
+#: usr/local/bin/voidbr-language:129
 msgid "Lista os idiomas do VoidBR"
 msgstr "VoidBR の言語を一覧表示"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:130
+#: usr/local/bin/voidbr-language:130
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "確認せずにキーボードもその言語の既定に変更"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:131
+#: usr/local/bin/voidbr-language:131
 msgid "Não troca o teclado e não pergunta"
 msgstr "キーボードは変更せず、確認もしない"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:132
+#: usr/local/bin/voidbr-language:132
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 内のシステムを使う（例: インストール中のシステム）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:133
+#: usr/local/bin/voidbr-language:133
 msgid "Não mostra mensagens"
 msgstr "メッセージを表示しない"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:134
+#: usr/local/bin/voidbr-language:134
 msgid "Mostra a versão"
 msgstr "バージョンを表示"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:135
+#: usr/local/bin/voidbr-language:135
 msgid "Mostra esta ajuda"
 msgstr "このヘルプを表示"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:137
+#: usr/local/bin/voidbr-language:137
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "タイムゾーンは言語と一緒には変わりません。変更には voidbr-timezone を使ってください。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:138
+#: usr/local/bin/voidbr-language:138
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "質問はグループへ: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:195 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:238
+#: usr/local/bin/voidbr-language:195 usr/local/bin/voidbr-language:238
 msgid "Arquivo não encontrado: %s"
 msgstr "ファイルが見つかりません: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:197
+#: usr/local/bin/voidbr-language:197
 msgid "Idioma '%s' não existe no glibc (veja %s)"
 msgstr "言語 '%s' は glibc にありません（%s を参照）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:206
+#: usr/local/bin/voidbr-language:206
 msgid "Ativando o idioma %s no sistema..."
 msgstr "システムで言語 %s を有効にしています..."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:211
+#: usr/local/bin/voidbr-language:211
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "実行に失敗しました: xbps-reconfigure -f glibc-locales"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "TECLADO"
 msgstr "キーボード"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "NOME"
 msgstr "名前"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:258
+#: usr/local/bin/voidbr-language:258
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "glibc のほかの言語も使えます（全一覧は /etc/default/libc-locales）。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:280
+#: usr/local/bin/voidbr-language:280
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard が見つかりません: キーボードは変更していません（言語の既定: %s）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:286
+#: usr/local/bin/voidbr-language:286
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "キーボードも %s から %s（言語の既定）に変更しますか? [y/N]"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:287
+#: usr/local/bin/voidbr-language:287
 msgid "Teclado mantido."
 msgstr "キーボードはそのままです。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:291
+#: usr/local/bin/voidbr-language:291
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "キーボードはそのままです。言語の既定にするには: sudo voidbr-keyboard %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:307 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:309
+#: usr/local/bin/voidbr-language:307 usr/local/bin/voidbr-language:309
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "%s に書き込む権限がありません（root で実行してください）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:320
+#: usr/local/bin/voidbr-language:320
 msgid "Idioma gravado em %s: %s"
 msgstr "言語を %s に保存しました: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:322
+#: usr/local/bin/voidbr-language:322
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "新しい言語を使うには、ログアウトして再ログイン（または再起動）してください。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:340
+#: usr/local/bin/voidbr-language:340
 msgid "Opção --root precisa de um diretório"
 msgstr "--root オプションにはディレクトリが必要です"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:354
+#: usr/local/bin/voidbr-language:354
 msgid "Opção inválida: %s (veja --help)"
 msgstr "無効なオプション: %s（--help を参照）"

@@ -14,102 +14,102 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+#: usr/lib/voidbr/voidbr_regiao_aba.py:175
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Ces réglages s'appliquent à tous les utilisateurs et demandent le mot de passe administrateur. Chaque partie change uniquement quand vous cliquez sur son bouton."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+#: usr/lib/voidbr/voidbr_regiao_aba.py:184
 msgid "Idioma"
 msgstr "Langue"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+#: usr/lib/voidbr/voidbr_regiao_aba.py:185
 msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
 msgstr "Langue des menus et des programmes. Le clavier et le fuseau horaire ne changent pas avec elle."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+#: usr/lib/voidbr/voidbr_regiao_aba.py:187
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 Appliquer la langue"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+#: usr/lib/voidbr/voidbr_regiao_aba.py:192
 msgid "Teclado"
 msgstr "Clavier"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+#: usr/lib/voidbr/voidbr_regiao_aba.py:193
 msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
 msgstr "Disposition des touches, dans le terminal et dans la session graphique. Tapez pour rechercher."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+#: usr/lib/voidbr/voidbr_regiao_aba.py:195
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ Appliquer le clavier"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+#: usr/lib/voidbr/voidbr_regiao_aba.py:200
 msgid "Fuso horário"
 msgstr "Fuseau horaire"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+#: usr/lib/voidbr/voidbr_regiao_aba.py:201
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "Règle l'heure de l'horloge. Tapez une partie du nom de la ville pour rechercher."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+#: usr/lib/voidbr/voidbr_regiao_aba.py:203
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Appliquer le fuseau horaire"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:281
+#: usr/lib/voidbr/voidbr_regiao_aba.py:262 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:281
 #, python-format
 msgid "Em uso: %s"
 msgstr "Utilisé : %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:263 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:282
+#: usr/lib/voidbr/voidbr_regiao_aba.py:263 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:282
 msgid "não definido"
 msgstr "non défini"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:321
+#: usr/lib/voidbr/voidbr_regiao_aba.py:321
 #, python-format
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Langue : %s. Déconnectez-vous puis reconnectez-vous pour tout voir dans la nouvelle langue."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#: usr/lib/voidbr/voidbr_regiao_aba.py:323
 #, python-format
 msgid "⚠️ O idioma não mudou: %s"
 msgstr "⚠️ La langue n'a pas changé : %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:328
+#: usr/lib/voidbr/voidbr_regiao_aba.py:328
 #, python-format
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Clavier : %s. Pris en compte à la prochaine connexion."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:329
+#: usr/lib/voidbr/voidbr_regiao_aba.py:329
 #, python-format
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ Le clavier n'a pas changé : %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:334
+#: usr/lib/voidbr/voidbr_regiao_aba.py:334
 #, python-format
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Fuseau horaire : %s. Si un programme ouvert affiche encore l'ancienne heure, fermez-le puis rouvrez-le."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:336
+#: usr/lib/voidbr/voidbr_regiao_aba.py:336
 #, python-format
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ Le fuseau horaire n'a pas changé : %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:341
+#: usr/lib/voidbr/voidbr_regiao_aba.py:341
 #, python-format
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s introuvable (paquet voidbr-utils)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+#: usr/lib/voidbr/voidbr_regiao_aba.py:344
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ pkexec introuvable (paquet polkit)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:348
+#: usr/lib/voidbr/voidbr_regiao_aba.py:348
 msgid "🔐 Esperando a senha de administrador…"
 msgstr "🔐 En attente du mot de passe administrateur…"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:355
+#: usr/lib/voidbr/voidbr_regiao_aba.py:355
 msgid "senha não confirmada"
 msgstr "mot de passe non confirmé"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:367
+#: usr/lib/voidbr/voidbr_regiao_aba.py:367
 msgid "erro desconhecido"
 msgstr "erreur inconnue"

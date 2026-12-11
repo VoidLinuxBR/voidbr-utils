@@ -4,8 +4,8 @@
 #   gerar_po.py - gera as traduções (.pot/.po/.mo) de um repositório do VoidBR
 #   a partir dos dicionários revisados de voidbr-utils/i18n/dicionarios/.
 #   Created: sex 11 dez 2026 04:41:39 -04
-#   Updated: sex 11 dez 2026 04:41:39 -04
-#   Version: 1.0.0
+#   Updated: sex 11 dez 2026 06:15:20 -04
+#   Version: 1.0.1
 #
 #   Uso:
 #     gerar_po.py <repositório> <programa> [<programa>...] [--pot arquivo.pot...]
@@ -51,13 +51,16 @@ def dicionario(lang):
     return {(e.msgctxt, e.msgid): e.msgstr for e in polib.pofile(p) if e.msgstr}
 
 
-def extrair(fonte, destino):
+def extrair(fonte, destino, repo):
     with open(fonte, encoding="utf-8", errors="replace") as f:
         primeira = f.readline()
     python = fonte.endswith(".py") or "python" in primeira
-    cmd = ["xgettext", "--from-code=UTF-8", "-o", destino, fonte]
+    # caminho relativo ao repositório: o .pot não guarda caminhos da máquina
+    # de quem gerou (/home/<usuário>/...)
+    rel = os.path.relpath(fonte, repo)
+    cmd = ["xgettext", "--from-code=UTF-8", "-o", destino, rel]
     cmd[1:1] = ["-L", "Python", "-k_"] if python else ["-L", "Shell", "-kgettext"]
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, cwd=repo)
     if r.returncode:
         sys.exit(f"xgettext {fonte}: {r.stderr.strip()}")
     return os.path.exists(destino)
@@ -103,7 +106,7 @@ def main():
         for f in fontes:
             dom = os.path.splitext(os.path.basename(f))[0]
             destino = os.path.join(tmp, dom + ".pot")
-            if extrair(f, destino):
+            if extrair(f, destino, repo):
                 pots.append(destino)
             else:
                 print(f"aviso: {f} não tem textos marcados")

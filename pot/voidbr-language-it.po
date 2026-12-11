@@ -14,126 +14,126 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:56
+#: usr/local/bin/voidbr-language:56
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "Cambia la lingua del sistema (/etc/locale.conf)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "Uso:"
 msgstr "Uso:"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123
+#: usr/local/bin/voidbr-language:123
 msgid "opções"
 msgstr "opzioni"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:123 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:123 usr/local/bin/voidbr-language:127 usr/local/bin/voidbr-language:247
 msgid "IDIOMA"
 msgstr "LINGUA"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:127
+#: usr/local/bin/voidbr-language:127
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "Attiva la lingua e la scrive in /etc/locale.conf (richiede root). Es.: en_US, es_ES, pt_BR"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:128
+#: usr/local/bin/voidbr-language:128
 msgid "Mostra o idioma gravado no /etc/locale.conf"
 msgstr "Mostra la lingua impostata in /etc/locale.conf"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:129
+#: usr/local/bin/voidbr-language:129
 msgid "Lista os idiomas do VoidBR"
 msgstr "Elenca le lingue di VoidBR"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:130
+#: usr/local/bin/voidbr-language:130
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "Cambia anche la tastiera con quella predefinita della lingua, senza chiedere"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:131
+#: usr/local/bin/voidbr-language:131
 msgid "Não troca o teclado e não pergunta"
 msgstr "Non cambia la tastiera e non chiede"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:132
+#: usr/local/bin/voidbr-language:132
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Usa il sistema dentro DIR (es.: sistema in fase di installazione)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:133
+#: usr/local/bin/voidbr-language:133
 msgid "Não mostra mensagens"
 msgstr "Non mostra messaggi"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:134
+#: usr/local/bin/voidbr-language:134
 msgid "Mostra a versão"
 msgstr "Mostra la versione"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:135
+#: usr/local/bin/voidbr-language:135
 msgid "Mostra esta ajuda"
 msgstr "Mostra questo aiuto"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:137
+#: usr/local/bin/voidbr-language:137
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "Il fuso orario non cambia con la lingua: per questo usa voidbr-timezone."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:138
+#: usr/local/bin/voidbr-language:138
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "Domande? Scrivi nel gruppo: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:195 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:238
+#: usr/local/bin/voidbr-language:195 usr/local/bin/voidbr-language:238
 msgid "Arquivo não encontrado: %s"
 msgstr "File non trovato: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:197
+#: usr/local/bin/voidbr-language:197
 msgid "Idioma '%s' não existe no glibc (veja %s)"
 msgstr "La lingua '%s' non esiste in glibc (vedi %s)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:206
+#: usr/local/bin/voidbr-language:206
 msgid "Ativando o idioma %s no sistema..."
 msgstr "Attivazione della lingua %s nel sistema..."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:211
+#: usr/local/bin/voidbr-language:211
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Esecuzione non riuscita: xbps-reconfigure -f glibc-locales"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "TECLADO"
 msgstr "TASTIERA"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:247
+#: usr/local/bin/voidbr-language:247
 msgid "NOME"
 msgstr "NOME"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:258
+#: usr/local/bin/voidbr-language:258
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "Funzionano anche le altre lingue di glibc (elenco completo in /etc/default/libc-locales)."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:280
+#: usr/local/bin/voidbr-language:280
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard non trovato: tastiera non modificata (predefinita della lingua: %s)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:286
+#: usr/local/bin/voidbr-language:286
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "Cambiare anche la tastiera da %s a %s (predefinita della lingua)? [s/N]"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:287
+#: usr/local/bin/voidbr-language:287
 msgid "Teclado mantido."
 msgstr "Tastiera non modificata."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:291
+#: usr/local/bin/voidbr-language:291
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "Tastiera non modificata. Per usare quella predefinita della lingua: sudo voidbr-keyboard %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:307 /home/claude/voidbr-utils/usr/local/bin/voidbr-language:309
+#: usr/local/bin/voidbr-language:307 usr/local/bin/voidbr-language:309
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "Nessun permesso di scrittura su %s (esegui come root)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:320
+#: usr/local/bin/voidbr-language:320
 msgid "Idioma gravado em %s: %s"
 msgstr "Lingua scritta in %s: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:322
+#: usr/local/bin/voidbr-language:322
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Esci e rientra nella sessione (o riavvia) per usare la nuova lingua."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:340
+#: usr/local/bin/voidbr-language:340
 msgid "Opção --root precisa de um diretório"
 msgstr "L'opzione --root richiede una directory"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-language:354
+#: usr/local/bin/voidbr-language:354
 msgid "Opção inválida: %s (veja --help)"
 msgstr "Opzione non valida: %s (vedi --help)"

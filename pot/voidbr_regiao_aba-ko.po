@@ -14,102 +14,102 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+#: usr/lib/voidbr/voidbr_regiao_aba.py:175
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "모든 사용자에게 적용되며 관리자 암호가 필요합니다. 각 항목은 해당 버튼을 눌렀을 때만 바뀝니다."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+#: usr/lib/voidbr/voidbr_regiao_aba.py:184
 msgid "Idioma"
 msgstr "언어"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+#: usr/lib/voidbr/voidbr_regiao_aba.py:185
 msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
 msgstr "메뉴와 프로그램의 언어입니다. 키보드와 시간대는 함께 바뀌지 않습니다."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+#: usr/lib/voidbr/voidbr_regiao_aba.py:187
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 언어 적용"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+#: usr/lib/voidbr/voidbr_regiao_aba.py:192
 msgid "Teclado"
 msgstr "키보드"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+#: usr/lib/voidbr/voidbr_regiao_aba.py:193
 msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
 msgstr "터미널과 그래픽 세션에서 쓰는 키 배열입니다. 입력하여 검색하세요."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+#: usr/lib/voidbr/voidbr_regiao_aba.py:195
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ 키보드 적용"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+#: usr/lib/voidbr/voidbr_regiao_aba.py:200
 msgid "Fuso horário"
 msgstr "시간대"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+#: usr/lib/voidbr/voidbr_regiao_aba.py:201
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "시계의 시간을 맞춥니다. 도시 이름의 일부를 입력하여 검색하세요."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+#: usr/lib/voidbr/voidbr_regiao_aba.py:203
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 시간대 적용"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:281
+#: usr/lib/voidbr/voidbr_regiao_aba.py:262 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:281
 #, python-format
 msgid "Em uso: %s"
 msgstr "사용 중: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:263 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:282
+#: usr/lib/voidbr/voidbr_regiao_aba.py:263 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:282
 msgid "não definido"
 msgstr "설정 안 됨"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:321
+#: usr/lib/voidbr/voidbr_regiao_aba.py:321
 #, python-format
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 언어: %s. 모두 새 언어로 보려면 로그아웃했다가 다시 로그인하세요."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#: usr/lib/voidbr/voidbr_regiao_aba.py:323
 #, python-format
 msgid "⚠️ O idioma não mudou: %s"
 msgstr "⚠️ 언어가 바뀌지 않았습니다: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:328
+#: usr/lib/voidbr/voidbr_regiao_aba.py:328
 #, python-format
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 키보드: %s. 다음 로그인부터 적용됩니다."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:329
+#: usr/lib/voidbr/voidbr_regiao_aba.py:329
 #, python-format
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ 키보드가 바뀌지 않았습니다: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:334
+#: usr/lib/voidbr/voidbr_regiao_aba.py:334
 #, python-format
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ 시간대: %s. 열려 있는 프로그램이 이전 시간을 보여 주면 닫았다가 다시 여세요."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:336
+#: usr/lib/voidbr/voidbr_regiao_aba.py:336
 #, python-format
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 시간대가 바뀌지 않았습니다: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:341
+#: usr/lib/voidbr/voidbr_regiao_aba.py:341
 #, python-format
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s을(를) 찾을 수 없습니다 (voidbr-utils 패키지)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+#: usr/lib/voidbr/voidbr_regiao_aba.py:344
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ pkexec를 찾을 수 없습니다 (polkit 패키지)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:348
+#: usr/lib/voidbr/voidbr_regiao_aba.py:348
 msgid "🔐 Esperando a senha de administrador…"
 msgstr "🔐 관리자 암호를 기다리는 중…"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:355
+#: usr/lib/voidbr/voidbr_regiao_aba.py:355
 msgid "senha não confirmada"
 msgstr "암호가 확인되지 않았습니다"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:367
+#: usr/lib/voidbr/voidbr_regiao_aba.py:367
 msgid "erro desconhecido"
 msgstr "알 수 없는 오류"

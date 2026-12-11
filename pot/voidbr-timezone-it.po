@@ -14,94 +14,94 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:56
+#: usr/local/bin/voidbr-timezone:56
 msgid "Troca o fuso horário do sistema"
 msgstr "Cambia il fuso orario del sistema"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
+#: usr/local/bin/voidbr-timezone:106
 msgid "Uso:"
 msgstr "Uso:"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
+#: usr/local/bin/voidbr-timezone:106
 msgid "opções"
 msgstr "opzioni"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106 /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
+#: usr/local/bin/voidbr-timezone:106 usr/local/bin/voidbr-timezone:110
 msgid "FUSO"
 msgstr "FUSO"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:108
+#: usr/local/bin/voidbr-timezone:108
 msgid "TEXTO"
 msgstr "TESTO"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
+#: usr/local/bin/voidbr-timezone:110
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "Scrive il fuso in /etc/rc.conf e /etc/localtime (richiede root). Es.: America/Porto_Velho, porto_velho"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:111
+#: usr/local/bin/voidbr-timezone:111
 msgid "Mostra o fuso atual"
 msgstr "Mostra il fuso orario attuale"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:112
+#: usr/local/bin/voidbr-timezone:112
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "Elenca i fusi orari (solo quelli che contengono TESTO, se indicato)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:113
+#: usr/local/bin/voidbr-timezone:113
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Usa il sistema dentro DIR (es.: sistema in fase di installazione)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:114
+#: usr/local/bin/voidbr-timezone:114
 msgid "Não mostra mensagens"
 msgstr "Non mostra messaggi"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:115
+#: usr/local/bin/voidbr-timezone:115
 msgid "Mostra a versão"
 msgstr "Mostra la versione"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:116
+#: usr/local/bin/voidbr-timezone:116
 msgid "Mostra esta ajuda"
 msgstr "Mostra questo aiuto"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:118
+#: usr/local/bin/voidbr-timezone:118
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "Domande? Scrivi nel gruppo: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:131
+#: usr/local/bin/voidbr-timezone:131
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "File non trovato: %s (installa il pacchetto tzdata)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:172
+#: usr/local/bin/voidbr-timezone:172
 msgid "Hora atual:"
 msgstr "Ora attuale:"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:193
+#: usr/local/bin/voidbr-timezone:193
 msgid "Fuso '%s' não encontrado (veja: %s --list)"
 msgstr "Fuso orario '%s' non trovato (vedi: %s --list)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:196
+#: usr/local/bin/voidbr-timezone:196
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "Più di un fuso orario corrisponde a '%s'. Scegline uno:"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:205
+#: usr/local/bin/voidbr-timezone:205
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "Nessun permesso di scrittura su %s (esegui come root)"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:210
+#: usr/local/bin/voidbr-timezone:210
 msgid "Fuso horário gravado: %s"
 msgstr "Fuso orario impostato: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:212
+#: usr/local/bin/voidbr-timezone:212
 msgid "Hora atual: %s"
 msgstr "Ora attuale: %s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:213
+#: usr/local/bin/voidbr-timezone:213
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "I programmi già aperti potrebbero dover essere riaperti per mostrare la nuova ora."
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:230
+#: usr/local/bin/voidbr-timezone:230
 msgid "Opção --root precisa de um diretório"
 msgstr "L'opzione --root richiede una directory"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:244
+#: usr/local/bin/voidbr-timezone:244
 msgid "Opção inválida: %s (veja --help)"
 msgstr "Opzione non valida: %s (vedi --help)"

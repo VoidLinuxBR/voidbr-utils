@@ -14,94 +14,94 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:56
+#: usr/local/bin/voidbr-timezone:56
 msgid "Troca o fuso horário do sistema"
 msgstr "變更系統時區"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
+#: usr/local/bin/voidbr-timezone:106
 msgid "Uso:"
 msgstr "用法："
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
+#: usr/local/bin/voidbr-timezone:106
 msgid "opções"
 msgstr "選項"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106 /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
+#: usr/local/bin/voidbr-timezone:106 usr/local/bin/voidbr-timezone:110
 msgid "FUSO"
 msgstr "時區"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:108
+#: usr/local/bin/voidbr-timezone:108
 msgid "TEXTO"
 msgstr "文字"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
+#: usr/local/bin/voidbr-timezone:110
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "將時區寫入 /etc/rc.conf 與 /etc/localtime（需要 root）。例如：America/Porto_Velho、porto_velho"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:111
+#: usr/local/bin/voidbr-timezone:111
 msgid "Mostra o fuso atual"
 msgstr "顯示目前時區"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:112
+#: usr/local/bin/voidbr-timezone:112
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "列出時區（若提供文字，只列出包含該文字的時區）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:113
+#: usr/local/bin/voidbr-timezone:113
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系統（例如正在安裝的系統）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:114
+#: usr/local/bin/voidbr-timezone:114
 msgid "Não mostra mensagens"
 msgstr "不顯示訊息"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:115
+#: usr/local/bin/voidbr-timezone:115
 msgid "Mostra a versão"
 msgstr "顯示版本"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:116
+#: usr/local/bin/voidbr-timezone:116
 msgid "Mostra esta ajuda"
 msgstr "顯示此說明"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:118
+#: usr/local/bin/voidbr-timezone:118
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "有疑問？請在群組中提問：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:131
+#: usr/local/bin/voidbr-timezone:131
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "找不到檔案：%s（請安裝 tzdata 套件）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:172
+#: usr/local/bin/voidbr-timezone:172
 msgid "Hora atual:"
 msgstr "目前時間："
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:193
+#: usr/local/bin/voidbr-timezone:193
 msgid "Fuso '%s' não encontrado (veja: %s --list)"
 msgstr "找不到時區 '%s'（請見：%s --list）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:196
+#: usr/local/bin/voidbr-timezone:196
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "有多個時區符合 '%s'。請選擇一個："
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:205
+#: usr/local/bin/voidbr-timezone:205
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "沒有寫入 %s 的權限（請以 root 執行）"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:210
+#: usr/local/bin/voidbr-timezone:210
 msgid "Fuso horário gravado: %s"
 msgstr "時區已設定：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:212
+#: usr/local/bin/voidbr-timezone:212
 msgid "Hora atual: %s"
 msgstr "目前時間：%s"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:213
+#: usr/local/bin/voidbr-timezone:213
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "已開啟的程式可能需要重新開啟才能顯示新時間。"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:230
+#: usr/local/bin/voidbr-timezone:230
 msgid "Opção --root precisa de um diretório"
 msgstr "選項 --root 需要一個目錄"
 
-#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:244
+#: usr/local/bin/voidbr-timezone:244
 msgid "Opção inválida: %s (veja --help)"
 msgstr "無效選項：%s（請見 --help）"

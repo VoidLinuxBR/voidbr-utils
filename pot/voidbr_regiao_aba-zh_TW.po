@@ -14,102 +14,102 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+#: usr/lib/voidbr/voidbr_regiao_aba.py:175
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+#: usr/lib/voidbr/voidbr_regiao_aba.py:184
 msgid "Idioma"
 msgstr "語言"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+#: usr/lib/voidbr/voidbr_regiao_aba.py:185
 msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
 msgstr "選單和程式的語言。鍵盤和時區不會隨之變更。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+#: usr/lib/voidbr/voidbr_regiao_aba.py:187
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 套用語言"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+#: usr/lib/voidbr/voidbr_regiao_aba.py:192
 msgid "Teclado"
 msgstr "鍵盤"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+#: usr/lib/voidbr/voidbr_regiao_aba.py:193
 msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
 msgstr "按鍵配置，適用於終端機和圖形工作階段。輸入以搜尋。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+#: usr/lib/voidbr/voidbr_regiao_aba.py:195
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ 套用鍵盤"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+#: usr/lib/voidbr/voidbr_regiao_aba.py:200
 msgid "Fuso horário"
 msgstr "時區"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+#: usr/lib/voidbr/voidbr_regiao_aba.py:201
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "設定時鐘的時間。輸入城市名稱的一部分以搜尋。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+#: usr/lib/voidbr/voidbr_regiao_aba.py:203
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 套用時區"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:281
+#: usr/lib/voidbr/voidbr_regiao_aba.py:262 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:281
 #, python-format
 msgid "Em uso: %s"
 msgstr "目前：%s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:263 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:282
+#: usr/lib/voidbr/voidbr_regiao_aba.py:263 usr/lib/voidbr/voidbr_regiao_aba.py:273 usr/lib/voidbr/voidbr_regiao_aba.py:282
 msgid "não definido"
 msgstr "未設定"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:321
+#: usr/lib/voidbr/voidbr_regiao_aba.py:321
 #, python-format
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 語言：%s。登出後重新登入，即可看到全部使用新語言。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#: usr/lib/voidbr/voidbr_regiao_aba.py:323
 #, python-format
 msgid "⚠️ O idioma não mudou: %s"
 msgstr "⚠️ 語言未變更：%s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:328
+#: usr/lib/voidbr/voidbr_regiao_aba.py:328
 #, python-format
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 鍵盤：%s。下次登入時生效。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:329
+#: usr/lib/voidbr/voidbr_regiao_aba.py:329
 #, python-format
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ 鍵盤未變更：%s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:334
+#: usr/lib/voidbr/voidbr_regiao_aba.py:334
 #, python-format
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ 時區：%s。如果已開啟的程式仍顯示舊時間，請關閉後重新開啟。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:336
+#: usr/lib/voidbr/voidbr_regiao_aba.py:336
 #, python-format
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 時區未變更：%s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:341
+#: usr/lib/voidbr/voidbr_regiao_aba.py:341
 #, python-format
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ 找不到 %s（voidbr-utils 套件）。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+#: usr/lib/voidbr/voidbr_regiao_aba.py:344
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ 找不到 pkexec（polkit 套件）。"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:348
+#: usr/lib/voidbr/voidbr_regiao_aba.py:348
 msgid "🔐 Esperando a senha de administrador…"
 msgstr "🔐 正在等待管理員密碼…"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:355
+#: usr/lib/voidbr/voidbr_regiao_aba.py:355
 msgid "senha não confirmada"
 msgstr "密碼未確認"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:367
+#: usr/lib/voidbr/voidbr_regiao_aba.py:367
 msgid "erro desconhecido"
 msgstr "未知錯誤"
