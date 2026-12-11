@@ -280,6 +280,12 @@ msgstr "電池 %i%% · 充電中"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "歡迎回來！現在是 %s"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "歡迎回來，%1！"
+
+msgid "Bem-vindo!"
+msgstr "歡迎！"
+
 msgid "Bloquear"
 msgstr "鎖定"
 
@@ -357,6 +363,9 @@ msgstr "取消"
 
 msgid "Cantos arredondados"
 msgstr "圓角"
+
+msgid "Caps Lock ativado"
+msgstr "大寫鎖定已開啟"
 
 msgid "Captura"
 msgstr "截圖"
@@ -493,6 +502,9 @@ msgstr "關機"
 msgid "Digite para pesquisar..."
 msgstr "輸入以搜尋..."
 
+msgid "Digite sua senha"
+msgstr "輸入密碼"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "縮小字型（Ctrl -）"
 
@@ -576,6 +588,9 @@ msgstr "登出"
 
 msgid "Encerrar sessão do Sway"
 msgstr "結束 Sway 工作階段"
+
+msgid "Entrar"
+msgstr "登入"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "進入調整大小模式"
@@ -693,6 +708,9 @@ msgstr "橫向捲動排列"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "執行失敗：xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "驗證失敗！"
 
 msgid "Fechar"
 msgstr "關閉"
@@ -1133,6 +1151,9 @@ msgstr "顯示桌面"
 msgid "Mostrar o nome ao trocar"
 msgstr "切換時顯示名稱"
 
+msgid "Mostrar senha"
+msgstr "顯示密碼"
+
 msgid "Mouse"
 msgstr "滑鼠"
 
@@ -1553,11 +1574,20 @@ msgstr "無無線裝置"
 msgid "Sempre na barra"
 msgstr "始終在列上"
 
+msgid "Senha"
+msgstr "密碼"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "密碼錯誤，請再試一次。"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "以逗號分隔，依順序。缺少的只顯示編號。例如：Web, 程式碼, 聊天"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "以逗號分隔，依順序。缺少的使用編號。顯示在列上。"
+
+msgid "Sessão"
+msgstr "工作階段"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "未知工作階段：%s（請見 --help）"
@@ -1634,6 +1664,9 @@ msgstr "鍵盤"
 msgid "TEXTO"
 msgstr "文字"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab 切換欄位 · Enter 登入"
+
 msgid "Tamanho"
 msgstr "大小"
 
@@ -1678,6 +1711,9 @@ msgstr "鍵盤維持不變。"
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "鍵盤維持不變。要使用該語言的預設配置：sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "虛擬鍵盤"
 
 msgid "Teclado…"
 msgstr "鍵盤…"
@@ -1780,6 +1816,9 @@ msgstr "同時將鍵盤從 %s 改為 %s（該語言的預設配置）嗎？[y/N]
 
 msgid "Trocar tema de cores"
 msgstr "更換色彩主題"
+
+msgid "Trocar usuário"
+msgstr "切換使用者"
 
 msgid "Título da janela"
 msgstr "視窗標題"

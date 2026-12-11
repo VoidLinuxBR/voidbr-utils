@@ -280,6 +280,12 @@ msgstr "Батарея %i%% · заряжается"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "С возвращением! Сейчас %s"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "С возвращением, %1!"
+
+msgid "Bem-vindo!"
+msgstr "Добро пожаловать!"
+
 msgid "Bloquear"
 msgstr "Заблокировать"
 
@@ -357,6 +363,9 @@ msgstr "Отмена"
 
 msgid "Cantos arredondados"
 msgstr "Скруглённые углы"
+
+msgid "Caps Lock ativado"
+msgstr "Включён Caps Lock"
 
 msgid "Captura"
 msgstr "Снимок"
@@ -493,6 +502,9 @@ msgstr "Выключить"
 msgid "Digite para pesquisar..."
 msgstr "Введите текст для поиска..."
 
+msgid "Digite sua senha"
+msgstr "Введите пароль"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Уменьшить шрифт (Ctrl -)"
 
@@ -576,6 +588,9 @@ msgstr "Выйти из сеанса"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Завершить сеанс Sway"
+
+msgid "Entrar"
+msgstr "Войти"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "Войти в режим изменения размера"
@@ -693,6 +708,9 @@ msgstr "Прокручиваемая лента"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Не удалось выполнить: xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "Ошибка аутентификации!"
 
 msgid "Fechar"
 msgstr "Закрыть"
@@ -1133,6 +1151,9 @@ msgstr "Показать рабочий стол"
 msgid "Mostrar o nome ao trocar"
 msgstr "Показывать имя при переключении"
 
+msgid "Mostrar senha"
+msgstr "Показать пароль"
+
 msgid "Mouse"
 msgstr "Мышь"
 
@@ -1553,11 +1574,20 @@ msgstr "Нет радиомодулей"
 msgid "Sempre na barra"
 msgstr "Всегда на панели"
 
+msgid "Senha"
+msgstr "Пароль"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "Неверный пароль. Попробуйте ещё раз."
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Через запятую, по порядку. Недостающие остаются только с номером. Пример: Web, Код, Чат"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "Через запятую, по порядку. Недостающие получат номер. Показываются на панели."
+
+msgid "Sessão"
+msgstr "Сеанс"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "Неизвестный сеанс: %s (см. --help)"
@@ -1634,6 +1664,9 @@ msgstr "РАСКЛАДКА"
 msgid "TEXTO"
 msgstr "ТЕКСТ"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab — смена поля · Enter — вход"
+
 msgid "Tamanho"
 msgstr "Размер"
 
@@ -1678,6 +1711,9 @@ msgstr "Раскладка не изменена."
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "Раскладка не изменена. Чтобы включить стандартную для языка: sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "Виртуальная клавиатура"
 
 msgid "Teclado…"
 msgstr "Клавиатура…"
@@ -1780,6 +1816,9 @@ msgstr "Сменить и раскладку с %s на %s (стандартна
 
 msgid "Trocar tema de cores"
 msgstr "Сменить цветовую тему"
+
+msgid "Trocar usuário"
+msgstr "Сменить пользователя"
 
 msgid "Título da janela"
 msgstr "Заголовок окна"

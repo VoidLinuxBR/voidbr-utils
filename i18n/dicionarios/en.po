@@ -280,6 +280,12 @@ msgstr "Battery %i%% · charging"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "Welcome back! It is now %s"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "Welcome back, %1!"
+
+msgid "Bem-vindo!"
+msgstr "Welcome!"
+
 msgid "Bloquear"
 msgstr "Lock"
 
@@ -357,6 +363,9 @@ msgstr "Cancel"
 
 msgid "Cantos arredondados"
 msgstr "Rounded corners"
+
+msgid "Caps Lock ativado"
+msgstr "Caps Lock is on"
 
 msgid "Captura"
 msgstr "Screenshot"
@@ -493,6 +502,9 @@ msgstr "Shut down"
 msgid "Digite para pesquisar..."
 msgstr "Type to search..."
 
+msgid "Digite sua senha"
+msgstr "Enter your password"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Smaller font (Ctrl -)"
 
@@ -576,6 +588,9 @@ msgstr "Log out"
 
 msgid "Encerrar sessão do Sway"
 msgstr "End the Sway session"
+
+msgid "Entrar"
+msgstr "Log in"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "Enter resize mode"
@@ -693,6 +708,9 @@ msgstr "Sliding strip"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Failed to run: xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "Authentication failed!"
 
 msgid "Fechar"
 msgstr "Close"
@@ -1133,6 +1151,9 @@ msgstr "Show the desktop"
 msgid "Mostrar o nome ao trocar"
 msgstr "Show the name when switching"
 
+msgid "Mostrar senha"
+msgstr "Show password"
+
 msgid "Mouse"
 msgstr "Mouse"
 
@@ -1553,11 +1574,20 @@ msgstr "No radios"
 msgid "Sempre na barra"
 msgstr "Always on the bar"
 
+msgid "Senha"
+msgstr "Password"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "Incorrect password. Try again."
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Comma-separated, in order. Any missing ones keep just the number. E.g.: Web, Code, Chat"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "Comma-separated, in order. Any missing ones get the number. They show on the bar."
+
+msgid "Sessão"
+msgstr "Session"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "Unknown session: %s (see --help)"
@@ -1634,6 +1664,9 @@ msgstr "KEYBOARD"
 msgid "TEXTO"
 msgstr "TEXT"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab switches fields · Enter logs in"
+
 msgid "Tamanho"
 msgstr "Size"
 
@@ -1678,6 +1711,9 @@ msgstr "Keyboard unchanged."
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "Keyboard unchanged. To use the language default: sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "Virtual keyboard"
 
 msgid "Teclado…"
 msgstr "Keyboard…"
@@ -1780,6 +1816,9 @@ msgstr "Also switch the keyboard from %s to %s (language default)? [y/N]"
 
 msgid "Trocar tema de cores"
 msgstr "Change color theme"
+
+msgid "Trocar usuário"
+msgstr "Switch user"
 
 msgid "Título da janela"
 msgstr "Window title"

@@ -280,6 +280,12 @@ msgstr "Akku %i%% · wird geladen"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "Willkommen zurück! Es ist jetzt %s"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "Willkommen zurück, %1!"
+
+msgid "Bem-vindo!"
+msgstr "Willkommen!"
+
 msgid "Bloquear"
 msgstr "Sperren"
 
@@ -357,6 +363,9 @@ msgstr "Abbrechen"
 
 msgid "Cantos arredondados"
 msgstr "Abgerundete Ecken"
+
+msgid "Caps Lock ativado"
+msgstr "Feststelltaste aktiv"
 
 msgid "Captura"
 msgstr "Bildschirmfoto"
@@ -493,6 +502,9 @@ msgstr "Ausschalten"
 msgid "Digite para pesquisar..."
 msgstr "Zum Suchen tippen..."
 
+msgid "Digite sua senha"
+msgstr "Passwort eingeben"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Schrift verkleinern (Strg -)"
 
@@ -576,6 +588,9 @@ msgstr "Abmelden"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Sway-Sitzung beenden"
+
+msgid "Entrar"
+msgstr "Anmelden"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "Größenänderungsmodus starten"
@@ -693,6 +708,9 @@ msgstr "Verschiebbarer Streifen"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Ausführung fehlgeschlagen: xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "Authentifizierung fehlgeschlagen!"
 
 msgid "Fechar"
 msgstr "Schließen"
@@ -1133,6 +1151,9 @@ msgstr "Schreibtisch anzeigen"
 msgid "Mostrar o nome ao trocar"
 msgstr "Namen beim Wechseln anzeigen"
 
+msgid "Mostrar senha"
+msgstr "Passwort anzeigen"
+
 msgid "Mouse"
 msgstr "Maus"
 
@@ -1553,11 +1574,20 @@ msgstr "Keine Funkgeräte"
 msgid "Sempre na barra"
 msgstr "Immer in der Leiste"
 
+msgid "Senha"
+msgstr "Passwort"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "Falsches Passwort. Bitte erneut versuchen."
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Durch Komma getrennt, in der Reihenfolge. Fehlende behalten nur die Nummer. Z. B.: Web, Code, Chat"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "Durch Komma getrennt, in der Reihenfolge. Fehlende bekommen die Nummer. Sie erscheinen in der Leiste."
+
+msgid "Sessão"
+msgstr "Sitzung"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "Unbekannte Sitzung: %s (siehe --help)"
@@ -1634,6 +1664,9 @@ msgstr "TASTATUR"
 msgid "TEXTO"
 msgstr "TEXT"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab wechselt das Feld · Enter meldet an"
+
 msgid "Tamanho"
 msgstr "Größe"
 
@@ -1678,6 +1711,9 @@ msgstr "Tastatur unverändert."
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "Tastatur unverändert. Für die Standardbelegung der Sprache: sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "Bildschirmtastatur"
 
 msgid "Teclado…"
 msgstr "Tastatur…"
@@ -1780,6 +1816,9 @@ msgstr "Auch die Tastatur von %s auf %s umstellen (Standard der Sprache)? [j/N]"
 
 msgid "Trocar tema de cores"
 msgstr "Farbschema wechseln"
+
+msgid "Trocar usuário"
+msgstr "Benutzer wechseln"
 
 msgid "Título da janela"
 msgstr "Fenstertitel"

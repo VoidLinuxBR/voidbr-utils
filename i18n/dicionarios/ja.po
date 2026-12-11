@@ -280,6 +280,12 @@ msgstr "バッテリー %i%% · 充電中"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "おかえりなさい！現在 %s です"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "おかえりなさい、%1 さん！"
+
+msgid "Bem-vindo!"
+msgstr "ようこそ！"
+
 msgid "Bloquear"
 msgstr "ロック"
 
@@ -357,6 +363,9 @@ msgstr "キャンセル"
 
 msgid "Cantos arredondados"
 msgstr "角の丸み"
+
+msgid "Caps Lock ativado"
+msgstr "Caps Lock がオンです"
 
 msgid "Captura"
 msgstr "スクリーンショット"
@@ -493,6 +502,9 @@ msgstr "シャットダウン"
 msgid "Digite para pesquisar..."
 msgstr "入力して検索..."
 
+msgid "Digite sua senha"
+msgstr "パスワードを入力"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "文字を小さく (Ctrl -)"
 
@@ -576,6 +588,9 @@ msgstr "ログアウト"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Sway のセッションを終了"
+
+msgid "Entrar"
+msgstr "ログイン"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "サイズ変更モードに入る"
@@ -693,6 +708,9 @@ msgstr "横スクロール配置"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "実行に失敗しました: xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "認証に失敗しました！"
 
 msgid "Fechar"
 msgstr "閉じる"
@@ -1133,6 +1151,9 @@ msgstr "デスクトップを表示"
 msgid "Mostrar o nome ao trocar"
 msgstr "切り替え時に名前を表示"
 
+msgid "Mostrar senha"
+msgstr "パスワードを表示"
+
 msgid "Mouse"
 msgstr "マウス"
 
@@ -1553,11 +1574,20 @@ msgstr "無線なし"
 msgid "Sempre na barra"
 msgstr "常にバーに表示"
 
+msgid "Senha"
+msgstr "パスワード"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "パスワードが違います。もう一度お試しください。"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "カンマ区切りで順番に。足りない分は番号だけになります。例: Web, コード, チャット"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "カンマ区切りで順番に。足りない分は番号になります。バーに表示されます。"
+
+msgid "Sessão"
+msgstr "セッション"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "不明なセッション: %s（--help を参照）"
@@ -1634,6 +1664,9 @@ msgstr "キーボード"
 msgid "TEXTO"
 msgstr "文字列"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab で項目を切り替え · Enter でログイン"
+
 msgid "Tamanho"
 msgstr "サイズ"
 
@@ -1678,6 +1711,9 @@ msgstr "キーボードはそのままです。"
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "キーボードはそのままです。言語の既定にするには: sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "仮想キーボード"
 
 msgid "Teclado…"
 msgstr "キーボード…"
@@ -1780,6 +1816,9 @@ msgstr "キーボードも %s から %s（言語の既定）に変更します�
 
 msgid "Trocar tema de cores"
 msgstr "カラーテーマを変更"
+
+msgid "Trocar usuário"
+msgstr "ユーザーの切り替え"
 
 msgid "Título da janela"
 msgstr "ウィンドウのタイトル"

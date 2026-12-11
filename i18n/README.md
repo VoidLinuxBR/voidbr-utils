@@ -11,6 +11,7 @@ ferramenta que gera os `.po`/`.mo` de cada repositório. **Não vai para o pacot
 | `dicionarios/<idioma>.po` | Todas as frases já traduzidas: frase em pt_BR → tradução. |
 | `acrescentar.py` | Põe frases novas (ou corrigidas) nos dicionários, a partir de um lote. |
 | `gerar_po.py` | Gera `pot/`, `.po` e `.mo` de um repositório a partir dos dicionários. |
+| `gerar_qm.py` | Gera `.ts` e `.qm` (traduções Qt) de temas SDDM e programas QML a partir dos dicionários. |
 
 ## Regras
 
@@ -52,12 +53,25 @@ ferramenta que gera os `.po`/`.mo` de cada repositório. **Não vai para o pacot
    `pot/<domínio>-<idioma>.po` e `usr/share/locale/<idioma>/LC_MESSAGES/<domínio>.mo`.
    No fim ele lista o que **falta traduzir** em cada idioma (fica em pt_BR até traduzir).
 
+   Temas SDDM e programas em QML usam o sistema de tradução do Qt, não o gettext:
+   os textos vão em `qsTr("texto em pt_BR")` (ou `QT_TR_NOOP` para textos vindos
+   de configuração) e o tema declara `TranslationsDirectory=translations` no
+   `metadata.desktop`. Para gerar:
+
+   ```sh
+   voidbr-utils/i18n/gerar_qm.py <pasta-do-tema> --ts <repositório>/ts/<tema>
+   ```
+
+   Saem `ts/<tema>/<idioma>.ts` (fonte, fica no repositório) e
+   `<pasta-do-tema>/translations/<idioma>.qm` (vai no pacote). Precisa do
+   `lupdate`/`lrelease` (pacote `qt6-tools`).
+
 ## Idioma novo
 
 1. Acrescentar o código em `idiomas` (ex.: `pl`).
 2. Acrescentar a coluna dele no `glossario.tsv`.
 3. Criar `dicionarios/pl.po` (pode começar vazio: tudo aparece em pt_BR).
-4. Regerar os repositórios com o `gerar_po.py`.
+4. Regerar os repositórios com o `gerar_po.py` (e os temas SDDM com o `gerar_qm.py`).
 5. Nos `.desktop`, acrescentar `Name[pl]=`, `Comment[pl]=` e `Keywords[pl]=`.
 
 Nada no código presume quantos idiomas existem.

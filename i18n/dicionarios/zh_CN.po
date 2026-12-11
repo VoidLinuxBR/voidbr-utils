@@ -280,6 +280,12 @@ msgstr "电池 %i%% · 正在充电"
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "欢迎回来！现在是 %s"
 
+msgid "Bem-vindo de volta, %1!"
+msgstr "欢迎回来，%1！"
+
+msgid "Bem-vindo!"
+msgstr "欢迎！"
+
 msgid "Bloquear"
 msgstr "锁定"
 
@@ -357,6 +363,9 @@ msgstr "取消"
 
 msgid "Cantos arredondados"
 msgstr "圆角"
+
+msgid "Caps Lock ativado"
+msgstr "大写锁定已开启"
 
 msgid "Captura"
 msgstr "截图"
@@ -493,6 +502,9 @@ msgstr "关机"
 msgid "Digite para pesquisar..."
 msgstr "输入以搜索..."
 
+msgid "Digite sua senha"
+msgstr "输入密码"
+
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "缩小字体（Ctrl -）"
 
@@ -576,6 +588,9 @@ msgstr "注销"
 
 msgid "Encerrar sessão do Sway"
 msgstr "结束 Sway 会话"
+
+msgid "Entrar"
+msgstr "登录"
 
 msgid "Entrar no modo de redimensionamento"
 msgstr "进入调整大小模式"
@@ -693,6 +708,9 @@ msgstr "横向滚动排列"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "运行失败：xbps-reconfigure -f glibc-locales"
+
+msgid "Falha na autenticação!"
+msgstr "身份验证失败！"
 
 msgid "Fechar"
 msgstr "关闭"
@@ -1133,6 +1151,9 @@ msgstr "显示桌面"
 msgid "Mostrar o nome ao trocar"
 msgstr "切换时显示名称"
 
+msgid "Mostrar senha"
+msgstr "显示密码"
+
 msgid "Mouse"
 msgstr "鼠标"
 
@@ -1553,11 +1574,20 @@ msgstr "无无线设备"
 msgid "Sempre na barra"
 msgstr "始终在栏上"
 
+msgid "Senha"
+msgstr "密码"
+
+msgid "Senha incorreta. Tente novamente."
+msgstr "密码错误，请重试。"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "以逗号分隔，按顺序。缺少的只显示编号。例如：Web, 代码, 聊天"
 
 msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
 msgstr "以逗号分隔，按顺序。缺少的使用编号。显示在栏上。"
+
+msgid "Sessão"
+msgstr "会话"
 
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "未知会话：%s（参见 --help）"
@@ -1634,6 +1664,9 @@ msgstr "键盘"
 msgid "TEXTO"
 msgstr "文本"
 
+msgid "Tab alterna os campos · Enter entra"
+msgstr "Tab 切换输入框 · Enter 登录"
+
 msgid "Tamanho"
 msgstr "大小"
 
@@ -1678,6 +1711,9 @@ msgstr "键盘保持不变。"
 
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "键盘保持不变。要使用该语言的默认布局：sudo voidbr-keyboard %s"
+
+msgid "Teclado virtual"
+msgstr "虚拟键盘"
 
 msgid "Teclado…"
 msgstr "键盘…"
@@ -1780,6 +1816,9 @@ msgstr "同时将键盘从 %s 改为 %s（该语言的默认布局）吗？[y/N]
 
 msgid "Trocar tema de cores"
 msgstr "更换颜色主题"
+
+msgid "Trocar usuário"
+msgstr "切换用户"
 
 msgid "Título da janela"
 msgstr "窗口标题"
