@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr_regiao_aba\n"
-"POT-Creation-Date: 2026-12-10 23:38-0400\n"
-"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: pt_BR\n"
@@ -54,62 +54,62 @@ msgstr "Acerta a hora do relógio. Digite parte do nome da cidade para procurar.
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Aplicar fuso horário"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:252 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:269
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:281
 #, python-format
 msgid "Em uso: %s"
 msgstr "Em uso: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:253 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:270
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:263 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:273 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:282
 msgid "não definido"
 msgstr "não definido"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:310
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:321
 #, python-format
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:312
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
 #, python-format
 msgid "⚠️ O idioma não mudou: %s"
 msgstr "⚠️ O idioma não mudou: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:317
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:328
 #, python-format
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Teclado: %s. Vale a partir do próximo login."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:318
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:329
 #, python-format
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ O teclado não mudou: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:334
 #, python-format
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:325
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:336
 #, python-format
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ O fuso horário não mudou: %s"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:330
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:341
 #, python-format
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s não encontrado (pacote voidbr-utils)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:333
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ pkexec não encontrado (pacote polkit)."
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:337
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:348
 msgid "🔐 Esperando a senha de administrador…"
 msgstr "🔐 Esperando a senha de administrador…"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:355
 msgid "senha não confirmada"
 msgstr "senha não confirmada"
 
-#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:356
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:367
 msgid "erro desconhecido"
 msgstr "erro desconhecido"

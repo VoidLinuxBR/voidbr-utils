@@ -1,0 +1,13 @@
+# Idiomas do VoidBR (além do pt_BR, que é o idioma de origem dos textos).
+# Um código por linha, no formato do gettext (en, de, zh_CN...).
+# Idioma novo: acrescente aqui, no glossario.tsv e crie dicionarios/<idioma>.po.
+en
+es
+fr
+it
+de
+ru
+ja
+ko
+zh_CN
+zh_TW

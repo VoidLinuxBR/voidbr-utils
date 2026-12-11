@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-timezone\n"
-"POT-Creation-Date: 2026-12-08 22:29-0400\n"
-"PO-Revision-Date: 2026-12-08 22:29-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: fr\n"
@@ -14,94 +14,94 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: usr/local/bin/voidbr-timezone:56
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:56
 msgid "Troca o fuso horário do sistema"
 msgstr "Change le fuseau horaire du système"
 
-#: usr/local/bin/voidbr-timezone:106
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
 msgid "Uso:"
 msgstr "Utilisation :"
 
-#: usr/local/bin/voidbr-timezone:106
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
 msgid "opções"
 msgstr "options"
 
-#: usr/local/bin/voidbr-timezone:106 usr/local/bin/voidbr-timezone:110
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106 /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
 msgid "FUSO"
 msgstr "FUSEAU"
 
-#: usr/local/bin/voidbr-timezone:108
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:108
 msgid "TEXTO"
 msgstr "TEXTE"
 
-#: usr/local/bin/voidbr-timezone:110
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "Écrit le fuseau dans /etc/rc.conf et /etc/localtime (root requis). Ex. : America/Porto_Velho, porto_velho"
 
-#: usr/local/bin/voidbr-timezone:111
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:111
 msgid "Mostra o fuso atual"
 msgstr "Affiche le fuseau horaire actuel"
 
-#: usr/local/bin/voidbr-timezone:112
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:112
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "Liste les fuseaux (seulement ceux contenant TEXTE, s'il est indiqué)"
 
-#: usr/local/bin/voidbr-timezone:113
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:113
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Utilise le système situé dans DIR (ex. : système en cours d'installation)"
 
-#: usr/local/bin/voidbr-timezone:114
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:114
 msgid "Não mostra mensagens"
 msgstr "N'affiche aucun message"
 
-#: usr/local/bin/voidbr-timezone:115
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:115
 msgid "Mostra a versão"
 msgstr "Affiche la version"
 
-#: usr/local/bin/voidbr-timezone:116
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:116
 msgid "Mostra esta ajuda"
 msgstr "Affiche cette aide"
 
-#: usr/local/bin/voidbr-timezone:118
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:118
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "Des questions ? Écrivez dans le groupe : %s"
 
-#: usr/local/bin/voidbr-timezone:131
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:131
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "Fichier introuvable : %s (installez le paquet tzdata)"
 
-#: usr/local/bin/voidbr-timezone:172
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:172
 msgid "Hora atual:"
 msgstr "Heure actuelle :"
 
-#: usr/local/bin/voidbr-timezone:193
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:193
 msgid "Fuso '%s' não encontrado (veja: %s --list)"
 msgstr "Fuseau '%s' introuvable (voir : %s --list)"
 
-#: usr/local/bin/voidbr-timezone:196
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:196
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "Plusieurs fuseaux correspondent à '%s'. Choisissez-en un :"
 
-#: usr/local/bin/voidbr-timezone:205
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:205
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "Pas de permission d'écriture sur %s (lancez en root)"
 
-#: usr/local/bin/voidbr-timezone:210
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:210
 msgid "Fuso horário gravado: %s"
 msgstr "Fuseau horaire enregistré : %s"
 
-#: usr/local/bin/voidbr-timezone:212
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:212
 msgid "Hora atual: %s"
 msgstr "Heure actuelle : %s"
 
-#: usr/local/bin/voidbr-timezone:213
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:213
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "Les programmes déjà ouverts devront peut-être être rouverts pour afficher la nouvelle heure."
 
-#: usr/local/bin/voidbr-timezone:230
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:230
 msgid "Opção --root precisa de um diretório"
 msgstr "L'option --root exige un répertoire"
 
-#: usr/local/bin/voidbr-timezone:244
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:244
 msgid "Opção inválida: %s (veja --help)"
 msgstr "Option invalide : %s (voir --help)"

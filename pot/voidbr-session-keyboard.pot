@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-session-keyboard\n"
-"POT-Creation-Date: 2026-12-10 23:59-0400\n"
-"PO-Revision-Date: 2026-12-10 23:59-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "Language: \n"
@@ -14,102 +14,102 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:57
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:57
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
 msgid "Uso:"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
 msgid "sessão"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:110
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:110
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
 msgid "ARQUIVO"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
 msgid "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:112
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:112
 msgid "Aplica com riverctl keyboard-layout"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:113
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:113
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:114
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:114
 msgid "Aplica com setxkbmap"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:115
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:115
 msgid "Wayland: environment do labwc do XFCE; X11: setxkbmap"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:116
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:116
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:117
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:117
 msgid "Não mostra mensagens"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:118
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:118
 msgid "Mostra a versão"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:119
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:119
 msgid "Mostra esta ajuda"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:121
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:121
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:122
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:122
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:181
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:181
 msgid "Teclado do sway: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:212
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:212
 msgid "Teclado do labwc: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:224
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:224
 msgid "Teclado do river: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:235
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:235
 msgid "Teclado do X11: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:259
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:259
 msgid "Teclado do GNOME: %s"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:284
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:284
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:298
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:298
 msgid "Opção inválida: %s (veja --help)"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:311
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:311
 msgid "Informe a sessão (veja --help)"
 msgstr ""
 
-#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:312
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-session-keyboard:312
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr ""

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-timezone\n"
-"POT-Creation-Date: 2026-12-08 22:29-0400\n"
-"PO-Revision-Date: 2026-12-08 22:29-0400\n"
+"POT-Creation-Date: 2026-12-11 04:41-0400\n"
+"PO-Revision-Date: 2026-12-11 04:41-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: zh_CN\n"
@@ -14,94 +14,94 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-timezone:56
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:56
 msgid "Troca o fuso horário do sistema"
 msgstr "更改系统时区"
 
-#: usr/local/bin/voidbr-timezone:106
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
 msgid "Uso:"
 msgstr "用法："
 
-#: usr/local/bin/voidbr-timezone:106
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106
 msgid "opções"
 msgstr "选项"
 
-#: usr/local/bin/voidbr-timezone:106 usr/local/bin/voidbr-timezone:110
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:106 /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
 msgid "FUSO"
 msgstr "时区"
 
-#: usr/local/bin/voidbr-timezone:108
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:108
 msgid "TEXTO"
 msgstr "文本"
 
-#: usr/local/bin/voidbr-timezone:110
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:110
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "将时区写入 /etc/rc.conf 和 /etc/localtime（需要 root）。例如：America/Porto_Velho、porto_velho"
 
-#: usr/local/bin/voidbr-timezone:111
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:111
 msgid "Mostra o fuso atual"
 msgstr "显示当前时区"
 
-#: usr/local/bin/voidbr-timezone:112
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:112
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "列出时区（如提供文本，只列出包含该文本的时区）"
 
-#: usr/local/bin/voidbr-timezone:113
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:113
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系统（例如正在安装的系统）"
 
-#: usr/local/bin/voidbr-timezone:114
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:114
 msgid "Não mostra mensagens"
 msgstr "不显示消息"
 
-#: usr/local/bin/voidbr-timezone:115
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:115
 msgid "Mostra a versão"
 msgstr "显示版本"
 
-#: usr/local/bin/voidbr-timezone:116
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:116
 msgid "Mostra esta ajuda"
 msgstr "显示此帮助"
 
-#: usr/local/bin/voidbr-timezone:118
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:118
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "有疑问？请在群组中提问：%s"
 
-#: usr/local/bin/voidbr-timezone:131
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:131
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "未找到文件：%s（请安装 tzdata 软件包）"
 
-#: usr/local/bin/voidbr-timezone:172
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:172
 msgid "Hora atual:"
 msgstr "当前时间："
 
-#: usr/local/bin/voidbr-timezone:193
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:193
 msgid "Fuso '%s' não encontrado (veja: %s --list)"
 msgstr "未找到时区 '%s'（参见：%s --list）"
 
-#: usr/local/bin/voidbr-timezone:196
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:196
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "有多个时区匹配 '%s'。请选择一个："
 
-#: usr/local/bin/voidbr-timezone:205
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:205
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "没有写入 %s 的权限（请以 root 运行）"
 
-#: usr/local/bin/voidbr-timezone:210
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:210
 msgid "Fuso horário gravado: %s"
 msgstr "时区已设置：%s"
 
-#: usr/local/bin/voidbr-timezone:212
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:212
 msgid "Hora atual: %s"
 msgstr "当前时间：%s"
 
-#: usr/local/bin/voidbr-timezone:213
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:213
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "已打开的程序可能需要重新打开才能显示新时间。"
 
-#: usr/local/bin/voidbr-timezone:230
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:230
 msgid "Opção --root precisa de um diretório"
 msgstr "选项 --root 需要一个目录"
 
-#: usr/local/bin/voidbr-timezone:244
+#: /home/claude/voidbr-utils/usr/local/bin/voidbr-timezone:244
 msgid "Opção inválida: %s (veja --help)"
 msgstr "无效选项：%s（参见 --help）"

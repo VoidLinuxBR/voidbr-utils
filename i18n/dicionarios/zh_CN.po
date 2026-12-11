@@ -1,0 +1,2134 @@
+# Dicionário de traduções do VoidBR (zh_CN): frase em pt_BR -> tradução revisada à mão.
+# msgctxt = nome do programa, só quando a mesma frase tem outro sentido nele.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-i18n\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " — o Sway não está rodando: as mudanças valem no próximo login."
+msgstr " — Sway 未运行：更改将在下次登录时生效。"
+
+msgid "%d d %d h %02d min"
+msgstr "%d天 %d小时 %02d分钟"
+
+msgid "%d h %02d min"
+msgstr "%d小时 %02d分钟"
+
+msgid "%d min"
+msgstr "%d分钟"
+
+msgid "%s (atual)"
+msgstr "%s（当前）"
+
+msgid "0 é o padrão."
+msgstr "0 为默认值。"
+
+msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
+msgstr "100% 为不透明背景；调低可透出壁纸。"
+
+msgid "A barra some e volta quando o mouse encosta na borda."
+msgstr "鼠标碰到边缘时栏会出现，离开后隐藏。"
+
+msgid "A configuração atual fica guardada em %s."
+msgstr "当前配置会保存在 %s。"
+
+msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
+msgstr "无需点击，鼠标下方的窗口就会接收键盘输入。"
+
+msgid "A janela sozinha ocupa a tela inteira."
+msgstr "单个窗口占满整个屏幕。"
+
+msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
+msgstr "开机时输入密码的界面。对所有用户生效，需要管理员密码。"
+
+msgid "ARQUIVO"
+msgstr "文件"
+
+msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
+msgstr "在窗口中打开主题，不会退出会话。关闭窗口即可返回。"
+
+msgid "Abrir lançador de aplicativos"
+msgstr "打开应用启动器"
+
+msgid "Abrir o VoidBR Sway Tweaks"
+msgstr "打开 VoidBR Sway Tweaks"
+
+msgid "Abrir o menu dos modos de janelas"
+msgstr "打开窗口布局菜单"
+
+msgid "Abrir o terminal"
+msgstr "打开终端"
+
+msgid "Abrir terminal"
+msgstr "打开终端"
+
+msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
+msgstr "设置时钟的时间。输入城市名称的一部分以搜索。"
+
+msgid "Ajuste na tela"
+msgstr "屏幕适配"
+
+msgid "Ajustes"
+msgstr "调整"
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, aparência, papel de parede,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR 的 Enlightenment 调整：\n"
+"悬浮岛栏、外观、壁纸、\n"
+"模块和快捷键。"
+
+msgid ""
+"Ajustes do Sway do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado e áreas de trabalho."
+msgstr ""
+"VoidBR 的 Sway 设置：\n"
+"窗口、岛式栏、外观、\n"
+"壁纸、键盘和工作区。"
+
+msgid ""
+"Ajustes do VoidBR no Mango:\n"
+"idioma, teclado, fuso horário\n"
+"e tela de login."
+msgstr ""
+"Mango 上的 VoidBR 设置：\n"
+"语言、键盘、时区\n"
+"和登录界面。"
+
+msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
+msgstr "VoidBR 设置：语言、键盘、时区和登录界面"
+
+msgid "Alternar janelas"
+msgstr "切换窗口"
+
+msgid "Alternar modo de divisão"
+msgstr "切换分割模式"
+
+msgid "Alternar modo de foco"
+msgstr "切换焦点模式"
+
+msgid "Alternar modo flutuante"
+msgstr "切换浮动模式"
+
+msgid "Alternar para a janela anterior"
+msgstr "切换到上一个窗口"
+
+msgid "Alternar tela cheia"
+msgstr "切换全屏"
+
+msgid "Alternar área de trabalho"
+msgstr "切换工作区"
+
+msgid "Altura"
+msgstr "高度"
+
+msgid "Altura do dock"
+msgstr "程序坞高度"
+
+msgid "Ambiente gráfico"
+msgstr "桌面环境"
+
+msgid "Aparência…"
+msgstr "外观…"
+
+msgid "Aplica com riverctl keyboard-layout"
+msgstr "用 riverctl keyboard-layout 应用"
+
+msgid "Aplica com setxkbmap"
+msgstr "用 setxkbmap 应用"
+
+msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
+msgstr "将 /etc/rc.conf 中保存的键盘应用到图形会话"
+
+msgid "Aplicar as configurações"
+msgstr "应用设置"
+
+msgid "Aplicativos"
+msgstr "应用程序"
+
+msgid "App: %s"
+msgstr "应用：%s"
+
+msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
+msgstr "跟随系统的应用（Firefox…）以深色打开。"
+
+msgid "Arco-íris"
+msgstr "彩虹"
+
+msgid "Arquivo não encontrado: %s"
+msgstr "未找到文件：%s"
+
+msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
+msgstr "未找到文件：%s（请安装 tzdata 软件包）"
+
+msgid "Atalhos com a tecla Super"
+msgstr "Super 键快捷键"
+
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBR 键盘快捷键"
+
+msgid "Atalhos do VoidBR Sway"
+msgstr "VoidBR Sway 快捷键"
+
+msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
+msgstr "快捷键、窗口、键盘、栏、主题、光标、字体和壁纸将恢复为 VoidBR 默认。"
+
+msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
+msgstr "启用语言并写入 /etc/locale.conf（需要 root）。例如：en_US、es_ES、pt_BR"
+
+msgid "Ativando o idioma %s no sistema..."
+msgstr "正在系统中启用语言 %s..."
+
+msgid "Ativar / desativar o espaçamento"
+msgstr "启用 / 禁用间距"
+
+msgid "Ativar/Desativar mudo"
+msgstr "静音/取消静音"
+
+msgid "Atualizações"
+msgstr "更新"
+
+msgid "Até a borda da tela"
+msgstr "到屏幕边缘"
+
+msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
+msgstr "放大 E 的菜单、栏和窗口（适用于高分辨率屏幕）。"
+
+msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
+msgstr "放大屏幕上的一切：窗口、栏、文字和光标（适合高分辨率屏幕）。作用于所有显示器。不是 100% 或 200% 时，旧应用（X11）可能略显模糊。"
+
+msgid "Aumentar / diminuir espaçamento"
+msgstr "增大 / 减小间距"
+
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "放大字体（Ctrl +）"
+
+msgid "Aumentar brilho"
+msgstr "增加亮度"
+
+msgid "Aumentar volume"
+msgstr "增大音量"
+
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night 蓝"
+
+msgid "Balanceada Vertical"
+msgstr "纵向均匀分布"
+
+msgid "Bandeja"
+msgstr "托盘"
+
+msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
+msgstr "悬浮岛栏、外观、壁纸、模块和快捷键"
+
+msgid "Barra…"
+msgstr "栏…"
+
+msgid "Bateria"
+msgstr "电池"
+
+msgid "Bateria %i%%"
+msgstr "电池 %i%%"
+
+msgid "Bateria %i%% · carregando"
+msgstr "电池 %i%% · 正在充电"
+
+msgid "Bem-vindo de volta! Agora são %s"
+msgstr "欢迎回来！现在是 %s"
+
+msgid "Bloquear"
+msgstr "锁定"
+
+msgid "Bloquear a tela"
+msgstr "锁定屏幕"
+
+msgid "Bloquear a tela (hyprlock)"
+msgstr "锁定屏幕（hyprlock）"
+
+msgid "Bloquear tela"
+msgstr "锁定屏幕"
+
+msgid "Bloquear, sair, suspender, reiniciar ou desligar"
+msgstr "锁定、注销、挂起、重启或关机"
+
+msgid "Bloqueio de tela"
+msgstr "锁屏"
+
+msgid "Bordas"
+msgstr "边框"
+
+msgid "Botão de aplicativos"
+msgstr "应用按钮"
+
+msgid "Botão de atalhos"
+msgstr "快捷键按钮"
+
+msgid "Botão direito: capturar a tela inteira"
+msgstr "右键：截取全屏"
+
+msgid "Botão direito: limpar as notificações"
+msgstr "右键：清除通知"
+
+msgid "Botão direito: menu dos modos de janelas"
+msgstr "右键：布局菜单"
+
+msgid "Botão direito: temas GTK e ícones"
+msgstr "右键：GTK 主题和图标"
+
+msgid "Botão esquerdo: ativar"
+msgstr "左键：开启"
+
+msgid "Botão esquerdo: ativar o não perturbe"
+msgstr "左键：开启免打扰"
+
+msgid "Botão esquerdo: desativar"
+msgstr "左键：关闭"
+
+msgid "Botão esquerdo: menu de captura"
+msgstr "左键：截图菜单"
+
+msgid "Botão esquerdo: próximo modo de janelas"
+msgstr "左键：下一个布局"
+
+msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
+msgstr "左键：更换 VoidBR 颜色主题"
+
+msgid "Cabeada"
+msgstr "有线"
+
+msgid "Caber (sem cortar)"
+msgstr "适应（不裁剪）"
+
+msgid "Cafeína"
+msgstr "咖啡因"
+
+msgid "Calendário"
+msgstr "日历"
+
+msgid "Cancelar"
+msgstr "取消"
+
+msgid "Captura"
+msgstr "截图"
+
+msgid "Captura de tela"
+msgstr "截图"
+
+msgid "Captura de tela e vídeo"
+msgstr "截图和录屏"
+
+msgid "Capturar a tela inteira"
+msgstr "截取全屏"
+
+msgid "Capturar a tela inteira (salva e copia)"
+msgstr "截取全屏（保存并复制）"
+
+msgid "Capturar tela"
+msgstr "截图"
+
+msgid "Capturar uma janela"
+msgstr "截取窗口"
+
+msgid "Capturar uma área"
+msgstr "截取区域"
+
+msgid "Capturar uma área e fazer anotações (satty)"
+msgstr "截取区域并添加标注（satty）"
+
+msgid "Capturas de tela"
+msgstr "截图"
+
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "截图和录屏"
+
+msgid "Carga do sistema"
+msgstr "系统负载"
+
+msgid "Central VoidBR"
+msgstr "VoidBR 中心"
+
+msgid "Centralizar"
+msgstr "居中"
+
+msgid "Ciano"
+msgstr "青色"
+
+msgid "Ciclar presets de proporção"
+msgstr "循环切换预设比例"
+
+msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
+msgstr "点击图片即可立即应用（按 Esc 关闭）"
+
+msgid "Clique ou pressione"
+msgstr "点击或按"
+
+msgid "Clique para parar e salvar"
+msgstr "点击停止并保存"
+
+msgid "Com barra de título"
+msgstr "带标题栏"
+
+msgid "Com barra de título mostra o nome da janela em cima dela."
+msgstr "带标题栏时，窗口名称显示在上方。"
+
+msgid "Como a imagem ocupa a tela quando o tamanho não bate."
+msgstr "图片尺寸与屏幕不符时的填充方式。"
+
+msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
+msgstr "新工作区中窗口的排列方式。Super+Q（标签）、Super+S（堆叠）和 Super+E 可立即切换。"
+
+msgid "Comportamento"
+msgstr "行为"
+
+msgid "Conectada"
+msgstr "已连接"
+
+msgid "Conectado"
+msgstr "已连接"
+
+msgid "Conferindo e gravando a configuração do Sway…"
+msgstr "正在检查并保存 Sway 配置…"
+
+msgid "Controle de música"
+msgstr "音乐控制"
+
+msgid "Cor da janela em foco"
+msgstr "当前窗口颜色"
+
+msgid "Cores atuais: %s"
+msgstr "当前颜色：%s"
+
+msgid "Cores ausentes em %s: %s"
+msgstr "%s 中缺少颜色：%s"
+
+msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
+msgstr "Enlightenment、EFL 应用（Terminology、Ephoto…）和悬浮岛栏的颜色。"
+
+msgid "Cores e tema"
+msgstr "颜色和主题"
+
+msgid "Cores tiradas do wallpaper (Esc cancela)"
+msgstr "从壁纸提取的颜色（Esc 取消）"
+
+msgid "Cursor"
+msgstr "光标"
+
+msgid "Desconectada"
+msgstr "未连接"
+
+msgid "Desligado"
+msgstr "关闭"
+
+msgid "Desligar"
+msgstr "关机"
+
+msgid "Desligar enquanto digita"
+msgstr "打字时禁用"
+
+msgid "Desligar o computador"
+msgstr "关机"
+
+msgid "Digite para pesquisar..."
+msgstr "输入以搜索..."
+
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "缩小字体（Ctrl -）"
+
+msgid "Diminuir brilho"
+msgstr "降低亮度"
+
+msgid "Diminuir volume"
+msgstr "减小音量"
+
+msgid "Dispositivo de som padrão"
+msgstr "默认声音设备"
+
+msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
+msgstr "按键布局，适用于终端和图形会话。输入以搜索。"
+
+msgid "Distribuição"
+msgstr "发行版"
+
+msgid "Distribuição Balanceada"
+msgstr "均匀分布"
+
+msgid "Divisão Vertical"
+msgstr "垂直分割"
+
+msgid "Divisão Vertical das Telas"
+msgstr "垂直分割"
+
+msgid "Divisão horizontal"
+msgstr "水平分割"
+
+msgid "Divisão vertical"
+msgstr "垂直分割"
+
+msgid "Dock (aplicativos, embaixo)"
+msgstr "程序坞（应用程序，底部）"
+
+msgid "Dwindle: alternar direção do split"
+msgstr "Dwindle：切换分割方向"
+
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "有疑问？请在群组中提问：%s"
+
+msgid "Em abas"
+msgstr "标签"
+
+msgid "Em cima"
+msgstr "顶部"
+
+msgid "Em uso: %s"
+msgstr "当前：%s"
+
+msgid "Embaixo"
+msgstr "底部"
+
+msgid "Empilhado"
+msgstr "堆叠"
+
+msgid "Encerrar a sessão"
+msgstr "注销"
+
+msgid "Encerrar sessão"
+msgstr "注销"
+
+msgid "Encerrar sessão do Sway"
+msgstr "结束 Sway 会话"
+
+msgid "Entrar no modo de redimensionamento"
+msgstr "进入调整大小模式"
+
+msgid "Entre as janelas"
+msgstr "窗口之间"
+
+msgid "Enviar janela para o scratchpad"
+msgstr "将窗口送到暂存区"
+
+msgid "Equilibrado"
+msgstr "均衡"
+
+msgid "Escala da interface"
+msgstr "界面缩放"
+
+msgid "Escolha a imagem."
+msgstr "请选择图片。"
+
+msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
+msgstr "选择 MangoWM 的窗口布局（或按 1-8 / Esc）"
+
+msgid "Escolha o modo de janelas"
+msgstr "选择窗口布局"
+
+msgid "Escolhido: %s (é o que está em uso)."
+msgstr "已选择：%s（就是当前使用的）。"
+
+msgid "Escolhido: %s. Testar mostra antes; Aplicar troca."
+msgstr "已选择：%s。“测试”先预览，“应用”进行更换。"
+
+msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
+msgstr "已选择：%s。“测试”先预览，下方的 ✅ 应用 进行更换。"
+
+msgid "Esconder a borda com uma janela só"
+msgstr "只有一个窗口时隐藏边框"
+
+msgid "Esconder o dock sozinho"
+msgstr "自动隐藏程序坞"
+
+msgid "Esconder sozinha"
+msgstr "自动隐藏"
+
+msgid "Espaço"
+msgstr "空格"
+
+msgid "Espaços entre as janelas"
+msgstr "窗口间距"
+
+msgid "Espera antes de repetir"
+msgstr "重复前的等待时间"
+
+msgid "Espessura da borda"
+msgstr "边框粗细"
+
+msgid "Espiral Binária"
+msgstr "二分螺旋"
+
+msgid "Espiral Binária Dinâmica"
+msgstr "动态二分螺旋"
+
+msgid "Esquema de cores"
+msgstr "配色方案"
+
+msgid "Este é o BASH %s - DISPLAY em %s"
+msgstr "这是 BASH %s - DISPLAY 为 %s"
+
+msgid "Esticar"
+msgstr "拉伸"
+
+msgid "Estilo"
+msgstr "样式"
+
+msgid "Estilo da barra"
+msgstr "栏样式"
+
+msgid "Estilo da borda"
+msgstr "边框样式"
+
+msgid "Everything (busca)"
+msgstr "Everything（搜索）"
+
+msgid "Evita clique sem querer com a palma da mão."
+msgstr "避免手掌误触点击。"
+
+msgid "Evita o efeito de 'rasgo' ao mover janelas."
+msgstr "避免移动窗口时出现“撕裂”。"
+
+msgid "Executar"
+msgstr "运行"
+
+msgid "Exibir scratchpad"
+msgstr "显示暂存区"
+
+msgid "Expressivo"
+msgstr "富有表现力"
+
+msgid "FUSO"
+msgstr "时区"
+
+msgid "Faixa anterior"
+msgstr "上一曲"
+
+msgid "Faixa deslizante"
+msgstr "横向滚动排列"
+
+msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
+msgstr "运行失败：xbps-reconfigure -f glibc-locales"
+
+msgid "Fechar"
+msgstr "关闭"
+
+msgid "Fechar a janela"
+msgstr "关闭窗口"
+
+msgid "Fechar janela ativa"
+msgstr "关闭活动窗口"
+
+msgid "Fechar janela em foco"
+msgstr "关闭当前窗口"
+
+msgid "Ferramentas (clique para abrir)"
+msgstr "工具（点击展开）"
+
+msgid "Fica o fundo próprio do tema."
+msgstr "保留主题自带的背景。"
+
+msgid "Fidelidade máxima às cores"
+msgstr "最高色彩还原"
+
+msgid "Fiel à imagem"
+msgstr "忠于图片"
+
+msgid "Foco"
+msgstr "焦点"
+
+msgid "Foco segue o mouse"
+msgstr "焦点跟随鼠标"
+
+msgid "Fonte"
+msgstr "字体"
+
+msgid "Fonte da interface"
+msgstr "界面字体"
+
+msgid "Fonte do título"
+msgstr "标题字体"
+
+msgid "Fundo"
+msgstr "背景"
+
+msgid "Fundo da tela de login"
+msgstr "登录界面背景"
+
+msgid "Fuso '%s' não encontrado (veja: %s --list)"
+msgstr "未找到时区 '%s'（参见：%s --list）"
+
+msgid "Fuso horário"
+msgstr "时区"
+
+msgid "Fuso horário gravado: %s"
+msgstr "时区已设置：%s"
+
+msgid "Galeria de imagens de fundo"
+msgstr "壁纸库"
+
+msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
+msgstr "生成 ~/.config/sway/config.d/10-voidbr-keyboard.conf，有变化时重新加载 sway"
+
+msgid "Geral"
+msgstr "常规"
+
+msgid "Gerenciador de arquivos"
+msgstr "文件管理器"
+
+msgid "Gerenciar janelas"
+msgstr "窗口管理"
+
+msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
+msgstr "写入 GNOME 输入源（仅在 /etc/rc.conf 变化时）"
+
+msgid "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou"
+msgstr "将 XKB_DEFAULT_ 行写入 labwc 的 environment，有变化时重新加载"
+
+msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
+msgstr "将时区写入 /etc/rc.conf 和 /etc/localtime（需要 root）。例如：America/Porto_Velho、porto_velho"
+
+msgid "Gravar a tela inteira"
+msgstr "录制全屏"
+
+msgid "Gravar a tela inteira com som"
+msgstr "录制全屏（带声音）"
+
+msgid "Gravar uma janela"
+msgstr "录制窗口"
+
+msgid "Gravar uma área"
+msgstr "录制区域"
+
+msgid "Gravar uma área com som"
+msgstr "录制区域（带声音）"
+
+msgid "Gravação"
+msgstr "屏幕录制"
+
+msgid "Gravação em andamento (%s)"
+msgstr "正在录制（%s）"
+
+msgid "Gravação falhou"
+msgstr "录制失败"
+
+msgid "Gravação salva"
+msgstr "录制已保存"
+
+msgid "Gravações"
+msgstr "录屏"
+
+msgid "Guardando a configuração atual…"
+msgstr "正在保存当前配置…"
+
+msgid "Histórico apagado"
+msgstr "历史记录已清除"
+
+msgid "Histórico da área de transferência"
+msgstr "剪贴板历史"
+
+msgid "Hora atual:"
+msgstr "当前时间："
+
+msgid "Hora atual: %s"
+msgstr "当前时间：%s"
+
+msgid "IDIOMA"
+msgstr "语言"
+
+msgid "Idioma"
+msgstr "语言"
+
+msgid "Idioma '%s' não existe no glibc (veja %s)"
+msgstr "glibc 中没有语言 '%s'（参见 %s）"
+
+msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
+msgstr "菜单和程序的语言。键盘和时区不会随之改变。"
+
+msgid "Idioma gravado em %s: %s"
+msgstr "语言已写入 %s：%s"
+
+msgid "Idioma, teclado, fuso horário e tela de login"
+msgstr "语言、键盘、时区和登录界面"
+
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR 悬浮岛（浮动，圆角）"
+
+msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
+msgstr "VoidBR 悬浮岛：距边缘 8 px 浮动，圆角，背景为调色板颜色的半透明效果。"
+
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
+msgstr "VoidBR 岛：与边缘分开悬浮，带圆角。"
+
+msgid "Imagem"
+msgstr "图片"
+
+msgid "Imagem do papel de parede"
+msgstr "壁纸图片"
+
+msgid "Imagens"
+msgstr "图片"
+
+msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
+msgstr "%s 中的图片（voidbr-wallpapers）。E 只使用 .edj：选中的图片会转换到 ~/.e/e/backgrounds。"
+
+msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
+msgstr "来自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的图片。"
+
+msgid "Informe a sessão (veja --help)"
+msgstr "请指定会话（参见 --help）"
+
+msgid "Instale o pacote necessário com:"
+msgstr "请用以下命令安装所需的软件包："
+
+msgid "Inteira (de ponta a ponta, colada na borda)"
+msgstr "全宽（从边到边，贴着屏幕边缘）"
+
+msgid "Internet"
+msgstr "互联网"
+
+msgid "Invisível (só os ícones)"
+msgstr "隐形（仅图标）"
+
+msgid "Ir para a área de trabalho"
+msgstr "前往工作区"
+
+msgid "Ir para a área de trabalho %s (vazia)"
+msgstr "前往工作区 %s（空）"
+
+msgid "Janela de ajuda de atalhos"
+msgstr "快捷键帮助窗口"
+
+msgid "Janela principal no centro"
+msgstr "主窗口居中"
+
+msgid "Janela principal à direita"
+msgstr "主窗口在右侧"
+
+msgid "Janela sempre por cima (overlay)"
+msgstr "窗口始终置顶（overlay）"
+
+msgid "Janela visível em todas as áreas de trabalho"
+msgstr "窗口在所有工作区可见"
+
+msgid "Janela Única / Abas"
+msgstr "单窗口 / 标签页"
+
+msgid "Janela Única / Foco Total"
+msgstr "单窗口 / 全屏专注"
+
+msgid "Janela: %s"
+msgstr "窗口：%s"
+
+msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
+msgstr "窗口、岛式栏、外观、壁纸、键盘和工作区"
+
+msgid "Já existe uma gravação em andamento"
+msgstr "已有录制正在进行"
+
+msgid "Lado a lado"
+msgstr "并排"
+
+msgid "Lado a lado (divide a tela)"
+msgstr "并排（分割屏幕）"
+
+msgid "Lançador de aplicativos (Rofi)"
+msgstr "应用程序启动器（Rofi）"
+
+msgid "Laranja"
+msgstr "橙色"
+
+msgid "Layout das áreas novas"
+msgstr "新工作区的布局"
+
+msgid "Layout em abas"
+msgstr "标签布局"
+
+msgid "Layout empilhado"
+msgstr "堆叠布局"
+
+msgid "Layouts"
+msgstr "布局"
+
+msgid "Levar a janela para a área de trabalho vizinha"
+msgstr "将窗口移到相邻工作区"
+
+msgid "Levar janela para outro monitor"
+msgstr "将窗口移到另一个显示器"
+
+msgid "Ligado"
+msgstr "开启"
+
+msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
+msgstr "开启：栏居中，宽度与图标相同。关闭：占满整个屏幕宽度。"
+
+msgid "Lilás"
+msgstr "淡紫色"
+
+msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
+msgstr "列出时区（如提供文本，只列出包含该文本的时区）"
+
+msgid "Lista os idiomas do VoidBR"
+msgstr "列出 VoidBR 的语言"
+
+msgid "Localização"
+msgstr "位置"
+
+msgid "Luz noturna"
+msgstr "夜间模式"
+
+msgid "Luz noturna: ATIVADA"
+msgstr "夜间模式：已开启"
+
+msgid "Luz noturna: desligada"
+msgstr "夜间模式：已关闭"
+
+msgid "Mais de um fuso combina com '%s'. Escolha um:"
+msgstr "有多个时区匹配 '%s'。请选择一个："
+
+msgid "Mandar a janela para a área de trabalho"
+msgstr "将窗口发送到工作区"
+
+msgid "Manter as configurações"
+msgstr "保留设置"
+
+msgid ""
+"Manter estas configurações?\n"
+"Voltando à anterior em %s s..."
+msgstr ""
+"保留这些设置吗？\n"
+"%s 秒后恢复之前的设置..."
+
+msgid "Maximizar / encaixar"
+msgstr "最大化 / 贴靠"
+
+msgid "Maximizar / restaurar a janela"
+msgstr "最大化 / 还原窗口"
+
+msgid "Memória"
+msgstr "内存"
+
+msgid "Menu"
+msgstr "菜单"
+
+msgid "Menu de aplicativos (Super+Espaço)"
+msgstr "应用程序菜单（Super+空格）"
+
+msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
+msgstr "截图和录屏菜单；录制中：停止并保存"
+
+msgid "Menu de desligar"
+msgstr "关机菜单"
+
+msgid "Microfone"
+msgstr "麦克风"
+
+msgid "Minimizar"
+msgstr "最小化"
+
+msgid "Minimizar janela"
+msgstr "最小化窗口"
+
+msgid "Modo avião"
+msgstr "飞行模式"
+
+msgid "Modo de janelas %s"
+msgstr "窗口布局 %s"
+
+msgid "Modo de janelas: %s"
+msgstr "窗口布局：%s"
+
+msgid "Modos de janelas"
+msgstr "窗口布局"
+
+msgid "Monitores conectados"
+msgstr "已连接的显示器"
+
+msgid "Monitores: resolução, Hz e escala"
+msgstr "显示器：分辨率、Hz 和缩放"
+
+msgid "Monocromático"
+msgstr "单色"
+
+msgid "Mosaico"
+msgstr "平铺"
+
+msgid "Mosaico com janelas do mesmo tamanho"
+msgstr "等大小窗口网格"
+
+msgid "Mosaico equilibrado"
+msgstr "均衡网格"
+
+msgid "Mosaico na vertical"
+msgstr "纵向网格"
+
+msgid "Mosaico: janela flutuante / encaixada"
+msgstr "平铺：浮动 / 平铺窗口"
+
+msgid "Mosaico: mover a janela para a direita"
+msgstr "平铺：将窗口向右移动"
+
+msgid "Mosaico: mover a janela para a esquerda"
+msgstr "平铺：将窗口向左移动"
+
+msgid "Mosaico: mover a janela para baixo"
+msgstr "平铺：将窗口向下移动"
+
+msgid "Mosaico: mover a janela para cima"
+msgstr "平铺：将窗口向上移动"
+
+msgid "Mosaico: trocar divisão (horizontal / vertical)"
+msgstr "平铺：切换分割（水平 / 垂直）"
+
+msgid "Mostra a versão"
+msgstr "显示版本"
+
+msgid "Mostra esta ajuda"
+msgstr "显示此帮助"
+
+msgid "Mostra o fuso atual"
+msgstr "显示当前时区"
+
+msgid "Mostra o idioma gravado no /etc/locale.conf"
+msgstr "显示 /etc/locale.conf 中设置的语言"
+
+msgid "Mostra o teclado lido do /etc/rc.conf"
+msgstr "显示从 /etc/rc.conf 读取的键盘"
+
+msgid "Mostrar / esconder a janela oculta (scratchpad)"
+msgstr "显示 / 隐藏暂存窗口（scratchpad）"
+
+msgid "Mostrar a área de trabalho"
+msgstr "显示桌面"
+
+msgid "Mouse"
+msgstr "鼠标"
+
+msgid "Mover Janelas"
+msgstr "移动窗口"
+
+msgid "Mover a janela para outra área de trabalho"
+msgstr "将窗口移到另一个工作区"
+
+msgid "Mover foco para a direita"
+msgstr "焦点右移"
+
+msgid "Mover foco para a esquerda"
+msgstr "焦点左移"
+
+msgid "Mover foco para baixo"
+msgstr "焦点下移"
+
+msgid "Mover foco para cima"
+msgstr "焦点上移"
+
+msgid "Mover foco para o contêiner pai"
+msgstr "焦点移到父容器"
+
+msgid "Mover foco por direção"
+msgstr "按方向移动焦点"
+
+msgid "Mover janela"
+msgstr "移动窗口"
+
+msgid "Mover janela flutuante"
+msgstr "移动浮动窗口"
+
+msgid "Mover janela para a direita"
+msgstr "窗口右移"
+
+msgid "Mover janela para a esquerda"
+msgstr "窗口左移"
+
+msgid "Mover janela para a área de trabalho"
+msgstr "将窗口移到工作区"
+
+msgid "Mover janela para baixo"
+msgstr "窗口下移"
+
+msgid "Mover janela para cima"
+msgstr "窗口上移"
+
+msgid "Mover o foco para outro monitor"
+msgstr "将焦点移到另一个显示器"
+
+msgid "Mudo"
+msgstr "已静音"
+
+msgid "Multimídia"
+msgstr "多媒体"
+
+msgid "Mídia"
+msgstr "多媒体"
+
+msgid "Módulos"
+msgstr "模块"
+
+msgid "NOME"
+msgstr "名称"
+
+msgid "Na barra mostrar"
+msgstr "栏上显示"
+
+msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
+msgstr "悬浮岛模式下，距屏幕边缘的 8 px 为透明间隙。"
+
+msgid "Nenhum dos módulos conhecidos foi encontrado."
+msgstr "未找到任何已知模块。"
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
+msgstr "没有可用的标签页：请安装 voidbr-utils 和 voidbr-sddm-themes。"
+
+msgid "Nenhuma imagem em %s"
+msgstr "%s 中没有图片"
+
+msgid "Neutro"
+msgstr "中性"
+
+msgid "Nomes"
+msgstr "名称"
+
+msgid "Nos apps já abertos o cursor muda no próximo login."
+msgstr "已打开的应用中，光标在下次登录时更改。"
+
+msgid "Notificações ativas"
+msgstr "通知已开启"
+
+msgid "Num Lock ligado ao entrar"
+msgstr "登录时打开数字锁定"
+
+msgid "Não iniciada"
+msgstr "未启动"
+
+msgid "Não iniciado"
+msgstr "未启动"
+
+msgid "Não mostra mensagens"
+msgstr "不显示消息"
+
+msgid "Não perturbe"
+msgstr "免打扰"
+
+msgid "Não perturbe: ATIVADO"
+msgstr "免打扰：已开启"
+
+msgid "Não troca o teclado e não pergunta"
+msgstr "不更改键盘，也不询问"
+
+msgid "Nível de brilho"
+msgstr "亮度"
+
+msgid "Número e nome (1:Web)"
+msgstr "编号和名称（1:Web）"
+
+msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
+msgstr "VoidBR 按钮、工作区、本应用的按钮和电源按钮始终留在栏上。"
+
+msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
+msgstr "config 将恢复为 Sway 原版：Sway 自己的快捷键、窗口和 swaybar，不含 VoidBR 的。键盘、触摸板、光标和壁纸保持不变。"
+
+msgid "O conteúdo acompanha os dedos, como no celular."
+msgstr "内容跟随手指移动，就像手机一样。"
+
+msgid "O dock some e volta quando o mouse encosta embaixo."
+msgstr "鼠标碰到底部时程序坞会出现，离开后隐藏。"
+
+msgid "O esquema de cores %s não existe. Opções disponíveis: %s"
+msgstr "配色方案 %s 不存在。可用选项：%s"
+
+msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
+msgstr "时区不会随语言改变：请使用 voidbr-timezone 更改。"
+
+msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
+msgstr "整个配置文件恢复为默认（栏、模块、快捷键、主题、颜色和壁纸）。当前配置文件会被保留，可在 设置 → 配置文件 中再次选择。Enlightenment 将重启，窗口保持打开。"
+
+msgid "O sway recusou a configuração e nada foi mudado:\n"
+msgstr "Sway 拒绝了该配置，未做任何更改：\n"
+
+msgid "O tema %s não existe. Temas disponíveis: %s"
+msgstr "主题 %s 不存在。可用主题：%s"
+
+msgid "Opacidade do fundo"
+msgstr "背景不透明度"
+
+msgid "Opção --root precisa de um diretório"
+msgstr "选项 --root 需要一个目录"
+
+msgid "Opção inválida: %s (veja --help)"
+msgstr "无效选项：%s（参见 --help）"
+
+msgid "Opções de energia"
+msgstr "电源选项"
+
+msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
+msgstr "图标随之放大；距边缘的间隙为 8 px。"
+
+msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
+msgstr "glibc 的其他语言也可以使用（完整列表见 /etc/default/libc-locales）。"
+
+msgid "Padrão do EFL (cinza)"
+msgstr "EFL 默认（灰色）"
+
+msgid "Padrão do Enlightenment"
+msgstr "Enlightenment 默认"
+
+msgid "Padrão do Sway (azul acinzentado)"
+msgstr "Sway 默认（灰蓝色）"
+
+msgid "Padrão restaurado. Backup em %s"
+msgstr "已恢复默认。备份在 %s"
+
+msgid "Paleta de cores"
+msgstr "调色板"
+
+msgid "Papel de parede"
+msgstr "壁纸"
+
+msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
+msgstr "更改快捷键：菜单 ☰ → Enlightenment 设置 → 输入 → 按键绑定。"
+
+msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
+msgstr "更改系统键盘请用：sudo voidbr-keyboard <KEYMAP>"
+
+msgid "Passar para o próximo modo de janelas"
+msgstr "切换到下一个窗口布局"
+
+msgid "Perfil restaurado: %s"
+msgstr "配置文件已恢复：%s"
+
+msgid "Perfil restaurado: %s (vale no próximo login)"
+msgstr "配置文件已恢复：%s（下次登录时生效）"
+
+msgid "Pesquisar atalho de teclado..."
+msgstr "搜索键盘快捷键..."
+
+msgid "Pesquisar atalhos..."
+msgstr "搜索快捷键..."
+
+msgid "Pesquisar..."
+msgstr "搜索..."
+
+msgid "Pilha Vertical"
+msgstr "纵向堆叠"
+
+msgid "Pilha de Janelas"
+msgstr "窗口堆叠"
+
+msgid "Pilha de janelas, como um baralho"
+msgstr "像一副牌一样堆叠的窗口"
+
+msgid "Posição e tamanho"
+msgstr "位置和大小"
+
+msgid "Posição na tela"
+msgstr "屏幕位置"
+
+msgid "Preencher (corta as sobras)"
+msgstr "填充（裁掉多余部分）"
+
+msgid "Preferir modo escuro"
+msgstr "首选深色模式"
+
+msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
+msgstr "已打开的程序可能需要重新打开才能显示新时间。"
+
+msgid "Próxima faixa"
+msgstr "下一曲"
+
+msgid "Próxima janela"
+msgstr "下一个窗口"
+
+msgid "Quantas vezes por segundo a tecla segurada se repete."
+msgstr "按住按键时每秒重复的次数。"
+
+msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
+msgstr "固定显示在栏上的工作区数量，即使为空。其他工作区在使用时才出现。"
+
+msgid "Recarregando o Sway…"
+msgstr "正在重新加载 Sway…"
+
+msgid "Recarregar configuração"
+msgstr "重新加载配置"
+
+msgid "Recarregar configuração do Sway"
+msgstr "重新加载 Sway 配置"
+
+msgid "Rede"
+msgstr "网络"
+
+msgid "Rede (ConnMan)"
+msgstr "网络（ConnMan）"
+
+msgid "Rede (NetworkManager)"
+msgstr "网络（NetworkManager）"
+
+msgid "Redimensionamento"
+msgstr "调整大小"
+
+msgid "Redimensionar janela"
+msgstr "调整窗口大小"
+
+msgid "Reiniciar"
+msgstr "重启"
+
+msgid "Reiniciar o Sway"
+msgstr "重启 Sway"
+
+msgid "Reiniciar o computador"
+msgstr "重启"
+
+msgid "Relógio e calendário"
+msgstr "时钟和日历"
+
+msgid "Reproduzir/Pausar"
+msgstr "播放/暂停"
+
+msgid "Resetar proporção no Scroller"
+msgstr "重置 Scroller 中的比例"
+
+msgid "Resolução da tela"
+msgstr "屏幕分辨率"
+
+msgid "Resolução, Hz e escala — salvo em %s"
+msgstr "分辨率、Hz 和缩放 — 保存在 %s"
+
+msgid "Restaurar"
+msgstr "恢复"
+
+msgid "Restaurar janela minimizada"
+msgstr "还原最小化的窗口"
+
+msgid "Restaurar o padrão %s?"
+msgstr "恢复 %s 默认设置？"
+
+msgid "Restaurar o padrão VoidBR?"
+msgstr "恢复 VoidBR 默认？"
+
+msgid "Restaurar o padrão do Sway?"
+msgstr "恢复 Sway 默认？"
+
+msgid "Rolagem do mouse: trocar o modo de janelas"
+msgstr "鼠标滚轮：切换布局"
+
+msgid "Rolagem natural"
+msgstr "自然滚动"
+
+msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
+msgstr "注销后重新登录（或重启）即可使用新语言。"
+
+msgid "Sair"
+msgstr "注销"
+
+msgid "Sair do Sway?"
+msgstr "退出 Sway？"
+
+msgid "Sair do modo de redimensionamento"
+msgstr "退出调整大小模式"
+
+msgid "Sair, suspender, reiniciar ou desligar"
+msgstr "注销、挂起、重启或关机"
+
+msgid "Salada de frutas"
+msgstr "水果沙拉"
+
+msgid "Saltar entre janelas"
+msgstr "在窗口间跳转"
+
+msgid "Salva em %s e copiada"
+msgstr "已保存到 %s 并复制"
+
+msgid "Scratchpad"
+msgstr "暂存区"
+
+msgid "Scroller Vertical"
+msgstr "纵向滚动"
+
+msgid "Scroller: empilhar janela"
+msgstr "Scroller：堆叠窗口"
+
+msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
+msgstr "/etc/rc.conf 中没有 XKB_LAYOUT：会话使用其默认键盘"
+
+msgid "Sem adaptador"
+msgstr "无适配器"
+
+msgid "Sem borda"
+msgstr "无边框"
+
+msgid "Sem borda quando a janela ocupa a área sozinha."
+msgstr "窗口独占工作区时不显示边框。"
+
+msgid "Sem espaço com uma janela só"
+msgstr "只有一个窗口时无间距"
+
+msgid "Sem microfone"
+msgstr "无麦克风"
+
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "没有写入 %s 的权限（请以 root 运行）"
+
+msgid "Sem placa"
+msgstr "无网卡"
+
+msgid "Sem rádios"
+msgstr "无无线设备"
+
+msgid "Sempre na barra"
+msgstr "始终在栏上"
+
+msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
+msgstr "以逗号分隔，按顺序。缺少的只显示编号。例如：Web, 代码, 聊天"
+
+msgid "Sessão desconhecida: %s (veja --help)"
+msgstr "未知会话：%s（参见 --help）"
+
+msgid "Silenciar"
+msgstr "静音"
+
+msgid "Sim, sair"
+msgstr "是，退出"
+
+msgid "Sincronizar com a tela (vsync)"
+msgstr "与屏幕同步（vsync）"
+
+msgid "Sintaxe:"
+msgstr "用法："
+
+msgid "Sistema"
+msgstr "系统"
+
+msgid "Site da distro"
+msgstr "发行版网站"
+
+msgid "Sobre o VoidBR"
+msgstr "关于 VoidBR"
+
+msgid "Sobre o VoidBR e o sistema"
+msgstr "关于 VoidBR 和系统"
+
+msgid "Som desligado"
+msgstr "已静音"
+
+msgid "Som desligado — clique para ligar"
+msgstr "已静音 — 点击取消静音"
+
+msgid "Somado ao espaço entre as janelas."
+msgstr "与窗口间距叠加。"
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
+msgstr "Super+1…0 切换到工作区；Super+Shift+1…0 带着窗口一起移动。快捷键随名称更新。"
+
+msgid "Suspender"
+msgstr "挂起"
+
+msgid "Suspender o computador"
+msgstr "挂起"
+
+msgid "Só a borda (sem barra de título)"
+msgstr "仅边框（无标题栏）"
+
+msgid "Só do tamanho do conteúdo"
+msgstr "仅与内容同宽"
+
+msgid "Só o nome (Web)"
+msgstr "仅名称（Web）"
+
+msgid "TECLADO"
+msgstr "键盘"
+
+msgid "TEXTO"
+msgstr "文本"
+
+msgid "Tamanho"
+msgstr "大小"
+
+msgid "Tamanho do cursor"
+msgstr "光标大小"
+
+msgid "Tamanho e desempenho"
+msgstr "大小和性能"
+
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "正常大小（Ctrl 0）"
+
+msgid "Taxa de atualização"
+msgstr "刷新率"
+
+msgid "Teclado"
+msgstr "键盘"
+
+msgid "Teclado do GNOME: %s"
+msgstr "GNOME 键盘：%s"
+
+msgid "Teclado do X11: %s"
+msgstr "X11 键盘：%s"
+
+msgid "Teclado do labwc: %s"
+msgstr "labwc 键盘：%s"
+
+msgid "Teclado do river: %s"
+msgstr "river 键盘：%s"
+
+msgid "Teclado do sway: %s"
+msgstr "sway 键盘：%s"
+
+msgid "Teclado mantido."
+msgstr "键盘保持不变。"
+
+msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
+msgstr "键盘保持不变。要使用该语言的默认布局：sudo voidbr-keyboard %s"
+
+msgid "Tela cheia falsa (dentro do espaço da janela)"
+msgstr "伪全屏（在窗口范围内）"
+
+msgid "Tela ou área"
+msgstr "屏幕或区域"
+
+msgid "Tela sempre ligada"
+msgstr "屏幕常亮"
+
+msgid "Tema"
+msgstr "主题"
+
+msgid "Tema GTK"
+msgstr "GTK 主题"
+
+msgid "Tema aplicado"
+msgstr "已应用主题"
+
+msgid "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "已应用主题：%s。新打开的终端和 GTK 应用将使用新颜色。"
+
+msgid "Tema da tela de login"
+msgstr "登录界面主题"
+
+msgid "Tema do cursor"
+msgstr "光标主题"
+
+msgid "Tema dos aplicativos"
+msgstr "应用主题"
+
+msgid "Tema personalizado"
+msgstr "自定义主题"
+
+msgid "Temas"
+msgstr "主题"
+
+msgid "Tempo ligado"
+msgstr "运行时间"
+
+msgid "Terminais e janelas novas já abrem com as cores novas."
+msgstr "新打开的终端和窗口将使用新颜色。"
+
+msgid "Tipo de sessão"
+msgstr "会话类型"
+
+msgid "Todos"
+msgstr "全部"
+
+msgid "Toque para clicar"
+msgstr "轻触点击"
+
+msgid "Touchpad"
+msgstr "触摸板"
+
+msgid "Translúcida"
+msgstr "半透明"
+
+msgid "Troca o fuso horário do sistema"
+msgstr "更改系统时区"
+
+msgid "Troca o idioma do sistema (/etc/locale.conf)"
+msgstr "更改系统语言（/etc/locale.conf）"
+
+msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
+msgstr "同时将键盘改为该语言的默认布局，不再询问"
+
+msgid "Trocar a posição da janela"
+msgstr "交换窗口位置"
+
+msgid "Trocar de área de trabalho"
+msgstr "切换工作区"
+
+msgid "Trocar o papel de parede"
+msgstr "更换壁纸"
+
+msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
+msgstr "同时将键盘从 %s 改为 %s（该语言的默认布局）吗？[y/N]"
+
+msgid "Trocar tema de cores"
+msgstr "更换颜色主题"
+
+msgid "Título da janela"
+msgstr "窗口标题"
+
+msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "使用 DIR 中的系统（例如正在安装的系统）"
+
+msgid "Usar uma imagem minha no fundo"
+msgstr "使用我自己的图片作为背景"
+
+msgid "Uso:"
+msgstr "用法："
+
+msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
+msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid ""
+"Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-sway]"
+msgstr ""
+"用法：voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Usuário"
+msgstr "用户"
+
+msgid "Utilitários"
+msgstr "实用工具"
+
+msgid "Vale no próximo login."
+msgstr "下次登录时生效。"
+
+msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
+msgstr "适用于所有工作区，也适用于锁屏。"
+
+msgid "Vale para todas as áreas de trabalho e todos os monitores."
+msgstr "作用于所有工作区和所有显示器。"
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
+msgstr "对所有用户生效，需要管理员密码。每一项只在点击它自己的按钮时才会更改。"
+
+msgid "Velocidade de repetição"
+msgstr "重复速度"
+
+msgid "Velocidade do ponteiro"
+msgstr "指针速度"
+
+msgid "Verde"
+msgstr "绿色"
+
+msgid "Vermelho"
+msgstr "红色"
+
+msgid "Vibrante"
+msgstr "鲜艳"
+
+msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
+msgstr "GTK 应用（Firefox、Gparted、本应用…）的外观，由 E 应用。"
+
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
+msgstr "GTK 应用（Thunar、Firefox、本应用…）的外观。也会通过 xsettingsd 作用于 X11 应用，并显示在 nwg-look 中。"
+
+msgid "VoidBR"
+msgstr "VoidBR"
+
+msgid "VoidBR (padrão)"
+msgstr "VoidBR（默认）"
+
+msgid "VoidBR: status e central de controle"
+msgstr "VoidBR：状态和控制中心"
+
+msgid "VoidBR: título da janela"
+msgstr "VoidBR：窗口标题"
+
+msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
+msgstr "恢复为原始 Enlightenment：使用 E 自带的栏、主题和颜色，不含任何 VoidBR 内容。"
+
+msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
+msgstr "恢复完整的 VoidBR 外观：悬浮岛栏和程序坞、控制中心、Tokyo Night 配色。"
+
+msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
+msgstr "恢复完整的 VoidBR 外观：岛式栏、快捷键、主题和 Tokyo Night 配色。"
+
+msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
+msgstr "将 config 恢复为 Sway 原版（Sway 自己的快捷键、窗口和 swaybar，不含 VoidBR 的内容）。键盘、触摸板、光标和壁纸保持不变。"
+
+msgid "Voltando ao padrão VoidBR…"
+msgstr "正在恢复 VoidBR 默认…"
+
+msgid "Voltando ao padrão do Sway…"
+msgstr "正在恢复 Sway 默认…"
+
+msgid "Voltar às configurações anteriores"
+msgstr "恢复之前的设置"
+
+msgid "Volume do som"
+msgstr "音量"
+
+msgid "Volume e microfone"
+msgstr "音量和麦克风"
+
+msgid "Vídeos"
+msgstr "视频"
+
+msgid "Wallpaper (automático)"
+msgstr "壁纸（自动）"
+
+msgid "Wayland: environment do labwc do XFCE; X11: setxkbmap"
+msgstr "Wayland：XFCE 的 labwc environment；X11：setxkbmap"
+
+msgid "Web, Código, Chat"
+msgstr "Web, 代码, 聊天"
+
+msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
+msgstr "栏小部件中的 Wi-Fi、有线和 VPN（E 0.28）"
+
+msgid "aba %s desligada: %s"
+msgstr "标签页 %s 已关闭：%s"
+
+msgid "aba %s desligada: falta o pacote %s"
+msgstr "标签页 %s 已关闭：缺少软件包 %s"
+
+msgid "aba Idioma e região desligada: %s"
+msgstr "“语言和地区”标签页已关闭：%s"
+
+msgid "aba Tela de login desligada: %s"
+msgstr "登录界面标签页已停用：%s"
+
+msgid "abre a grade de apps (nwggrid)"
+msgstr "打开应用网格（nwggrid）"
+
+msgid "adaptadores e dispositivos no gadget da barra"
+msgstr "栏小部件中的适配器和设备"
+
+msgid "ainda mais próximo da imagem"
+msgstr "更接近图片"
+
+msgid "aparência"
+msgstr "外观"
+
+msgid "aviso de atualizações pelo PackageKit"
+msgstr "通过 PackageKit 提示更新"
+
+msgid "barra"
+msgstr "栏"
+
+msgid "bem colorido"
+msgstr "色彩丰富"
+
+msgid "busca de apps, arquivos e janelas (Super+Espaço)"
+msgstr "搜索应用、文件和窗口（Super+空格）"
+
+msgid "com som"
+msgstr "带声音"
+
+msgid "cores mais intensas"
+msgstr "颜色更浓烈"
+
+msgid "destaque colorido, fundo neutro"
+msgstr "彩色强调，中性背景"
+
+msgid "eet falhou em %s: %s"
+msgstr "eet 处理 %s 失败：%s"
+
+msgid "eet não encontrado (pacote efl)."
+msgstr "未找到 eet（efl 软件包）。"
+
+msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
+msgstr "未找到 enlightenment_wallpaper_gen 或 edje_cc"
+
+msgid "erro desconhecido"
+msgstr "未知错误"
+
+msgid "escala"
+msgstr "缩放"
+
+msgid "escala da interface"
+msgstr "界面缩放"
+
+msgid "esconder a barra"
+msgstr "隐藏栏"
+
+msgid "esconder o dock"
+msgstr "隐藏程序坞"
+
+msgid "estilo da barra"
+msgstr "栏样式"
+
+msgid "falha ao converter %s: %s"
+msgstr "转换 %s 失败：%s"
+
+msgid "histórico do que foi copiado (E 0.28)"
+msgstr "复制内容的历史（E 0.28）"
+
+msgid "indicador de uso da localização"
+msgstr "位置使用指示器"
+
+msgid "janela"
+msgstr "窗口"
+
+msgid "janelas"
+msgstr "窗口"
+
+msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
+msgstr "在所有工作区并排显示窗口；Super+Shift+方向键移动，Super+F 让窗口浮动，Super+S 切换分割方向"
+
+msgid "largura da barra"
+msgstr "栏宽度"
+
+msgid "ligado há %li d %li h"
+msgstr "已开机 %li 天 %li 小时"
+
+msgid "ligado há %li h %li min"
+msgstr "已开机 %li 小时 %li 分钟"
+
+msgid "ligado há %li min"
+msgstr "已开机 %li 分钟"
+
+msgid "lista dos atalhos (Super+F1)"
+msgstr "快捷键列表（Super+F1）"
+
+msgid "matugen falhou:"
+msgstr "matugen 运行失败："
+
+msgid "metade direita"
+msgstr "右半边"
+
+msgid "metade esquerda"
+msgstr "左半边"
+
+msgid "mistura tons inesperados"
+msgstr "混合意想不到的色调"
+
+msgid "mudo"
+msgstr "静音"
+
+msgid "módulos"
+msgstr "模块"
+
+msgid "nome da janela em foco no meio da barra"
+msgstr "在栏中间显示当前窗口名称"
+
+msgid "não definido"
+msgstr "未设置"
+
+msgid "o mesmo do Android, tons suaves"
+msgstr "与 Android 相同，柔和色调"
+
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
+msgstr "Enlightenment 的“msgbus”模块已关闭。请在 设置 → 模块 → 系统 → Message Bus 中开启后重新应用。"
+
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
+msgstr "Enlightenment 的“msgbus”模块已关闭。请在 设置 → 模块 → 系统 → Message Bus 中开启后重试。"
+
+msgid "opções"
+msgstr "选项"
+
+msgid "padrão do SDDM"
+msgstr "SDDM 默认"
+
+msgid "paleta"
+msgstr "调色板"
+
+msgid "papel de parede"
+msgstr "壁纸"
+
+msgid "perfil \"%s\" não encontrado em %s"
+msgstr "在 %s 中未找到配置文件“%s”"
+
+msgid "player na barra (MPRIS)"
+msgstr "栏上的播放器（MPRIS）"
+
+msgid "posição da barra"
+msgstr "栏位置"
+
+msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
+msgstr "栏上的 Wi-Fi/音量/电池胶囊、控制中心和窗口标题"
+
+msgid "quase sem cor"
+msgstr "几乎无色"
+
+msgid "rede, Bluetooth, pendrives e apps em segundo plano"
+msgstr "网络、蓝牙、U 盘和后台应用"
+
+msgid "segue as cores reais do wallpaper"
+msgstr "沿用壁纸的真实颜色"
+
+msgid ""
+"sem prévia\n"
+"(use Testar)"
+msgstr ""
+"无预览\n"
+"（请用“测试”）"
+
+msgid "senha não confirmada"
+msgstr "密码未确认"
+
+msgid "sessão"
+msgstr "会话"
+
+msgid "somente tons de cinza"
+msgstr "仅灰度"
+
+msgid "só aparece em notebook"
+msgstr "仅在笔记本上显示"
+
+msgid "só para quem usa o connman em vez do NetworkManager"
+msgstr "仅适用于使用 connman 而非 NetworkManager 的情况"
+
+msgid "tamanho da barra"
+msgstr "栏大小"
+
+msgid "tamanho do dock"
+msgstr "程序坞大小"
+
+msgid "tecla Print"
+msgstr "Print 键"
+
+msgid "teclado"
+msgstr "键盘"
+
+msgid "tema GTK"
+msgstr "GTK 主题"
+
+msgid "toda a tela"
+msgstr "全屏"
+
+msgid "touchpad"
+msgstr "触摸板"
+
+msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
+msgstr "未找到 voidbr-keyboard：键盘未更改（该语言的默认布局：%s）"
+
+msgid "À direita"
+msgstr "右侧"
+
+msgid "À esquerda"
+msgstr "左侧"
+
+msgid "Área de trabalho anterior / próxima"
+msgstr "上一个 / 下一个工作区"
+
+msgid "Área de trabalho anterior / próxima com janelas"
+msgstr "有窗口的上一个 / 下一个工作区"
+
+msgid "Área de transferência"
+msgstr "剪贴板"
+
+msgid "Área útil com essa escala: %s × %s"
+msgstr "此缩放下的可用区域：%s × %s"
+
+msgid "Áreas de Trabalho"
+msgstr "工作区"
+
+msgid "Áreas de trabalho"
+msgstr "工作区"
+
+msgid "Áreas de trabalho (tags)"
+msgstr "工作区（标签）"
+
+msgid "Ícones"
+msgstr "图标"
+
+msgid "Ícones (padrão VoidBR)"
+msgstr "图标（VoidBR 默认）"
+
+msgid "área"
+msgstr "区域"
+
+msgid "áreas de trabalho"
+msgstr "工作区"
+
+msgid "ícones"
+msgstr "图标"
+
+msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
+msgstr "ℹ️ Enlightenment 设置：点击桌面 → 设置 → 设置面板。"
+
+msgid "ℹ️ Escolha um tema primeiro."
+msgstr "ℹ️ 请先选择一个主题。"
+
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 没有任何更改。"
+
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 键盘布局使用系统设置，与终端和登录界面相同：请在 🌐 语言和地区 标签页中更改。"
+
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 关于 / 致谢"
+
+msgid "ℹ️ Tela de login: escolha a imagem do fundo (ou desligue a opção)."
+msgstr "ℹ️ 登录界面：请选择背景图片（或关闭此选项）。"
+
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 默认"
+
+msgid "⌨️ Aplicar teclado"
+msgstr "⌨️ 应用键盘"
+
+msgid "⌨️ Teclado e touchpad"
+msgstr "⌨️ 键盘和触摸板"
+
+msgid "⚙️ Configurações do Enlightenment"
+msgstr "⚙️ Enlightenment 设置"
+
+msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
+msgstr "⚠️ 未找到 %s（voidbr-utils 软件包）。"
+
+msgid "⚠️ O fuso horário não mudou: %s"
+msgstr "⚠️ 时区未更改：%s"
+
+msgid "⚠️ O idioma não mudou: %s"
+msgstr "⚠️ 语言未更改：%s"
+
+msgid "⚠️ O teclado não mudou: %s"
+msgstr "⚠️ 键盘未更改：%s"
+
+msgid "⚠️ Tela de login não trocou: %s"
+msgstr "⚠️ 登录界面未更改：%s"
+
+msgid "⚠️ pkexec não encontrado (pacote polkit)."
+msgstr "⚠️ 未找到 pkexec（polkit 软件包）。"
+
+msgid "⚠️ sddm-greeter não encontrado."
+msgstr "⚠️ 未找到 sddm-greeter。"
+
+msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
+msgstr "⚠️ 未找到 voidbr-sddm-theme（voidbr-sddm-themes 软件包）。"
+
+msgid "✅ Aplicado: %s. As janelas continuam abertas."
+msgstr "✅ 已应用：%s。窗口保持打开。"
+
+msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
+msgstr "✅ 已应用：%s。Enlightenment 将重启以加载（窗口保持打开）。"
+
+msgid "✅ Aplicar"
+msgstr "✅ 应用"
+
+msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
+msgstr "✅ 时区：%s。如果已打开的程序仍显示旧时间，请关闭后重新打开。"
+
+msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
+msgstr "✅ 语言：%s。注销后重新登录，即可看到全部使用新语言。"
+
+msgid "✅ Padrão %s restaurado. Backup em %s."
+msgstr "✅ 已恢复 %s 默认。备份在 %s。"
+
+msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
+msgstr "✅ 已恢复配置文件“%s”。Enlightenment 正在重启。"
+
+msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
+msgstr "✅ 已恢复配置文件“%s”；将在下次登录时生效。"
+
+msgid "✅ Teclado: %s. Vale a partir do próximo login."
+msgstr "✅ 键盘：%s。下次登录时生效。"
+
+msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
+msgstr "✅ 登录界面：%s。下次登录或重启后显示。"
+
+msgid "✍️ Gravando a configuração…"
+msgstr "✍️ 正在保存配置…"
+
+msgid "✔ Configuração atual carregada."
+msgstr "✔ 已加载当前配置。"
+
+msgid "✔ Perfil atual: %s"
+msgstr "✔ 当前配置文件：%s"
+
+msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 当前配置文件：%s — Enlightenment 未运行：更改将在下次登录时生效。"
+
+msgid "✔ Tema atual: %s."
+msgstr "✔ 当前主题：%s。"
+
+msgid "✔ Tema atual: %s. Escolha outro e use o ✅ Aplicar lá embaixo."
+msgstr "✔ 当前主题：%s。选择其他主题后，使用下方的 ✅ 应用。"
+
+msgid "✔ em uso"
+msgstr "✔ 使用中"
+
+msgid "🌐 Aplicar idioma"
+msgstr "🌐 应用语言"
+
+msgid "🌐 Idioma e região"
+msgstr "🌐 语言和地区"
+
+msgid "🎨 Aparência"
+msgstr "🎨 外观"
+
+msgid "👁️ Testando %s: feche a janela do teste para voltar."
+msgstr "👁️ 正在测试 %s：关闭测试窗口即可返回。"
+
+msgid "👁️ Testar"
+msgstr "👁️ 测试"
+
+msgid "📂 Abrir a pasta de configuração do Sway"
+msgstr "📂 打开 Sway 配置文件夹"
+
+msgid "📂 Escolher imagem…"
+msgstr "📂 选择图片…"
+
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 选择其他图片…"
+
+msgid "📋 Copiando o perfil padrão…"
+msgstr "📋 正在复制默认配置文件…"
+
+msgid "🔄 Reiniciando o Enlightenment…"
+msgstr "🔄 正在重启 Enlightenment…"
+
+msgid "🔐 Aplicar na tela de login"
+msgstr "🔐 应用到登录界面"
+
+msgid "🔐 Esperando a senha de administrador…"
+msgstr "🔐 正在等待管理员密码…"
+
+msgid "🔐 Tela de login"
+msgstr "🔐 登录界面"
+
+msgid "🔐 Tela de login: esperando a senha de administrador…"
+msgstr "🔐 登录界面：正在等待管理员密码…"
+
+msgid "🔵 Padrão Enlightenment"
+msgstr "🔵 Enlightenment 默认"
+
+msgid "🔵 Padrão Sway"
+msgstr "🔵 Sway 默认"
+
+msgid "🕒 Aplicar fuso horário"
+msgstr "🕒 应用时区"
+
+msgid "🖼️ Convertendo o papel de parede…"
+msgstr "🖼️ 正在转换壁纸…"
+
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 壁纸"
+
+msgid "🗂️ Abrir os backups do app"
+msgstr "🗂️ 打开应用的备份"
+
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ 工作区"
+
+msgid "🧩 Módulos e atalhos"
+msgstr "🧩 模块和快捷键"
+
+msgid "🧱 Barra"
+msgstr "🧱 栏"
+
+msgid "🪟 Janelas"
+msgstr "🪟 窗口"
+
+msgctxt "voidbr-about"
+msgid "Fechar a janela"
+msgstr "关闭"
+
+msgctxt "voidbr-display"
+msgid "Fechar a janela"
+msgstr "关闭"
+
+msgctxt "voidbr-rofi"
+msgid "Ajustes"
+msgstr "设置"
+
+msgctxt "voidbr-screenshot"
+msgid "Imagens"
+msgstr "图片"
+
+msgctxt "voidbr-wallpaper-picker"
+msgid "Imagens"
+msgstr "图片"

@@ -1,0 +1,2134 @@
+# Dicionário de traduções do VoidBR (ja): frase em pt_BR -> tradução revisada à mão.
+# msgctxt = nome do programa, só quando a mesma frase tem outro sentido nele.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-i18n\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " — o Sway não está rodando: as mudanças valem no próximo login."
+msgstr " — Sway が動いていません: 変更は次回のログインから有効です。"
+
+msgid "%d d %d h %02d min"
+msgstr "%d日 %d時間 %02d分"
+
+msgid "%d h %02d min"
+msgstr "%d時間 %02d分"
+
+msgid "%d min"
+msgstr "%d分"
+
+msgid "%s (atual)"
+msgstr "%s（現在）"
+
+msgid "0 é o padrão."
+msgstr "0 が既定です。"
+
+msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
+msgstr "100% で不透明、下げると壁紙が透けて見えます。"
+
+msgid "A barra some e volta quando o mouse encosta na borda."
+msgstr "マウスが端に触れるとバーが現れ、離れると隠れます。"
+
+msgid "A configuração atual fica guardada em %s."
+msgstr "現在の設定は %s に保存されます。"
+
+msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
+msgstr "クリックしなくても、マウスの下のウィンドウにキー入力が入ります。"
+
+msgid "A janela sozinha ocupa a tela inteira."
+msgstr "1 つだけのウィンドウが画面全体を使います。"
+
+msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
+msgstr "コンピューターの起動時にパスワードを入力する画面です。すべてのユーザーに適用され、管理者のパスワードが必要です。"
+
+msgid "ARQUIVO"
+msgstr "ファイル"
+
+msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
+msgstr "セッションを終了せずにテーマをウィンドウで開きます。戻るにはウィンドウを閉じてください。"
+
+msgid "Abrir lançador de aplicativos"
+msgstr "アプリケーションランチャーを開く"
+
+msgid "Abrir o VoidBR Sway Tweaks"
+msgstr "VoidBR Sway Tweaks を開く"
+
+msgid "Abrir o menu dos modos de janelas"
+msgstr "ウィンドウ配置メニューを開く"
+
+msgid "Abrir o terminal"
+msgstr "端末を開く"
+
+msgid "Abrir terminal"
+msgstr "端末を開く"
+
+msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
+msgstr "時計の時刻を合わせます。都市名の一部を入力して検索できます。"
+
+msgid "Ajuste na tela"
+msgstr "画面への合わせ方"
+
+msgid "Ajustes"
+msgstr "調整"
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, aparência, papel de parede,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR の Enlightenment 調整:\n"
+"アイランドバー、外観、壁紙、\n"
+"モジュール、ショートカット。"
+
+msgid ""
+"Ajustes do Sway do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado e áreas de trabalho."
+msgstr ""
+"VoidBR の Sway の設定:\n"
+"ウィンドウ・アイランドバー・外観・\n"
+"壁紙・キーボード・ワークスペース。"
+
+msgid ""
+"Ajustes do VoidBR no Mango:\n"
+"idioma, teclado, fuso horário\n"
+"e tela de login."
+msgstr ""
+"Mango 用の VoidBR 設定:\n"
+"言語・キーボード・タイムゾーン\n"
+"とログイン画面。"
+
+msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
+msgstr "VoidBR の設定: 言語・キーボード・タイムゾーン・ログイン画面"
+
+msgid "Alternar janelas"
+msgstr "ウィンドウを切り替え"
+
+msgid "Alternar modo de divisão"
+msgstr "分割モードを切り替え"
+
+msgid "Alternar modo de foco"
+msgstr "フォーカスモードを切り替え"
+
+msgid "Alternar modo flutuante"
+msgstr "フローティング表示の切り替え"
+
+msgid "Alternar para a janela anterior"
+msgstr "前のウィンドウに切り替え"
+
+msgid "Alternar tela cheia"
+msgstr "全画面表示の切り替え"
+
+msgid "Alternar área de trabalho"
+msgstr "ワークスペースを切り替え"
+
+msgid "Altura"
+msgstr "高さ"
+
+msgid "Altura do dock"
+msgstr "ドックの高さ"
+
+msgid "Ambiente gráfico"
+msgstr "デスクトップ環境"
+
+msgid "Aparência…"
+msgstr "外観…"
+
+msgid "Aplica com riverctl keyboard-layout"
+msgstr "riverctl keyboard-layout で適用します"
+
+msgid "Aplica com setxkbmap"
+msgstr "setxkbmap で適用します"
+
+msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
+msgstr "/etc/rc.conf に保存されたキーボードをグラフィカルセッションに適用します"
+
+msgid "Aplicar as configurações"
+msgstr "設定を適用"
+
+msgid "Aplicativos"
+msgstr "アプリケーション"
+
+msgid "App: %s"
+msgstr "アプリ: %s"
+
+msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
+msgstr "システムに合わせるアプリ（Firefox…）はダークで開きます。"
+
+msgid "Arco-íris"
+msgstr "レインボー"
+
+msgid "Arquivo não encontrado: %s"
+msgstr "ファイルが見つかりません: %s"
+
+msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
+msgstr "ファイルが見つかりません: %s（tzdata パッケージをインストールしてください）"
+
+msgid "Atalhos com a tecla Super"
+msgstr "Super キーのショートカット"
+
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBR のキーボードショートカット"
+
+msgid "Atalhos do VoidBR Sway"
+msgstr "VoidBR Sway のショートカット"
+
+msgid "Atalhos, janelas, teclado, barra, tema, cursor, fonte e papel de parede voltam ao padrão do VoidBR."
+msgstr "ショートカット・ウィンドウ・キーボード・バー・テーマ・カーソル・フォント・壁紙が VoidBR の既定に戻ります。"
+
+msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
+msgstr "言語を有効にして /etc/locale.conf に保存（root が必要）。例: en_US, es_ES, pt_BR"
+
+msgid "Ativando o idioma %s no sistema..."
+msgstr "システムで言語 %s を有効にしています..."
+
+msgid "Ativar / desativar o espaçamento"
+msgstr "間隔のオン / オフ"
+
+msgid "Ativar/Desativar mudo"
+msgstr "ミュートの切り替え"
+
+msgid "Atualizações"
+msgstr "アップデート"
+
+msgid "Até a borda da tela"
+msgstr "画面の端まで"
+
+msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
+msgstr "E のメニュー・バー・ウィンドウを大きくします（高解像度画面で便利）。"
+
+msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
+msgstr "画面のすべて（ウィンドウ・バー・文字・カーソル）を大きくします（高解像度の画面で便利）。すべてのモニターに適用されます。100% と 200% 以外では、古いアプリ（X11）が少しぼやけることがあります。"
+
+msgid "Aumentar / diminuir espaçamento"
+msgstr "間隔を広げる / 狭める"
+
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "文字を大きく (Ctrl +)"
+
+msgid "Aumentar brilho"
+msgstr "明るさを上げる"
+
+msgid "Aumentar volume"
+msgstr "音量を上げる"
+
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night ブルー"
+
+msgid "Balanceada Vertical"
+msgstr "縦の均等配置"
+
+msgid "Bandeja"
+msgstr "トレイ"
+
+msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
+msgstr "アイランドバー、外観、壁紙、モジュール、ショートカット"
+
+msgid "Barra…"
+msgstr "バー…"
+
+msgid "Bateria"
+msgstr "バッテリー"
+
+msgid "Bateria %i%%"
+msgstr "バッテリー %i%%"
+
+msgid "Bateria %i%% · carregando"
+msgstr "バッテリー %i%% · 充電中"
+
+msgid "Bem-vindo de volta! Agora são %s"
+msgstr "おかえりなさい！現在 %s です"
+
+msgid "Bloquear"
+msgstr "ロック"
+
+msgid "Bloquear a tela"
+msgstr "画面をロック"
+
+msgid "Bloquear a tela (hyprlock)"
+msgstr "画面をロック (hyprlock)"
+
+msgid "Bloquear tela"
+msgstr "画面をロック"
+
+msgid "Bloquear, sair, suspender, reiniciar ou desligar"
+msgstr "ロック・ログアウト・サスペンド・再起動・シャットダウン"
+
+msgid "Bloqueio de tela"
+msgstr "画面ロック"
+
+msgid "Bordas"
+msgstr "枠"
+
+msgid "Botão de aplicativos"
+msgstr "アプリケーションボタン"
+
+msgid "Botão de atalhos"
+msgstr "ショートカットボタン"
+
+msgid "Botão direito: capturar a tela inteira"
+msgstr "右クリック: 画面全体をキャプチャ"
+
+msgid "Botão direito: limpar as notificações"
+msgstr "右クリック: 通知を消去"
+
+msgid "Botão direito: menu dos modos de janelas"
+msgstr "右クリック: 配置メニュー"
+
+msgid "Botão direito: temas GTK e ícones"
+msgstr "右クリック: GTK テーマとアイコン"
+
+msgid "Botão esquerdo: ativar"
+msgstr "左クリック: オンにする"
+
+msgid "Botão esquerdo: ativar o não perturbe"
+msgstr "左クリック: おやすみモードをオン"
+
+msgid "Botão esquerdo: desativar"
+msgstr "左クリック: オフにする"
+
+msgid "Botão esquerdo: menu de captura"
+msgstr "左クリック: キャプチャメニュー"
+
+msgid "Botão esquerdo: próximo modo de janelas"
+msgstr "左クリック: 次の配置"
+
+msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
+msgstr "左クリック: VoidBR のカラーテーマを変更"
+
+msgid "Cabeada"
+msgstr "有線"
+
+msgid "Caber (sem cortar)"
+msgstr "収める（切り取らない）"
+
+msgid "Cafeína"
+msgstr "カフェイン"
+
+msgid "Calendário"
+msgstr "カレンダー"
+
+msgid "Cancelar"
+msgstr "キャンセル"
+
+msgid "Captura"
+msgstr "スクリーンショット"
+
+msgid "Captura de tela"
+msgstr "スクリーンショット"
+
+msgid "Captura de tela e vídeo"
+msgstr "スクリーンショットと録画"
+
+msgid "Capturar a tela inteira"
+msgstr "画面全体をキャプチャ"
+
+msgid "Capturar a tela inteira (salva e copia)"
+msgstr "画面全体をキャプチャ（保存してコピー）"
+
+msgid "Capturar tela"
+msgstr "スクリーンショット"
+
+msgid "Capturar uma janela"
+msgstr "ウィンドウをキャプチャ"
+
+msgid "Capturar uma área"
+msgstr "範囲をキャプチャ"
+
+msgid "Capturar uma área e fazer anotações (satty)"
+msgstr "範囲をキャプチャして注釈を付ける (satty)"
+
+msgid "Capturas de tela"
+msgstr "スクリーンショット"
+
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "スクリーンショットと画面録画"
+
+msgid "Carga do sistema"
+msgstr "システム負荷"
+
+msgid "Central VoidBR"
+msgstr "VoidBR センター"
+
+msgid "Centralizar"
+msgstr "中央に配置"
+
+msgid "Ciano"
+msgstr "シアン"
+
+msgid "Ciclar presets de proporção"
+msgstr "比率のプリセットを順に切り替え"
+
+msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
+msgstr "画像をクリックするとすぐに適用されます（Esc で閉じる）"
+
+msgid "Clique ou pressione"
+msgstr "クリックまたは"
+
+msgid "Clique para parar e salvar"
+msgstr "クリックで停止して保存"
+
+msgid "Com barra de título"
+msgstr "タイトルバーあり"
+
+msgid "Com barra de título mostra o nome da janela em cima dela."
+msgstr "タイトルバーありだと、ウィンドウ名が上に表示されます。"
+
+msgid "Como a imagem ocupa a tela quando o tamanho não bate."
+msgstr "画像のサイズが画面と合わないときの表示方法です。"
+
+msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
+msgstr "新しいワークスペースでのウィンドウの並べ方です。Super+Q（タブ）、Super+S（スタック）、Super+E ですぐに切り替わります。"
+
+msgid "Comportamento"
+msgstr "動作"
+
+msgid "Conectada"
+msgstr "接続済み"
+
+msgid "Conectado"
+msgstr "接続済み"
+
+msgid "Conferindo e gravando a configuração do Sway…"
+msgstr "Sway の設定を確認して保存しています…"
+
+msgid "Controle de música"
+msgstr "音楽コントロール"
+
+msgid "Cor da janela em foco"
+msgstr "フォーカス中のウィンドウの色"
+
+msgid "Cores atuais: %s"
+msgstr "現在の配色: %s"
+
+msgid "Cores ausentes em %s: %s"
+msgstr "%s に足りない色: %s"
+
+msgid "Cores do Enlightenment, dos apps EFL (Terminology, Ephoto…) e da barra em ilha."
+msgstr "Enlightenment、EFL アプリ（Terminology、Ephoto…）、アイランドバーの色。"
+
+msgid "Cores e tema"
+msgstr "色とテーマ"
+
+msgid "Cores tiradas do wallpaper (Esc cancela)"
+msgstr "壁紙から取った色（Esc でキャンセル）"
+
+msgid "Cursor"
+msgstr "カーソル"
+
+msgid "Desconectada"
+msgstr "未接続"
+
+msgid "Desligado"
+msgstr "オフ"
+
+msgid "Desligar"
+msgstr "シャットダウン"
+
+msgid "Desligar enquanto digita"
+msgstr "入力中は無効にする"
+
+msgid "Desligar o computador"
+msgstr "シャットダウン"
+
+msgid "Digite para pesquisar..."
+msgstr "入力して検索..."
+
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "文字を小さく (Ctrl -)"
+
+msgid "Diminuir brilho"
+msgstr "明るさを下げる"
+
+msgid "Diminuir volume"
+msgstr "音量を下げる"
+
+msgid "Dispositivo de som padrão"
+msgstr "既定のサウンドデバイス"
+
+msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
+msgstr "キー配列です（端末とグラフィカルセッションの両方）。入力して検索できます。"
+
+msgid "Distribuição"
+msgstr "ディストリビューション"
+
+msgid "Distribuição Balanceada"
+msgstr "均等配置"
+
+msgid "Divisão Vertical"
+msgstr "縦分割"
+
+msgid "Divisão Vertical das Telas"
+msgstr "縦分割"
+
+msgid "Divisão horizontal"
+msgstr "水平分割"
+
+msgid "Divisão vertical"
+msgstr "垂直分割"
+
+msgid "Dock (aplicativos, embaixo)"
+msgstr "ドック（アプリ、下）"
+
+msgid "Dwindle: alternar direção do split"
+msgstr "Dwindle: 分割方向を切り替え"
+
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "質問はグループへ: %s"
+
+msgid "Em abas"
+msgstr "タブ"
+
+msgid "Em cima"
+msgstr "上"
+
+msgid "Em uso: %s"
+msgstr "使用中: %s"
+
+msgid "Embaixo"
+msgstr "下"
+
+msgid "Empilhado"
+msgstr "スタック"
+
+msgid "Encerrar a sessão"
+msgstr "ログアウト"
+
+msgid "Encerrar sessão"
+msgstr "ログアウト"
+
+msgid "Encerrar sessão do Sway"
+msgstr "Sway のセッションを終了"
+
+msgid "Entrar no modo de redimensionamento"
+msgstr "サイズ変更モードに入る"
+
+msgid "Entre as janelas"
+msgstr "ウィンドウの間"
+
+msgid "Enviar janela para o scratchpad"
+msgstr "ウィンドウをスクラッチパッドへ送る"
+
+msgid "Equilibrado"
+msgstr "バランス"
+
+msgid "Escala da interface"
+msgstr "インターフェースの倍率"
+
+msgid "Escolha a imagem."
+msgstr "画像を選んでください。"
+
+msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
+msgstr "MangoWM のウィンドウ配置を選択（1〜8 / Esc キーでも可）"
+
+msgid "Escolha o modo de janelas"
+msgstr "ウィンドウ配置を選択"
+
+msgid "Escolhido: %s (é o que está em uso)."
+msgstr "選択: %s（使用中のテーマです）。"
+
+msgid "Escolhido: %s. Testar mostra antes; Aplicar troca."
+msgstr "選択: %s。テストで事前に確認、適用で切り替えます。"
+
+msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
+msgstr "選択: %s。テストで事前に確認、下の ✅ 適用 で切り替えます。"
+
+msgid "Esconder a borda com uma janela só"
+msgstr "ウィンドウが 1 つなら枠を隠す"
+
+msgid "Esconder o dock sozinho"
+msgstr "ドックを自動的に隠す"
+
+msgid "Esconder sozinha"
+msgstr "自動的に隠す"
+
+msgid "Espaço"
+msgstr "Space"
+
+msgid "Espaços entre as janelas"
+msgstr "ウィンドウ間の隙間"
+
+msgid "Espera antes de repetir"
+msgstr "リピートまでの待ち時間"
+
+msgid "Espessura da borda"
+msgstr "枠の太さ"
+
+msgid "Espiral Binária"
+msgstr "二分割スパイラル"
+
+msgid "Espiral Binária Dinâmica"
+msgstr "動的二分割スパイラル"
+
+msgid "Esquema de cores"
+msgstr "配色"
+
+msgid "Este é o BASH %s - DISPLAY em %s"
+msgstr "BASH %s - DISPLAY: %s"
+
+msgid "Esticar"
+msgstr "引き伸ばす"
+
+msgid "Estilo"
+msgstr "スタイル"
+
+msgid "Estilo da barra"
+msgstr "バーのスタイル"
+
+msgid "Estilo da borda"
+msgstr "枠のスタイル"
+
+msgid "Everything (busca)"
+msgstr "Everything（検索）"
+
+msgid "Evita clique sem querer com a palma da mão."
+msgstr "手のひらによる誤クリックを防ぎます。"
+
+msgid "Evita o efeito de 'rasgo' ao mover janelas."
+msgstr "ウィンドウを動かしたときの「ちらつき（ティアリング）」を防ぎます。"
+
+msgid "Executar"
+msgstr "実行"
+
+msgid "Exibir scratchpad"
+msgstr "スクラッチパッドを表示"
+
+msgid "Expressivo"
+msgstr "表現豊か"
+
+msgid "FUSO"
+msgstr "タイムゾーン"
+
+msgid "Faixa anterior"
+msgstr "前のトラック"
+
+msgid "Faixa deslizante"
+msgstr "横スクロール配置"
+
+msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
+msgstr "実行に失敗しました: xbps-reconfigure -f glibc-locales"
+
+msgid "Fechar"
+msgstr "閉じる"
+
+msgid "Fechar a janela"
+msgstr "ウィンドウを閉じる"
+
+msgid "Fechar janela ativa"
+msgstr "アクティブなウィンドウを閉じる"
+
+msgid "Fechar janela em foco"
+msgstr "フォーカス中のウィンドウを閉じる"
+
+msgid "Ferramentas (clique para abrir)"
+msgstr "ツール（クリックで開く）"
+
+msgid "Fica o fundo próprio do tema."
+msgstr "テーマ本来の背景のままにします。"
+
+msgid "Fidelidade máxima às cores"
+msgstr "色の忠実度最大"
+
+msgid "Fiel à imagem"
+msgstr "画像に忠実"
+
+msgid "Foco"
+msgstr "フォーカス"
+
+msgid "Foco segue o mouse"
+msgstr "マウスに合わせてフォーカス"
+
+msgid "Fonte"
+msgstr "フォント"
+
+msgid "Fonte da interface"
+msgstr "画面のフォント"
+
+msgid "Fonte do título"
+msgstr "タイトルのフォント"
+
+msgid "Fundo"
+msgstr "背景"
+
+msgid "Fundo da tela de login"
+msgstr "ログイン画面の背景"
+
+msgid "Fuso '%s' não encontrado (veja: %s --list)"
+msgstr "タイムゾーン '%s' が見つかりません（参照: %s --list）"
+
+msgid "Fuso horário"
+msgstr "タイムゾーン"
+
+msgid "Fuso horário gravado: %s"
+msgstr "タイムゾーンを保存しました: %s"
+
+msgid "Galeria de imagens de fundo"
+msgstr "壁紙ギャラリー"
+
+msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
+msgstr "~/.config/sway/config.d/10-voidbr-keyboard.conf を作成し、変わっていれば sway を再読み込みします"
+
+msgid "Geral"
+msgstr "全般"
+
+msgid "Gerenciador de arquivos"
+msgstr "ファイルマネージャー"
+
+msgid "Gerenciar janelas"
+msgstr "ウィンドウ操作"
+
+msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
+msgstr "GNOME の入力ソースを書き込みます（/etc/rc.conf が変わったときだけ）"
+
+msgid "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou"
+msgstr "labwc の environment に XKB_DEFAULT_ 行を書き込み、変わっていれば再読み込みします"
+
+msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
+msgstr "タイムゾーンを /etc/rc.conf と /etc/localtime に保存（root が必要）。例: America/Porto_Velho, porto_velho"
+
+msgid "Gravar a tela inteira"
+msgstr "画面全体を録画"
+
+msgid "Gravar a tela inteira com som"
+msgstr "画面全体を録画（音声あり）"
+
+msgid "Gravar uma janela"
+msgstr "ウィンドウを録画"
+
+msgid "Gravar uma área"
+msgstr "範囲を録画"
+
+msgid "Gravar uma área com som"
+msgstr "範囲を録画（音声あり）"
+
+msgid "Gravação"
+msgstr "画面録画"
+
+msgid "Gravação em andamento (%s)"
+msgstr "録画中 (%s)"
+
+msgid "Gravação falhou"
+msgstr "録画に失敗しました"
+
+msgid "Gravação salva"
+msgstr "録画を保存しました"
+
+msgid "Gravações"
+msgstr "録画"
+
+msgid "Guardando a configuração atual…"
+msgstr "現在の設定を保存しています…"
+
+msgid "Histórico apagado"
+msgstr "履歴を消去しました"
+
+msgid "Histórico da área de transferência"
+msgstr "クリップボード履歴"
+
+msgid "Hora atual:"
+msgstr "現在時刻:"
+
+msgid "Hora atual: %s"
+msgstr "現在時刻: %s"
+
+msgid "IDIOMA"
+msgstr "言語"
+
+msgid "Idioma"
+msgstr "言語"
+
+msgid "Idioma '%s' não existe no glibc (veja %s)"
+msgstr "言語 '%s' は glibc にありません（%s を参照）"
+
+msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
+msgstr "メニューとプログラムの言語です。キーボードとタイムゾーンは一緒には変わりません。"
+
+msgid "Idioma gravado em %s: %s"
+msgstr "言語を %s に保存しました: %s"
+
+msgid "Idioma, teclado, fuso horário e tela de login"
+msgstr "言語・キーボード・タイムゾーン・ログイン画面"
+
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR アイランド（フローティング、角丸）"
+
+msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
+msgstr "VoidBR アイランド: 端から 8 px 浮かび、角丸でパレットの色の半透明背景。"
+
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
+msgstr "VoidBR アイランド: 画面の縁から離れて浮かび、角が丸くなります。"
+
+msgid "Imagem"
+msgstr "画像"
+
+msgid "Imagem do papel de parede"
+msgstr "壁紙の画像"
+
+msgid "Imagens"
+msgstr "画像"
+
+msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
+msgstr "%s の画像 (voidbr-wallpapers)。E は .edj しか使わないため、選んだ画像は ~/.e/e/backgrounds に変換されます。"
+
+msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
+msgstr "voidbr-wallpapers と ~/.local/share/backgrounds の画像。"
+
+msgid "Informe a sessão (veja --help)"
+msgstr "セッションを指定してください（--help を参照）"
+
+msgid "Instale o pacote necessário com:"
+msgstr "必要なパッケージを次のコマンドでインストールしてください:"
+
+msgid "Inteira (de ponta a ponta, colada na borda)"
+msgstr "全幅（端から端まで、画面の縁に密着）"
+
+msgid "Internet"
+msgstr "インターネット"
+
+msgid "Invisível (só os ícones)"
+msgstr "非表示（アイコンのみ）"
+
+msgid "Ir para a área de trabalho"
+msgstr "ワークスペースへ移動"
+
+msgid "Ir para a área de trabalho %s (vazia)"
+msgstr "ワークスペース %s へ移動（空）"
+
+msgid "Janela de ajuda de atalhos"
+msgstr "ショートカットのヘルプ画面"
+
+msgid "Janela principal no centro"
+msgstr "メインウィンドウを中央に"
+
+msgid "Janela principal à direita"
+msgstr "メインウィンドウを右に"
+
+msgid "Janela sempre por cima (overlay)"
+msgstr "常に最前面に表示 (overlay)"
+
+msgid "Janela visível em todas as áreas de trabalho"
+msgstr "すべてのワークスペースにウィンドウを表示"
+
+msgid "Janela Única / Abas"
+msgstr "単一ウィンドウ / タブ"
+
+msgid "Janela Única / Foco Total"
+msgstr "単一ウィンドウ / 全面表示"
+
+msgid "Janela: %s"
+msgstr "ウィンドウ: %s"
+
+msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
+msgstr "ウィンドウ・アイランドバー・外観・壁紙・キーボード・ワークスペース"
+
+msgid "Já existe uma gravação em andamento"
+msgstr "すでに録画中です"
+
+msgid "Lado a lado"
+msgstr "横並び"
+
+msgid "Lado a lado (divide a tela)"
+msgstr "並べる（画面を分割）"
+
+msgid "Lançador de aplicativos (Rofi)"
+msgstr "アプリケーションランチャー (Rofi)"
+
+msgid "Laranja"
+msgstr "オレンジ"
+
+msgid "Layout das áreas novas"
+msgstr "新しいワークスペースのレイアウト"
+
+msgid "Layout em abas"
+msgstr "タブレイアウト"
+
+msgid "Layout empilhado"
+msgstr "スタックレイアウト"
+
+msgid "Layouts"
+msgstr "レイアウト"
+
+msgid "Levar a janela para a área de trabalho vizinha"
+msgstr "ウィンドウを隣のワークスペースへ移動"
+
+msgid "Levar janela para outro monitor"
+msgstr "ウィンドウを別のモニターへ移動"
+
+msgid "Ligado"
+msgstr "オン"
+
+msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
+msgstr "オン: バーは中央に、アイコンの幅だけ表示。オフ: 画面の幅いっぱいに表示。"
+
+msgid "Lilás"
+msgstr "ライラック"
+
+msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
+msgstr "タイムゾーンを一覧表示（文字列を指定するとそれを含むものだけ）"
+
+msgid "Lista os idiomas do VoidBR"
+msgstr "VoidBR の言語を一覧表示"
+
+msgid "Localização"
+msgstr "位置情報"
+
+msgid "Luz noturna"
+msgstr "夜間モード"
+
+msgid "Luz noturna: ATIVADA"
+msgstr "夜間モード: オン"
+
+msgid "Luz noturna: desligada"
+msgstr "夜間モード: オフ"
+
+msgid "Mais de um fuso combina com '%s'. Escolha um:"
+msgstr "'%s' に一致するタイムゾーンが複数あります。1 つ選んでください:"
+
+msgid "Mandar a janela para a área de trabalho"
+msgstr "ウィンドウをワークスペースへ送る"
+
+msgid "Manter as configurações"
+msgstr "設定を保持"
+
+msgid ""
+"Manter estas configurações?\n"
+"Voltando à anterior em %s s..."
+msgstr ""
+"この設定を保持しますか?\n"
+"%s 秒後に元の設定に戻します..."
+
+msgid "Maximizar / encaixar"
+msgstr "最大化 / スナップ"
+
+msgid "Maximizar / restaurar a janela"
+msgstr "ウィンドウの最大化 / 元に戻す"
+
+msgid "Memória"
+msgstr "メモリー"
+
+msgid "Menu"
+msgstr "メニュー"
+
+msgid "Menu de aplicativos (Super+Espaço)"
+msgstr "アプリケーションメニュー (Super+Space)"
+
+msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
+msgstr "スクリーンショットと録画のメニュー（録画中: 停止して保存）"
+
+msgid "Menu de desligar"
+msgstr "電源メニュー"
+
+msgid "Microfone"
+msgstr "マイク"
+
+msgid "Minimizar"
+msgstr "最小化"
+
+msgid "Minimizar janela"
+msgstr "ウィンドウを最小化"
+
+msgid "Modo avião"
+msgstr "機内モード"
+
+msgid "Modo de janelas %s"
+msgstr "ウィンドウ配置 %s"
+
+msgid "Modo de janelas: %s"
+msgstr "ウィンドウ配置: %s"
+
+msgid "Modos de janelas"
+msgstr "ウィンドウ配置"
+
+msgid "Monitores conectados"
+msgstr "接続中のモニター"
+
+msgid "Monitores: resolução, Hz e escala"
+msgstr "モニター: 解像度・Hz・倍率"
+
+msgid "Monocromático"
+msgstr "モノクロ"
+
+msgid "Mosaico"
+msgstr "タイル表示"
+
+msgid "Mosaico com janelas do mesmo tamanho"
+msgstr "同じサイズのウィンドウを格子状に配置"
+
+msgid "Mosaico equilibrado"
+msgstr "均等グリッド"
+
+msgid "Mosaico na vertical"
+msgstr "縦グリッド"
+
+msgid "Mosaico: janela flutuante / encaixada"
+msgstr "タイル表示: フローティング / タイル"
+
+msgid "Mosaico: mover a janela para a direita"
+msgstr "タイル表示: ウィンドウを右へ移動"
+
+msgid "Mosaico: mover a janela para a esquerda"
+msgstr "タイル表示: ウィンドウを左へ移動"
+
+msgid "Mosaico: mover a janela para baixo"
+msgstr "タイル表示: ウィンドウを下へ移動"
+
+msgid "Mosaico: mover a janela para cima"
+msgstr "タイル表示: ウィンドウを上へ移動"
+
+msgid "Mosaico: trocar divisão (horizontal / vertical)"
+msgstr "タイル表示: 分割方向を切り替え（横 / 縦）"
+
+msgid "Mostra a versão"
+msgstr "バージョンを表示"
+
+msgid "Mostra esta ajuda"
+msgstr "このヘルプを表示"
+
+msgid "Mostra o fuso atual"
+msgstr "現在のタイムゾーンを表示"
+
+msgid "Mostra o idioma gravado no /etc/locale.conf"
+msgstr "/etc/locale.conf に保存された言語を表示"
+
+msgid "Mostra o teclado lido do /etc/rc.conf"
+msgstr "/etc/rc.conf から読んだキーボードを表示します"
+
+msgid "Mostrar / esconder a janela oculta (scratchpad)"
+msgstr "隠しウィンドウの表示 / 非表示 (scratchpad)"
+
+msgid "Mostrar a área de trabalho"
+msgstr "デスクトップを表示"
+
+msgid "Mouse"
+msgstr "マウス"
+
+msgid "Mover Janelas"
+msgstr "ウィンドウの移動"
+
+msgid "Mover a janela para outra área de trabalho"
+msgstr "ウィンドウを別のワークスペースへ移動"
+
+msgid "Mover foco para a direita"
+msgstr "フォーカスを右へ"
+
+msgid "Mover foco para a esquerda"
+msgstr "フォーカスを左へ"
+
+msgid "Mover foco para baixo"
+msgstr "フォーカスを下へ"
+
+msgid "Mover foco para cima"
+msgstr "フォーカスを上へ"
+
+msgid "Mover foco para o contêiner pai"
+msgstr "フォーカスを親コンテナへ"
+
+msgid "Mover foco por direção"
+msgstr "方向キーでフォーカスを移動"
+
+msgid "Mover janela"
+msgstr "ウィンドウを移動"
+
+msgid "Mover janela flutuante"
+msgstr "フローティングウィンドウを移動"
+
+msgid "Mover janela para a direita"
+msgstr "ウィンドウを右へ"
+
+msgid "Mover janela para a esquerda"
+msgstr "ウィンドウを左へ"
+
+msgid "Mover janela para a área de trabalho"
+msgstr "ウィンドウをワークスペースへ移動"
+
+msgid "Mover janela para baixo"
+msgstr "ウィンドウを下へ"
+
+msgid "Mover janela para cima"
+msgstr "ウィンドウを上へ"
+
+msgid "Mover o foco para outro monitor"
+msgstr "別のモニターへフォーカスを移動"
+
+msgid "Mudo"
+msgstr "ミュート"
+
+msgid "Multimídia"
+msgstr "マルチメディア"
+
+msgid "Mídia"
+msgstr "マルチメディア"
+
+msgid "Módulos"
+msgstr "モジュール"
+
+msgid "NOME"
+msgstr "名前"
+
+msgid "Na barra mostrar"
+msgstr "バーに表示"
+
+msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
+msgstr "アイランドでは、画面の端までの 8 px が透明な余白です。"
+
+msgid "Nenhum dos módulos conhecidos foi encontrado."
+msgstr "既知のモジュールが見つかりませんでした。"
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
+msgstr "使用できるタブがありません: voidbr-utils と voidbr-sddm-themes をインストールしてください。"
+
+msgid "Nenhuma imagem em %s"
+msgstr "%s に画像がありません"
+
+msgid "Neutro"
+msgstr "ニュートラル"
+
+msgid "Nomes"
+msgstr "名前"
+
+msgid "Nos apps já abertos o cursor muda no próximo login."
+msgstr "すでに開いているアプリでは、次回のログインでカーソルが変わります。"
+
+msgid "Notificações ativas"
+msgstr "通知: オン"
+
+msgid "Num Lock ligado ao entrar"
+msgstr "ログイン時に Num Lock をオン"
+
+msgid "Não iniciada"
+msgstr "未開始"
+
+msgid "Não iniciado"
+msgstr "未起動"
+
+msgid "Não mostra mensagens"
+msgstr "メッセージを表示しない"
+
+msgid "Não perturbe"
+msgstr "おやすみモード"
+
+msgid "Não perturbe: ATIVADO"
+msgstr "おやすみモード: オン"
+
+msgid "Não troca o teclado e não pergunta"
+msgstr "キーボードは変更せず、確認もしない"
+
+msgid "Nível de brilho"
+msgstr "明るさ"
+
+msgid "Número e nome (1:Web)"
+msgstr "番号と名前（1:Web）"
+
+msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
+msgstr "VoidBR ボタン・ワークスペース・このアプリのボタン・電源ボタンは常にバーに表示されます。"
+
+msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
+msgstr "config が Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻ります。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
+
+msgid "O conteúdo acompanha os dedos, como no celular."
+msgstr "スマートフォンのように、指の動きに内容がついてきます。"
+
+msgid "O dock some e volta quando o mouse encosta embaixo."
+msgstr "マウスが下端に触れるとドックが現れ、離れると隠れます。"
+
+msgid "O esquema de cores %s não existe. Opções disponíveis: %s"
+msgstr "配色 %s は存在しません。利用可能な選択肢: %s"
+
+msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
+msgstr "タイムゾーンは言語と一緒には変わりません。変更には voidbr-timezone を使ってください。"
+
+msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
+msgstr "プロファイル全体を既定に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
+
+msgid "O sway recusou a configuração e nada foi mudado:\n"
+msgstr "Sway が設定を受け付けなかったため、何も変更していません:\n"
+
+msgid "O tema %s não existe. Temas disponíveis: %s"
+msgstr "テーマ %s は存在しません。利用可能なテーマ: %s"
+
+msgid "Opacidade do fundo"
+msgstr "背景の不透明度"
+
+msgid "Opção --root precisa de um diretório"
+msgstr "--root オプションにはディレクトリが必要です"
+
+msgid "Opção inválida: %s (veja --help)"
+msgstr "無効なオプション: %s（--help を参照）"
+
+msgid "Opções de energia"
+msgstr "電源オプション"
+
+msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
+msgstr "アイコンも一緒に大きくなります。端までの余白は 8 px です。"
+
+msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
+msgstr "glibc のほかの言語も使えます（全一覧は /etc/default/libc-locales）。"
+
+msgid "Padrão do EFL (cinza)"
+msgstr "EFL の既定（グレー）"
+
+msgid "Padrão do Enlightenment"
+msgstr "Enlightenment の既定"
+
+msgid "Padrão do Sway (azul acinzentado)"
+msgstr "Sway の既定（灰色がかった青）"
+
+msgid "Padrão restaurado. Backup em %s"
+msgstr "既定に戻しました。バックアップは %s にあります"
+
+msgid "Paleta de cores"
+msgstr "カラーパレット"
+
+msgid "Papel de parede"
+msgstr "壁紙"
+
+msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
+msgstr "ショートカットの変更: メニュー ☰ → Enlightenment の設定 → 入力 → キー割り当て。"
+
+msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
+msgstr "システムのキーボードを変えるには: sudo voidbr-keyboard <KEYMAP>"
+
+msgid "Passar para o próximo modo de janelas"
+msgstr "次のウィンドウ配置に切り替え"
+
+msgid "Perfil restaurado: %s"
+msgstr "プロファイルを戻しました: %s"
+
+msgid "Perfil restaurado: %s (vale no próximo login)"
+msgstr "プロファイルを戻しました: %s（次回ログイン時に反映）"
+
+msgid "Pesquisar atalho de teclado..."
+msgstr "キーボードショートカットを検索..."
+
+msgid "Pesquisar atalhos..."
+msgstr "ショートカットを検索..."
+
+msgid "Pesquisar..."
+msgstr "検索..."
+
+msgid "Pilha Vertical"
+msgstr "縦の重ね表示"
+
+msgid "Pilha de Janelas"
+msgstr "ウィンドウの重ね表示"
+
+msgid "Pilha de janelas, como um baralho"
+msgstr "トランプのように重ねたウィンドウ"
+
+msgid "Posição e tamanho"
+msgstr "位置とサイズ"
+
+msgid "Posição na tela"
+msgstr "画面上の位置"
+
+msgid "Preencher (corta as sobras)"
+msgstr "全体に表示（はみ出しを切り取る）"
+
+msgid "Preferir modo escuro"
+msgstr "ダークモードを優先"
+
+msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
+msgstr "開いているプログラムは、新しい時刻を表示するために開き直す必要がある場合があります。"
+
+msgid "Próxima faixa"
+msgstr "次のトラック"
+
+msgid "Próxima janela"
+msgstr "次のウィンドウ"
+
+msgid "Quantas vezes por segundo a tecla segurada se repete."
+msgstr "押し続けたキーが 1 秒間に繰り返される回数です。"
+
+msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
+msgstr "空でもバーに常に表示するワークスペースの数です。ほかは使うと表示されます。"
+
+msgid "Recarregando o Sway…"
+msgstr "Sway を再読み込みしています…"
+
+msgid "Recarregar configuração"
+msgstr "設定を再読み込み"
+
+msgid "Recarregar configuração do Sway"
+msgstr "Sway の設定を再読み込み"
+
+msgid "Rede"
+msgstr "ネットワーク"
+
+msgid "Rede (ConnMan)"
+msgstr "ネットワーク (ConnMan)"
+
+msgid "Rede (NetworkManager)"
+msgstr "ネットワーク (NetworkManager)"
+
+msgid "Redimensionamento"
+msgstr "サイズ変更"
+
+msgid "Redimensionar janela"
+msgstr "ウィンドウのサイズを変更"
+
+msgid "Reiniciar"
+msgstr "再起動"
+
+msgid "Reiniciar o Sway"
+msgstr "Sway を再起動"
+
+msgid "Reiniciar o computador"
+msgstr "再起動"
+
+msgid "Relógio e calendário"
+msgstr "時計とカレンダー"
+
+msgid "Reproduzir/Pausar"
+msgstr "再生/一時停止"
+
+msgid "Resetar proporção no Scroller"
+msgstr "Scroller の比率をリセット"
+
+msgid "Resolução da tela"
+msgstr "画面の解像度"
+
+msgid "Resolução, Hz e escala — salvo em %s"
+msgstr "解像度・Hz・倍率 — %s に保存"
+
+msgid "Restaurar"
+msgstr "戻す"
+
+msgid "Restaurar janela minimizada"
+msgstr "最小化したウィンドウを元に戻す"
+
+msgid "Restaurar o padrão %s?"
+msgstr "%s の既定に戻しますか?"
+
+msgid "Restaurar o padrão VoidBR?"
+msgstr "VoidBR の既定に戻しますか?"
+
+msgid "Restaurar o padrão do Sway?"
+msgstr "Sway の既定に戻しますか?"
+
+msgid "Rolagem do mouse: trocar o modo de janelas"
+msgstr "マウスホイール: 配置を切り替え"
+
+msgid "Rolagem natural"
+msgstr "ナチュラルスクロール"
+
+msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
+msgstr "新しい言語を使うには、ログアウトして再ログイン（または再起動）してください。"
+
+msgid "Sair"
+msgstr "ログアウト"
+
+msgid "Sair do Sway?"
+msgstr "Sway を終了しますか?"
+
+msgid "Sair do modo de redimensionamento"
+msgstr "サイズ変更モードを終了"
+
+msgid "Sair, suspender, reiniciar ou desligar"
+msgstr "ログアウト・サスペンド・再起動・シャットダウン"
+
+msgid "Salada de frutas"
+msgstr "フルーツサラダ"
+
+msgid "Saltar entre janelas"
+msgstr "ウィンドウ間を移動"
+
+msgid "Salva em %s e copiada"
+msgstr "%s に保存してコピーしました"
+
+msgid "Scratchpad"
+msgstr "スクラッチパッド"
+
+msgid "Scroller Vertical"
+msgstr "縦スクロール"
+
+msgid "Scroller: empilhar janela"
+msgstr "Scroller: ウィンドウを重ねる"
+
+msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
+msgstr "/etc/rc.conf に XKB_LAYOUT がありません: セッションは既定のキーボードを使います"
+
+msgid "Sem adaptador"
+msgstr "アダプターなし"
+
+msgid "Sem borda"
+msgstr "枠なし"
+
+msgid "Sem borda quando a janela ocupa a área sozinha."
+msgstr "ウィンドウだけがワークスペースにあるときは枠なし。"
+
+msgid "Sem espaço com uma janela só"
+msgstr "ウィンドウが 1 つなら隙間なし"
+
+msgid "Sem microfone"
+msgstr "マイクなし"
+
+msgid "Sem permissão para gravar em %s (rode como root)"
+msgstr "%s に書き込む権限がありません（root で実行してください）"
+
+msgid "Sem placa"
+msgstr "アダプターなし"
+
+msgid "Sem rádios"
+msgstr "無線なし"
+
+msgid "Sempre na barra"
+msgstr "常にバーに表示"
+
+msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
+msgstr "カンマ区切りで順番に。足りない分は番号だけになります。例: Web, コード, チャット"
+
+msgid "Sessão desconhecida: %s (veja --help)"
+msgstr "不明なセッション: %s（--help を参照）"
+
+msgid "Silenciar"
+msgstr "消音"
+
+msgid "Sim, sair"
+msgstr "はい、終了します"
+
+msgid "Sincronizar com a tela (vsync)"
+msgstr "画面と同期 (vsync)"
+
+msgid "Sintaxe:"
+msgstr "使い方:"
+
+msgid "Sistema"
+msgstr "システム"
+
+msgid "Site da distro"
+msgstr "ディストリビューションのサイト"
+
+msgid "Sobre o VoidBR"
+msgstr "VoidBR について"
+
+msgid "Sobre o VoidBR e o sistema"
+msgstr "VoidBR とシステムについて"
+
+msgid "Som desligado"
+msgstr "消音中"
+
+msgid "Som desligado — clique para ligar"
+msgstr "消音中 — クリックで解除"
+
+msgid "Somado ao espaço entre as janelas."
+msgstr "ウィンドウ間の隙間に加算されます。"
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
+msgstr "Super+1…0 でワークスペースへ移動、Super+Shift+1…0 でウィンドウごと移動します。ショートカットは名前に合わせて変わります。"
+
+msgid "Suspender"
+msgstr "サスペンド"
+
+msgid "Suspender o computador"
+msgstr "サスペンド"
+
+msgid "Só a borda (sem barra de título)"
+msgstr "枠だけ（タイトルバーなし）"
+
+msgid "Só do tamanho do conteúdo"
+msgstr "内容に合わせたサイズのみ"
+
+msgid "Só o nome (Web)"
+msgstr "名前だけ（Web）"
+
+msgid "TECLADO"
+msgstr "キーボード"
+
+msgid "TEXTO"
+msgstr "文字列"
+
+msgid "Tamanho"
+msgstr "サイズ"
+
+msgid "Tamanho do cursor"
+msgstr "カーソルのサイズ"
+
+msgid "Tamanho e desempenho"
+msgstr "サイズとパフォーマンス"
+
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "標準サイズ (Ctrl 0)"
+
+msgid "Taxa de atualização"
+msgstr "リフレッシュレート"
+
+msgid "Teclado"
+msgstr "キーボード"
+
+msgid "Teclado do GNOME: %s"
+msgstr "GNOME のキーボード: %s"
+
+msgid "Teclado do X11: %s"
+msgstr "X11 のキーボード: %s"
+
+msgid "Teclado do labwc: %s"
+msgstr "labwc のキーボード: %s"
+
+msgid "Teclado do river: %s"
+msgstr "river のキーボード: %s"
+
+msgid "Teclado do sway: %s"
+msgstr "sway のキーボード: %s"
+
+msgid "Teclado mantido."
+msgstr "キーボードはそのままです。"
+
+msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
+msgstr "キーボードはそのままです。言語の既定にするには: sudo voidbr-keyboard %s"
+
+msgid "Tela cheia falsa (dentro do espaço da janela)"
+msgstr "疑似全画面（ウィンドウの範囲内）"
+
+msgid "Tela ou área"
+msgstr "画面または範囲"
+
+msgid "Tela sempre ligada"
+msgstr "画面を常にオン"
+
+msgid "Tema"
+msgstr "テーマ"
+
+msgid "Tema GTK"
+msgstr "GTK テーマ"
+
+msgid "Tema aplicado"
+msgstr "テーマを適用しました"
+
+msgid "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "テーマを適用しました: %s。新しく開く端末と GTK アプリには新しい色が使われます。"
+
+msgid "Tema da tela de login"
+msgstr "ログイン画面のテーマ"
+
+msgid "Tema do cursor"
+msgstr "カーソルのテーマ"
+
+msgid "Tema dos aplicativos"
+msgstr "アプリのテーマ"
+
+msgid "Tema personalizado"
+msgstr "カスタムテーマ"
+
+msgid "Temas"
+msgstr "テーマ"
+
+msgid "Tempo ligado"
+msgstr "稼働時間"
+
+msgid "Terminais e janelas novas já abrem com as cores novas."
+msgstr "新しく開く端末やウィンドウには新しい色が使われます。"
+
+msgid "Tipo de sessão"
+msgstr "セッションの種類"
+
+msgid "Todos"
+msgstr "すべて"
+
+msgid "Toque para clicar"
+msgstr "タップでクリック"
+
+msgid "Touchpad"
+msgstr "タッチパッド"
+
+msgid "Translúcida"
+msgstr "半透明"
+
+msgid "Troca o fuso horário do sistema"
+msgstr "システムのタイムゾーンを変更"
+
+msgid "Troca o idioma do sistema (/etc/locale.conf)"
+msgstr "システムの言語を変更 (/etc/locale.conf)"
+
+msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
+msgstr "確認せずにキーボードもその言語の既定に変更"
+
+msgid "Trocar a posição da janela"
+msgstr "ウィンドウの位置を入れ替える"
+
+msgid "Trocar de área de trabalho"
+msgstr "ワークスペースを切り替え"
+
+msgid "Trocar o papel de parede"
+msgstr "壁紙を変更"
+
+msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
+msgstr "キーボードも %s から %s（言語の既定）に変更しますか? [y/N]"
+
+msgid "Trocar tema de cores"
+msgstr "カラーテーマを変更"
+
+msgid "Título da janela"
+msgstr "ウィンドウのタイトル"
+
+msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
+msgstr "DIR 内のシステムを使う（例: インストール中のシステム）"
+
+msgid "Usar uma imagem minha no fundo"
+msgstr "自分の画像を背景にする"
+
+msgid "Uso:"
+msgstr "使い方:"
+
+msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
+msgstr "使い方: voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid ""
+"Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-sway]"
+msgstr ""
+"使い方: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Usuário"
+msgstr "ユーザー"
+
+msgid "Utilitários"
+msgstr "ユーティリティ"
+
+msgid "Vale no próximo login."
+msgstr "次回のログインから有効です。"
+
+msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
+msgstr "すべてのワークスペースとロック画面に適用されます。"
+
+msgid "Vale para todas as áreas de trabalho e todos os monitores."
+msgstr "すべてのワークスペースとモニターに適用されます。"
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
+msgstr "すべてのユーザーに適用され、管理者のパスワードが必要です。各項目は、それぞれのボタンを押したときだけ変更されます。"
+
+msgid "Velocidade de repetição"
+msgstr "リピート速度"
+
+msgid "Velocidade do ponteiro"
+msgstr "ポインターの速度"
+
+msgid "Verde"
+msgstr "グリーン"
+
+msgid "Vermelho"
+msgstr "レッド"
+
+msgid "Vibrante"
+msgstr "ビビッド"
+
+msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
+msgstr "GTK アプリ（Firefox、Gparted、このアプリ…）の外観。E が適用します。"
+
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
+msgstr "GTK アプリ（Thunar・Firefox・このアプリ…）の見た目です。xsettingsd 経由で X11 アプリにも反映され、nwg-look にも表示されます。"
+
+msgid "VoidBR"
+msgstr "VoidBR"
+
+msgid "VoidBR (padrão)"
+msgstr "VoidBR（既定）"
+
+msgid "VoidBR: status e central de controle"
+msgstr "VoidBR: ステータスとコントロールセンター"
+
+msgid "VoidBR: título da janela"
+msgstr "VoidBR: ウィンドウタイトル"
+
+msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
+msgstr "元の Enlightenment に戻します。E 本来のバー・テーマ・色で、VoidBR の要素はありません。"
+
+msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
+msgstr "VoidBR の外観に戻します。アイランドのバーとドック、コントロールセンター、Tokyo Night の配色。"
+
+msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
+msgstr "VoidBR の外観すべてに戻します: アイランドバー・ショートカット・テーマ・Tokyo Night の配色。"
+
+msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
+msgstr "config を Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻します。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
+
+msgid "Voltando ao padrão VoidBR…"
+msgstr "VoidBR の既定に戻しています…"
+
+msgid "Voltando ao padrão do Sway…"
+msgstr "Sway の既定に戻しています…"
+
+msgid "Voltar às configurações anteriores"
+msgstr "以前の設定に戻す"
+
+msgid "Volume do som"
+msgstr "音量"
+
+msgid "Volume e microfone"
+msgstr "音量とマイク"
+
+msgid "Vídeos"
+msgstr "ビデオ"
+
+msgid "Wallpaper (automático)"
+msgstr "壁紙（自動）"
+
+msgid "Wayland: environment do labwc do XFCE; X11: setxkbmap"
+msgstr "Wayland: XFCE 用 labwc の environment、X11: setxkbmap"
+
+msgid "Web, Código, Chat"
+msgstr "Web, コード, チャット"
+
+msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
+msgstr "バーのガジェットで Wi-Fi・有線・VPN (E 0.28)"
+
+msgid "aba %s desligada: %s"
+msgstr "タブ %s を無効化: %s"
+
+msgid "aba %s desligada: falta o pacote %s"
+msgstr "タブ %s を無効化: パッケージ %s がありません"
+
+msgid "aba Idioma e região desligada: %s"
+msgstr "「言語と地域」タブを無効化: %s"
+
+msgid "aba Tela de login desligada: %s"
+msgstr "ログイン画面タブを無効化: %s"
+
+msgid "abre a grade de apps (nwggrid)"
+msgstr "アプリのグリッドを開く（nwggrid）"
+
+msgid "adaptadores e dispositivos no gadget da barra"
+msgstr "バーのガジェットでアダプターとデバイス"
+
+msgid "ainda mais próximo da imagem"
+msgstr "さらに画像に近い"
+
+msgid "aparência"
+msgstr "外観"
+
+msgid "aviso de atualizações pelo PackageKit"
+msgstr "PackageKit によるアップデートの通知"
+
+msgid "barra"
+msgstr "バー"
+
+msgid "bem colorido"
+msgstr "とてもカラフル"
+
+msgid "busca de apps, arquivos e janelas (Super+Espaço)"
+msgstr "アプリ・ファイル・ウィンドウの検索 (Super+Space)"
+
+msgid "com som"
+msgstr "音声あり"
+
+msgid "cores mais intensas"
+msgstr "より鮮やかな色"
+
+msgid "destaque colorido, fundo neutro"
+msgstr "カラフルなアクセント、中間色の背景"
+
+msgid "eet falhou em %s: %s"
+msgstr "%s で eet が失敗しました: %s"
+
+msgid "eet não encontrado (pacote efl)."
+msgstr "eet が見つかりません（efl パッケージ）。"
+
+msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
+msgstr "enlightenment_wallpaper_gen または edje_cc が見つかりません"
+
+msgid "erro desconhecido"
+msgstr "不明なエラー"
+
+msgid "escala"
+msgstr "倍率"
+
+msgid "escala da interface"
+msgstr "画面の倍率"
+
+msgid "esconder a barra"
+msgstr "バーを隠す"
+
+msgid "esconder o dock"
+msgstr "ドックを隠す"
+
+msgid "estilo da barra"
+msgstr "バーのスタイル"
+
+msgid "falha ao converter %s: %s"
+msgstr "%s の変換に失敗しました: %s"
+
+msgid "histórico do que foi copiado (E 0.28)"
+msgstr "コピーした内容の履歴 (E 0.28)"
+
+msgid "indicador de uso da localização"
+msgstr "位置情報の使用インジケーター"
+
+msgid "janela"
+msgstr "ウィンドウ"
+
+msgid "janelas"
+msgstr "ウィンドウ"
+
+msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
+msgstr "すべてのワークスペースでウィンドウを並べて表示。Super+Shift+矢印で移動、Super+F でフローティング、Super+S で分割方向を切り替え"
+
+msgid "largura da barra"
+msgstr "バーの幅"
+
+msgid "ligado há %li d %li h"
+msgstr "稼働 %li 日 %li 時間"
+
+msgid "ligado há %li h %li min"
+msgstr "稼働 %li 時間 %li 分"
+
+msgid "ligado há %li min"
+msgstr "稼働 %li 分"
+
+msgid "lista dos atalhos (Super+F1)"
+msgstr "ショートカットの一覧（Super+F1）"
+
+msgid "matugen falhou:"
+msgstr "matugen が失敗しました:"
+
+msgid "metade direita"
+msgstr "右半分"
+
+msgid "metade esquerda"
+msgstr "左半分"
+
+msgid "mistura tons inesperados"
+msgstr "意外な色を組み合わせる"
+
+msgid "mudo"
+msgstr "ミュート"
+
+msgid "módulos"
+msgstr "モジュール"
+
+msgid "nome da janela em foco no meio da barra"
+msgstr "フォーカス中のウィンドウ名をバーの中央に"
+
+msgid "não definido"
+msgstr "未設定"
+
+msgid "o mesmo do Android, tons suaves"
+msgstr "Android と同じ、やわらかい色調"
+
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
+msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度適用してください。"
+
+msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
+msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度試してください。"
+
+msgid "opções"
+msgstr "オプション"
+
+msgid "padrão do SDDM"
+msgstr "SDDM の既定"
+
+msgid "paleta"
+msgstr "パレット"
+
+msgid "papel de parede"
+msgstr "壁紙"
+
+msgid "perfil \"%s\" não encontrado em %s"
+msgstr "プロファイル「%s」が %s に見つかりません"
+
+msgid "player na barra (MPRIS)"
+msgstr "バーにプレーヤー (MPRIS)"
+
+msgid "posição da barra"
+msgstr "バーの位置"
+
+msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
+msgstr "バーに Wi-Fi・音量・バッテリーの表示、コントロールセンター、ウィンドウタイトル"
+
+msgid "quase sem cor"
+msgstr "ほぼ無彩色"
+
+msgid "rede, Bluetooth, pendrives e apps em segundo plano"
+msgstr "ネットワーク・Bluetooth・USB メモリー・バックグラウンドアプリ"
+
+msgid "segue as cores reais do wallpaper"
+msgstr "壁紙の実際の色に合わせる"
+
+msgid ""
+"sem prévia\n"
+"(use Testar)"
+msgstr ""
+"プレビューなし\n"
+"（テストを使用）"
+
+msgid "senha não confirmada"
+msgstr "パスワードが確認されませんでした"
+
+msgid "sessão"
+msgstr "セッション"
+
+msgid "somente tons de cinza"
+msgstr "グレースケールのみ"
+
+msgid "só aparece em notebook"
+msgstr "ノートパソコンでのみ表示"
+
+msgid "só para quem usa o connman em vez do NetworkManager"
+msgstr "NetworkManager の代わりに connman を使う場合のみ"
+
+msgid "tamanho da barra"
+msgstr "バーのサイズ"
+
+msgid "tamanho do dock"
+msgstr "ドックのサイズ"
+
+msgid "tecla Print"
+msgstr "Print キー"
+
+msgid "teclado"
+msgstr "キーボード"
+
+msgid "tema GTK"
+msgstr "GTK テーマ"
+
+msgid "toda a tela"
+msgstr "画面全体"
+
+msgid "touchpad"
+msgstr "タッチパッド"
+
+msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
+msgstr "voidbr-keyboard が見つかりません: キーボードは変更していません（言語の既定: %s）"
+
+msgid "À direita"
+msgstr "右"
+
+msgid "À esquerda"
+msgstr "左"
+
+msgid "Área de trabalho anterior / próxima"
+msgstr "前 / 次のワークスペース"
+
+msgid "Área de trabalho anterior / próxima com janelas"
+msgstr "ウィンドウのある前 / 次のワークスペース"
+
+msgid "Área de transferência"
+msgstr "クリップボード"
+
+msgid "Área útil com essa escala: %s × %s"
+msgstr "この倍率での有効領域: %s × %s"
+
+msgid "Áreas de Trabalho"
+msgstr "ワークスペース"
+
+msgid "Áreas de trabalho"
+msgstr "ワークスペース"
+
+msgid "Áreas de trabalho (tags)"
+msgstr "ワークスペース (タグ)"
+
+msgid "Ícones"
+msgstr "アイコン"
+
+msgid "Ícones (padrão VoidBR)"
+msgstr "アイコン（VoidBR の既定）"
+
+msgid "área"
+msgstr "範囲"
+
+msgid "áreas de trabalho"
+msgstr "ワークスペース"
+
+msgid "ícones"
+msgstr "アイコン"
+
+msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
+msgstr "ℹ️ Enlightenment の設定: デスクトップをクリック → 設定 → 設定パネル。"
+
+msgid "ℹ️ Escolha um tema primeiro."
+msgstr "ℹ️ 先にテーマを選んでください。"
+
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 変更はありません。"
+
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ キー配列はシステムのもので、端末やログイン画面と同じです。🌐 言語と地域 タブで変更してください。"
+
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ このアプリについて / クレジット"
+
+msgid "ℹ️ Tela de login: escolha a imagem do fundo (ou desligue a opção)."
+msgstr "ℹ️ ログイン画面: 背景の画像を選ぶか、オプションをオフにしてください。"
+
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR の既定"
+
+msgid "⌨️ Aplicar teclado"
+msgstr "⌨️ キーボードを適用"
+
+msgid "⌨️ Teclado e touchpad"
+msgstr "⌨️ キーボードとタッチパッド"
+
+msgid "⚙️ Configurações do Enlightenment"
+msgstr "⚙️ Enlightenment の設定"
+
+msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
+msgstr "⚠️ %s が見つかりません（voidbr-utils パッケージ）。"
+
+msgid "⚠️ O fuso horário não mudou: %s"
+msgstr "⚠️ タイムゾーンは変更されませんでした: %s"
+
+msgid "⚠️ O idioma não mudou: %s"
+msgstr "⚠️ 言語は変更されませんでした: %s"
+
+msgid "⚠️ O teclado não mudou: %s"
+msgstr "⚠️ キーボードは変更されませんでした: %s"
+
+msgid "⚠️ Tela de login não trocou: %s"
+msgstr "⚠️ ログイン画面は変更されませんでした: %s"
+
+msgid "⚠️ pkexec não encontrado (pacote polkit)."
+msgstr "⚠️ pkexec が見つかりません（polkit パッケージ）。"
+
+msgid "⚠️ sddm-greeter não encontrado."
+msgstr "⚠️ sddm-greeter が見つかりません。"
+
+msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
+msgstr "⚠️ voidbr-sddm-theme が見つかりません（voidbr-sddm-themes パッケージ）。"
+
+msgid "✅ Aplicado: %s. As janelas continuam abertas."
+msgstr "✅ 適用しました: %s。ウィンドウは開いたままです。"
+
+msgid "✅ Aplicado: %s. O Enlightenment reinicia para carregar (as janelas continuam abertas)."
+msgstr "✅ 適用しました: %s。読み込むために Enlightenment を再起動します（ウィンドウは開いたままです）。"
+
+msgid "✅ Aplicar"
+msgstr "✅ 適用"
+
+msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
+msgstr "✅ タイムゾーン: %s。開いているプログラムが古い時刻のままなら、閉じてからもう一度開いてください。"
+
+msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
+msgstr "✅ 言語: %s。新しい言語ですべてを表示するには、ログアウトしてもう一度ログインしてください。"
+
+msgid "✅ Padrão %s restaurado. Backup em %s."
+msgstr "✅ %s の既定に戻しました。バックアップは %s にあります。"
+
+msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
+msgstr "✅ プロファイル「%s」を戻しました。Enlightenment を再起動しています。"
+
+msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
+msgstr "✅ プロファイル「%s」を戻しました。次回ログイン時に反映されます。"
+
+msgid "✅ Teclado: %s. Vale a partir do próximo login."
+msgstr "✅ キーボード: %s。次回のログインから有効になります。"
+
+msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
+msgstr "✅ ログイン画面: %s。次回のログインか再起動後に表示されます。"
+
+msgid "✍️ Gravando a configuração…"
+msgstr "✍️ 設定を保存しています…"
+
+msgid "✔ Configuração atual carregada."
+msgstr "✔ 現在の設定を読み込みました。"
+
+msgid "✔ Perfil atual: %s"
+msgstr "✔ 現在のプロファイル: %s"
+
+msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 現在のプロファイル: %s — Enlightenment が起動していません。変更は次回ログイン時に反映されます。"
+
+msgid "✔ Tema atual: %s."
+msgstr "✔ 現在のテーマ: %s。"
+
+msgid "✔ Tema atual: %s. Escolha outro e use o ✅ Aplicar lá embaixo."
+msgstr "✔ 現在のテーマ: %s。別のテーマを選び、下の ✅ 適用 を使ってください。"
+
+msgid "✔ em uso"
+msgstr "✔ 使用中"
+
+msgid "🌐 Aplicar idioma"
+msgstr "🌐 言語を適用"
+
+msgid "🌐 Idioma e região"
+msgstr "🌐 言語と地域"
+
+msgid "🎨 Aparência"
+msgstr "🎨 外観"
+
+msgid "👁️ Testando %s: feche a janela do teste para voltar."
+msgstr "👁️ %s をテスト中: 戻るにはテストのウィンドウを閉じてください。"
+
+msgid "👁️ Testar"
+msgstr "👁️ テスト"
+
+msgid "📂 Abrir a pasta de configuração do Sway"
+msgstr "📂 Sway の設定フォルダーを開く"
+
+msgid "📂 Escolher imagem…"
+msgstr "📂 画像を選択…"
+
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 ほかの画像を選ぶ…"
+
+msgid "📋 Copiando o perfil padrão…"
+msgstr "📋 既定のプロファイルをコピーしています…"
+
+msgid "🔄 Reiniciando o Enlightenment…"
+msgstr "🔄 Enlightenment を再起動しています…"
+
+msgid "🔐 Aplicar na tela de login"
+msgstr "🔐 ログイン画面に適用"
+
+msgid "🔐 Esperando a senha de administrador…"
+msgstr "🔐 管理者のパスワードを待っています…"
+
+msgid "🔐 Tela de login"
+msgstr "🔐 ログイン画面"
+
+msgid "🔐 Tela de login: esperando a senha de administrador…"
+msgstr "🔐 ログイン画面: 管理者のパスワードを待っています…"
+
+msgid "🔵 Padrão Enlightenment"
+msgstr "🔵 Enlightenment の既定"
+
+msgid "🔵 Padrão Sway"
+msgstr "🔵 Sway の既定"
+
+msgid "🕒 Aplicar fuso horário"
+msgstr "🕒 タイムゾーンを適用"
+
+msgid "🖼️ Convertendo o papel de parede…"
+msgstr "🖼️ 壁紙を変換しています…"
+
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 壁紙"
+
+msgid "🗂️ Abrir os backups do app"
+msgstr "🗂️ アプリのバックアップを開く"
+
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ ワークスペース"
+
+msgid "🧩 Módulos e atalhos"
+msgstr "🧩 モジュールとショートカット"
+
+msgid "🧱 Barra"
+msgstr "🧱 バー"
+
+msgid "🪟 Janelas"
+msgstr "🪟 ウィンドウ"
+
+msgctxt "voidbr-about"
+msgid "Fechar a janela"
+msgstr "閉じる"
+
+msgctxt "voidbr-display"
+msgid "Fechar a janela"
+msgstr "閉じる"
+
+msgctxt "voidbr-rofi"
+msgid "Ajustes"
+msgstr "設定"
+
+msgctxt "voidbr-screenshot"
+msgid "Imagens"
+msgstr "ピクチャ"
+
+msgctxt "voidbr-wallpaper-picker"
+msgid "Imagens"
+msgstr "ピクチャ"

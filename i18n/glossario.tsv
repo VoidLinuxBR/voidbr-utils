@@ -1,0 +1,38 @@
+pt_BR	en	es	fr	it	de	ru	ja	ko	zh_CN	zh_TW
+Aplicar	Apply	Aplicar	Appliquer	Applica	Anwenden	Применить	適用	적용	应用	套用
+Fechar	Close	Cerrar	Fermer	Chiudi	Schließen	Закрыть	閉じる	닫기	关闭	關閉
+Cancelar	Cancel	Cancelar	Annuler	Annulla	Abbrechen	Отмена	キャンセル	취소	取消	取消
+Sair (encerrar a sessão)	Log out	Cerrar sesión	Se déconnecter	Esci	Abmelden	Выйти	ログアウト	로그아웃	注销	登出
+Desligar	Shut down	Apagar	Éteindre	Spegni	Ausschalten	Выключить	シャットダウン	시스템 종료	关机	關機
+Reiniciar	Restart	Reiniciar	Redémarrer	Riavvia	Neu starten	Перезагрузить	再起動	다시 시작	重启	重新啟動
+Suspender	Suspend	Suspender	Mettre en veille	Sospendi	Bereitschaft	Ждущий режим	サスペンド	절전	挂起	暫停
+Bloquear	Lock	Bloquear	Verrouiller	Blocca	Sperren	Заблокировать	ロック	잠금	锁定	鎖定
+Idioma	Language	Idioma	Langue	Lingua	Sprache	Язык	言語	언어	语言	語言
+Teclado	Keyboard	Teclado	Clavier	Tastiera	Tastatur	Клавиатура	キーボード	키보드	键盘	鍵盤
+Fuso horário	Time zone	Zona horaria	Fuseau horaire	Fuso orario	Zeitzone	Часовой пояс	タイムゾーン	시간대	时区	時區
+Idioma e região	Language and region	Idioma y región	Langue et région	Lingua e regione	Sprache und Region	Язык и регион	言語と地域	언어 및 지역	语言和地区	語言和地區
+Tela de login	Login screen	Pantalla de inicio de sesión	Écran de connexion	Schermata di accesso	Anmeldebildschirm	Экран входа	ログイン画面	로그인 화면	登录界面	登入畫面
+Papel de parede	Wallpaper	Fondo de pantalla	Fond d'écran	Sfondo	Hintergrundbild	Обои	壁紙	배경 화면	壁纸	桌布
+Áreas de trabalho	Workspaces	Áreas de trabajo	Espaces de travail	Aree di lavoro	Arbeitsflächen	Рабочие столы	ワークスペース	작업 공간	工作区	工作區
+Janelas	Windows	Ventanas	Fenêtres	Finestre	Fenster	Окна	ウィンドウ	창	窗口	視窗
+Barra	Bar	Barra	Barre	Barra	Leiste	Панель	バー	바	栏	列
+Aparência	Appearance	Apariencia	Apparence	Aspetto	Erscheinungsbild	Внешний вид	外観	모양	外观	外觀
+Tema	Theme	Tema	Thème	Tema	Design	Тема	テーマ	테마	主题	主題
+Ícones	Icons	Iconos	Icônes	Icone	Symbole	Значки	アイコン	아이콘	图标	圖示
+Cursor	Cursor	Cursor	Curseur	Cursore	Mauszeiger	Курсор	カーソル	커서	光标	游標
+Fonte	Font	Fuente	Police	Carattere	Schrift	Шрифт	フォント	글꼴	字体	字型
+Tamanho	Size	Tamaño	Taille	Dimensione	Größe	Размер	サイズ	크기	大小	大小
+Rede	Network	Red	Réseau	Rete	Netzwerk	Сеть	ネットワーク	네트워크	网络	網路
+Bateria	Battery	Batería	Batterie	Batteria	Akku	Батарея	バッテリー	배터리	电池	電池
+Memória	Memory	Memoria	Mémoire	Memoria	Arbeitsspeicher	Память	メモリー	메모리	内存	記憶體
+Touchpad	Touchpad	Touchpad	Pavé tactile	Touchpad	Touchpad	Тачпад	タッチパッド	터치패드	触摸板	觸控板
+Mouse	Mouse	Ratón	Souris	Mouse	Maus	Мышь	マウス	마우스	鼠标	滑鼠
+Bordas	Borders	Bordes	Bordures	Bordi	Rahmen	Рамки	枠	테두리	边框	邊框
+Bandeja (da barra)	Tray	Bandeja	Zone de notification	Area di notifica	Infobereich	Трей	トレイ	트레이	托盘	系統匣
+Aplicativos	Applications	Aplicaciones	Applications	Applicazioni	Anwendungen	Приложения	アプリケーション	응용 프로그램	应用程序	應用程式
+Sobre o VoidBR	About VoidBR	Acerca de VoidBR	À propos de VoidBR	Informazioni su VoidBR	Über VoidBR	О VoidBR	VoidBR について	VoidBR 정보	关于 VoidBR	關於 VoidBR
+Padrão VoidBR (botão)	VoidBR default	Predeterminado de VoidBR	Par défaut de VoidBR	Predefinito di VoidBR	VoidBR-Standard	Стандарт VoidBR	VoidBR の既定	VoidBR 기본값	VoidBR 默认	VoidBR 預設
+Nada mudou.	Nothing changed.	No cambió nada.	Rien n'a changé.	Non è cambiato nulla.	Nichts geändert.	Ничего не изменилось.	変更はありません。	바뀐 것이 없습니다.	没有任何更改。	沒有任何變更。
+Vale no próximo login.	Takes effect at the next login.	Se aplica en el próximo inicio de sesión.	Pris en compte à la prochaine connexion.	Vale dal prossimo accesso.	Gilt ab der nächsten Anmeldung.	Начнёт действовать при следующем входе.	次回のログインから有効です。	다음 로그인부터 적용됩니다.	下次登录时生效。	下次登入時生效。
+Imagens (arquivos)	Images	Imágenes	Images	Immagini	Bilder	Изображения	画像	이미지	图片	圖片
+Imagens (pasta do usuário)	Pictures	Imágenes	Images	Immagini	Bilder	Изображения	ピクチャ	사진	图片	圖片
