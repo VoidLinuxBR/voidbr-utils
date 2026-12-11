@@ -88,6 +88,9 @@ msgstr "컴퓨터를 켤 때 암호를 입력하는 화면입니다. 모든 사�
 msgid "ARQUIVO"
 msgstr "파일"
 
+msgid "Abas"
+msgstr "탭"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "세션을 벗어나지 않고 창에서 테마를 엽니다. 돌아가려면 창을 닫으세요."
 
@@ -100,11 +103,17 @@ msgstr "앱 실행기 열기"
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks 열기"
 
+msgid "Abrir o lançador de aplicativos do Noctalia"
+msgstr "Noctalia 앱 실행기 열기"
+
 msgid "Abrir o menu dos modos de janelas"
 msgstr "창 배치 메뉴 열기"
 
 msgid "Abrir o terminal"
 msgstr "터미널 열기"
+
+msgid "Abrir o terminal foot"
+msgstr "foot 터미널 열기"
 
 msgid "Abrir terminal"
 msgstr "터미널 열기"
@@ -160,6 +169,15 @@ msgstr ""
 "언어, 키보드, 시간대\n"
 "그리고 로그인 화면."
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Umbriel용 VoidBR 설정:\n"
+"시스템 언어, 키보드,\n"
+"시간대."
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 설정: 언어, 키보드, 시간대, 로그인 화면"
 
@@ -172,8 +190,26 @@ msgstr ""
 "창, 섬 모양 바, 모양,\n"
 "배경 화면, 키보드, 작업 공간."
 
+msgid "Alternar a coluna entre abas e empilhamento"
+msgstr "열을 탭과 쌓기 사이에서 전환"
+
+msgid "Alternar a extensão principal da coluna"
+msgstr "열의 기본 너비 전환"
+
+msgid "Alternar a extensão principal da coluna (inverso)"
+msgstr "열의 기본 너비 전환 (역방향)"
+
+msgid "Alternar entre as abas"
+msgstr "탭 간 전환"
+
+msgid "Alternar janela flutuante"
+msgstr "창 띄우기 전환"
+
 msgid "Alternar janelas"
 msgstr "창 전환"
+
+msgid "Alternar maximização da janela"
+msgstr "창 최대화 전환"
 
 msgid "Alternar modo de divisão"
 msgstr "분할 모드 전환"
@@ -184,11 +220,20 @@ msgstr "포커스 모드 전환"
 msgid "Alternar modo flutuante"
 msgstr "플로팅 모드 전환"
 
+msgid "Alternar o foco entre janelas flutuantes"
+msgstr "떠 있는 창 사이에서 포커스 전환"
+
 msgid "Alternar para a janela anterior"
 msgstr "이전 창으로 전환"
 
+msgid "Alternar para a área de trabalho de 1 a 9"
+msgstr "작업 공간 1~9로 전환"
+
 msgid "Alternar tela cheia"
 msgstr "전체 화면 전환"
+
+msgid "Alternar todas as janelas para flutuante"
+msgstr "모든 창 띄우기 전환"
 
 msgid "Alternar área de trabalho"
 msgstr "작업 공간 전환"
@@ -280,6 +325,9 @@ msgstr "VoidBR 키보드 단축키"
 msgid "Atalhos do River"
 msgstr "River 단축키"
 
+msgid "Atalhos do Umbriel"
+msgstr "Umbriel 단축키"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River 단축키"
 
@@ -312,6 +360,9 @@ msgstr "LVM 볼륨을 활성화하는 중..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "간격 켜기 / 끄기"
+
+msgid "Ativar ou desativar a inibição de atalhos"
+msgstr "단축키 억제 켜기 / 끄기"
 
 msgid "Ativar/Desativar mudo"
 msgstr "음소거 켜기/끄기"
@@ -520,6 +571,9 @@ msgstr "영역 캡처"
 msgid "Captura salva"
 msgstr "스크린샷 저장됨"
 
+msgid "Capturar a tela"
+msgstr "화면 캡처"
+
 msgid "Capturar a tela inteira"
 msgstr "전체 화면 캡처"
 
@@ -573,6 +627,9 @@ msgstr "청록"
 
 msgid "Ciclar presets de proporção"
 msgstr "비율 프리셋 순환"
+
+msgid "Clique do meio na aba"
+msgstr "탭에서 가운데 클릭"
 
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
 msgstr "이미지를 클릭하면 바로 적용됩니다 (Esc: 닫기)"
@@ -922,6 +979,9 @@ msgstr "인증에 실패했습니다!"
 msgid "Fechar"
 msgstr "닫기"
 
+msgid "Fechar a aba"
+msgstr "탭 닫기"
+
 msgid "Fechar a janela"
 msgstr "창 닫기"
 
@@ -945,6 +1005,21 @@ msgstr "최대 색상 충실도"
 
 msgid "Fiel à imagem"
 msgstr "이미지에 충실"
+
+msgid "Fixar ou desafixar a janela"
+msgstr "창 고정 / 고정 해제"
+
+msgid "Focar a aba anterior"
+msgstr "이전 탭에 포커스"
+
+msgid "Focar a próxima aba"
+msgstr "다음 탭에 포커스"
+
+msgid "Focar a próxima janela"
+msgstr "다음 창에 포커스"
+
+msgid "Focar a próxima janela da área temporária"
+msgstr "임시 영역의 다음 창에 포커스"
 
 msgid "Foco"
 msgstr "포커스"
@@ -984,6 +1059,9 @@ msgstr "배경 화면 갤러리"
 
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr "~/.config/sway/config.d/10-voidbr-keyboard.conf를 만들고 바뀌었으면 sway를 다시 불러옵니다"
+
+msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)"
+msgstr "~/.config/umbriel/voidbr-keyboard.toml 생성 (Umbriel이 자동으로 다시 읽음)"
 
 msgid "Geral"
 msgstr "일반"
@@ -1071,6 +1149,9 @@ msgstr "메뉴와 프로그램의 언어입니다. 키보드와 시간대는 함
 
 msgid "Idioma gravado em %s: %s"
 msgstr "언어를 %s에 저장했습니다: %s"
+
+msgid "Idioma, teclado e fuso horário do sistema"
+msgstr "시스템 언어, 키보드, 시간대"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "언어, 키보드, 시간대, 로그인 화면"
@@ -1192,6 +1273,12 @@ msgstr "창, 섬 모양 바, 모양, 배경 화면, 키보드, 작업 공간"
 msgid "Janelas…"
 msgstr "창…"
 
+msgid "Juntar a janela à coluna da direita (vira aba)"
+msgstr "창을 오른쪽 열에 합치기 (탭이 됨)"
+
+msgid "Juntar a janela à coluna da esquerda (vira aba)"
+msgstr "창을 왼쪽 열에 합치기 (탭이 됨)"
+
 msgid "Já existe uma gravação em andamento"
 msgstr "이미 녹화 중입니다"
 
@@ -1295,6 +1382,9 @@ msgstr "최대화 / 복원"
 msgid "Maximizar / restaurar a janela"
 msgstr "창 최대화 / 복원"
 
+msgid "Maximizar a janela até as bordas"
+msgstr "창을 가장자리까지 최대화"
+
 msgid "Memória"
 msgstr "메모리"
 
@@ -1337,8 +1427,14 @@ msgstr "최소화"
 msgid "Minimizar janela"
 msgstr "창 최소화"
 
+msgid "Mod + ? ou /"
+msgstr "Mod + ? 또는 /"
+
 msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
 msgstr "Mod = Super · ~/.config/river/init에서 읽음 · 아무 키나 눌러 닫기"
+
+msgid "Mod = Super · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · 아무 키나 눌러 닫기"
 
 msgid "Modo"
 msgstr "모드"
@@ -1430,8 +1526,17 @@ msgstr "바탕 화면 보기"
 msgid "Mostrar o nome ao trocar"
 msgstr "전환할 때 이름 보기"
 
+msgid "Mostrar ou ocultar a visão geral"
+msgstr "개요 표시 또는 숨기기"
+
+msgid "Mostrar ou ocultar a área temporária"
+msgstr "임시 영역 표시 또는 숨기기"
+
 msgid "Mostrar ou ocultar este guia"
 msgstr "이 안내 표시 또는 숨기기"
+
+msgid "Mostrar ou ocultar este guia de atalhos"
+msgstr "이 단축키 안내 표시 또는 숨기기"
 
 msgid "Mostrar senha"
 msgstr "비밀번호 표시"
@@ -1445,11 +1550,23 @@ msgstr "마우스와 터치패드"
 msgid "Mover Janelas"
 msgstr "창 이동"
 
+msgid "Mover a coluna para a direita"
+msgstr "열을 오른쪽으로 이동"
+
+msgid "Mover a coluna para a esquerda"
+msgstr "열을 왼쪽으로 이동"
+
 msgid "Mover a janela (arrastar)"
 msgstr "창 이동 (끌기)"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "창을 작업 공간으로 이동"
+
+msgid "Mover a janela para baixo"
+msgstr "창을 아래로 이동"
+
+msgid "Mover a janela para cima"
+msgstr "창을 위로 이동"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "창을 다른 작업 공간으로 이동"
@@ -1490,11 +1607,29 @@ msgstr "창을 왼쪽으로"
 msgid "Mover janela para a área de trabalho"
 msgstr "창을 작업 공간으로 이동"
 
+msgid "Mover janela para a área de trabalho de 1 a 9"
+msgstr "창을 작업 공간 1~9로 이동"
+
+msgid "Mover janela para a área temporária"
+msgstr "창을 임시 영역으로 이동"
+
 msgid "Mover janela para baixo"
 msgstr "창을 아래로"
 
 msgid "Mover janela para cima"
 msgstr "창을 위로"
+
+msgid "Mover o foco para a direita"
+msgstr "포커스를 오른쪽으로"
+
+msgid "Mover o foco para a esquerda"
+msgstr "포커스를 왼쪽으로"
+
+msgid "Mover o foco para baixo"
+msgstr "포커스를 아래로"
+
+msgid "Mover o foco para cima"
+msgstr "포커스를 위로"
 
 msgid "Mover o foco para outro monitor"
 msgstr "다른 모니터로 포커스 이동"
@@ -1540,6 +1675,9 @@ msgstr "알려진 모듈을 하나도 찾지 못했습니다."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "사용할 수 있는 탭이 없습니다: voidbr-utils와 voidbr-sddm-themes를 설치하세요."
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils."
+msgstr "사용할 수 있는 탭이 없습니다: voidbr-utils를 설치하세요."
 
 msgid "Nenhuma imagem em %s"
 msgstr "%s에 이미지가 없습니다"
@@ -1763,6 +1901,12 @@ msgstr "다음 트랙"
 msgid "Próxima janela"
 msgstr "다음 창"
 
+msgid "Puxar a janela da direita para esta coluna"
+msgstr "오른쪽 창을 이 열로 가져오기"
+
+msgid "Puxar a janela da esquerda para esta coluna"
+msgstr "왼쪽 창을 이 열로 가져오기"
+
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "준비되면 exit를 입력해 부팅을 계속하세요."
 
@@ -1838,6 +1982,9 @@ msgstr "해상도, Hz, 배율 — %s에 저장"
 msgid "Restaurar"
 msgstr "되돌리기"
 
+msgid "Restaurar janela da área temporária"
+msgstr "임시 영역에서 창 복원"
+
 msgid "Restaurar janela minimizada"
 msgstr "최소화된 창 복원"
 
@@ -1864,6 +2011,9 @@ msgstr "휴대폰처럼 반대 방향 스크롤."
 
 msgid "Rolagem natural"
 msgstr "자연스러운 스크롤"
+
+msgid "Rolar sobre as abas"
+msgstr "탭 위에서 스크롤"
 
 msgid "Roxo"
 msgstr "보라"
@@ -2075,6 +2225,9 @@ msgstr "키보드"
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME 키보드: %s"
 
+msgid "Teclado do Umbriel: %s"
+msgstr "Umbriel 키보드: %s"
+
 msgid "Teclado do X11: %s"
 msgstr "X11 키보드: %s"
 
@@ -2155,6 +2308,12 @@ msgstr "터미널 (foot)"
 
 msgid "Tipo de sessão"
 msgstr "세션 종류"
+
+msgid "Tirar a janela da aba, para a direita"
+msgstr "창을 탭에서 오른쪽으로 빼기"
+
+msgid "Tirar a janela da aba, para a esquerda"
+msgstr "창을 탭에서 왼쪽으로 빼기"
 
 msgid "Tocar para clicar"
 msgstr "탭하여 클릭"
@@ -2261,6 +2420,9 @@ msgstr ""
 "사용법: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+msgstr "사용법: voidbr-umbriel-tweaks [--aba regiao]"
+
 msgid "Usuário"
 msgstr "사용자"
 
@@ -2311,6 +2473,9 @@ msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 �
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용됩니다."
+
+msgid "Visão geral"
+msgstr "개요"
 
 msgid "VoidBR"
 msgstr "VoidBR"
@@ -2461,6 +2626,9 @@ msgstr "다채로운 강조색, 중립 배경"
 
 msgid "dois botões"
 msgstr "버튼 두 개"
+
+msgid "duplo clique direito"
+msgstr "오른쪽 더블 클릭"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "절전 / 균형 / 성능"
@@ -2690,6 +2858,9 @@ msgstr "클립보드"
 
 msgid "Área principal"
 msgstr "주 영역"
+
+msgid "Área temporária"
+msgstr "임시 영역"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "이 배율에서 사용 가능한 영역: %s × %s"

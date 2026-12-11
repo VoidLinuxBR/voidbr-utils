@@ -88,6 +88,9 @@ msgstr "La schermata in cui si digita la password all'avvio del computer. Vale p
 msgid "ARQUIVO"
 msgstr "FILE"
 
+msgid "Abas"
+msgstr "Schede"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Apre il tema in una finestra, senza uscire dalla sessione. Chiudi la finestra per tornare."
 
@@ -100,11 +103,17 @@ msgstr "Apri il lanciatore di applicazioni"
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Apri VoidBR Sway Tweaks"
 
+msgid "Abrir o lançador de aplicativos do Noctalia"
+msgstr "Apri il lanciatore di applicazioni di Noctalia"
+
 msgid "Abrir o menu dos modos de janelas"
 msgstr "Apri il menu delle disposizioni delle finestre"
 
 msgid "Abrir o terminal"
 msgstr "Apri il terminale"
+
+msgid "Abrir o terminal foot"
+msgstr "Apri il terminale foot"
 
 msgid "Abrir terminal"
 msgstr "Apri il terminale"
@@ -160,6 +169,15 @@ msgstr ""
 "lingua, tastiera, fuso orario\n"
 "e schermata di accesso."
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Impostazioni di VoidBR su Umbriel:\n"
+"lingua, tastiera e fuso orario\n"
+"del sistema."
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "Impostazioni di VoidBR: lingua, tastiera, fuso orario e schermata di accesso"
 
@@ -172,8 +190,26 @@ msgstr ""
 "finestre, barra a isola, aspetto,\n"
 "sfondo, tastiera e aree di lavoro."
 
+msgid "Alternar a coluna entre abas e empilhamento"
+msgstr "Alterna la colonna tra schede e impilamento"
+
+msgid "Alternar a extensão principal da coluna"
+msgstr "Alterna la larghezza principale della colonna"
+
+msgid "Alternar a extensão principal da coluna (inverso)"
+msgstr "Alterna la larghezza principale della colonna (inverso)"
+
+msgid "Alternar entre as abas"
+msgstr "Passa da una scheda all'altra"
+
+msgid "Alternar janela flutuante"
+msgstr "Attiva/disattiva finestra fluttuante"
+
 msgid "Alternar janelas"
 msgstr "Passa da una finestra all'altra"
+
+msgid "Alternar maximização da janela"
+msgstr "Attiva/disattiva massimizzazione della finestra"
 
 msgid "Alternar modo de divisão"
 msgstr "Cambia la modalità di divisione"
@@ -184,11 +220,20 @@ msgstr "Cambia la modalità focus"
 msgid "Alternar modo flutuante"
 msgstr "Attiva/disattiva modalità flottante"
 
+msgid "Alternar o foco entre janelas flutuantes"
+msgstr "Alterna il focus tra le finestre fluttuanti"
+
 msgid "Alternar para a janela anterior"
 msgstr "Passa alla finestra precedente"
 
+msgid "Alternar para a área de trabalho de 1 a 9"
+msgstr "Passa all'area di lavoro da 1 a 9"
+
 msgid "Alternar tela cheia"
 msgstr "Attiva/disattiva schermo intero"
+
+msgid "Alternar todas as janelas para flutuante"
+msgstr "Rendi fluttuanti tutte le finestre"
 
 msgid "Alternar área de trabalho"
 msgstr "Cambia area di lavoro"
@@ -280,6 +325,9 @@ msgstr "Scorciatoie da tastiera di VoidBR"
 msgid "Atalhos do River"
 msgstr "Scorciatoie di River"
 
+msgid "Atalhos do Umbriel"
+msgstr "Scorciatoie di Umbriel"
+
 msgid "Atalhos do VoidBR River"
 msgstr "Scorciatoie di VoidBR River"
 
@@ -312,6 +360,9 @@ msgstr "Attivazione dei volumi LVM..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "Attiva / disattiva la spaziatura"
+
+msgid "Ativar ou desativar a inibição de atalhos"
+msgstr "Attiva o disattiva l'inibizione delle scorciatoie"
 
 msgid "Ativar/Desativar mudo"
 msgstr "Attiva/disattiva muto"
@@ -520,6 +571,9 @@ msgstr "Cattura di un'area"
 msgid "Captura salva"
 msgstr "Screenshot salvato"
 
+msgid "Capturar a tela"
+msgstr "Cattura lo schermo"
+
 msgid "Capturar a tela inteira"
 msgstr "Cattura l'intero schermo"
 
@@ -573,6 +627,9 @@ msgstr "Ciano"
 
 msgid "Ciclar presets de proporção"
 msgstr "Scorri le proporzioni predefinite"
+
+msgid "Clique do meio na aba"
+msgstr "Clic centrale sulla scheda"
 
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
 msgstr "Fai clic su un'immagine per applicarla subito (o Esc per chiudere)"
@@ -922,6 +979,9 @@ msgstr "Autenticazione non riuscita!"
 msgid "Fechar"
 msgstr "Chiudi"
 
+msgid "Fechar a aba"
+msgstr "Chiudi la scheda"
+
 msgid "Fechar a janela"
 msgstr "Chiudi la finestra"
 
@@ -945,6 +1005,21 @@ msgstr "Massima fedeltà dei colori"
 
 msgid "Fiel à imagem"
 msgstr "Fedele all'immagine"
+
+msgid "Fixar ou desafixar a janela"
+msgstr "Fissa o sblocca la finestra"
+
+msgid "Focar a aba anterior"
+msgstr "Attiva la scheda precedente"
+
+msgid "Focar a próxima aba"
+msgstr "Attiva la scheda successiva"
+
+msgid "Focar a próxima janela"
+msgstr "Attiva la finestra successiva"
+
+msgid "Focar a próxima janela da área temporária"
+msgstr "Attiva la finestra successiva dell'area temporanea"
 
 msgid "Foco"
 msgstr "Focus"
@@ -984,6 +1059,9 @@ msgstr "Galleria di sfondi"
 
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr "Genera ~/.config/sway/config.d/10-voidbr-keyboard.conf e ricarica sway se è cambiato"
+
+msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)"
+msgstr "Genera ~/.config/umbriel/voidbr-keyboard.toml (Umbriel ricarica da solo)"
 
 msgid "Geral"
 msgstr "Generale"
@@ -1071,6 +1149,9 @@ msgstr "Lingua dei menu e dei programmi. La tastiera e il fuso orario non cambia
 
 msgid "Idioma gravado em %s: %s"
 msgstr "Lingua scritta in %s: %s"
+
+msgid "Idioma, teclado e fuso horário do sistema"
+msgstr "Lingua, tastiera e fuso orario del sistema"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Lingua, tastiera, fuso orario e schermata di accesso"
@@ -1192,6 +1273,12 @@ msgstr "Finestre, barra a isola, aspetto, sfondo, tastiera e aree di lavoro"
 msgid "Janelas…"
 msgstr "Finestre…"
 
+msgid "Juntar a janela à coluna da direita (vira aba)"
+msgstr "Unisci la finestra alla colonna di destra (diventa scheda)"
+
+msgid "Juntar a janela à coluna da esquerda (vira aba)"
+msgstr "Unisci la finestra alla colonna di sinistra (diventa scheda)"
+
 msgid "Já existe uma gravação em andamento"
 msgstr "È già in corso una registrazione"
 
@@ -1295,6 +1382,9 @@ msgstr "Ingrandisci / ripristina"
 msgid "Maximizar / restaurar a janela"
 msgstr "Massimizza / ripristina la finestra"
 
+msgid "Maximizar a janela até as bordas"
+msgstr "Massimizza la finestra fino ai bordi"
+
 msgid "Memória"
 msgstr "Memoria"
 
@@ -1337,8 +1427,14 @@ msgstr "Riduci a icona"
 msgid "Minimizar janela"
 msgstr "Riduci a icona la finestra"
 
+msgid "Mod + ? ou /"
+msgstr "Mod + ? o /"
+
 msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
 msgstr "Mod = Super · letti da ~/.config/river/init · premi un tasto per chiudere"
+
+msgid "Mod = Super · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · premi un tasto per chiudere"
 
 msgid "Modo"
 msgstr "Modalità"
@@ -1430,8 +1526,17 @@ msgstr "Mostra la scrivania"
 msgid "Mostrar o nome ao trocar"
 msgstr "Mostra il nome al cambio"
 
+msgid "Mostrar ou ocultar a visão geral"
+msgstr "Mostra o nascondi la panoramica"
+
+msgid "Mostrar ou ocultar a área temporária"
+msgstr "Mostra o nascondi l'area temporanea"
+
 msgid "Mostrar ou ocultar este guia"
 msgstr "Mostra o nascondi questa guida"
+
+msgid "Mostrar ou ocultar este guia de atalhos"
+msgstr "Mostra o nascondi questa guida alle scorciatoie"
 
 msgid "Mostrar senha"
 msgstr "Mostra password"
@@ -1445,11 +1550,23 @@ msgstr "Mouse e touchpad"
 msgid "Mover Janelas"
 msgstr "Sposta finestre"
 
+msgid "Mover a coluna para a direita"
+msgstr "Sposta la colonna a destra"
+
+msgid "Mover a coluna para a esquerda"
+msgstr "Sposta la colonna a sinistra"
+
 msgid "Mover a janela (arrastar)"
 msgstr "Sposta la finestra (trascina)"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "Sposta la finestra nell'area di lavoro"
+
+msgid "Mover a janela para baixo"
+msgstr "Sposta la finestra in basso"
+
+msgid "Mover a janela para cima"
+msgstr "Sposta la finestra in alto"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "Sposta la finestra in un'altra area di lavoro"
@@ -1490,11 +1607,29 @@ msgstr "Sposta la finestra a sinistra"
 msgid "Mover janela para a área de trabalho"
 msgstr "Sposta la finestra nell'area di lavoro"
 
+msgid "Mover janela para a área de trabalho de 1 a 9"
+msgstr "Sposta la finestra nell'area di lavoro da 1 a 9"
+
+msgid "Mover janela para a área temporária"
+msgstr "Sposta la finestra nell'area temporanea"
+
 msgid "Mover janela para baixo"
 msgstr "Sposta la finestra in basso"
 
 msgid "Mover janela para cima"
 msgstr "Sposta la finestra in alto"
+
+msgid "Mover o foco para a direita"
+msgstr "Sposta il focus a destra"
+
+msgid "Mover o foco para a esquerda"
+msgstr "Sposta il focus a sinistra"
+
+msgid "Mover o foco para baixo"
+msgstr "Sposta il focus in basso"
+
+msgid "Mover o foco para cima"
+msgstr "Sposta il focus in alto"
 
 msgid "Mover o foco para outro monitor"
 msgstr "Sposta il focus su un altro monitor"
@@ -1540,6 +1675,9 @@ msgstr "Nessuno dei moduli noti è stato trovato."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "Nessuna scheda disponibile: installa voidbr-utils e voidbr-sddm-themes."
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils."
+msgstr "Nessuna scheda disponibile: installa voidbr-utils."
 
 msgid "Nenhuma imagem em %s"
 msgstr "Nessuna immagine in %s"
@@ -1763,6 +1901,12 @@ msgstr "Traccia successiva"
 msgid "Próxima janela"
 msgstr "Finestra successiva"
 
+msgid "Puxar a janela da direita para esta coluna"
+msgstr "Porta la finestra di destra in questa colonna"
+
+msgid "Puxar a janela da esquerda para esta coluna"
+msgstr "Porta la finestra di sinistra in questa colonna"
+
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "Quando sei pronto, digita exit per continuare l'avvio."
 
@@ -1838,6 +1982,9 @@ msgstr "Risoluzione, Hz e scala — salvati in %s"
 msgid "Restaurar"
 msgstr "Ripristina"
 
+msgid "Restaurar janela da área temporária"
+msgstr "Ripristina la finestra dall'area temporanea"
+
 msgid "Restaurar janela minimizada"
 msgstr "Ripristina finestra ridotta a icona"
 
@@ -1864,6 +2011,9 @@ msgstr "Scorrimento invertito, come sul telefono."
 
 msgid "Rolagem natural"
 msgstr "Scorrimento naturale"
+
+msgid "Rolar sobre as abas"
+msgstr "Scorri sulle schede"
 
 msgid "Roxo"
 msgstr "Viola"
@@ -2075,6 +2225,9 @@ msgstr "Tastiera"
 msgid "Teclado do GNOME: %s"
 msgstr "Tastiera di GNOME: %s"
 
+msgid "Teclado do Umbriel: %s"
+msgstr "Tastiera di Umbriel: %s"
+
 msgid "Teclado do X11: %s"
 msgstr "Tastiera di X11: %s"
 
@@ -2155,6 +2308,12 @@ msgstr "Terminale (foot)"
 
 msgid "Tipo de sessão"
 msgstr "Tipo di sessione"
+
+msgid "Tirar a janela da aba, para a direita"
+msgstr "Togli la finestra dalla scheda, verso destra"
+
+msgid "Tirar a janela da aba, para a esquerda"
+msgstr "Togli la finestra dalla scheda, verso sinistra"
 
 msgid "Tocar para clicar"
 msgstr "Tocca per fare clic"
@@ -2261,6 +2420,9 @@ msgstr ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+msgstr "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+
 msgid "Usuário"
 msgstr "Utente"
 
@@ -2311,6 +2473,9 @@ msgstr "Aspetto delle app GTK (Thunar, Firefox, questa app…). Vale anche per l
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "Aspetto delle app GTK (Thunar, Firefox, questa app…). Vale anche per le app X11 tramite xsettingsd."
+
+msgid "Visão geral"
+msgstr "Panoramica"
 
 msgid "VoidBR"
 msgstr "VoidBR"
@@ -2461,6 +2626,9 @@ msgstr "accenti colorati, sfondo neutro"
 
 msgid "dois botões"
 msgstr "due pulsanti"
+
+msgid "duplo clique direito"
+msgstr "doppio clic destro"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "risparmio / bilanciato / prestazioni"
@@ -2690,6 +2858,9 @@ msgstr "Appunti"
 
 msgid "Área principal"
 msgstr "Area principale"
+
+msgid "Área temporária"
+msgstr "Area temporanea"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "Area utile con questa scala: %s × %s"

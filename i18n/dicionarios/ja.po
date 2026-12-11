@@ -88,6 +88,9 @@ msgstr "コンピューターの起動時にパスワードを入力する画面
 msgid "ARQUIVO"
 msgstr "ファイル"
 
+msgid "Abas"
+msgstr "タブ"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "セッションを終了せずにテーマをウィンドウで開きます。戻るにはウィンドウを閉じてください。"
 
@@ -100,11 +103,17 @@ msgstr "アプリケーションランチャーを開く"
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks を開く"
 
+msgid "Abrir o lançador de aplicativos do Noctalia"
+msgstr "Noctalia のアプリランチャーを開く"
+
 msgid "Abrir o menu dos modos de janelas"
 msgstr "ウィンドウ配置メニューを開く"
 
 msgid "Abrir o terminal"
 msgstr "端末を開く"
+
+msgid "Abrir o terminal foot"
+msgstr "foot 端末を開く"
 
 msgid "Abrir terminal"
 msgstr "端末を開く"
@@ -160,6 +169,15 @@ msgstr ""
 "言語・キーボード・タイムゾーン\n"
 "とログイン画面。"
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Umbriel 用の VoidBR 設定:\n"
+"システムの言語・キーボード・\n"
+"タイムゾーン。"
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR の設定: 言語・キーボード・タイムゾーン・ログイン画面"
 
@@ -172,8 +190,26 @@ msgstr ""
 "ウィンドウ・アイランドバー・外観・\n"
 "壁紙・キーボード・ワークスペース。"
 
+msgid "Alternar a coluna entre abas e empilhamento"
+msgstr "列をタブ表示と積み重ねで切り替え"
+
+msgid "Alternar a extensão principal da coluna"
+msgstr "列の基本幅を切り替え"
+
+msgid "Alternar a extensão principal da coluna (inverso)"
+msgstr "列の基本幅を切り替え（逆順）"
+
+msgid "Alternar entre as abas"
+msgstr "タブを切り替え"
+
+msgid "Alternar janela flutuante"
+msgstr "ウィンドウのフローティングを切り替え"
+
 msgid "Alternar janelas"
 msgstr "ウィンドウを切り替え"
+
+msgid "Alternar maximização da janela"
+msgstr "ウィンドウの最大化を切り替え"
 
 msgid "Alternar modo de divisão"
 msgstr "分割モードを切り替え"
@@ -184,11 +220,20 @@ msgstr "フォーカスモードを切り替え"
 msgid "Alternar modo flutuante"
 msgstr "フローティング表示の切り替え"
 
+msgid "Alternar o foco entre janelas flutuantes"
+msgstr "フローティングウィンドウ間でフォーカスを切り替え"
+
 msgid "Alternar para a janela anterior"
 msgstr "前のウィンドウに切り替え"
 
+msgid "Alternar para a área de trabalho de 1 a 9"
+msgstr "ワークスペース 1〜9 へ切り替え"
+
 msgid "Alternar tela cheia"
 msgstr "全画面表示の切り替え"
+
+msgid "Alternar todas as janelas para flutuante"
+msgstr "すべてのウィンドウのフローティングを切り替え"
 
 msgid "Alternar área de trabalho"
 msgstr "ワークスペースを切り替え"
@@ -280,6 +325,9 @@ msgstr "VoidBR のキーボードショートカット"
 msgid "Atalhos do River"
 msgstr "River のショートカット"
 
+msgid "Atalhos do Umbriel"
+msgstr "Umbriel のショートカット"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River のショートカット"
 
@@ -312,6 +360,9 @@ msgstr "LVM ボリュームを有効にしています..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "間隔のオン / オフ"
+
+msgid "Ativar ou desativar a inibição de atalhos"
+msgstr "ショートカット無効化のオン / オフ"
 
 msgid "Ativar/Desativar mudo"
 msgstr "ミュートの切り替え"
@@ -520,6 +571,9 @@ msgstr "範囲のスクリーンショット"
 msgid "Captura salva"
 msgstr "スクリーンショットを保存しました"
 
+msgid "Capturar a tela"
+msgstr "画面をキャプチャ"
+
 msgid "Capturar a tela inteira"
 msgstr "画面全体をキャプチャ"
 
@@ -573,6 +627,9 @@ msgstr "シアン"
 
 msgid "Ciclar presets de proporção"
 msgstr "比率のプリセットを順に切り替え"
+
+msgid "Clique do meio na aba"
+msgstr "タブを中クリック"
 
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
 msgstr "画像をクリックするとすぐに適用されます（Esc で閉じる）"
@@ -922,6 +979,9 @@ msgstr "認証に失敗しました！"
 msgid "Fechar"
 msgstr "閉じる"
 
+msgid "Fechar a aba"
+msgstr "タブを閉じる"
+
 msgid "Fechar a janela"
 msgstr "ウィンドウを閉じる"
 
@@ -945,6 +1005,21 @@ msgstr "色の忠実度最大"
 
 msgid "Fiel à imagem"
 msgstr "画像に忠実"
+
+msgid "Fixar ou desafixar a janela"
+msgstr "ウィンドウを固定 / 固定解除"
+
+msgid "Focar a aba anterior"
+msgstr "前のタブにフォーカス"
+
+msgid "Focar a próxima aba"
+msgstr "次のタブにフォーカス"
+
+msgid "Focar a próxima janela"
+msgstr "次のウィンドウにフォーカス"
+
+msgid "Focar a próxima janela da área temporária"
+msgstr "スクラッチパッドの次のウィンドウにフォーカス"
 
 msgid "Foco"
 msgstr "フォーカス"
@@ -984,6 +1059,9 @@ msgstr "壁紙ギャラリー"
 
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr "~/.config/sway/config.d/10-voidbr-keyboard.conf を作成し、変わっていれば sway を再読み込みします"
+
+msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)"
+msgstr "~/.config/umbriel/voidbr-keyboard.toml を生成（Umbriel が自動で再読み込み）"
 
 msgid "Geral"
 msgstr "全般"
@@ -1071,6 +1149,9 @@ msgstr "メニューとプログラムの言語です。キーボードとタイ
 
 msgid "Idioma gravado em %s: %s"
 msgstr "言語を %s に保存しました: %s"
+
+msgid "Idioma, teclado e fuso horário do sistema"
+msgstr "システムの言語・キーボード・タイムゾーン"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "言語・キーボード・タイムゾーン・ログイン画面"
@@ -1192,6 +1273,12 @@ msgstr "ウィンドウ・アイランドバー・外観・壁紙・キーボー
 msgid "Janelas…"
 msgstr "ウィンドウ…"
 
+msgid "Juntar a janela à coluna da direita (vira aba)"
+msgstr "ウィンドウを右の列に結合（タブになる）"
+
+msgid "Juntar a janela à coluna da esquerda (vira aba)"
+msgstr "ウィンドウを左の列に結合（タブになる）"
+
 msgid "Já existe uma gravação em andamento"
 msgstr "すでに録画中です"
 
@@ -1295,6 +1382,9 @@ msgstr "最大化 / 元に戻す"
 msgid "Maximizar / restaurar a janela"
 msgstr "ウィンドウの最大化 / 元に戻す"
 
+msgid "Maximizar a janela até as bordas"
+msgstr "ウィンドウを端まで最大化"
+
 msgid "Memória"
 msgstr "メモリー"
 
@@ -1337,8 +1427,14 @@ msgstr "最小化"
 msgid "Minimizar janela"
 msgstr "ウィンドウを最小化"
 
+msgid "Mod + ? ou /"
+msgstr "Mod + ? または /"
+
 msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
 msgstr "Mod = Super · ~/.config/river/init から読み込み · 任意のキーで閉じる"
+
+msgid "Mod = Super · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · 任意のキーで閉じる"
 
 msgid "Modo"
 msgstr "モード"
@@ -1430,8 +1526,17 @@ msgstr "デスクトップを表示"
 msgid "Mostrar o nome ao trocar"
 msgstr "切り替え時に名前を表示"
 
+msgid "Mostrar ou ocultar a visão geral"
+msgstr "オーバービューを表示 / 非表示"
+
+msgid "Mostrar ou ocultar a área temporária"
+msgstr "スクラッチパッドを表示 / 非表示"
+
 msgid "Mostrar ou ocultar este guia"
 msgstr "この一覧を表示 / 非表示"
+
+msgid "Mostrar ou ocultar este guia de atalhos"
+msgstr "このショートカット一覧を表示 / 非表示"
 
 msgid "Mostrar senha"
 msgstr "パスワードを表示"
@@ -1445,11 +1550,23 @@ msgstr "マウスとタッチパッド"
 msgid "Mover Janelas"
 msgstr "ウィンドウの移動"
 
+msgid "Mover a coluna para a direita"
+msgstr "列を右へ移動"
+
+msgid "Mover a coluna para a esquerda"
+msgstr "列を左へ移動"
+
 msgid "Mover a janela (arrastar)"
 msgstr "ウィンドウを移動（ドラッグ）"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "ウィンドウをワークスペースへ移動"
+
+msgid "Mover a janela para baixo"
+msgstr "ウィンドウを下へ移動"
+
+msgid "Mover a janela para cima"
+msgstr "ウィンドウを上へ移動"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "ウィンドウを別のワークスペースへ移動"
@@ -1490,11 +1607,29 @@ msgstr "ウィンドウを左へ"
 msgid "Mover janela para a área de trabalho"
 msgstr "ウィンドウをワークスペースへ移動"
 
+msgid "Mover janela para a área de trabalho de 1 a 9"
+msgstr "ウィンドウをワークスペース 1〜9 へ移動"
+
+msgid "Mover janela para a área temporária"
+msgstr "ウィンドウをスクラッチパッドへ移動"
+
 msgid "Mover janela para baixo"
 msgstr "ウィンドウを下へ"
 
 msgid "Mover janela para cima"
 msgstr "ウィンドウを上へ"
+
+msgid "Mover o foco para a direita"
+msgstr "フォーカスを右へ"
+
+msgid "Mover o foco para a esquerda"
+msgstr "フォーカスを左へ"
+
+msgid "Mover o foco para baixo"
+msgstr "フォーカスを下へ"
+
+msgid "Mover o foco para cima"
+msgstr "フォーカスを上へ"
 
 msgid "Mover o foco para outro monitor"
 msgstr "別のモニターへフォーカスを移動"
@@ -1540,6 +1675,9 @@ msgstr "既知のモジュールが見つかりませんでした。"
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "使用できるタブがありません: voidbr-utils と voidbr-sddm-themes をインストールしてください。"
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils."
+msgstr "利用できるタブがありません。voidbr-utils をインストールしてください。"
 
 msgid "Nenhuma imagem em %s"
 msgstr "%s に画像がありません"
@@ -1763,6 +1901,12 @@ msgstr "次のトラック"
 msgid "Próxima janela"
 msgstr "次のウィンドウ"
 
+msgid "Puxar a janela da direita para esta coluna"
+msgstr "右のウィンドウをこの列に取り込む"
+
+msgid "Puxar a janela da esquerda para esta coluna"
+msgstr "左のウィンドウをこの列に取り込む"
+
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "準備ができたら exit と入力して起動を続行してください。"
 
@@ -1838,6 +1982,9 @@ msgstr "解像度・Hz・倍率 — %s に保存"
 msgid "Restaurar"
 msgstr "戻す"
 
+msgid "Restaurar janela da área temporária"
+msgstr "スクラッチパッドからウィンドウを戻す"
+
 msgid "Restaurar janela minimizada"
 msgstr "最小化したウィンドウを元に戻す"
 
@@ -1864,6 +2011,9 @@ msgstr "スマートフォンのような逆方向スクロール。"
 
 msgid "Rolagem natural"
 msgstr "ナチュラルスクロール"
+
+msgid "Rolar sobre as abas"
+msgstr "タブの上でスクロール"
 
 msgid "Roxo"
 msgstr "紫"
@@ -2075,6 +2225,9 @@ msgstr "キーボード"
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME のキーボード: %s"
 
+msgid "Teclado do Umbriel: %s"
+msgstr "Umbriel のキーボード: %s"
+
 msgid "Teclado do X11: %s"
 msgstr "X11 のキーボード: %s"
 
@@ -2155,6 +2308,12 @@ msgstr "端末（foot）"
 
 msgid "Tipo de sessão"
 msgstr "セッションの種類"
+
+msgid "Tirar a janela da aba, para a direita"
+msgstr "ウィンドウをタブから右へ出す"
+
+msgid "Tirar a janela da aba, para a esquerda"
+msgstr "ウィンドウをタブから左へ出す"
 
 msgid "Tocar para clicar"
 msgstr "タップでクリック"
@@ -2261,6 +2420,9 @@ msgstr ""
 "使い方: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+msgstr "使い方: voidbr-umbriel-tweaks [--aba regiao]"
+
 msgid "Usuário"
 msgstr "ユーザー"
 
@@ -2311,6 +2473,9 @@ msgstr "GTK アプリ（Thunar・Firefox・このアプリ…）の見た目で�
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "GTK アプリ（Thunar・Firefox・このアプリ…）の見た目です。xsettingsd 経由で X11 アプリにも反映されます。"
+
+msgid "Visão geral"
+msgstr "オーバービュー"
 
 msgid "VoidBR"
 msgstr "VoidBR"
@@ -2461,6 +2626,9 @@ msgstr "カラフルなアクセント、中間色の背景"
 
 msgid "dois botões"
 msgstr "2 つのボタン"
+
+msgid "duplo clique direito"
+msgstr "右ダブルクリック"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "省電力 / バランス / パフォーマンス"
@@ -2690,6 +2858,9 @@ msgstr "クリップボード"
 
 msgid "Área principal"
 msgstr "メイン領域"
+
+msgid "Área temporária"
+msgstr "スクラッチパッド"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "この倍率での有効領域: %s × %s"

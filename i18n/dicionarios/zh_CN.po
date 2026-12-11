@@ -88,6 +88,9 @@ msgstr "开机时输入密码的界面。对所有用户生效，需要管理员
 msgid "ARQUIVO"
 msgstr "文件"
 
+msgid "Abas"
+msgstr "标签页"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "在窗口中打开主题，不会退出会话。关闭窗口即可返回。"
 
@@ -100,11 +103,17 @@ msgstr "打开应用启动器"
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "打开 VoidBR Sway Tweaks"
 
+msgid "Abrir o lançador de aplicativos do Noctalia"
+msgstr "打开 Noctalia 应用启动器"
+
 msgid "Abrir o menu dos modos de janelas"
 msgstr "打开窗口布局菜单"
 
 msgid "Abrir o terminal"
 msgstr "打开终端"
+
+msgid "Abrir o terminal foot"
+msgstr "打开 foot 终端"
 
 msgid "Abrir terminal"
 msgstr "打开终端"
@@ -160,6 +169,15 @@ msgstr ""
 "语言、键盘、时区\n"
 "和登录界面。"
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"VoidBR 的 Umbriel 设置：\n"
+"系统语言、键盘\n"
+"和时区。"
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 设置：语言、键盘、时区和登录界面"
 
@@ -172,8 +190,26 @@ msgstr ""
 "窗口、岛式栏、外观、\n"
 "壁纸、键盘和工作区。"
 
+msgid "Alternar a coluna entre abas e empilhamento"
+msgstr "在标签页和堆叠之间切换列"
+
+msgid "Alternar a extensão principal da coluna"
+msgstr "切换列的主宽度"
+
+msgid "Alternar a extensão principal da coluna (inverso)"
+msgstr "切换列的主宽度（反向）"
+
+msgid "Alternar entre as abas"
+msgstr "在标签页之间切换"
+
+msgid "Alternar janela flutuante"
+msgstr "切换窗口浮动"
+
 msgid "Alternar janelas"
 msgstr "切换窗口"
+
+msgid "Alternar maximização da janela"
+msgstr "切换窗口最大化"
 
 msgid "Alternar modo de divisão"
 msgstr "切换分割模式"
@@ -184,11 +220,20 @@ msgstr "切换焦点模式"
 msgid "Alternar modo flutuante"
 msgstr "切换浮动模式"
 
+msgid "Alternar o foco entre janelas flutuantes"
+msgstr "在浮动窗口之间切换焦点"
+
 msgid "Alternar para a janela anterior"
 msgstr "切换到上一个窗口"
 
+msgid "Alternar para a área de trabalho de 1 a 9"
+msgstr "切换到工作区 1 到 9"
+
 msgid "Alternar tela cheia"
 msgstr "切换全屏"
+
+msgid "Alternar todas as janelas para flutuante"
+msgstr "切换所有窗口为浮动"
 
 msgid "Alternar área de trabalho"
 msgstr "切换工作区"
@@ -280,6 +325,9 @@ msgstr "VoidBR 键盘快捷键"
 msgid "Atalhos do River"
 msgstr "River 快捷键"
 
+msgid "Atalhos do Umbriel"
+msgstr "Umbriel 快捷键"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River 快捷键"
 
@@ -312,6 +360,9 @@ msgstr "正在激活 LVM 卷..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "启用 / 禁用间距"
+
+msgid "Ativar ou desativar a inibição de atalhos"
+msgstr "开启或关闭快捷键抑制"
 
 msgid "Ativar/Desativar mudo"
 msgstr "静音/取消静音"
@@ -520,6 +571,9 @@ msgstr "截取一个区域"
 msgid "Captura salva"
 msgstr "截图已保存"
 
+msgid "Capturar a tela"
+msgstr "截屏"
+
 msgid "Capturar a tela inteira"
 msgstr "截取全屏"
 
@@ -573,6 +627,9 @@ msgstr "青色"
 
 msgid "Ciclar presets de proporção"
 msgstr "循环切换预设比例"
+
+msgid "Clique do meio na aba"
+msgstr "在标签页上点击中键"
 
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
 msgstr "点击图片即可立即应用（按 Esc 关闭）"
@@ -922,6 +979,9 @@ msgstr "身份验证失败！"
 msgid "Fechar"
 msgstr "关闭"
 
+msgid "Fechar a aba"
+msgstr "关闭标签页"
+
 msgid "Fechar a janela"
 msgstr "关闭窗口"
 
@@ -945,6 +1005,21 @@ msgstr "最高色彩还原"
 
 msgid "Fiel à imagem"
 msgstr "忠于图片"
+
+msgid "Fixar ou desafixar a janela"
+msgstr "固定或取消固定窗口"
+
+msgid "Focar a aba anterior"
+msgstr "聚焦上一个标签页"
+
+msgid "Focar a próxima aba"
+msgstr "聚焦下一个标签页"
+
+msgid "Focar a próxima janela"
+msgstr "聚焦下一个窗口"
+
+msgid "Focar a próxima janela da área temporária"
+msgstr "聚焦暂存区的下一个窗口"
 
 msgid "Foco"
 msgstr "焦点"
@@ -984,6 +1059,9 @@ msgstr "壁纸库"
 
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr "生成 ~/.config/sway/config.d/10-voidbr-keyboard.conf，有变化时重新加载 sway"
+
+msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)"
+msgstr "生成 ~/.config/umbriel/voidbr-keyboard.toml（Umbriel 自动重新加载）"
 
 msgid "Geral"
 msgstr "常规"
@@ -1071,6 +1149,9 @@ msgstr "菜单和程序的语言。键盘和时区不会随之改变。"
 
 msgid "Idioma gravado em %s: %s"
 msgstr "语言已写入 %s：%s"
+
+msgid "Idioma, teclado e fuso horário do sistema"
+msgstr "系统语言、键盘和时区"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "语言、键盘、时区和登录界面"
@@ -1192,6 +1273,12 @@ msgstr "窗口、岛式栏、外观、壁纸、键盘和工作区"
 msgid "Janelas…"
 msgstr "窗口…"
 
+msgid "Juntar a janela à coluna da direita (vira aba)"
+msgstr "将窗口并入右侧列（成为标签页）"
+
+msgid "Juntar a janela à coluna da esquerda (vira aba)"
+msgstr "将窗口并入左侧列（成为标签页）"
+
 msgid "Já existe uma gravação em andamento"
 msgstr "已有录制正在进行"
 
@@ -1295,6 +1382,9 @@ msgstr "最大化 / 还原"
 msgid "Maximizar / restaurar a janela"
 msgstr "最大化 / 还原窗口"
 
+msgid "Maximizar a janela até as bordas"
+msgstr "将窗口最大化到边缘"
+
 msgid "Memória"
 msgstr "内存"
 
@@ -1337,8 +1427,14 @@ msgstr "最小化"
 msgid "Minimizar janela"
 msgstr "最小化窗口"
 
+msgid "Mod + ? ou /"
+msgstr "Mod + ? 或 /"
+
 msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
 msgstr "Mod = Super · 读取自 ~/.config/river/init · 按任意键关闭"
+
+msgid "Mod = Super · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · 按任意键关闭"
 
 msgid "Modo"
 msgstr "模式"
@@ -1430,8 +1526,17 @@ msgstr "显示桌面"
 msgid "Mostrar o nome ao trocar"
 msgstr "切换时显示名称"
 
+msgid "Mostrar ou ocultar a visão geral"
+msgstr "显示或隐藏概览"
+
+msgid "Mostrar ou ocultar a área temporária"
+msgstr "显示或隐藏暂存区"
+
 msgid "Mostrar ou ocultar este guia"
 msgstr "显示或隐藏本指南"
+
+msgid "Mostrar ou ocultar este guia de atalhos"
+msgstr "显示或隐藏本快捷键指南"
 
 msgid "Mostrar senha"
 msgstr "显示密码"
@@ -1445,11 +1550,23 @@ msgstr "鼠标和触摸板"
 msgid "Mover Janelas"
 msgstr "移动窗口"
 
+msgid "Mover a coluna para a direita"
+msgstr "将列向右移动"
+
+msgid "Mover a coluna para a esquerda"
+msgstr "将列向左移动"
+
 msgid "Mover a janela (arrastar)"
 msgstr "移动窗口（拖动）"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "将窗口移到工作区"
+
+msgid "Mover a janela para baixo"
+msgstr "将窗口向下移动"
+
+msgid "Mover a janela para cima"
+msgstr "将窗口向上移动"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "将窗口移到另一个工作区"
@@ -1490,11 +1607,29 @@ msgstr "窗口左移"
 msgid "Mover janela para a área de trabalho"
 msgstr "将窗口移到工作区"
 
+msgid "Mover janela para a área de trabalho de 1 a 9"
+msgstr "将窗口移到工作区 1 到 9"
+
+msgid "Mover janela para a área temporária"
+msgstr "将窗口移到暂存区"
+
 msgid "Mover janela para baixo"
 msgstr "窗口下移"
 
 msgid "Mover janela para cima"
 msgstr "窗口上移"
+
+msgid "Mover o foco para a direita"
+msgstr "焦点向右移动"
+
+msgid "Mover o foco para a esquerda"
+msgstr "焦点向左移动"
+
+msgid "Mover o foco para baixo"
+msgstr "焦点向下移动"
+
+msgid "Mover o foco para cima"
+msgstr "焦点向上移动"
 
 msgid "Mover o foco para outro monitor"
 msgstr "将焦点移到另一个显示器"
@@ -1540,6 +1675,9 @@ msgstr "未找到任何已知模块。"
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "没有可用的标签页：请安装 voidbr-utils 和 voidbr-sddm-themes。"
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils."
+msgstr "没有可用的标签页：请安装 voidbr-utils。"
 
 msgid "Nenhuma imagem em %s"
 msgstr "%s 中没有图片"
@@ -1763,6 +1901,12 @@ msgstr "下一曲"
 msgid "Próxima janela"
 msgstr "下一个窗口"
 
+msgid "Puxar a janela da direita para esta coluna"
+msgstr "将右侧窗口拉入此列"
+
+msgid "Puxar a janela da esquerda para esta coluna"
+msgstr "将左侧窗口拉入此列"
+
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "准备好后，输入 exit 继续启动。"
 
@@ -1838,6 +1982,9 @@ msgstr "分辨率、Hz 和缩放 — 保存在 %s"
 msgid "Restaurar"
 msgstr "恢复"
 
+msgid "Restaurar janela da área temporária"
+msgstr "从暂存区恢复窗口"
+
 msgid "Restaurar janela minimizada"
 msgstr "还原最小化的窗口"
 
@@ -1864,6 +2011,9 @@ msgstr "反向滚动，像手机一样。"
 
 msgid "Rolagem natural"
 msgstr "自然滚动"
+
+msgid "Rolar sobre as abas"
+msgstr "在标签页上滚动"
 
 msgid "Roxo"
 msgstr "紫色"
@@ -2075,6 +2225,9 @@ msgstr "键盘"
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME 键盘：%s"
 
+msgid "Teclado do Umbriel: %s"
+msgstr "Umbriel 键盘：%s"
+
 msgid "Teclado do X11: %s"
 msgstr "X11 键盘：%s"
 
@@ -2155,6 +2308,12 @@ msgstr "终端（foot）"
 
 msgid "Tipo de sessão"
 msgstr "会话类型"
+
+msgid "Tirar a janela da aba, para a direita"
+msgstr "将窗口移出标签页，向右"
+
+msgid "Tirar a janela da aba, para a esquerda"
+msgstr "将窗口移出标签页，向左"
 
 msgid "Tocar para clicar"
 msgstr "轻触点击"
@@ -2261,6 +2420,9 @@ msgstr ""
 "用法：voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+msgstr "用法：voidbr-umbriel-tweaks [--aba regiao]"
+
 msgid "Usuário"
 msgstr "用户"
 
@@ -2311,6 +2473,9 @@ msgstr "GTK 应用（Thunar、Firefox、本应用…）的外观。也会通过 
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "GTK 应用（Thunar、Firefox、本应用…）的外观。也会通过 xsettingsd 作用于 X11 应用。"
+
+msgid "Visão geral"
+msgstr "概览"
 
 msgid "VoidBR"
 msgstr "VoidBR"
@@ -2461,6 +2626,9 @@ msgstr "彩色强调，中性背景"
 
 msgid "dois botões"
 msgstr "两个按钮"
+
+msgid "duplo clique direito"
+msgstr "右键双击"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "节能 / 平衡 / 性能"
@@ -2690,6 +2858,9 @@ msgstr "剪贴板"
 
 msgid "Área principal"
 msgstr "主区域"
+
+msgid "Área temporária"
+msgstr "暂存区"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "此缩放下的可用区域：%s × %s"

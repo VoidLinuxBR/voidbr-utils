@@ -88,6 +88,9 @@ msgstr "Экран, на котором вводится пароль при в�
 msgid "ARQUIVO"
 msgstr "ФАЙЛ"
 
+msgid "Abas"
+msgstr "Вкладки"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Открывает тему в окне, не выходя из сеанса. Закройте окно, чтобы вернуться."
 
@@ -100,11 +103,17 @@ msgstr "Открыть запуск приложений"
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Открыть VoidBR Sway Tweaks"
 
+msgid "Abrir o lançador de aplicativos do Noctalia"
+msgstr "Открыть лаунчер приложений Noctalia"
+
 msgid "Abrir o menu dos modos de janelas"
 msgstr "Открыть меню расположения окон"
 
 msgid "Abrir o terminal"
 msgstr "Открыть терминал"
+
+msgid "Abrir o terminal foot"
+msgstr "Открыть терминал foot"
 
 msgid "Abrir terminal"
 msgstr "Открыть терминал"
@@ -160,6 +169,15 @@ msgstr ""
 "язык, клавиатура, часовой пояс\n"
 "и экран входа."
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Настройки VoidBR для Umbriel:\n"
+"язык, клавиатура и часовой пояс\n"
+"системы."
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "Настройки VoidBR: язык, клавиатура, часовой пояс и экран входа"
 
@@ -172,8 +190,26 @@ msgstr ""
 "окна, панель-остров, внешний вид,\n"
 "обои, клавиатура и рабочие столы."
 
+msgid "Alternar a coluna entre abas e empilhamento"
+msgstr "Переключить столбец между вкладками и стопкой"
+
+msgid "Alternar a extensão principal da coluna"
+msgstr "Переключить основную ширину столбца"
+
+msgid "Alternar a extensão principal da coluna (inverso)"
+msgstr "Переключить основную ширину столбца (в обратном порядке)"
+
+msgid "Alternar entre as abas"
+msgstr "Переключение между вкладками"
+
+msgid "Alternar janela flutuante"
+msgstr "Плавающее окно вкл./выкл."
+
 msgid "Alternar janelas"
 msgstr "Переключить окна"
+
+msgid "Alternar maximização da janela"
+msgstr "Развернуть / восстановить окно"
 
 msgid "Alternar modo de divisão"
 msgstr "Переключить режим разделения"
@@ -184,11 +220,20 @@ msgstr "Переключить режим фокуса"
 msgid "Alternar modo flutuante"
 msgstr "Переключить плавающий режим"
 
+msgid "Alternar o foco entre janelas flutuantes"
+msgstr "Переключать фокус между плавающими окнами"
+
 msgid "Alternar para a janela anterior"
 msgstr "Переключиться на предыдущее окно"
 
+msgid "Alternar para a área de trabalho de 1 a 9"
+msgstr "Перейти на рабочий стол 1–9"
+
 msgid "Alternar tela cheia"
 msgstr "Переключить полноэкранный режим"
+
+msgid "Alternar todas as janelas para flutuante"
+msgstr "Сделать все окна плавающими / вернуть"
 
 msgid "Alternar área de trabalho"
 msgstr "Переключить рабочий стол"
@@ -280,6 +325,9 @@ msgstr "Сочетания клавиш VoidBR"
 msgid "Atalhos do River"
 msgstr "Горячие клавиши River"
 
+msgid "Atalhos do Umbriel"
+msgstr "Горячие клавиши Umbriel"
+
 msgid "Atalhos do VoidBR River"
 msgstr "Горячие клавиши VoidBR River"
 
@@ -312,6 +360,9 @@ msgstr "Активация томов LVM..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "Включить / выключить отступы"
+
+msgid "Ativar ou desativar a inibição de atalhos"
+msgstr "Включить или отключить блокировку горячих клавиш"
 
 msgid "Ativar/Desativar mudo"
 msgstr "Выключить/включить звук"
@@ -520,6 +571,9 @@ msgstr "Снимок области"
 msgid "Captura salva"
 msgstr "Снимок сохранён"
 
+msgid "Capturar a tela"
+msgstr "Снимок экрана"
+
 msgid "Capturar a tela inteira"
 msgstr "Снимок всего экрана"
 
@@ -573,6 +627,9 @@ msgstr "Голубой"
 
 msgid "Ciclar presets de proporção"
 msgstr "Перебор заданных пропорций"
+
+msgid "Clique do meio na aba"
+msgstr "Средний щелчок по вкладке"
 
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
 msgstr "Нажмите на изображение, чтобы сразу применить его (или Esc, чтобы закрыть)"
@@ -922,6 +979,9 @@ msgstr "Ошибка аутентификации!"
 msgid "Fechar"
 msgstr "Закрыть"
 
+msgid "Fechar a aba"
+msgstr "Закрыть вкладку"
+
 msgid "Fechar a janela"
 msgstr "Закрыть окно"
 
@@ -945,6 +1005,21 @@ msgstr "Максимальная точность цветов"
 
 msgid "Fiel à imagem"
 msgstr "Как на изображении"
+
+msgid "Fixar ou desafixar a janela"
+msgstr "Закрепить или открепить окно"
+
+msgid "Focar a aba anterior"
+msgstr "Фокус на предыдущую вкладку"
+
+msgid "Focar a próxima aba"
+msgstr "Фокус на следующую вкладку"
+
+msgid "Focar a próxima janela"
+msgstr "Фокус на следующее окно"
+
+msgid "Focar a próxima janela da área temporária"
+msgstr "Фокус на следующее окно временной области"
 
 msgid "Foco"
 msgstr "Фокус"
@@ -984,6 +1059,9 @@ msgstr "Галерея обоев"
 
 msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
 msgstr "Создаёт ~/.config/sway/config.d/10-voidbr-keyboard.conf и перезагружает sway, если он изменился"
+
+msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)"
+msgstr "Создаёт ~/.config/umbriel/voidbr-keyboard.toml (Umbriel перезагружает сам)"
 
 msgid "Geral"
 msgstr "Общие"
@@ -1071,6 +1149,9 @@ msgstr "Язык меню и программ. Раскладка клавиат
 
 msgid "Idioma gravado em %s: %s"
 msgstr "Язык записан в %s: %s"
+
+msgid "Idioma, teclado e fuso horário do sistema"
+msgstr "Язык, клавиатура и часовой пояс системы"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Язык, клавиатура, часовой пояс и экран входа"
@@ -1192,6 +1273,12 @@ msgstr "Окна, панель-остров, внешний вид, обои, к
 msgid "Janelas…"
 msgstr "Окна…"
 
+msgid "Juntar a janela à coluna da direita (vira aba)"
+msgstr "Присоединить окно к правому столбцу (станет вкладкой)"
+
+msgid "Juntar a janela à coluna da esquerda (vira aba)"
+msgstr "Присоединить окно к левому столбцу (станет вкладкой)"
+
 msgid "Já existe uma gravação em andamento"
 msgstr "Запись уже идёт"
 
@@ -1295,6 +1382,9 @@ msgstr "Развернуть / восстановить"
 msgid "Maximizar / restaurar a janela"
 msgstr "Развернуть / восстановить окно"
 
+msgid "Maximizar a janela até as bordas"
+msgstr "Развернуть окно до краёв"
+
 msgid "Memória"
 msgstr "Память"
 
@@ -1337,8 +1427,14 @@ msgstr "Свернуть"
 msgid "Minimizar janela"
 msgstr "Свернуть окно"
 
+msgid "Mod + ? ou /"
+msgstr "Mod + ? или /"
+
 msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
 msgstr "Mod = Super · из ~/.config/river/init · нажмите любую клавишу, чтобы закрыть"
+
+msgid "Mod = Super · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · нажмите любую клавишу, чтобы закрыть"
 
 msgid "Modo"
 msgstr "Режим"
@@ -1430,8 +1526,17 @@ msgstr "Показать рабочий стол"
 msgid "Mostrar o nome ao trocar"
 msgstr "Показывать имя при переключении"
 
+msgid "Mostrar ou ocultar a visão geral"
+msgstr "Показать или скрыть обзор"
+
+msgid "Mostrar ou ocultar a área temporária"
+msgstr "Показать или скрыть временную область"
+
 msgid "Mostrar ou ocultar este guia"
 msgstr "Показать или скрыть эту справку"
+
+msgid "Mostrar ou ocultar este guia de atalhos"
+msgstr "Показать или скрыть эту справку по горячим клавишам"
 
 msgid "Mostrar senha"
 msgstr "Показать пароль"
@@ -1445,11 +1550,23 @@ msgstr "Мышь и тачпад"
 msgid "Mover Janelas"
 msgstr "Перемещение окон"
 
+msgid "Mover a coluna para a direita"
+msgstr "Переместить столбец вправо"
+
+msgid "Mover a coluna para a esquerda"
+msgstr "Переместить столбец влево"
+
 msgid "Mover a janela (arrastar)"
 msgstr "Переместить окно (перетаскивание)"
 
 msgid "Mover a janela para a área de trabalho"
 msgstr "Переместить окно на рабочий стол"
+
+msgid "Mover a janela para baixo"
+msgstr "Переместить окно вниз"
+
+msgid "Mover a janela para cima"
+msgstr "Переместить окно вверх"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "Переместить окно на другой рабочий стол"
@@ -1490,11 +1607,29 @@ msgstr "Окно влево"
 msgid "Mover janela para a área de trabalho"
 msgstr "Переместить окно на рабочий стол"
 
+msgid "Mover janela para a área de trabalho de 1 a 9"
+msgstr "Переместить окно на рабочий стол 1–9"
+
+msgid "Mover janela para a área temporária"
+msgstr "Переместить окно во временную область"
+
 msgid "Mover janela para baixo"
 msgstr "Окно вниз"
 
 msgid "Mover janela para cima"
 msgstr "Окно вверх"
+
+msgid "Mover o foco para a direita"
+msgstr "Фокус вправо"
+
+msgid "Mover o foco para a esquerda"
+msgstr "Фокус влево"
+
+msgid "Mover o foco para baixo"
+msgstr "Фокус вниз"
+
+msgid "Mover o foco para cima"
+msgstr "Фокус вверх"
 
 msgid "Mover o foco para outro monitor"
 msgstr "Перевести фокус на другой монитор"
@@ -1540,6 +1675,9 @@ msgstr "Ни один из известных модулей не найден."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "Нет доступных вкладок: установите voidbr-utils и voidbr-sddm-themes."
+
+msgid "Nenhuma aba disponível: instale o voidbr-utils."
+msgstr "Нет доступных вкладок: установите voidbr-utils."
 
 msgid "Nenhuma imagem em %s"
 msgstr "В %s нет изображений"
@@ -1763,6 +1901,12 @@ msgstr "Следующий трек"
 msgid "Próxima janela"
 msgstr "Следующее окно"
 
+msgid "Puxar a janela da direita para esta coluna"
+msgstr "Перетянуть правое окно в этот столбец"
+
+msgid "Puxar a janela da esquerda para esta coluna"
+msgstr "Перетянуть левое окно в этот столбец"
+
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "Когда будете готовы, введите exit, чтобы продолжить загрузку."
 
@@ -1838,6 +1982,9 @@ msgstr "Разрешение, Гц и масштаб — сохраняются 
 msgid "Restaurar"
 msgstr "Восстановить"
 
+msgid "Restaurar janela da área temporária"
+msgstr "Вернуть окно из временной области"
+
 msgid "Restaurar janela minimizada"
 msgstr "Восстановить свёрнутое окно"
 
@@ -1864,6 +2011,9 @@ msgstr "Обратная прокрутка, как на телефоне."
 
 msgid "Rolagem natural"
 msgstr "Естественная прокрутка"
+
+msgid "Rolar sobre as abas"
+msgstr "Прокрутка над вкладками"
 
 msgid "Roxo"
 msgstr "Фиолетовый"
@@ -2075,6 +2225,9 @@ msgstr "Клавиатура"
 msgid "Teclado do GNOME: %s"
 msgstr "Клавиатура GNOME: %s"
 
+msgid "Teclado do Umbriel: %s"
+msgstr "Клавиатура Umbriel: %s"
+
 msgid "Teclado do X11: %s"
 msgstr "Клавиатура X11: %s"
 
@@ -2155,6 +2308,12 @@ msgstr "Терминал (foot)"
 
 msgid "Tipo de sessão"
 msgstr "Тип сеанса"
+
+msgid "Tirar a janela da aba, para a direita"
+msgstr "Вынуть окно из вкладки вправо"
+
+msgid "Tirar a janela da aba, para a esquerda"
+msgstr "Вынуть окно из вкладки влево"
 
 msgid "Tocar para clicar"
 msgstr "Касание как щелчок"
@@ -2261,6 +2420,9 @@ msgstr ""
 "Использование: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
+msgstr "Использование: voidbr-umbriel-tweaks [--aba regiao]"
+
 msgid "Usuário"
 msgstr "Пользователь"
 
@@ -2311,6 +2473,9 @@ msgstr "Вид приложений GTK (Thunar, Firefox, это приложе�
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "Вид приложений GTK (Thunar, Firefox, это приложение…). Действует и для приложений X11 через xsettingsd."
+
+msgid "Visão geral"
+msgstr "Обзор"
 
 msgid "VoidBR"
 msgstr "VoidBR"
@@ -2461,6 +2626,9 @@ msgstr "цветные акценты, нейтральный фон"
 
 msgid "dois botões"
 msgstr "две кнопки"
+
+msgid "duplo clique direito"
+msgstr "двойной правый щелчок"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "экономия / баланс / производительность"
@@ -2690,6 +2858,9 @@ msgstr "Буфер обмена"
 
 msgid "Área principal"
 msgstr "Основная область"
+
+msgid "Área temporária"
+msgstr "Временная область"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "Полезная область при этом масштабе: %s × %s"

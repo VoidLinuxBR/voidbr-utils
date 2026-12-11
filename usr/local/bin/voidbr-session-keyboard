@@ -9,8 +9,8 @@
 #  login e todas as sessões leem dele. Chamado no início de cada sessão.
 #  Void Linux / VoidBR focused
 #  Created: qui 10 dez 2026 23:59:20 -04
-#  Altered: qui 10 dez 2026 23:59:20 -04
-#  Updated: qui 10 dez 2026 23:59:20 -04
+#  Altered: sex 11 dez 2026 16:59:23 -04
+#  Updated: sex 11 dez 2026 16:59:23 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
@@ -52,7 +52,7 @@ type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 
 #system
 declare APP="${0##*/}"
-declare _VERSION_="0.01.00-20261210"
+declare _VERSION_="0.01.01-20261211"
 declare APPDESC
 APPDESC="$(gettext "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf")"
 declare TELEGRAM_URL="https://t.me/voidlinux_br"
@@ -113,6 +113,7 @@ sh_usage() {
 		  ${green}gnome${reset}           $(gettext "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)")
 		  ${green}x11${reset}             $(gettext "Aplica com setxkbmap")
 		  ${green}xfce${reset}            $(gettext "Wayland: environment do labwc do XFCE; X11: setxkbmap")
+		  ${green}umbriel${reset}         $(gettext "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)")
 		  ${green}-s, --show${reset}      $(gettext "Mostra o teclado lido do /etc/rc.conf")
 		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
 		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
@@ -259,6 +260,31 @@ sh_gnome() {
 		log_ok "$(printf "$(gettext "Teclado do GNOME: %s")" "$(sh_resumo)")"
 }
 
+# Umbriel: o config.toml do skel inclui este arquivo em [include.optional]; o
+# Umbriel vigia o arquivo e recarrega sozinho quando ele é criado ou muda. O
+# config.toml não pode ter layout/variant/model/options em [input.keyboard]:
+# no Umbriel o arquivo principal ganha do incluído.
+sh_umbriel() {
+	local file="$XDG_CONFIG_HOME/umbriel/voidbr-keyboard.toml" novo
+	if ! sh_ler_rcconf; then
+		# sem teclado no /etc/rc.conf: o Umbriel usa o padrão dele (XKB_DEFAULT_* ou us)
+		rm -f "$file"
+		return 0
+	fi
+	novo="# Gerado pelo voidbr-session-keyboard a partir do /etc/rc.conf. Não edite:
+# para trocar o teclado use a aba Idioma e região do app de ajustes
+# ou: sudo voidbr-keyboard <KEYMAP>
+[input.keyboard]
+layout = \"$XKB_LAYOUT\"
+variant = \"$XKB_VARIANT\"
+model = \"${XKB_MODEL:-pc105}\"
+options = \"$XKB_OPTIONS\""
+	if sh_gravar_se_mudou "$file" "$novo"; then
+		log_ok "$(printf "$(gettext "Teclado do Umbriel: %s")" "$(sh_resumo)")"
+	fi
+	return 0
+}
+
 sh_xfce() {
 	if [[ "$XDG_SESSION_TYPE" == "wayland" || -n "$WAYLAND_DISPLAY" ]]; then
 		# o "lock" impede o startxfce4 de refazer o environment a partir do /etc/vconsole.conf
@@ -308,6 +334,7 @@ main() {
 	gnome) sh_gnome ;;
 	x11) sh_x11 ;;
 	xfce) sh_xfce ;;
+	umbriel) sh_umbriel ;;
 	'') die "$(gettext "Informe a sessão (veja --help)")" ;;
 	*) die "$(printf "$(gettext "Sessão desconhecida: %s (veja --help)")" "$sessao")" ;;
 	esac
