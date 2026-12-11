@@ -73,6 +73,9 @@ msgstr "Apri il terminale"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "Imposta l'ora dell'orologio. Digita parte del nome della città per cercare."
 
+msgid "Ajustando relógio..."
+msgstr "Impostazione dell'orologio..."
+
 msgid "Ajuste na tela"
 msgstr "Adattamento allo schermo"
 
@@ -163,6 +166,9 @@ msgstr "Applica con setxkbmap"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "Applica alla sessione grafica la tastiera salvata in /etc/rc.conf"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "Applicazione delle impostazioni del kernel..."
+
 msgid "Aplicar as configurações"
 msgstr "Applica le impostazioni"
 
@@ -214,8 +220,23 @@ msgstr "Scorciatoie, finestre, tastiera, barra, tema, cursore, carattere e sfond
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "Attiva la lingua e la scrive in /etc/locale.conf (richiede root). Es.: en_US, es_ES, pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "Attivazione del RAID..."
+
+msgid "Ativando discos criptografados..."
+msgstr "Attivazione dei dischi cifrati..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "Attivazione dei dispositivi btrfs..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "Attivazione della lingua %s nel sistema..."
+
+msgid "Ativando swap..."
+msgstr "Attivazione dello swap..."
+
+msgid "Ativando volumes LVM..."
+msgstr "Attivazione dei volumi LVM..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "Attiva / disattiva la spaziatura"
@@ -412,6 +433,9 @@ msgstr "Screenshot e registrazione video"
 msgid "Carga do sistema"
 msgstr "Carico del sistema"
 
+msgid "Carregando módulos do kernel..."
+msgstr "Caricamento dei moduli del kernel..."
+
 msgid "Central VoidBR"
 msgstr "Centro VoidBR"
 
@@ -457,6 +481,15 @@ msgstr "Connesso"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Verifica e salvataggio della configurazione di Sway…"
 
+msgid "Configurando fonte do console..."
+msgstr "Configurazione del carattere della console..."
+
+msgid "Configurando rede local..."
+msgstr "Configurazione della rete locale..."
+
+msgid "Configurando teclado..."
+msgstr "Configurazione della tastiera..."
+
 msgid "Configurações"
 msgstr "Impostazioni"
 
@@ -484,6 +517,12 @@ msgstr "Colori presi dallo sfondo (Esc per annullare)"
 msgid "Cursor"
 msgstr "Cursore"
 
+msgid "Definindo fuso horário..."
+msgstr "Impostazione del fuso orario..."
+
+msgid "Definindo nome da máquina..."
+msgstr "Impostazione del nome della macchina..."
+
 msgid "Desconectada"
 msgstr "Disconnessa"
 
@@ -498,6 +537,9 @@ msgstr "Disattiva durante la digitazione"
 
 msgid "Desligar o computador"
 msgstr "Spegni"
+
+msgid "Detectando dispositivos..."
+msgstr "Rilevamento dei dispositivi..."
 
 msgid "Digite para pesquisar..."
 msgstr "Digita per cercare..."
@@ -892,6 +934,9 @@ msgstr "Immagini di voidbr-wallpapers e di ~/.local/share/backgrounds."
 msgid "Informe a sessão (veja --help)"
 msgstr "Indica la sessione (vedi --help)"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "Inizializzazione del generatore casuale..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "Installa il pacchetto necessario con:"
 
@@ -1096,6 +1141,15 @@ msgstr "Monitor: risoluzione, Hz e scala"
 
 msgid "Monocromático"
 msgstr "Monocromatico"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "Montaggio della radice in lettura e scrittura..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "Montaggio degli pseudo-filesystem..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "Montaggio dei filesystem..."
 
 msgid "Mosaico"
 msgstr "Affiancamento"
@@ -1405,6 +1459,9 @@ msgstr "Riempi (taglia l'eccesso)"
 
 msgid "Preferir modo escuro"
 msgstr "Preferisci la modalità scura"
+
+msgid "Preparando ZFS..."
+msgstr "Preparazione di ZFS..."
 
 msgid "Privacidade"
 msgstr "Privacy"
@@ -1875,6 +1932,9 @@ msgstr "Velocità del puntatore"
 
 msgid "Verde"
 msgstr "Verde"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "Controllo dei filesystem..."
 
 msgid "Vermelho"
 msgstr "Rosso"

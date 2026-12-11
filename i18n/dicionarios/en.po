@@ -73,6 +73,9 @@ msgstr "Open terminal"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "Sets the clock time. Type part of the city name to search."
 
+msgid "Ajustando relógio..."
+msgstr "Setting the clock..."
+
 msgid "Ajuste na tela"
 msgstr "Fit on screen"
 
@@ -163,6 +166,9 @@ msgstr "Applies with setxkbmap"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "Applies the keyboard saved in /etc/rc.conf to the graphical session"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "Applying kernel settings..."
+
 msgid "Aplicar as configurações"
 msgstr "Apply settings"
 
@@ -214,8 +220,23 @@ msgstr "Shortcuts, windows, keyboard, bar, theme, cursor, font and wallpaper go 
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "Enable the language and write it to /etc/locale.conf (requires root). E.g. en_US, es_ES, pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "Activating RAID..."
+
+msgid "Ativando discos criptografados..."
+msgstr "Activating encrypted disks..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "Activating btrfs devices..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "Enabling the %s language on the system..."
+
+msgid "Ativando swap..."
+msgstr "Activating swap..."
+
+msgid "Ativando volumes LVM..."
+msgstr "Activating LVM volumes..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "Enable / disable gaps"
@@ -412,6 +433,9 @@ msgstr "Screenshots and screen recording"
 msgid "Carga do sistema"
 msgstr "System load"
 
+msgid "Carregando módulos do kernel..."
+msgstr "Loading kernel modules..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR center"
 
@@ -457,6 +481,15 @@ msgstr "Connected"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Checking and saving the Sway configuration…"
 
+msgid "Configurando fonte do console..."
+msgstr "Setting up console font..."
+
+msgid "Configurando rede local..."
+msgstr "Setting up loopback network..."
+
+msgid "Configurando teclado..."
+msgstr "Setting up keyboard..."
+
 msgid "Configurações"
 msgstr "Settings"
 
@@ -484,6 +517,12 @@ msgstr "Colors taken from the wallpaper (Esc cancels)"
 msgid "Cursor"
 msgstr "Cursor"
 
+msgid "Definindo fuso horário..."
+msgstr "Setting the time zone..."
+
+msgid "Definindo nome da máquina..."
+msgstr "Setting the hostname..."
+
 msgid "Desconectada"
 msgstr "Disconnected"
 
@@ -498,6 +537,9 @@ msgstr "Disable while typing"
 
 msgid "Desligar o computador"
 msgstr "Shut down"
+
+msgid "Detectando dispositivos..."
+msgstr "Detecting devices..."
 
 msgid "Digite para pesquisar..."
 msgstr "Type to search..."
@@ -892,6 +934,9 @@ msgstr "Images from voidbr-wallpapers and ~/.local/share/backgrounds."
 msgid "Informe a sessão (veja --help)"
 msgstr "Specify the session (see --help)"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "Seeding the random number generator..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "Install the required package with:"
 
@@ -1096,6 +1141,15 @@ msgstr "Monitors: resolution, Hz and scale"
 
 msgid "Monocromático"
 msgstr "Monochrome"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "Mounting root read-write..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "Mounting pseudo-filesystems..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "Mounting filesystems..."
 
 msgid "Mosaico"
 msgstr "Tiling"
@@ -1405,6 +1459,9 @@ msgstr "Fill (crops the excess)"
 
 msgid "Preferir modo escuro"
 msgstr "Prefer dark mode"
+
+msgid "Preparando ZFS..."
+msgstr "Preparing ZFS..."
 
 msgid "Privacidade"
 msgstr "Privacy"
@@ -1875,6 +1932,9 @@ msgstr "Pointer speed"
 
 msgid "Verde"
 msgstr "Green"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "Checking filesystems..."
 
 msgid "Vermelho"
 msgstr "Red"

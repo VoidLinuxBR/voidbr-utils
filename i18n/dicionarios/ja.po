@@ -73,6 +73,9 @@ msgstr "端末を開く"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "時計の時刻を合わせます。都市名の一部を入力して検索できます。"
 
+msgid "Ajustando relógio..."
+msgstr "時計を合わせています..."
+
 msgid "Ajuste na tela"
 msgstr "画面への合わせ方"
 
@@ -163,6 +166,9 @@ msgstr "setxkbmap で適用します"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "/etc/rc.conf に保存されたキーボードをグラフィカルセッションに適用します"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "カーネルの設定を適用しています..."
+
 msgid "Aplicar as configurações"
 msgstr "設定を適用"
 
@@ -214,8 +220,23 @@ msgstr "ショートカット・ウィンドウ・キーボード・バー・テ
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "言語を有効にして /etc/locale.conf に保存（root が必要）。例: en_US, es_ES, pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "RAID を有効にしています..."
+
+msgid "Ativando discos criptografados..."
+msgstr "暗号化ディスクを有効にしています..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "btrfs デバイスを有効にしています..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "システムで言語 %s を有効にしています..."
+
+msgid "Ativando swap..."
+msgstr "スワップを有効にしています..."
+
+msgid "Ativando volumes LVM..."
+msgstr "LVM ボリュームを有効にしています..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "間隔のオン / オフ"
@@ -412,6 +433,9 @@ msgstr "スクリーンショットと画面録画"
 msgid "Carga do sistema"
 msgstr "システム負荷"
 
+msgid "Carregando módulos do kernel..."
+msgstr "カーネルモジュールを読み込んでいます..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR センター"
 
@@ -457,6 +481,15 @@ msgstr "接続済み"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway の設定を確認して保存しています…"
 
+msgid "Configurando fonte do console..."
+msgstr "コンソールのフォントを設定しています..."
+
+msgid "Configurando rede local..."
+msgstr "ローカルネットワークを設定しています..."
+
+msgid "Configurando teclado..."
+msgstr "キーボードを設定しています..."
+
 msgid "Configurações"
 msgstr "設定"
 
@@ -484,6 +517,12 @@ msgstr "壁紙から取った色（Esc でキャンセル）"
 msgid "Cursor"
 msgstr "カーソル"
 
+msgid "Definindo fuso horário..."
+msgstr "タイムゾーンを設定しています..."
+
+msgid "Definindo nome da máquina..."
+msgstr "ホスト名を設定しています..."
+
 msgid "Desconectada"
 msgstr "未接続"
 
@@ -498,6 +537,9 @@ msgstr "入力中は無効にする"
 
 msgid "Desligar o computador"
 msgstr "シャットダウン"
+
+msgid "Detectando dispositivos..."
+msgstr "デバイスを検出しています..."
 
 msgid "Digite para pesquisar..."
 msgstr "入力して検索..."
@@ -892,6 +934,9 @@ msgstr "voidbr-wallpapers と ~/.local/share/backgrounds の画像。"
 msgid "Informe a sessão (veja --help)"
 msgstr "セッションを指定してください（--help を参照）"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "乱数生成器を初期化しています..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "必要なパッケージを次のコマンドでインストールしてください:"
 
@@ -1096,6 +1141,15 @@ msgstr "モニター: 解像度・Hz・倍率"
 
 msgid "Monocromático"
 msgstr "モノクロ"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "ルートを読み書き可能でマウントしています..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "疑似ファイルシステムをマウントしています..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "ファイルシステムをマウントしています..."
 
 msgid "Mosaico"
 msgstr "タイル表示"
@@ -1405,6 +1459,9 @@ msgstr "全体に表示（はみ出しを切り取る）"
 
 msgid "Preferir modo escuro"
 msgstr "ダークモードを優先"
+
+msgid "Preparando ZFS..."
+msgstr "ZFS を準備しています..."
 
 msgid "Privacidade"
 msgstr "プライバシー"
@@ -1875,6 +1932,9 @@ msgstr "ポインターの速度"
 
 msgid "Verde"
 msgstr "グリーン"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "ファイルシステムを検査しています..."
 
 msgid "Vermelho"
 msgstr "レッド"

@@ -73,6 +73,9 @@ msgstr "開啟終端機"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "設定時鐘的時間。輸入城市名稱的一部分以搜尋。"
 
+msgid "Ajustando relógio..."
+msgstr "正在校正時鐘..."
+
 msgid "Ajuste na tela"
 msgstr "螢幕調整"
 
@@ -163,6 +166,9 @@ msgstr "用 setxkbmap 套用"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "將 /etc/rc.conf 中儲存的鍵盤套用到圖形工作階段"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "正在套用核心設定..."
+
 msgid "Aplicar as configurações"
 msgstr "套用設定"
 
@@ -214,8 +220,23 @@ msgstr "快速鍵、視窗、鍵盤、列、主題、游標、字型和桌布將
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "啟用語言並寫入 /etc/locale.conf（需要 root）。例如：en_US、es_ES、pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "正在啟用 RAID..."
+
+msgid "Ativando discos criptografados..."
+msgstr "正在啟用加密磁碟..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "正在啟用 btrfs 裝置..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "正在系統中啟用語言 %s..."
+
+msgid "Ativando swap..."
+msgstr "正在啟用置換空間..."
+
+msgid "Ativando volumes LVM..."
+msgstr "正在啟用 LVM 磁碟區..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "啟用 / 停用間距"
@@ -412,6 +433,9 @@ msgstr "截圖與螢幕錄影"
 msgid "Carga do sistema"
 msgstr "系統負載"
 
+msgid "Carregando módulos do kernel..."
+msgstr "正在載入核心模組..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR 中心"
 
@@ -457,6 +481,15 @@ msgstr "已連線"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "正在檢查並儲存 Sway 設定…"
 
+msgid "Configurando fonte do console..."
+msgstr "正在設定主控台字型..."
+
+msgid "Configurando rede local..."
+msgstr "正在設定本機網路..."
+
+msgid "Configurando teclado..."
+msgstr "正在設定鍵盤..."
+
 msgid "Configurações"
 msgstr "設定"
 
@@ -484,6 +517,12 @@ msgstr "從桌布擷取的顏色（Esc 取消）"
 msgid "Cursor"
 msgstr "游標"
 
+msgid "Definindo fuso horário..."
+msgstr "正在設定時區..."
+
+msgid "Definindo nome da máquina..."
+msgstr "正在設定主機名稱..."
+
 msgid "Desconectada"
 msgstr "未連線"
 
@@ -498,6 +537,9 @@ msgstr "打字時停用"
 
 msgid "Desligar o computador"
 msgstr "關機"
+
+msgid "Detectando dispositivos..."
+msgstr "正在偵測裝置..."
 
 msgid "Digite para pesquisar..."
 msgstr "輸入以搜尋..."
@@ -892,6 +934,9 @@ msgstr "來自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的圖片。"
 msgid "Informe a sessão (veja --help)"
 msgstr "請指定工作階段（請見 --help）"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "正在初始化亂數產生器..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "請用以下指令安裝所需的套件："
 
@@ -1096,6 +1141,15 @@ msgstr "顯示器：解析度、Hz 與縮放"
 
 msgid "Monocromático"
 msgstr "單色"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "正在以讀寫模式掛載根目錄..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "正在掛載虛擬檔案系統..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "正在掛載檔案系統..."
 
 msgid "Mosaico"
 msgstr "平鋪"
@@ -1405,6 +1459,9 @@ msgstr "填滿（裁掉多餘部分）"
 
 msgid "Preferir modo escuro"
 msgstr "偏好深色模式"
+
+msgid "Preparando ZFS..."
+msgstr "正在準備 ZFS..."
 
 msgid "Privacidade"
 msgstr "隱私"
@@ -1875,6 +1932,9 @@ msgstr "指標速度"
 
 msgid "Verde"
 msgstr "綠色"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "正在檢查檔案系統..."
 
 msgid "Vermelho"
 msgstr "紅色"

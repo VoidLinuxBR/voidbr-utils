@@ -73,6 +73,9 @@ msgstr "Terminal öffnen"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "Stellt die Uhrzeit ein. Zum Suchen einen Teil des Städtenamens tippen."
 
+msgid "Ajustando relógio..."
+msgstr "Uhr wird gestellt..."
+
 msgid "Ajuste na tela"
 msgstr "Anpassung an den Bildschirm"
 
@@ -163,6 +166,9 @@ msgstr "Übernimmt mit setxkbmap"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "Übernimmt die in /etc/rc.conf gespeicherte Tastatur in die grafische Sitzung"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "Kerneleinstellungen werden angewendet..."
+
 msgid "Aplicar as configurações"
 msgstr "Einstellungen anwenden"
 
@@ -214,8 +220,23 @@ msgstr "Tastenkürzel, Fenster, Tastatur, Leiste, Design, Mauszeiger, Schrift un
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "Sprache aktivieren und in /etc/locale.conf schreiben (root nötig). Z. B. en_US, es_ES, pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "RAID wird aktiviert..."
+
+msgid "Ativando discos criptografados..."
+msgstr "Verschlüsselte Laufwerke werden aktiviert..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "Btrfs-Geräte werden aktiviert..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "Sprache %s wird im System aktiviert..."
+
+msgid "Ativando swap..."
+msgstr "Swap wird aktiviert..."
+
+msgid "Ativando volumes LVM..."
+msgstr "LVM-Volumes werden aktiviert..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "Abstände ein- / ausschalten"
@@ -412,6 +433,9 @@ msgstr "Bildschirmfotos und Videoaufnahme"
 msgid "Carga do sistema"
 msgstr "Systemlast"
 
+msgid "Carregando módulos do kernel..."
+msgstr "Kernelmodule werden geladen..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR-Zentrale"
 
@@ -457,6 +481,15 @@ msgstr "Verbunden"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway-Konfiguration wird geprüft und gespeichert…"
 
+msgid "Configurando fonte do console..."
+msgstr "Konsolenschrift wird eingerichtet..."
+
+msgid "Configurando rede local..."
+msgstr "Lokales Netzwerk wird eingerichtet..."
+
+msgid "Configurando teclado..."
+msgstr "Tastatur wird eingerichtet..."
+
 msgid "Configurações"
 msgstr "Einstellungen"
 
@@ -484,6 +517,12 @@ msgstr "Farben aus dem Hintergrundbild (Esc bricht ab)"
 msgid "Cursor"
 msgstr "Mauszeiger"
 
+msgid "Definindo fuso horário..."
+msgstr "Zeitzone wird gesetzt..."
+
+msgid "Definindo nome da máquina..."
+msgstr "Rechnername wird gesetzt..."
+
 msgid "Desconectada"
 msgstr "Getrennt"
 
@@ -498,6 +537,9 @@ msgstr "Beim Tippen deaktivieren"
 
 msgid "Desligar o computador"
 msgstr "Ausschalten"
+
+msgid "Detectando dispositivos..."
+msgstr "Geräte werden erkannt..."
 
 msgid "Digite para pesquisar..."
 msgstr "Zum Suchen tippen..."
@@ -892,6 +934,9 @@ msgstr "Bilder aus voidbr-wallpapers und ~/.local/share/backgrounds."
 msgid "Informe a sessão (veja --help)"
 msgstr "Sitzung angeben (siehe --help)"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "Zufallsgenerator wird initialisiert..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "Installieren Sie das benötigte Paket mit:"
 
@@ -1096,6 +1141,15 @@ msgstr "Bildschirme: Auflösung, Hz und Skalierung"
 
 msgid "Monocromático"
 msgstr "Monochrom"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "Wurzeldateisystem wird beschreibbar eingehängt..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "Pseudo-Dateisysteme werden eingehängt..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "Dateisysteme werden eingehängt..."
 
 msgid "Mosaico"
 msgstr "Kacheln"
@@ -1405,6 +1459,9 @@ msgstr "Füllen (schneidet Überstand ab)"
 
 msgid "Preferir modo escuro"
 msgstr "Dunklen Modus bevorzugen"
+
+msgid "Preparando ZFS..."
+msgstr "ZFS wird vorbereitet..."
 
 msgid "Privacidade"
 msgstr "Datenschutz"
@@ -1875,6 +1932,9 @@ msgstr "Zeigergeschwindigkeit"
 
 msgid "Verde"
 msgstr "Grün"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "Dateisysteme werden geprüft..."
 
 msgid "Vermelho"
 msgstr "Rot"

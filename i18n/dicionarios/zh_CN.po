@@ -73,6 +73,9 @@ msgstr "打开终端"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "设置时钟的时间。输入城市名称的一部分以搜索。"
 
+msgid "Ajustando relógio..."
+msgstr "正在校准时钟..."
+
 msgid "Ajuste na tela"
 msgstr "屏幕适配"
 
@@ -163,6 +166,9 @@ msgstr "用 setxkbmap 应用"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "将 /etc/rc.conf 中保存的键盘应用到图形会话"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "正在应用内核设置..."
+
 msgid "Aplicar as configurações"
 msgstr "应用设置"
 
@@ -214,8 +220,23 @@ msgstr "快捷键、窗口、键盘、栏、主题、光标、字体和壁纸将
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "启用语言并写入 /etc/locale.conf（需要 root）。例如：en_US、es_ES、pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "正在激活 RAID..."
+
+msgid "Ativando discos criptografados..."
+msgstr "正在激活加密磁盘..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "正在激活 btrfs 设备..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "正在系统中启用语言 %s..."
+
+msgid "Ativando swap..."
+msgstr "正在启用交换空间..."
+
+msgid "Ativando volumes LVM..."
+msgstr "正在激活 LVM 卷..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "启用 / 禁用间距"
@@ -412,6 +433,9 @@ msgstr "截图和录屏"
 msgid "Carga do sistema"
 msgstr "系统负载"
 
+msgid "Carregando módulos do kernel..."
+msgstr "正在加载内核模块..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR 中心"
 
@@ -457,6 +481,15 @@ msgstr "已连接"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "正在检查并保存 Sway 配置…"
 
+msgid "Configurando fonte do console..."
+msgstr "正在设置控制台字体..."
+
+msgid "Configurando rede local..."
+msgstr "正在设置本地网络..."
+
+msgid "Configurando teclado..."
+msgstr "正在设置键盘..."
+
 msgid "Configurações"
 msgstr "设置"
 
@@ -484,6 +517,12 @@ msgstr "从壁纸提取的颜色（Esc 取消）"
 msgid "Cursor"
 msgstr "光标"
 
+msgid "Definindo fuso horário..."
+msgstr "正在设置时区..."
+
+msgid "Definindo nome da máquina..."
+msgstr "正在设置主机名..."
+
 msgid "Desconectada"
 msgstr "未连接"
 
@@ -498,6 +537,9 @@ msgstr "打字时禁用"
 
 msgid "Desligar o computador"
 msgstr "关机"
+
+msgid "Detectando dispositivos..."
+msgstr "正在检测设备..."
 
 msgid "Digite para pesquisar..."
 msgstr "输入以搜索..."
@@ -892,6 +934,9 @@ msgstr "来自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的图片。"
 msgid "Informe a sessão (veja --help)"
 msgstr "请指定会话（参见 --help）"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "正在初始化随机数生成器..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "请用以下命令安装所需的软件包："
 
@@ -1096,6 +1141,15 @@ msgstr "显示器：分辨率、Hz 和缩放"
 
 msgid "Monocromático"
 msgstr "单色"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "正在以读写方式挂载根分区..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "正在挂载伪文件系统..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "正在挂载文件系统..."
 
 msgid "Mosaico"
 msgstr "平铺"
@@ -1405,6 +1459,9 @@ msgstr "填充（裁掉多余部分）"
 
 msgid "Preferir modo escuro"
 msgstr "首选深色模式"
+
+msgid "Preparando ZFS..."
+msgstr "正在准备 ZFS..."
 
 msgid "Privacidade"
 msgstr "隐私"
@@ -1875,6 +1932,9 @@ msgstr "指针速度"
 
 msgid "Verde"
 msgstr "绿色"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "正在检查文件系统..."
 
 msgid "Vermelho"
 msgstr "红色"

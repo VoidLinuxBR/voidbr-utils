@@ -73,6 +73,9 @@ msgstr "터미널 열기"
 msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
 msgstr "시계의 시간을 맞춥니다. 도시 이름의 일부를 입력하여 검색하세요."
 
+msgid "Ajustando relógio..."
+msgstr "시계를 맞추는 중..."
+
 msgid "Ajuste na tela"
 msgstr "화면 맞춤"
 
@@ -163,6 +166,9 @@ msgstr "setxkbmap으로 적용합니다"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "/etc/rc.conf에 저장된 키보드를 그래픽 세션에 적용합니다"
 
+msgid "Aplicando configurações do kernel..."
+msgstr "커널 설정을 적용하는 중..."
+
 msgid "Aplicar as configurações"
 msgstr "설정 적용"
 
@@ -214,8 +220,23 @@ msgstr "단축키, 창, 키보드, 바, 테마, 커서, 글꼴, 배경 화면이
 msgid "Ativa o idioma e grava no /etc/locale.conf (requer root). Ex.: en_US, es_ES, pt_BR"
 msgstr "언어를 켜고 /etc/locale.conf에 저장 (root 필요). 예: en_US, es_ES, pt_BR"
 
+msgid "Ativando RAID..."
+msgstr "RAID를 활성화하는 중..."
+
+msgid "Ativando discos criptografados..."
+msgstr "암호화된 디스크를 활성화하는 중..."
+
+msgid "Ativando dispositivos btrfs..."
+msgstr "btrfs 장치를 활성화하는 중..."
+
 msgid "Ativando o idioma %s no sistema..."
 msgstr "시스템에서 언어 %s을(를) 켜는 중..."
+
+msgid "Ativando swap..."
+msgstr "스왑을 활성화하는 중..."
+
+msgid "Ativando volumes LVM..."
+msgstr "LVM 볼륨을 활성화하는 중..."
 
 msgid "Ativar / desativar o espaçamento"
 msgstr "간격 켜기 / 끄기"
@@ -412,6 +433,9 @@ msgstr "스크린샷 및 화면 녹화"
 msgid "Carga do sistema"
 msgstr "시스템 부하"
 
+msgid "Carregando módulos do kernel..."
+msgstr "커널 모듈을 불러오는 중..."
+
 msgid "Central VoidBR"
 msgstr "VoidBR 센터"
 
@@ -457,6 +481,15 @@ msgstr "연결됨"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway 설정을 확인하고 저장하는 중…"
 
+msgid "Configurando fonte do console..."
+msgstr "콘솔 글꼴을 설정하는 중..."
+
+msgid "Configurando rede local..."
+msgstr "로컬 네트워크를 설정하는 중..."
+
+msgid "Configurando teclado..."
+msgstr "키보드를 설정하는 중..."
+
 msgid "Configurações"
 msgstr "설정"
 
@@ -484,6 +517,12 @@ msgstr "배경 화면에서 가져온 색 (Esc: 취소)"
 msgid "Cursor"
 msgstr "커서"
 
+msgid "Definindo fuso horário..."
+msgstr "시간대를 설정하는 중..."
+
+msgid "Definindo nome da máquina..."
+msgstr "호스트 이름을 설정하는 중..."
+
 msgid "Desconectada"
 msgstr "연결 끊김"
 
@@ -498,6 +537,9 @@ msgstr "입력 중에는 끄기"
 
 msgid "Desligar o computador"
 msgstr "시스템 종료"
+
+msgid "Detectando dispositivos..."
+msgstr "장치를 감지하는 중..."
 
 msgid "Digite para pesquisar..."
 msgstr "입력하여 검색..."
@@ -892,6 +934,9 @@ msgstr "voidbr-wallpapers와 ~/.local/share/backgrounds의 이미지."
 msgid "Informe a sessão (veja --help)"
 msgstr "세션을 지정하세요 (--help 참고)"
 
+msgid "Inicializando gerador aleatório..."
+msgstr "난수 생성기를 초기화하는 중..."
+
 msgid "Instale o pacote necessário com:"
 msgstr "다음 명령으로 필요한 패키지를 설치하세요:"
 
@@ -1096,6 +1141,15 @@ msgstr "모니터: 해상도, Hz, 배율"
 
 msgid "Monocromático"
 msgstr "흑백"
+
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "루트를 읽기/쓰기로 마운트하는 중..."
+
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "가상 파일 시스템을 마운트하는 중..."
+
+msgid "Montando sistemas de arquivos..."
+msgstr "파일 시스템을 마운트하는 중..."
 
 msgid "Mosaico"
 msgstr "타일"
@@ -1405,6 +1459,9 @@ msgstr "채우기 (넘치는 부분 자름)"
 
 msgid "Preferir modo escuro"
 msgstr "어두운 모드 선호"
+
+msgid "Preparando ZFS..."
+msgstr "ZFS를 준비하는 중..."
 
 msgid "Privacidade"
 msgstr "개인 정보"
@@ -1875,6 +1932,9 @@ msgstr "포인터 속도"
 
 msgid "Verde"
 msgstr "초록"
+
+msgid "Verificando sistemas de arquivos..."
+msgstr "파일 시스템을 검사하는 중..."
 
 msgid "Vermelho"
 msgstr "빨강"
