@@ -1,0 +1,115 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_regiao_aba package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_regiao_aba\n"
+"POT-Creation-Date: 2026-12-10 23:38-0400\n"
+"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
+msgstr "These apply to all users and ask for the administrator password. Each part changes only when you click its own button."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+msgid "Idioma"
+msgstr "Language"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
+msgstr "Language of menus and programs. The keyboard and time zone do not change with it."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+msgid "🌐 Aplicar idioma"
+msgstr "🌐 Apply language"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+msgid "Teclado"
+msgstr "Keyboard"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
+msgstr "Key layout, in the terminal and in the graphical session. Type to search."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+msgid "⌨️ Aplicar teclado"
+msgstr "⌨️ Apply keyboard"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+msgid "Fuso horário"
+msgstr "Time zone"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
+msgstr "Sets the clock time. Type part of the city name to search."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+msgid "🕒 Aplicar fuso horário"
+msgstr "🕒 Apply time zone"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:252 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:269
+#, python-format
+msgid "Em uso: %s"
+msgstr "In use: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:253 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:270
+msgid "não definido"
+msgstr "not set"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:310
+#, python-format
+msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
+msgstr "✅ Language: %s. Log out and log back in to see everything in the new language."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:312
+#, python-format
+msgid "⚠️ O idioma não mudou: %s"
+msgstr "⚠️ The language did not change: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:317
+#, python-format
+msgid "✅ Teclado: %s. Vale a partir do próximo login."
+msgstr "✅ Keyboard: %s. Takes effect at the next login."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:318
+#, python-format
+msgid "⚠️ O teclado não mudou: %s"
+msgstr "⚠️ The keyboard did not change: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#, python-format
+msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
+msgstr "✅ Time zone: %s. If an open program still shows the old time, close it and open it again."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:325
+#, python-format
+msgid "⚠️ O fuso horário não mudou: %s"
+msgstr "⚠️ The time zone did not change: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:330
+#, python-format
+msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
+msgstr "⚠️ %s not found (voidbr-utils package)."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:333
+msgid "⚠️ pkexec não encontrado (pacote polkit)."
+msgstr "⚠️ pkexec not found (polkit package)."
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:337
+msgid "🔐 Esperando a senha de administrador…"
+msgstr "🔐 Waiting for the administrator password…"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+msgid "senha não confirmada"
+msgstr "password not confirmed"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:356
+msgid "erro desconhecido"
+msgstr "unknown error"

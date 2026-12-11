@@ -1,0 +1,115 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_regiao_aba package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_regiao_aba\n"
+"POT-Creation-Date: 2026-12-10 23:38-0400\n"
+"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
+msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+msgid "Idioma"
+msgstr "語言"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
+msgstr "選單和程式的語言。鍵盤和時區不會隨之變更。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+msgid "🌐 Aplicar idioma"
+msgstr "🌐 套用語言"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+msgid "Teclado"
+msgstr "鍵盤"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
+msgstr "按鍵配置，適用於終端機和圖形工作階段。輸入以搜尋。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+msgid "⌨️ Aplicar teclado"
+msgstr "⌨️ 套用鍵盤"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+msgid "Fuso horário"
+msgstr "時區"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
+msgstr "設定時鐘的時間。輸入城市名稱的一部分以搜尋。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+msgid "🕒 Aplicar fuso horário"
+msgstr "🕒 套用時區"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:252 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:269
+#, python-format
+msgid "Em uso: %s"
+msgstr "目前：%s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:253 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:270
+msgid "não definido"
+msgstr "未設定"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:310
+#, python-format
+msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
+msgstr "✅ 語言：%s。登出後重新登入，即可看到全部使用新語言。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:312
+#, python-format
+msgid "⚠️ O idioma não mudou: %s"
+msgstr "⚠️ 語言未變更：%s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:317
+#, python-format
+msgid "✅ Teclado: %s. Vale a partir do próximo login."
+msgstr "✅ 鍵盤：%s。下次登入時生效。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:318
+#, python-format
+msgid "⚠️ O teclado não mudou: %s"
+msgstr "⚠️ 鍵盤未變更：%s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#, python-format
+msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
+msgstr "✅ 時區：%s。如果已開啟的程式仍顯示舊時間，請關閉後重新開啟。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:325
+#, python-format
+msgid "⚠️ O fuso horário não mudou: %s"
+msgstr "⚠️ 時區未變更：%s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:330
+#, python-format
+msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
+msgstr "⚠️ 找不到 %s（voidbr-utils 套件）。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:333
+msgid "⚠️ pkexec não encontrado (pacote polkit)."
+msgstr "⚠️ 找不到 pkexec（polkit 套件）。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:337
+msgid "🔐 Esperando a senha de administrador…"
+msgstr "🔐 正在等待管理員密碼…"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+msgid "senha não confirmada"
+msgstr "密碼未確認"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:356
+msgid "erro desconhecido"
+msgstr "未知錯誤"

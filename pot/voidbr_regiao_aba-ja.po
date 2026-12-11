@@ -1,0 +1,115 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_regiao_aba package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_regiao_aba\n"
+"POT-Creation-Date: 2026-12-10 23:38-0400\n"
+"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:175
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
+msgstr "すべてのユーザーに適用され、管理者のパスワードが必要です。各項目は、それぞれのボタンを押したときだけ変更されます。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:184
+msgid "Idioma"
+msgstr "言語"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:185
+msgid "Idioma dos menus e programas. O teclado e o fuso horário não mudam junto."
+msgstr "メニューとプログラムの言語です。キーボードとタイムゾーンは一緒には変わりません。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:187
+msgid "🌐 Aplicar idioma"
+msgstr "🌐 言語を適用"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:192
+msgid "Teclado"
+msgstr "キーボード"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:193
+msgid "Disposição das teclas, no terminal e na sessão gráfica. Digite para procurar."
+msgstr "キー配列です（端末とグラフィカルセッションの両方）。入力して検索できます。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:195
+msgid "⌨️ Aplicar teclado"
+msgstr "⌨️ キーボードを適用"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:200
+msgid "Fuso horário"
+msgstr "タイムゾーン"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:201
+msgid "Acerta a hora do relógio. Digite parte do nome da cidade para procurar."
+msgstr "時計の時刻を合わせます。都市名の一部を入力して検索できます。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:203
+msgid "🕒 Aplicar fuso horário"
+msgstr "🕒 タイムゾーンを適用"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:252 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:269
+#, python-format
+msgid "Em uso: %s"
+msgstr "使用中: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:253 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:262 /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:270
+msgid "não definido"
+msgstr "未設定"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:310
+#, python-format
+msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
+msgstr "✅ 言語: %s。新しい言語ですべてを表示するには、ログアウトしてもう一度ログインしてください。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:312
+#, python-format
+msgid "⚠️ O idioma não mudou: %s"
+msgstr "⚠️ 言語は変更されませんでした: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:317
+#, python-format
+msgid "✅ Teclado: %s. Vale a partir do próximo login."
+msgstr "✅ キーボード: %s。次回のログインから有効になります。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:318
+#, python-format
+msgid "⚠️ O teclado não mudou: %s"
+msgstr "⚠️ キーボードは変更されませんでした: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:323
+#, python-format
+msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
+msgstr "✅ タイムゾーン: %s。開いているプログラムが古い時刻のままなら、閉じてからもう一度開いてください。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:325
+#, python-format
+msgid "⚠️ O fuso horário não mudou: %s"
+msgstr "⚠️ タイムゾーンは変更されませんでした: %s"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:330
+#, python-format
+msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
+msgstr "⚠️ %s が見つかりません（voidbr-utils パッケージ）。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:333
+msgid "⚠️ pkexec não encontrado (pacote polkit)."
+msgstr "⚠️ pkexec が見つかりません（polkit パッケージ）。"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:337
+msgid "🔐 Esperando a senha de administrador…"
+msgstr "🔐 管理者のパスワードを待っています…"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:344
+msgid "senha não confirmada"
+msgstr "パスワードが確認されませんでした"
+
+#: /home/claude/voidbr-utils/usr/lib/voidbr/voidbr_regiao_aba.py:356
+msgid "erro desconhecido"
+msgstr "不明なエラー"

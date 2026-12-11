@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- Usado pela aba "Idioma e região" dos voidbr-*-tweaks (pkexec voidbr-language/keyboard/timezone) -->
+<policyconfig>
+  <vendor>VoidBR</vendor>
+  <vendor_url>https://voidbr.org</vendor_url>
+  <action id="org.voidbr.language">
+    <description>Change the system language</description>
+    <description xml:lang="pt_BR">Trocar o idioma do sistema</description>
+    <description xml:lang="es">Cambiar el idioma del sistema</description>
+    <description xml:lang="fr">Changer la langue du système</description>
+    <description xml:lang="it">Cambiare la lingua del sistema</description>
+    <description xml:lang="de">Systemsprache ändern</description>
+    <description xml:lang="ru">Изменить язык системы</description>
+    <description xml:lang="ja">システムの言語を変更</description>
+    <description xml:lang="ko">시스템 언어 변경</description>
+    <description xml:lang="zh_CN">更改系统语言</description>
+    <description xml:lang="zh_TW">變更系統語言</description>
+    <message>Authentication is required to change the system language</message>
+    <message xml:lang="pt_BR">É preciso a senha de administrador para trocar o idioma do sistema</message>
+    <message xml:lang="es">Se necesita la contraseña de administrador para cambiar el idioma del sistema</message>
+    <message xml:lang="fr">Le mot de passe administrateur est nécessaire pour changer la langue du système</message>
+    <message xml:lang="it">È necessaria la password di amministratore per cambiare la lingua del sistema</message>
+    <message xml:lang="de">Zum Ändern der Systemsprache ist das Administratorpasswort nötig</message>
+    <message xml:lang="ru">Для изменения языка системы нужен пароль администратора</message>
+    <message xml:lang="ja">システムの言語を変更するには管理者のパスワードが必要です</message>
+    <message xml:lang="ko">시스템 언어를 변경하려면 관리자 암호가 필요합니다</message>
+    <message xml:lang="zh_CN">更改系统语言需要管理员密码</message>
+    <message xml:lang="zh_TW">變更系統語言需要管理員密碼</message>
+    <icon_name>preferences-desktop-locale</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/bin/voidbr-language</annotate>
+  </action>
+  <action id="org.voidbr.keyboard">
+    <description>Change the system keyboard</description>
+    <description xml:lang="pt_BR">Trocar o teclado do sistema</description>
+    <description xml:lang="es">Cambiar el teclado del sistema</description>
+    <description xml:lang="fr">Changer le clavier du système</description>
+    <description xml:lang="it">Cambiare la tastiera del sistema</description>
+    <description xml:lang="de">Systemtastatur ändern</description>
+    <description xml:lang="ru">Изменить раскладку клавиатуры системы</description>
+    <description xml:lang="ja">システムのキーボードを変更</description>
+    <description xml:lang="ko">시스템 키보드 변경</description>
+    <description xml:lang="zh_CN">更改系统键盘</description>
+    <description xml:lang="zh_TW">變更系統鍵盤</description>
+    <message>Authentication is required to change the system keyboard</message>
+    <message xml:lang="pt_BR">É preciso a senha de administrador para trocar o teclado do sistema</message>
+    <message xml:lang="es">Se necesita la contraseña de administrador para cambiar el teclado del sistema</message>
+    <message xml:lang="fr">Le mot de passe administrateur est nécessaire pour changer le clavier du système</message>
+    <message xml:lang="it">È necessaria la password di amministratore per cambiare la tastiera del sistema</message>
+    <message xml:lang="de">Zum Ändern der Systemtastatur ist das Administratorpasswort nötig</message>
+    <message xml:lang="ru">Для изменения раскладки клавиатуры системы нужен пароль администратора</message>
+    <message xml:lang="ja">システムのキーボードを変更するには管理者のパスワードが必要です</message>
+    <message xml:lang="ko">시스템 키보드를 변경하려면 관리자 암호가 필요합니다</message>
+    <message xml:lang="zh_CN">更改系统键盘需要管理员密码</message>
+    <message xml:lang="zh_TW">變更系統鍵盤需要管理員密碼</message>
+    <icon_name>input-keyboard</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/bin/voidbr-keyboard</annotate>
+  </action>
+  <action id="org.voidbr.timezone">
+    <description>Change the system time zone</description>
+    <description xml:lang="pt_BR">Trocar o fuso horário do sistema</description>
+    <description xml:lang="es">Cambiar la zona horaria del sistema</description>
+    <description xml:lang="fr">Changer le fuseau horaire du système</description>
+    <description xml:lang="it">Cambiare il fuso orario del sistema</description>
+    <description xml:lang="de">Zeitzone des Systems ändern</description>
+    <description xml:lang="ru">Изменить часовой пояс системы</description>
+    <description xml:lang="ja">システムのタイムゾーンを変更</description>
+    <description xml:lang="ko">시스템 시간대 변경</description>
+    <description xml:lang="zh_CN">更改系统时区</description>
+    <description xml:lang="zh_TW">變更系統時區</description>
+    <message>Authentication is required to change the system time zone</message>
+    <message xml:lang="pt_BR">É preciso a senha de administrador para trocar o fuso horário do sistema</message>
+    <message xml:lang="es">Se necesita la contraseña de administrador para cambiar la zona horaria del sistema</message>
+    <message xml:lang="fr">Le mot de passe administrateur est nécessaire pour changer le fuseau horaire du système</message>
+    <message xml:lang="it">È necessaria la password di amministratore per cambiare il fuso orario del sistema</message>
+    <message xml:lang="de">Zum Ändern der Zeitzone des Systems ist das Administratorpasswort nötig</message>
+    <message xml:lang="ru">Для изменения часового пояса системы нужен пароль администратора</message>
+    <message xml:lang="ja">システムのタイムゾーンを変更するには管理者のパスワードが必要です</message>
+    <message xml:lang="ko">시스템 시간대를 변경하려면 관리자 암호가 필요합니다</message>
+    <message xml:lang="zh_CN">更改系统时区需要管理员密码</message>
+    <message xml:lang="zh_TW">變更系統時區需要管理員密碼</message>
+    <icon_name>preferences-system-time</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/bin/voidbr-timezone</annotate>
+  </action>
+</policyconfig>
