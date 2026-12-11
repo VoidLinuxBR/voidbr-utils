@@ -13,6 +13,9 @@ msgstr ""
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway가 실행 중이 아닙니다: 변경 사항은 다음 로그인부터 적용됩니다."
 
+msgid " — o labwc não está rodando: as mudanças valem no próximo login."
+msgstr " — labwc가 실행 중이 아닙니다: 변경 사항은 다음 로그인부터 적용됩니다."
+
 msgid "%d d %d h %02d min"
 msgstr "%d일 %d시간 %02d분"
 
@@ -106,6 +109,15 @@ msgstr ""
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 설정: 언어, 키보드, 시간대, 로그인 화면"
 
+msgid ""
+"Ajustes do labwc do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado e áreas de trabalho."
+msgstr ""
+"VoidBR의 labwc 설정:\n"
+"창, 섬 모양 바, 모양,\n"
+"배경 화면, 키보드, 작업 공간."
+
 msgid "Alternar janelas"
 msgstr "창 전환"
 
@@ -136,6 +148,9 @@ msgstr "독 높이"
 msgid "Ambiente gráfico"
 msgstr "데스크톱 환경"
 
+msgid "Aparência (GTK, ícones, cursor)"
+msgstr "모양 (GTK, 아이콘, 커서)"
+
 msgid "Aparência…"
 msgstr "모양…"
 
@@ -160,6 +175,9 @@ msgstr "앱: %s"
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "시스템을 따르는 앱(Firefox…)이 어둡게 열립니다."
 
+msgid "Apps que seguem o sistema (Loupe, Firefox…) abrem no escuro."
+msgstr "시스템을 따르는 앱(Loupe, Firefox…)이 어둡게 열립니다."
+
 msgid "Arco-íris"
 msgstr "무지개"
 
@@ -169,8 +187,20 @@ msgstr "파일을 찾을 수 없습니다: %s"
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "파일을 찾을 수 없습니다: %s (tzdata 패키지를 설치하세요)"
 
+msgid "Arquivos"
+msgstr "파일"
+
+msgid "Arquivos (Thunar)"
+msgstr "파일 (Thunar)"
+
+msgid "Atalhos"
+msgstr "단축키"
+
 msgid "Atalhos com a tecla Super"
 msgstr "Super 키 단축키"
+
+msgid "Atalhos de teclado"
+msgstr "키보드 단축키"
 
 msgid "Atalhos de teclado do VoidBR"
 msgstr "VoidBR 키보드 단축키"
@@ -217,6 +247,9 @@ msgstr "밝기 높이기"
 msgid "Aumentar volume"
 msgstr "볼륨 높이기"
 
+msgid "Aviso rápido no meio da tela com a área atual."
+msgstr "화면 가운데에 현재 작업 공간을 잠깐 보여 줍니다."
+
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 파랑"
 
@@ -225,6 +258,9 @@ msgstr "세로 균등 배치"
 
 msgid "Bandeja"
 msgstr "트레이"
+
+msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
+msgstr "labwc의 제목 표시줄, 테두리, 메뉴입니다. VoidBR 기본값은 VoidBR-Labwc(Tokyo Night)입니다."
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "아일랜드 바, 모양, 배경 화면, 모듈, 단축키"
@@ -301,6 +337,9 @@ msgstr "왼쪽 클릭: 다음 배치"
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "왼쪽 클릭: VoidBR 색상 테마 변경"
 
+msgid "Botões da janela"
+msgstr "창 버튼"
+
 msgid "Cabeada"
 msgstr "유선"
 
@@ -316,14 +355,26 @@ msgstr "달력"
 msgid "Cancelar"
 msgstr "취소"
 
+msgid "Cantos arredondados"
+msgstr "둥근 모서리"
+
 msgid "Captura"
 msgstr "스크린샷"
+
+msgid "Captura da tela inteira"
+msgstr "화면 전체 캡처"
 
 msgid "Captura de tela"
 msgstr "스크린샷"
 
 msgid "Captura de tela e vídeo"
 msgstr "스크린샷 및 녹화"
+
+msgid "Captura de um monitor"
+msgstr "모니터 하나 캡처"
+
+msgid "Captura de uma área"
+msgstr "영역 캡처"
 
 msgid "Capturar a tela inteira"
 msgstr "전체 화면 캡처"
@@ -397,6 +448,9 @@ msgstr "연결됨"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Sway 설정을 확인하고 저장하는 중…"
 
+msgid "Configurações"
+msgstr "설정"
+
 msgid "Controle de música"
 msgstr "음악 제어"
 
@@ -448,6 +502,9 @@ msgstr "밝기 낮추기"
 msgid "Diminuir volume"
 msgstr "볼륨 낮추기"
 
+msgid "Discos"
+msgstr "디스크"
+
 msgid "Dispositivo de som padrão"
 msgstr "기본 사운드 장치"
 
@@ -459,6 +516,9 @@ msgstr "배포판"
 
 msgid "Distribuição Balanceada"
 msgstr "균등 배치"
+
+msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
+msgstr "키보드로 붙이거나 옮길 때 창과 화면 가장자리 사이의 거리입니다."
 
 msgid "Divisão Vertical"
 msgstr "세로 분할"
@@ -481,6 +541,15 @@ msgstr "Dwindle: 분할 방향 전환"
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "질문은 그룹에 올려 주세요: %s"
 
+msgid "Editar a barra (Waybar)"
+msgstr "바 편집 (Waybar)"
+
+msgid "Editar atalhos e janelas (rc.xml)"
+msgstr "단축키와 창 편집 (rc.xml)"
+
+msgid "Editar este menu (menu.xml)"
+msgstr "이 메뉴 편집 (menu.xml)"
+
 msgid "Em abas"
 msgstr "탭"
 
@@ -495,6 +564,9 @@ msgstr "아래"
 
 msgid "Empilhado"
 msgstr "쌓기"
+
+msgid "Encaixar a janela nas bordas"
+msgstr "창을 가장자리에 붙이기"
 
 msgid "Encerrar a sessão"
 msgstr "로그아웃"
@@ -519,6 +591,9 @@ msgstr "균형"
 
 msgid "Escala da interface"
 msgstr "인터페이스 배율"
+
+msgid "Escala da interface…"
+msgstr "인터페이스 배율…"
 
 msgid "Escolha a imagem."
 msgstr "이미지를 고르세요."
@@ -549,6 +624,9 @@ msgstr "자동으로 숨기기"
 
 msgid "Espaço"
 msgstr "Space"
+
+msgid "Espaço até as bordas"
+msgstr "가장자리까지 간격"
 
 msgid "Espaços entre as janelas"
 msgstr "창 사이 간격"
@@ -595,6 +673,9 @@ msgstr "창을 옮길 때 화면이 '찢어지는' 현상을 막습니다."
 msgid "Executar"
 msgstr "실행"
 
+msgid "Executar..."
+msgstr "실행..."
+
 msgid "Exibir scratchpad"
 msgstr "스크래치패드 보기"
 
@@ -617,6 +698,9 @@ msgid "Fechar"
 msgstr "닫기"
 
 msgid "Fechar a janela"
+msgstr "창 닫기"
+
+msgid "Fechar janela"
 msgstr "창 닫기"
 
 msgid "Fechar janela ativa"
@@ -651,6 +735,9 @@ msgstr "인터페이스 글꼴"
 
 msgid "Fonte do título"
 msgstr "제목 글꼴"
+
+msgid "Fonte do título e dos menus"
+msgstr "제목과 메뉴 글꼴"
 
 msgid "Fundo"
 msgstr "배경"
@@ -760,6 +847,9 @@ msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "VoidBR 아일랜드: 가장자리에서 8 px 떠 있고, 둥근 모서리와 팔레트 색의 반투명 배경."
 
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados e fundo translúcido."
+msgstr "VoidBR 섬: 가장자리에서 떨어져 떠 있고, 모서리가 둥글며 배경이 반투명합니다."
+
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "VoidBR 섬: 가장자리에서 떨어져 떠 있고 모서리가 둥급니다."
 
@@ -771,6 +861,9 @@ msgstr "배경 화면 이미지"
 
 msgid "Imagens"
 msgstr "이미지"
+
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "%s의 이미지 (voidbr-wallpapers)."
 
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "%s의 이미지 (voidbr-wallpapers). E는 .edj만 쓰므로 고른 이미지는 ~/.e/e/backgrounds에 변환됩니다."
@@ -823,8 +916,17 @@ msgstr "단일 창 / 전체 집중"
 msgid "Janela: %s"
 msgstr "창: %s"
 
+msgid "Janelas"
+msgstr "창"
+
+msgid "Janelas abertas"
+msgstr "열린 창"
+
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "창, 섬 모양 바, 모양, 배경 화면, 키보드, 작업 공간"
+
+msgid "Janelas…"
+msgstr "창…"
 
 msgid "Já existe uma gravação em andamento"
 msgstr "이미 녹화 중입니다"
@@ -852,6 +954,9 @@ msgstr "쌓기 레이아웃"
 
 msgid "Layouts"
 msgstr "레이아웃"
+
+msgid "Levar a janela junto"
+msgstr "창을 함께 옮기기"
 
 msgid "Levar a janela para a área de trabalho vizinha"
 msgstr "창을 옆 작업 공간으로 이동"
@@ -905,6 +1010,9 @@ msgstr ""
 msgid "Maximizar / encaixar"
 msgstr "최대화 / 맞추기"
 
+msgid "Maximizar / restaurar"
+msgstr "최대화 / 복원"
+
 msgid "Maximizar / restaurar a janela"
 msgstr "창 최대화 / 복원"
 
@@ -914,8 +1022,14 @@ msgstr "메모리"
 msgid "Menu"
 msgstr "메뉴"
 
+msgid "Menu da janela"
+msgstr "창 메뉴"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "응용 프로그램 메뉴 (Super+Space)"
+
+msgid "Menu de aplicativos (rofi)"
+msgstr "앱 메뉴 (rofi)"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "스크린샷 및 녹화 메뉴; 녹화 중: 중지 후 저장"
@@ -923,8 +1037,17 @@ msgstr "스크린샷 및 녹화 메뉴; 녹화 중: 중지 후 저장"
 msgid "Menu de desligar"
 msgstr "전원 메뉴"
 
+msgid "Menu do VoidBR (igual ao clique direito)"
+msgstr "VoidBR 메뉴 (오른쪽 클릭과 같음)"
+
 msgid "Microfone"
 msgstr "마이크"
+
+msgid "Microfone desligado"
+msgstr "마이크 꺼짐"
+
+msgid "Microfone ligado"
+msgstr "마이크 켜짐"
 
 msgid "Minimizar"
 msgstr "최소화"
@@ -943,6 +1066,9 @@ msgstr "창 배치: %s"
 
 msgid "Modos de janelas"
 msgstr "창 배치"
+
+msgid "Monitor do sistema (btop)"
+msgstr "시스템 모니터 (btop)"
 
 msgid "Monitores conectados"
 msgstr "연결된 모니터"
@@ -1004,11 +1130,17 @@ msgstr "숨긴 창 보이기 / 숨기기 (scratchpad)"
 msgid "Mostrar a área de trabalho"
 msgstr "바탕 화면 보기"
 
+msgid "Mostrar o nome ao trocar"
+msgstr "전환할 때 이름 보기"
+
 msgid "Mouse"
 msgstr "마우스"
 
 msgid "Mover Janelas"
 msgstr "창 이동"
+
+msgid "Mover a janela para a área de trabalho"
+msgstr "창을 작업 공간으로 이동"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "창을 다른 작업 공간으로 이동"
@@ -1064,6 +1196,9 @@ msgstr "멀티미디어"
 msgid "Mídia"
 msgstr "멀티미디어"
 
+msgid "Mídia tocando"
+msgstr "재생 중인 미디어"
+
 msgid "Módulos"
 msgstr "모듈"
 
@@ -1075,6 +1210,12 @@ msgstr "바에 표시"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "아일랜드에서는 화면 가장자리까지 8 px가 투명한 간격입니다."
+
+msgid "Navegador"
+msgstr "브라우저"
+
+msgid "Navegador (Firefox)"
+msgstr "브라우저 (Firefox)"
 
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "알려진 모듈을 하나도 찾지 못했습니다."
@@ -1142,8 +1283,14 @@ msgstr "색 구성표 %s이(가) 없습니다. 사용 가능한 옵션: %s"
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "시간대는 언어와 함께 바뀌지 않습니다. 시간대는 voidbr-timezone으로 바꾸세요."
 
+msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
+msgstr "앱 메뉴, 작업 공간, 전원 버튼은 항상 바에 있습니다."
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "프로필 전체가 기본값으로 돌아갑니다 (바, 모듈, 단축키, 테마, 색, 배경 화면). 현재 프로필은 보관되며 설정 → 프로필에서 다시 고를 수 있습니다. Enlightenment가 다시 시작되며 창은 열린 채로 유지됩니다."
+
+msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
+msgstr "rc.xml이 labwc 원래 상태로 돌아갑니다: labwc 자체의 단축키, 테마, 메뉴이며 VoidBR 것은 없습니다. 키보드, 바, 배경 화면은 그대로입니다."
 
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway가 설정을 거부해 아무것도 바뀌지 않았습니다:\n"
@@ -1187,6 +1334,9 @@ msgstr "색 팔레트"
 msgid "Papel de parede"
 msgstr "배경 화면"
 
+msgid "Papel de parede…"
+msgstr "배경 화면…"
+
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "단축키 변경: 메뉴 ☰ → Enlightenment 설정 → 입력 → 키 바인딩."
 
@@ -1195,6 +1345,9 @@ msgstr "시스템 키보드를 바꾸려면: sudo voidbr-keyboard <KEYMAP>"
 
 msgid "Passar para o próximo modo de janelas"
 msgstr "다음 창 배치로 전환"
+
+msgid "Perfil de energia"
+msgstr "전원 프로필"
 
 msgid "Perfil restaurado: %s"
 msgstr "프로필을 되돌렸습니다: %s"
@@ -1232,6 +1385,9 @@ msgstr "채우기 (넘치는 부분 자름)"
 msgid "Preferir modo escuro"
 msgstr "어두운 모드 선호"
 
+msgid "Privacidade"
+msgstr "개인 정보"
+
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "이미 열린 프로그램은 새 시각을 표시하려면 다시 열어야 할 수 있습니다."
 
@@ -1247,8 +1403,17 @@ msgstr "누르고 있는 키가 1초에 반복되는 횟수입니다."
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "비어 있어도 바에 고정할 작업 공간 수입니다. 나머지는 사용할 때 나타납니다."
 
+msgid "Quantidade"
+msgstr "개수"
+
 msgid "Recarregando o Sway…"
 msgstr "Sway를 다시 불러오는 중…"
+
+msgid "Recarregando o labwc…"
+msgstr "labwc를 다시 불러오는 중…"
+
+msgid "Recarregar a configuração"
+msgstr "설정 다시 불러오기"
 
 msgid "Recarregar configuração"
 msgstr "설정 다시 불러오기"
@@ -1310,6 +1475,9 @@ msgstr "VoidBR 기본값으로 되돌릴까요?"
 msgid "Restaurar o padrão do Sway?"
 msgstr "Sway 기본값으로 되돌릴까요?"
 
+msgid "Restaurar o padrão do labwc?"
+msgstr "labwc 기본값으로 되돌릴까요?"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "마우스 휠: 배치 변경"
 
@@ -1321,6 +1489,12 @@ msgstr "새 언어를 쓰려면 로그아웃 후 다시 로그인하세요 (또�
 
 msgid "Sair"
 msgstr "로그아웃"
+
+msgid "Sair / Desligar..."
+msgstr "로그아웃 / 시스템 종료..."
+
+msgid "Sair / reiniciar / desligar"
+msgstr "로그아웃 / 다시 시작 / 시스템 종료"
 
 msgid "Sair do Sway?"
 msgstr "Sway를 종료할까요?"
@@ -1382,6 +1556,9 @@ msgstr "항상 바에 표시"
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "쉼표로 구분해 순서대로. 빠진 것은 번호만 남습니다. 예: Web, 코드, 채팅"
 
+msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
+msgstr "쉼표로 구분해 순서대로. 빠진 것은 번호가 됩니다. 바에 보입니다."
+
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "알 수 없는 세션: %s (--help 참고)"
 
@@ -1409,6 +1586,9 @@ msgstr "VoidBR 정보"
 msgid "Sobre o VoidBR e o sistema"
 msgstr "VoidBR 및 시스템 정보"
 
+msgid "Som"
+msgstr "소리"
+
 msgid "Som desligado"
 msgstr "음소거됨"
 
@@ -1418,8 +1598,17 @@ msgstr "음소거됨 — 클릭하여 해제"
 msgid "Somado ao espaço entre as janelas."
 msgstr "창 사이 간격에 더해집니다."
 
+msgid "Sombra embaixo das janelas flutuantes."
+msgstr "떠 있는 창 아래의 그림자."
+
+msgid "Sombras"
+msgstr "그림자"
+
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0은 작업 공간으로 이동하고, Super+Shift+1…0은 창을 함께 옮깁니다. 단축키는 이름을 따라갑니다."
+
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto. Os atalhos acompanham a quantidade."
+msgstr "Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 창을 함께 옮깁니다. 단축키는 개수를 따라갑니다."
 
 msgid "Suspender"
 msgstr "절전"
@@ -1432,6 +1621,9 @@ msgstr "테두리만 (제목 표시줄 없음)"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "내용 크기에만 맞춤"
+
+msgid "Só o botão fechar"
+msgstr "닫기 버튼만"
 
 msgid "Só o nome (Web)"
 msgstr "이름만 (Web)"
@@ -1453,6 +1645,12 @@ msgstr "크기와 성능"
 
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "기본 크기 (Ctrl 0)"
+
+msgid "Também troca com Ctrl+Alt+← / → ou rolando o mouse na área de trabalho."
+msgstr "Ctrl+Alt+← / → 또는 바탕 화면에서 마우스를 굴려도 바뀝니다."
+
+msgid "Também usados na barra de título e no menu do labwc."
+msgstr "제목 표시줄과 labwc 메뉴에도 쓰입니다."
 
 msgid "Taxa de atualização"
 msgstr "주사율"
@@ -1481,6 +1679,12 @@ msgstr "키보드를 그대로 둡니다."
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "키보드를 그대로 둡니다. 언어 기본값을 쓰려면: sudo voidbr-keyboard %s"
 
+msgid "Teclado…"
+msgstr "키보드…"
+
+msgid "Tela cheia"
+msgstr "전체 화면"
+
 msgid "Tela cheia falsa (dentro do espaço da janela)"
 msgstr "가상 전체 화면 (창 영역 안에서)"
 
@@ -1505,6 +1709,9 @@ msgstr "테마를 적용했습니다: %s. 새로 여는 터미널과 GTK 앱에 
 msgid "Tema da tela de login"
 msgstr "로그인 화면 테마"
 
+msgid "Tema das janelas"
+msgstr "창 테마"
+
 msgid "Tema do cursor"
 msgstr "커서 테마"
 
@@ -1523,6 +1730,12 @@ msgstr "가동 시간"
 msgid "Terminais e janelas novas já abrem com as cores novas."
 msgstr "새로 여는 터미널과 창에 새 색이 적용됩니다."
 
+msgid "Terminal"
+msgstr "터미널"
+
+msgid "Terminal (foot)"
+msgstr "터미널 (foot)"
+
 msgid "Tipo de sessão"
 msgstr "세션 종류"
 
@@ -1535,8 +1748,14 @@ msgstr "탭하여 클릭"
 msgid "Touchpad"
 msgstr "터치패드"
 
+msgid "Touchpad…"
+msgstr "터치패드…"
+
 msgid "Translúcida"
 msgstr "반투명"
+
+msgid "Trazer a janela para o mouse"
+msgstr "창을 마우스 위치로 가져오기"
 
 msgid "Troca o fuso horário do sistema"
 msgstr "시스템 시간대 변경"
@@ -1573,6 +1792,13 @@ msgstr "내 이미지를 배경으로 사용"
 
 msgid "Uso:"
 msgstr "사용법:"
+
+msgid ""
+"Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
+msgstr ""
+"사용법: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "사용법: voidbr-mango-tweaks [--aba regiao|login]"
@@ -1623,6 +1849,9 @@ msgstr "GTK 앱(Firefox, Gparted, 이 앱…)의 모양. E가 적용합니다."
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용되고 nwg-look에도 보입니다."
 
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
+msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용됩니다."
+
 msgid "VoidBR"
 msgstr "VoidBR"
 
@@ -1647,14 +1876,23 @@ msgstr "VoidBR 모양 전체로 돌아갑니다: 섬 모양 바, 단축키, 테�
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config를 Sway 원래 상태로 되돌립니다 (Sway 자체의 단축키, 창, swaybar, VoidBR 것 없음). 키보드, 터치패드, 커서, 배경 화면은 그대로입니다."
 
+msgid "Volta o rc.xml ao original do labwc (atalhos e janelas do próprio labwc, sem nada do VoidBR). Teclado, barra e papel de parede continuam."
+msgstr "rc.xml을 labwc 원래 상태로 되돌립니다 (labwc 자체의 단축키와 창, VoidBR 것 없음). 키보드, 바, 배경 화면은 그대로입니다."
+
 msgid "Voltando ao padrão VoidBR…"
 msgstr "VoidBR 기본값으로 되돌리는 중…"
 
 msgid "Voltando ao padrão do Sway…"
 msgstr "Sway 기본값으로 되돌리는 중…"
 
+msgid "Voltando ao padrão do labwc…"
+msgstr "labwc 기본값으로 되돌리는 중…"
+
 msgid "Voltar às configurações anteriores"
 msgstr "이전 설정으로 되돌리기"
+
+msgid "Volume"
+msgstr "볼륨"
 
 msgid "Volume do som"
 msgstr "음량"
@@ -1676,6 +1914,9 @@ msgstr "Web, 코드, 채팅"
 
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "바 가젯에서 Wi-Fi, 유선, VPN (E 0.28)"
+
+msgid "Xícara (tela sempre ligada)"
+msgstr "컵 (화면 항상 켜짐)"
 
 msgid "aba %s desligada: %s"
 msgstr "탭 %s 꺼짐: %s"
@@ -1704,6 +1945,9 @@ msgstr "모양"
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "PackageKit를 통한 업데이트 알림"
 
+msgid "aviso de microfone ou tela em uso"
+msgstr "마이크나 화면 사용 중 표시"
+
 msgid "barra"
 msgstr "바"
 
@@ -1721,6 +1965,9 @@ msgstr "더 진한 색"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "다채로운 강조색, 중립 배경"
+
+msgid "eco / equilibrado / desempenho"
+msgstr "절전 / 균형 / 성능"
 
 msgid "eet falhou em %s: %s"
 msgstr "%s에서 eet 실패: %s"
@@ -1799,6 +2046,9 @@ msgstr "음소거"
 
 msgid "módulos"
 msgstr "모듈"
+
+msgid "música ou vídeo em reprodução"
+msgstr "재생 중인 음악이나 영상"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "포커스된 창 이름을 바 가운데에"
@@ -1897,8 +2147,17 @@ msgstr "voidbr-keyboard를 찾을 수 없음: 키보드를 바꾸지 않았습�
 msgid "À direita"
 msgstr "오른쪽"
 
+msgid "À direita (Windows/Linux)"
+msgstr "오른쪽 (Windows/Linux)"
+
+msgid "À direita, sem o ícone do app"
+msgstr "오른쪽, 앱 아이콘 없음"
+
 msgid "À esquerda"
 msgstr "왼쪽"
+
+msgid "À esquerda (estilo Mac)"
+msgstr "왼쪽 (Mac 스타일)"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "이전 / 다음 작업 공간"
@@ -1921,6 +2180,9 @@ msgstr "작업 공간"
 msgid "Áreas de trabalho (tags)"
 msgstr "작업 공간 (태그)"
 
+msgid "Áreas de trabalho…"
+msgstr "작업 공간…"
+
 msgid "Ícones"
 msgstr "아이콘"
 
@@ -1935,6 +2197,9 @@ msgstr "작업 공간"
 
 msgid "ícones"
 msgstr "아이콘"
+
+msgid "ícones das janelas; clique alterna, botão do meio fecha"
+msgstr "창 아이콘. 클릭하면 전환, 가운데 버튼은 닫기"
 
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 설정: 바탕 화면 클릭 → 설정 → 설정 패널."
@@ -2059,6 +2324,9 @@ msgstr "👁️ 테스트"
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway 설정 폴더 열기"
 
+msgid "📂 Abrir a pasta de configuração do labwc"
+msgstr "📂 labwc 설정 폴더 열기"
+
 msgid "📂 Escolher imagem…"
 msgstr "📂 이미지 선택…"
 
@@ -2088,6 +2356,9 @@ msgstr "🔵 Enlightenment 기본값"
 
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway 기본값"
+
+msgid "🔵 Padrão labwc"
+msgstr "🔵 labwc 기본값"
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 시간대 적용"
@@ -2120,6 +2391,10 @@ msgstr "닫기"
 msgctxt "voidbr-display"
 msgid "Fechar a janela"
 msgstr "닫기"
+
+msgctxt "voidbr-labwc-screenshot"
+msgid "Imagens"
+msgstr "사진"
 
 msgctxt "voidbr-rofi"
 msgid "Ajustes"

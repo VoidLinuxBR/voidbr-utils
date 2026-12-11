@@ -13,6 +13,9 @@ msgstr ""
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway non è in esecuzione: le modifiche valgono dal prossimo accesso."
 
+msgid " — o labwc não está rodando: as mudanças valem no próximo login."
+msgstr " — labwc non è in esecuzione: le modifiche valgono dal prossimo accesso."
+
 msgid "%d d %d h %02d min"
 msgstr "%d g %d h %02d min"
 
@@ -106,6 +109,15 @@ msgstr ""
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "Impostazioni di VoidBR: lingua, tastiera, fuso orario e schermata di accesso"
 
+msgid ""
+"Ajustes do labwc do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado e áreas de trabalho."
+msgstr ""
+"Impostazioni di labwc di VoidBR:\n"
+"finestre, barra a isola, aspetto,\n"
+"sfondo, tastiera e aree di lavoro."
+
 msgid "Alternar janelas"
 msgstr "Passa da una finestra all'altra"
 
@@ -136,6 +148,9 @@ msgstr "Altezza del dock"
 msgid "Ambiente gráfico"
 msgstr "Ambiente grafico"
 
+msgid "Aparência (GTK, ícones, cursor)"
+msgstr "Aspetto (GTK, icone, cursore)"
+
 msgid "Aparência…"
 msgstr "Aspetto…"
 
@@ -160,6 +175,9 @@ msgstr "Applicazione: %s"
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "Le app che seguono il sistema (Firefox…) si aprono in scuro."
 
+msgid "Apps que seguem o sistema (Loupe, Firefox…) abrem no escuro."
+msgstr "Le app che seguono il sistema (Loupe, Firefox…) si aprono in scuro."
+
 msgid "Arco-íris"
 msgstr "Arcobaleno"
 
@@ -169,8 +187,20 @@ msgstr "File non trovato: %s"
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "File non trovato: %s (installa il pacchetto tzdata)"
 
+msgid "Arquivos"
+msgstr "File"
+
+msgid "Arquivos (Thunar)"
+msgstr "File (Thunar)"
+
+msgid "Atalhos"
+msgstr "Scorciatoie"
+
 msgid "Atalhos com a tecla Super"
 msgstr "Scorciatoie con il tasto Super"
+
+msgid "Atalhos de teclado"
+msgstr "Scorciatoie da tastiera"
 
 msgid "Atalhos de teclado do VoidBR"
 msgstr "Scorciatoie da tastiera di VoidBR"
@@ -217,6 +247,9 @@ msgstr "Aumenta la luminosità"
 msgid "Aumentar volume"
 msgstr "Alza il volume"
 
+msgid "Aviso rápido no meio da tela com a área atual."
+msgstr "Breve avviso al centro dello schermo con l'area attuale."
+
 msgid "Azul Tokyo Night"
 msgstr "Blu Tokyo Night"
 
@@ -225,6 +258,9 @@ msgstr "Bilanciata verticale"
 
 msgid "Bandeja"
 msgstr "Area di notifica"
+
+msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
+msgstr "Barra del titolo, bordi e menu di labwc. Il predefinito di VoidBR è VoidBR-Labwc (Tokyo Night)."
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Barra a isola, aspetto, sfondo, moduli e scorciatoie"
@@ -301,6 +337,9 @@ msgstr "Clic sinistro: disposizione successiva"
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "Clic sinistro: cambia il tema di colori di VoidBR"
 
+msgid "Botões da janela"
+msgstr "Pulsanti della finestra"
+
 msgid "Cabeada"
 msgstr "Cablata"
 
@@ -316,14 +355,26 @@ msgstr "Calendario"
 msgid "Cancelar"
 msgstr "Annulla"
 
+msgid "Cantos arredondados"
+msgstr "Angoli arrotondati"
+
 msgid "Captura"
 msgstr "Cattura"
+
+msgid "Captura da tela inteira"
+msgstr "Cattura dell'intero schermo"
 
 msgid "Captura de tela"
 msgstr "Screenshot"
 
 msgid "Captura de tela e vídeo"
 msgstr "Screenshot e video"
+
+msgid "Captura de um monitor"
+msgstr "Cattura di un monitor"
+
+msgid "Captura de uma área"
+msgstr "Cattura di un'area"
 
 msgid "Capturar a tela inteira"
 msgstr "Cattura l'intero schermo"
@@ -397,6 +448,9 @@ msgstr "Connesso"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "Verifica e salvataggio della configurazione di Sway…"
 
+msgid "Configurações"
+msgstr "Impostazioni"
+
 msgid "Controle de música"
 msgstr "Controllo della musica"
 
@@ -448,6 +502,9 @@ msgstr "Diminuisci la luminosità"
 msgid "Diminuir volume"
 msgstr "Abbassa il volume"
 
+msgid "Discos"
+msgstr "Dischi"
+
 msgid "Dispositivo de som padrão"
 msgstr "Dispositivo audio predefinito"
 
@@ -459,6 +516,9 @@ msgstr "Distribuzione"
 
 msgid "Distribuição Balanceada"
 msgstr "Distribuzione bilanciata"
+
+msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
+msgstr "Distanza tra la finestra e il bordo dello schermo quando si aggancia o si sposta con la tastiera."
 
 msgid "Divisão Vertical"
 msgstr "Divisione verticale"
@@ -481,6 +541,15 @@ msgstr "Dwindle: alterna la direzione di divisione"
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "Domande? Scrivi nel gruppo: %s"
 
+msgid "Editar a barra (Waybar)"
+msgstr "Modifica la barra (Waybar)"
+
+msgid "Editar atalhos e janelas (rc.xml)"
+msgstr "Modifica scorciatoie e finestre (rc.xml)"
+
+msgid "Editar este menu (menu.xml)"
+msgstr "Modifica questo menu (menu.xml)"
+
 msgid "Em abas"
 msgstr "A schede"
 
@@ -495,6 +564,9 @@ msgstr "In basso"
 
 msgid "Empilhado"
 msgstr "Impilato"
+
+msgid "Encaixar a janela nas bordas"
+msgstr "Aggancia la finestra ai bordi"
 
 msgid "Encerrar a sessão"
 msgstr "Esci dalla sessione"
@@ -519,6 +591,9 @@ msgstr "Bilanciato"
 
 msgid "Escala da interface"
 msgstr "Scala dell'interfaccia"
+
+msgid "Escala da interface…"
+msgstr "Scala dell'interfaccia…"
 
 msgid "Escolha a imagem."
 msgstr "Scegli l'immagine."
@@ -549,6 +624,9 @@ msgstr "Nascondi automaticamente"
 
 msgid "Espaço"
 msgstr "Spazio"
+
+msgid "Espaço até as bordas"
+msgstr "Spazio fino ai bordi"
 
 msgid "Espaços entre as janelas"
 msgstr "Spazi tra le finestre"
@@ -595,6 +673,9 @@ msgstr "Evita l'effetto 'tearing' quando si spostano le finestre."
 msgid "Executar"
 msgstr "Esegui"
 
+msgid "Executar..."
+msgstr "Esegui..."
+
 msgid "Exibir scratchpad"
 msgstr "Mostra lo scratchpad"
 
@@ -618,6 +699,9 @@ msgstr "Chiudi"
 
 msgid "Fechar a janela"
 msgstr "Chiudi la finestra"
+
+msgid "Fechar janela"
+msgstr "Chiudi finestra"
 
 msgid "Fechar janela ativa"
 msgstr "Chiudi la finestra attiva"
@@ -651,6 +735,9 @@ msgstr "Carattere dell'interfaccia"
 
 msgid "Fonte do título"
 msgstr "Carattere del titolo"
+
+msgid "Fonte do título e dos menus"
+msgstr "Carattere del titolo e dei menu"
 
 msgid "Fundo"
 msgstr "Sfondo"
@@ -760,6 +847,9 @@ msgstr "Isola VoidBR (fluttuante, angoli arrotondati)"
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "Isola VoidBR: fluttua 8 px sopra il bordo, con angoli arrotondati e sfondo traslucido nei colori della tavolozza."
 
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados e fundo translúcido."
+msgstr "Isola VoidBR: fluttua lontano dal bordo, con angoli arrotondati e sfondo traslucido."
+
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "Isola VoidBR: fluttua lontano dal bordo, con angoli arrotondati."
 
@@ -771,6 +861,9 @@ msgstr "Immagine dello sfondo"
 
 msgid "Imagens"
 msgstr "Immagini"
+
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "Immagini di %s (voidbr-wallpapers)."
 
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "Immagini da %s (voidbr-wallpapers). E usa solo .edj: l'immagine scelta viene convertita in ~/.e/e/backgrounds."
@@ -823,8 +916,17 @@ msgstr "Finestra singola / Focus totale"
 msgid "Janela: %s"
 msgstr "Finestra: %s"
 
+msgid "Janelas"
+msgstr "Finestre"
+
+msgid "Janelas abertas"
+msgstr "Finestre aperte"
+
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "Finestre, barra a isola, aspetto, sfondo, tastiera e aree di lavoro"
+
+msgid "Janelas…"
+msgstr "Finestre…"
 
 msgid "Já existe uma gravação em andamento"
 msgstr "È già in corso una registrazione"
@@ -852,6 +954,9 @@ msgstr "Layout impilato"
 
 msgid "Layouts"
 msgstr "Layout"
+
+msgid "Levar a janela junto"
+msgstr "Porta con sé la finestra"
 
 msgid "Levar a janela para a área de trabalho vizinha"
 msgstr "Porta la finestra nell'area di lavoro adiacente"
@@ -905,6 +1010,9 @@ msgstr ""
 msgid "Maximizar / encaixar"
 msgstr "Massimizza / aggancia"
 
+msgid "Maximizar / restaurar"
+msgstr "Ingrandisci / ripristina"
+
 msgid "Maximizar / restaurar a janela"
 msgstr "Massimizza / ripristina la finestra"
 
@@ -914,8 +1022,14 @@ msgstr "Memoria"
 msgid "Menu"
 msgstr "Menu"
 
+msgid "Menu da janela"
+msgstr "Menu della finestra"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "Menu delle applicazioni (Super+Spazio)"
+
+msgid "Menu de aplicativos (rofi)"
+msgstr "Menu delle applicazioni (rofi)"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "Menu di screenshot e registrazione; durante la registrazione: ferma e salva"
@@ -923,8 +1037,17 @@ msgstr "Menu di screenshot e registrazione; durante la registrazione: ferma e sa
 msgid "Menu de desligar"
 msgstr "Menu di spegnimento"
 
+msgid "Menu do VoidBR (igual ao clique direito)"
+msgstr "Menu di VoidBR (come il clic destro)"
+
 msgid "Microfone"
 msgstr "Microfono"
+
+msgid "Microfone desligado"
+msgstr "Microfono spento"
+
+msgid "Microfone ligado"
+msgstr "Microfono acceso"
 
 msgid "Minimizar"
 msgstr "Riduci a icona"
@@ -943,6 +1066,9 @@ msgstr "Disposizione delle finestre: %s"
 
 msgid "Modos de janelas"
 msgstr "Disposizioni delle finestre"
+
+msgid "Monitor do sistema (btop)"
+msgstr "Monitor di sistema (btop)"
 
 msgid "Monitores conectados"
 msgstr "Monitor collegati"
@@ -1004,11 +1130,17 @@ msgstr "Mostra / nascondi la finestra nascosta (scratchpad)"
 msgid "Mostrar a área de trabalho"
 msgstr "Mostra la scrivania"
 
+msgid "Mostrar o nome ao trocar"
+msgstr "Mostra il nome al cambio"
+
 msgid "Mouse"
 msgstr "Mouse"
 
 msgid "Mover Janelas"
 msgstr "Sposta finestre"
+
+msgid "Mover a janela para a área de trabalho"
+msgstr "Sposta la finestra nell'area di lavoro"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "Sposta la finestra in un'altra area di lavoro"
@@ -1064,6 +1196,9 @@ msgstr "Multimedia"
 msgid "Mídia"
 msgstr "Multimedia"
 
+msgid "Mídia tocando"
+msgstr "Media in riproduzione"
+
 msgid "Módulos"
 msgstr "Moduli"
 
@@ -1075,6 +1210,12 @@ msgstr "Mostra nella barra"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "Nell'isola, 8 px sono lo spazio trasparente fino al bordo dello schermo."
+
+msgid "Navegador"
+msgstr "Browser"
+
+msgid "Navegador (Firefox)"
+msgstr "Browser (Firefox)"
 
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "Nessuno dei moduli noti è stato trovato."
@@ -1142,8 +1283,14 @@ msgstr "Lo schema di colori %s non esiste. Opzioni disponibili: %s"
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "Il fuso orario non cambia con la lingua: per questo usa voidbr-timezone."
 
+msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
+msgstr "Il menu delle applicazioni, le aree di lavoro e il pulsante di spegnimento restano sempre nella barra."
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "L'intero profilo torna al predefinito (barra, moduli, scorciatoie, tema, colori e sfondo). Il profilo attuale viene conservato e può essere scelto di nuovo in Impostazioni → Profili. Enlightenment si riavvia; le finestre restano aperte."
+
+msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
+msgstr "Il rc.xml torna a quello originale di labwc: scorciatoie, tema e menu di labwc, senza quelli di VoidBR. Tastiera, barra e sfondo restano."
 
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway ha rifiutato la configurazione e non è stato cambiato nulla:\n"
@@ -1187,6 +1334,9 @@ msgstr "Tavolozza dei colori"
 msgid "Papel de parede"
 msgstr "Sfondo"
 
+msgid "Papel de parede…"
+msgstr "Sfondo…"
+
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "Per cambiare le scorciatoie: menu ☰ → Impostazioni di Enlightenment → Input → Scorciatoie da tastiera."
 
@@ -1195,6 +1345,9 @@ msgstr "Per cambiare la tastiera del sistema usa: sudo voidbr-keyboard <KEYMAP>"
 
 msgid "Passar para o próximo modo de janelas"
 msgstr "Passa alla disposizione successiva"
+
+msgid "Perfil de energia"
+msgstr "Profilo energetico"
 
 msgid "Perfil restaurado: %s"
 msgstr "Profilo ripristinato: %s"
@@ -1232,6 +1385,9 @@ msgstr "Riempi (taglia l'eccesso)"
 msgid "Preferir modo escuro"
 msgstr "Preferisci la modalità scura"
 
+msgid "Privacidade"
+msgstr "Privacy"
+
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "I programmi già aperti potrebbero dover essere riaperti per mostrare la nuova ora."
 
@@ -1247,8 +1403,17 @@ msgstr "Quante volte al secondo si ripete il tasto tenuto premuto."
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Quante aree restano fisse nella barra, anche vuote. Le altre compaiono quando vengono usate."
 
+msgid "Quantidade"
+msgstr "Quantità"
+
 msgid "Recarregando o Sway…"
 msgstr "Ricaricamento di Sway…"
+
+msgid "Recarregando o labwc…"
+msgstr "Ricaricamento di labwc…"
+
+msgid "Recarregar a configuração"
+msgstr "Ricarica la configurazione"
 
 msgid "Recarregar configuração"
 msgstr "Ricarica la configurazione"
@@ -1310,6 +1475,9 @@ msgstr "Ripristinare il predefinito di VoidBR?"
 msgid "Restaurar o padrão do Sway?"
 msgstr "Ripristinare il predefinito di Sway?"
 
+msgid "Restaurar o padrão do labwc?"
+msgstr "Ripristinare il predefinito di labwc?"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "Rotella del mouse: cambia disposizione"
 
@@ -1321,6 +1489,12 @@ msgstr "Esci e rientra nella sessione (o riavvia) per usare la nuova lingua."
 
 msgid "Sair"
 msgstr "Esci"
+
+msgid "Sair / Desligar..."
+msgstr "Esci / Spegni..."
+
+msgid "Sair / reiniciar / desligar"
+msgstr "Esci / riavvia / spegni"
 
 msgid "Sair do Sway?"
 msgstr "Uscire da Sway?"
@@ -1382,6 +1556,9 @@ msgstr "Sempre nella barra"
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Separati da virgola, in ordine. Quelli mancanti restano solo con il numero. Es.: Web, Codice, Chat"
 
+msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
+msgstr "Separati da virgola, in ordine. Quelli mancanti ricevono il numero. Compaiono nella barra."
+
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "Sessione sconosciuta: %s (vedi --help)"
 
@@ -1409,6 +1586,9 @@ msgstr "Informazioni su VoidBR"
 msgid "Sobre o VoidBR e o sistema"
 msgstr "Informazioni su VoidBR e sul sistema"
 
+msgid "Som"
+msgstr "Audio"
+
 msgid "Som desligado"
 msgstr "Audio disattivato"
 
@@ -1418,8 +1598,17 @@ msgstr "Audio disattivato — fai clic per riattivarlo"
 msgid "Somado ao espaço entre as janelas."
 msgstr "Si somma allo spazio tra le finestre."
 
+msgid "Sombra embaixo das janelas flutuantes."
+msgstr "Ombra sotto le finestre fluttuanti."
+
+msgid "Sombras"
+msgstr "Ombre"
+
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 va all'area; Super+Shift+1…0 porta con sé la finestra. Le scorciatoie seguono i nomi."
+
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto. Os atalhos acompanham a quantidade."
+msgstr "Super+1…9 va all'area; Super+Shift+1…9 porta con sé la finestra. Le scorciatoie seguono la quantità."
 
 msgid "Suspender"
 msgstr "Sospendi"
@@ -1432,6 +1621,9 @@ msgstr "Solo il bordo (senza barra del titolo)"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "Solo della dimensione del contenuto"
+
+msgid "Só o botão fechar"
+msgstr "Solo il pulsante chiudi"
 
 msgid "Só o nome (Web)"
 msgstr "Solo il nome (Web)"
@@ -1453,6 +1645,12 @@ msgstr "Dimensione e prestazioni"
 
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "Dimensione normale (Ctrl 0)"
+
+msgid "Também troca com Ctrl+Alt+← / → ou rolando o mouse na área de trabalho."
+msgstr "Si cambia anche con Ctrl+Alt+← / → o scorrendo il mouse sul desktop."
+
+msgid "Também usados na barra de título e no menu do labwc."
+msgstr "Usate anche nella barra del titolo e nel menu di labwc."
 
 msgid "Taxa de atualização"
 msgstr "Frequenza di aggiornamento"
@@ -1481,6 +1679,12 @@ msgstr "Tastiera non modificata."
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "Tastiera non modificata. Per usare quella predefinita della lingua: sudo voidbr-keyboard %s"
 
+msgid "Teclado…"
+msgstr "Tastiera…"
+
+msgid "Tela cheia"
+msgstr "Schermo intero"
+
 msgid "Tela cheia falsa (dentro do espaço da janela)"
 msgstr "Schermo intero simulato (nello spazio della finestra)"
 
@@ -1505,6 +1709,9 @@ msgstr "Tema applicato: %s. I nuovi terminali e le nuove app GTK si apriranno co
 msgid "Tema da tela de login"
 msgstr "Tema della schermata di accesso"
 
+msgid "Tema das janelas"
+msgstr "Tema delle finestre"
+
 msgid "Tema do cursor"
 msgstr "Tema del cursore"
 
@@ -1523,6 +1730,12 @@ msgstr "Acceso da"
 msgid "Terminais e janelas novas já abrem com as cores novas."
 msgstr "I nuovi terminali e le nuove finestre si apriranno con i nuovi colori."
 
+msgid "Terminal"
+msgstr "Terminale"
+
+msgid "Terminal (foot)"
+msgstr "Terminale (foot)"
+
 msgid "Tipo de sessão"
 msgstr "Tipo di sessione"
 
@@ -1535,8 +1748,14 @@ msgstr "Tocca per fare clic"
 msgid "Touchpad"
 msgstr "Touchpad"
 
+msgid "Touchpad…"
+msgstr "Touchpad…"
+
 msgid "Translúcida"
 msgstr "Traslucida"
+
+msgid "Trazer a janela para o mouse"
+msgstr "Porta la finestra al mouse"
 
 msgid "Troca o fuso horário do sistema"
 msgstr "Cambia il fuso orario del sistema"
@@ -1573,6 +1792,13 @@ msgstr "Usa una mia immagine come sfondo"
 
 msgid "Uso:"
 msgstr "Uso:"
+
+msgid ""
+"Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
+msgstr ""
+"Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "Uso: voidbr-mango-tweaks [--aba regiao|login]"
@@ -1623,6 +1849,9 @@ msgstr "Aspetto delle app GTK (Firefox, Gparted, questa app…), applicato da E.
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "Aspetto delle app GTK (Thunar, Firefox, questa app…). Vale anche per le app X11 tramite xsettingsd e compare in nwg-look."
 
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
+msgstr "Aspetto delle app GTK (Thunar, Firefox, questa app…). Vale anche per le app X11 tramite xsettingsd."
+
 msgid "VoidBR"
 msgstr "VoidBR"
 
@@ -1647,14 +1876,23 @@ msgstr "Torna all'aspetto completo di VoidBR: barra a isola, scorciatoie, tema e
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Riporta il config a quello originale di Sway (scorciatoie, finestre e la swaybar di Sway, niente di VoidBR). Tastiera, touchpad, cursore e sfondo restano."
 
+msgid "Volta o rc.xml ao original do labwc (atalhos e janelas do próprio labwc, sem nada do VoidBR). Teclado, barra e papel de parede continuam."
+msgstr "Riporta il rc.xml a quello originale di labwc (scorciatoie e finestre di labwc, niente di VoidBR). Tastiera, barra e sfondo restano."
+
 msgid "Voltando ao padrão VoidBR…"
 msgstr "Ritorno al predefinito di VoidBR…"
 
 msgid "Voltando ao padrão do Sway…"
 msgstr "Ritorno al predefinito di Sway…"
 
+msgid "Voltando ao padrão do labwc…"
+msgstr "Ritorno al predefinito di labwc…"
+
 msgid "Voltar às configurações anteriores"
 msgstr "Ripristina le impostazioni precedenti"
+
+msgid "Volume"
+msgstr "Volume"
 
 msgid "Volume do som"
 msgstr "Volume"
@@ -1676,6 +1914,9 @@ msgstr "Web, Codice, Chat"
 
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "Wi-Fi, cavo e VPN nel gadget della barra (E 0.28)"
+
+msgid "Xícara (tela sempre ligada)"
+msgstr "Tazza (schermo sempre acceso)"
 
 msgid "aba %s desligada: %s"
 msgstr "scheda %s disattivata: %s"
@@ -1704,6 +1945,9 @@ msgstr "aspetto"
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "avviso di aggiornamenti tramite PackageKit"
 
+msgid "aviso de microfone ou tela em uso"
+msgstr "avviso di microfono o schermo in uso"
+
 msgid "barra"
 msgstr "barra"
 
@@ -1721,6 +1965,9 @@ msgstr "colori più intensi"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "accenti colorati, sfondo neutro"
+
+msgid "eco / equilibrado / desempenho"
+msgstr "risparmio / bilanciato / prestazioni"
 
 msgid "eet falhou em %s: %s"
 msgstr "eet non è riuscito su %s: %s"
@@ -1799,6 +2046,9 @@ msgstr "muto"
 
 msgid "módulos"
 msgstr "moduli"
+
+msgid "música ou vídeo em reprodução"
+msgstr "musica o video in riproduzione"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "nome della finestra attiva al centro della barra"
@@ -1897,8 +2147,17 @@ msgstr "voidbr-keyboard non trovato: tastiera non modificata (predefinita della 
 msgid "À direita"
 msgstr "A destra"
 
+msgid "À direita (Windows/Linux)"
+msgstr "A destra (Windows/Linux)"
+
+msgid "À direita, sem o ícone do app"
+msgstr "A destra, senza l'icona dell'app"
+
 msgid "À esquerda"
 msgstr "A sinistra"
+
+msgid "À esquerda (estilo Mac)"
+msgstr "A sinistra (stile Mac)"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "Area di lavoro precedente / successiva"
@@ -1921,6 +2180,9 @@ msgstr "Aree di lavoro"
 msgid "Áreas de trabalho (tags)"
 msgstr "Aree di lavoro (tag)"
 
+msgid "Áreas de trabalho…"
+msgstr "Aree di lavoro…"
+
 msgid "Ícones"
 msgstr "Icone"
 
@@ -1935,6 +2197,9 @@ msgstr "aree di lavoro"
 
 msgid "ícones"
 msgstr "icone"
+
+msgid "ícones das janelas; clique alterna, botão do meio fecha"
+msgstr "icone delle finestre; clic per passare, pulsante centrale per chiudere"
 
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Impostazioni di Enlightenment: fai clic sulla scrivania → Impostazioni → Pannello delle impostazioni."
@@ -2059,6 +2324,9 @@ msgstr "👁️ Prova"
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Apri la cartella di configurazione di Sway"
 
+msgid "📂 Abrir a pasta de configuração do labwc"
+msgstr "📂 Apri la cartella di configurazione di labwc"
+
 msgid "📂 Escolher imagem…"
 msgstr "📂 Scegli immagine…"
 
@@ -2088,6 +2356,9 @@ msgstr "🔵 Predefinito di Enlightenment"
 
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Predefinito di Sway"
+
+msgid "🔵 Padrão labwc"
+msgstr "🔵 Predefinito di labwc"
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Applica fuso orario"
@@ -2120,6 +2391,10 @@ msgstr "Chiudi"
 msgctxt "voidbr-display"
 msgid "Fechar a janela"
 msgstr "Chiudi"
+
+msgctxt "voidbr-labwc-screenshot"
+msgid "Imagens"
+msgstr "Immagini"
 
 msgctxt "voidbr-rofi"
 msgid "Ajustes"

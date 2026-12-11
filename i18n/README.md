@@ -9,6 +9,7 @@ ferramenta que gera os `.po`/`.mo` de cada repositório. **Não vai para o pacot
 | `idiomas` | Lista dos idiomas (além do pt_BR, que é o original). Um por linha. |
 | `glossario.tsv` | Termos fixos: a palavra escolhida em cada idioma. Uma coluna por idioma. |
 | `dicionarios/<idioma>.po` | Todas as frases já traduzidas: frase em pt_BR → tradução. |
+| `acrescentar.py` | Põe frases novas (ou corrigidas) nos dicionários, a partir de um lote. |
 | `gerar_po.py` | Gera `pot/`, `.po` e `.mo` de um repositório a partir dos dicionários. |
 
 ## Regras
@@ -30,8 +31,17 @@ ferramenta que gera os `.po`/`.mo` de cada repositório. **Não vai para o pacot
 1. Nos programas, marcar os textos:
    - Python: `_("texto")`, com `%s` no lugar de f-string.
    - Shell: `$(gettext 'texto')`, com `TEXTDOMAIN` = nome do script.
-2. Acrescentar as frases novas em `dicionarios/<idioma>.po` de **todos** os idiomas da
-   lista (pode usar o Poedit).
+2. Acrescentar as frases novas nos dicionários de **todos** os idiomas da lista: direto
+   em `dicionarios/<idioma>.po` (pode usar o Poedit) ou com um lote:
+
+   ```python
+   # lote.py — uma chamada por frase, cada idioma pelo nome
+   t("Fechar janela", en="Close window", es="Cerrar ventana", de="Fenster schließen", ...)
+   ```
+
+   ```sh
+   voidbr-utils/i18n/acrescentar.py lote.py
+   ```
 3. Gerar:
 
    ```sh

@@ -13,6 +13,9 @@ msgstr ""
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway 未執行：變更將在下次登入時生效。"
 
+msgid " — o labwc não está rodando: as mudanças valem no próximo login."
+msgstr " — labwc 未執行：變更將在下次登入時生效。"
+
 msgid "%d d %d h %02d min"
 msgstr "%d天 %d小時 %02d分鐘"
 
@@ -106,6 +109,15 @@ msgstr ""
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 設定：語言、鍵盤、時區和登入畫面"
 
+msgid ""
+"Ajustes do labwc do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado e áreas de trabalho."
+msgstr ""
+"VoidBR 的 labwc 設定：\n"
+"視窗、島式列、外觀、\n"
+"桌布、鍵盤和工作區。"
+
 msgid "Alternar janelas"
 msgstr "切換視窗"
 
@@ -136,6 +148,9 @@ msgstr "Dock 高度"
 msgid "Ambiente gráfico"
 msgstr "桌面環境"
 
+msgid "Aparência (GTK, ícones, cursor)"
+msgstr "外觀（GTK、圖示、游標）"
+
 msgid "Aparência…"
 msgstr "外觀…"
 
@@ -160,6 +175,9 @@ msgstr "應用程式：%s"
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "跟隨系統的應用程式（Firefox…）以深色開啟。"
 
+msgid "Apps que seguem o sistema (Loupe, Firefox…) abrem no escuro."
+msgstr "跟隨系統的應用程式（Loupe、Firefox…）以深色開啟。"
+
 msgid "Arco-íris"
 msgstr "彩虹"
 
@@ -169,8 +187,20 @@ msgstr "找不到檔案：%s"
 msgid "Arquivo não encontrado: %s (instale o pacote tzdata)"
 msgstr "找不到檔案：%s（請安裝 tzdata 套件）"
 
+msgid "Arquivos"
+msgstr "檔案"
+
+msgid "Arquivos (Thunar)"
+msgstr "檔案（Thunar）"
+
+msgid "Atalhos"
+msgstr "快速鍵"
+
 msgid "Atalhos com a tecla Super"
 msgstr "Super 鍵快速鍵"
+
+msgid "Atalhos de teclado"
+msgstr "鍵盤快速鍵"
 
 msgid "Atalhos de teclado do VoidBR"
 msgstr "VoidBR 鍵盤快速鍵"
@@ -217,6 +247,9 @@ msgstr "提高亮度"
 msgid "Aumentar volume"
 msgstr "提高音量"
 
+msgid "Aviso rápido no meio da tela com a área atual."
+msgstr "在螢幕中央短暫顯示目前工作區。"
+
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 藍"
 
@@ -225,6 +258,9 @@ msgstr "縱向均勻分佈"
 
 msgid "Bandeja"
 msgstr "系統匣"
+
+msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
+msgstr "labwc 的標題列、邊框和選單。VoidBR 預設為 VoidBR-Labwc（Tokyo Night）。"
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
@@ -301,6 +337,9 @@ msgstr "左鍵：下一個佈局"
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "左鍵：更換 VoidBR 色彩主題"
 
+msgid "Botões da janela"
+msgstr "視窗按鈕"
+
 msgid "Cabeada"
 msgstr "有線"
 
@@ -316,14 +355,26 @@ msgstr "日曆"
 msgid "Cancelar"
 msgstr "取消"
 
+msgid "Cantos arredondados"
+msgstr "圓角"
+
 msgid "Captura"
 msgstr "截圖"
+
+msgid "Captura da tela inteira"
+msgstr "擷取整個螢幕"
 
 msgid "Captura de tela"
 msgstr "螢幕擷圖"
 
 msgid "Captura de tela e vídeo"
 msgstr "截圖與錄影"
+
+msgid "Captura de um monitor"
+msgstr "擷取一個顯示器"
+
+msgid "Captura de uma área"
+msgstr "擷取一個區域"
 
 msgid "Capturar a tela inteira"
 msgstr "擷取全螢幕"
@@ -397,6 +448,9 @@ msgstr "已連線"
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "正在檢查並儲存 Sway 設定…"
 
+msgid "Configurações"
+msgstr "設定"
+
 msgid "Controle de música"
 msgstr "音樂控制"
 
@@ -448,6 +502,9 @@ msgstr "降低亮度"
 msgid "Diminuir volume"
 msgstr "降低音量"
 
+msgid "Discos"
+msgstr "磁碟"
+
 msgid "Dispositivo de som padrão"
 msgstr "預設音效裝置"
 
@@ -459,6 +516,9 @@ msgstr "發行版"
 
 msgid "Distribuição Balanceada"
 msgstr "均勻分佈"
+
+msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
+msgstr "吸附或用鍵盤移動時視窗與螢幕邊緣的距離。"
 
 msgid "Divisão Vertical"
 msgstr "垂直分割"
@@ -481,6 +541,15 @@ msgstr "Dwindle：切換分割方向"
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "有疑問？請在群組中提問：%s"
 
+msgid "Editar a barra (Waybar)"
+msgstr "編輯列（Waybar）"
+
+msgid "Editar atalhos e janelas (rc.xml)"
+msgstr "編輯快速鍵和視窗（rc.xml）"
+
+msgid "Editar este menu (menu.xml)"
+msgstr "編輯此選單（menu.xml）"
+
 msgid "Em abas"
 msgstr "分頁"
 
@@ -495,6 +564,9 @@ msgstr "底部"
 
 msgid "Empilhado"
 msgstr "堆疊"
+
+msgid "Encaixar a janela nas bordas"
+msgstr "將視窗吸附到邊緣"
 
 msgid "Encerrar a sessão"
 msgstr "登出"
@@ -519,6 +591,9 @@ msgstr "均衡"
 
 msgid "Escala da interface"
 msgstr "介面縮放"
+
+msgid "Escala da interface…"
+msgstr "介面縮放…"
 
 msgid "Escolha a imagem."
 msgstr "請選擇圖片。"
@@ -549,6 +624,9 @@ msgstr "自動隱藏"
 
 msgid "Espaço"
 msgstr "空白鍵"
+
+msgid "Espaço até as bordas"
+msgstr "到邊緣的間距"
 
 msgid "Espaços entre as janelas"
 msgstr "視窗間距"
@@ -595,6 +673,9 @@ msgstr "避免移動視窗時出現「撕裂」。"
 msgid "Executar"
 msgstr "執行"
 
+msgid "Executar..."
+msgstr "執行..."
+
 msgid "Exibir scratchpad"
 msgstr "顯示暫存區"
 
@@ -617,6 +698,9 @@ msgid "Fechar"
 msgstr "關閉"
 
 msgid "Fechar a janela"
+msgstr "關閉視窗"
+
+msgid "Fechar janela"
 msgstr "關閉視窗"
 
 msgid "Fechar janela ativa"
@@ -651,6 +735,9 @@ msgstr "介面字型"
 
 msgid "Fonte do título"
 msgstr "標題字型"
+
+msgid "Fonte do título e dos menus"
+msgstr "標題和選單字型"
 
 msgid "Fundo"
 msgstr "背景"
@@ -760,6 +847,9 @@ msgstr "VoidBR 懸浮島（浮動，圓角）"
 msgid "Ilha VoidBR: flutua 8 px acima da borda, com cantos arredondados e fundo translúcido nas cores da paleta."
 msgstr "VoidBR 懸浮島：距邊緣 8 px 浮動，圓角，背景為調色盤顏色的半透明效果。"
 
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados e fundo translúcido."
+msgstr "VoidBR 島：與邊緣分開懸浮，帶圓角和半透明背景。"
+
 msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
 msgstr "VoidBR 島：與邊緣分開懸浮，帶圓角。"
 
@@ -771,6 +861,9 @@ msgstr "桌布圖片"
 
 msgid "Imagens"
 msgstr "圖片"
+
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "來自 %s 的圖片（voidbr-wallpapers）。"
 
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "%s 中的圖片（voidbr-wallpapers）。E 只使用 .edj：選取的圖片會轉換到 ~/.e/e/backgrounds。"
@@ -823,8 +916,17 @@ msgstr "單一視窗 / 全螢幕專注"
 msgid "Janela: %s"
 msgstr "視窗：%s"
 
+msgid "Janelas"
+msgstr "視窗"
+
+msgid "Janelas abertas"
+msgstr "開啟的視窗"
+
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "視窗、島式列、外觀、桌布、鍵盤和工作區"
+
+msgid "Janelas…"
+msgstr "視窗…"
 
 msgid "Já existe uma gravação em andamento"
 msgstr "已有錄影正在進行"
@@ -852,6 +954,9 @@ msgstr "堆疊版面"
 
 msgid "Layouts"
 msgstr "版面配置"
+
+msgid "Levar a janela junto"
+msgstr "帶著視窗一起移動"
 
 msgid "Levar a janela para a área de trabalho vizinha"
 msgstr "將視窗移到相鄰工作區"
@@ -905,6 +1010,9 @@ msgstr ""
 msgid "Maximizar / encaixar"
 msgstr "最大化 / 貼靠"
 
+msgid "Maximizar / restaurar"
+msgstr "最大化 / 還原"
+
 msgid "Maximizar / restaurar a janela"
 msgstr "最大化 / 還原視窗"
 
@@ -914,8 +1022,14 @@ msgstr "記憶體"
 msgid "Menu"
 msgstr "選單"
 
+msgid "Menu da janela"
+msgstr "視窗選單"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "應用程式選單（Super+空白鍵）"
+
+msgid "Menu de aplicativos (rofi)"
+msgstr "應用程式選單（rofi）"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "截圖與錄影選單；錄影中：停止並儲存"
@@ -923,8 +1037,17 @@ msgstr "截圖與錄影選單；錄影中：停止並儲存"
 msgid "Menu de desligar"
 msgstr "關機選單"
 
+msgid "Menu do VoidBR (igual ao clique direito)"
+msgstr "VoidBR 選單（同右鍵）"
+
 msgid "Microfone"
 msgstr "麥克風"
+
+msgid "Microfone desligado"
+msgstr "麥克風已關閉"
+
+msgid "Microfone ligado"
+msgstr "麥克風已開啟"
 
 msgid "Minimizar"
 msgstr "最小化"
@@ -943,6 +1066,9 @@ msgstr "視窗佈局：%s"
 
 msgid "Modos de janelas"
 msgstr "視窗佈局"
+
+msgid "Monitor do sistema (btop)"
+msgstr "系統監視器（btop）"
 
 msgid "Monitores conectados"
 msgstr "已連接的顯示器"
@@ -1004,11 +1130,17 @@ msgstr "顯示 / 隱藏暫存視窗（scratchpad）"
 msgid "Mostrar a área de trabalho"
 msgstr "顯示桌面"
 
+msgid "Mostrar o nome ao trocar"
+msgstr "切換時顯示名稱"
+
 msgid "Mouse"
 msgstr "滑鼠"
 
 msgid "Mover Janelas"
 msgstr "移動視窗"
+
+msgid "Mover a janela para a área de trabalho"
+msgstr "將視窗移到工作區"
 
 msgid "Mover a janela para outra área de trabalho"
 msgstr "將視窗移到另一個工作區"
@@ -1064,6 +1196,9 @@ msgstr "多媒體"
 msgid "Mídia"
 msgstr "多媒體"
 
+msgid "Mídia tocando"
+msgstr "正在播放的媒體"
+
 msgid "Módulos"
 msgstr "模組"
 
@@ -1075,6 +1210,12 @@ msgstr "列上顯示"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "懸浮島模式下，距螢幕邊緣的 8 px 為透明間隙。"
+
+msgid "Navegador"
+msgstr "瀏覽器"
+
+msgid "Navegador (Firefox)"
+msgstr "瀏覽器（Firefox）"
 
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "找不到任何已知模組。"
@@ -1142,8 +1283,14 @@ msgstr "配色方案 %s 不存在。可用選項：%s"
 msgid "O fuso horário não muda junto com o idioma: para isso use o voidbr-timezone."
 msgstr "時區不會隨語言變更：請使用 voidbr-timezone 變更。"
 
+msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
+msgstr "應用程式選單、工作區和電源按鈕始終留在列上。"
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "整個設定檔恢復為預設（列、模組、快速鍵、主題、顏色和桌布）。目前設定檔會被保留，可在 設定 → 設定檔 中再次選擇。Enlightenment 將重新啟動，視窗保持開啟。"
+
+msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
+msgstr "rc.xml 將還原為 labwc 原版：labwc 自己的快速鍵、主題和選單，不含 VoidBR 的。鍵盤、列和桌布保持不變。"
 
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway 拒絕了該設定，未做任何變更：\n"
@@ -1187,6 +1334,9 @@ msgstr "調色盤"
 msgid "Papel de parede"
 msgstr "桌布"
 
+msgid "Papel de parede…"
+msgstr "桌布…"
+
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "變更快速鍵：選單 ☰ → Enlightenment 設定 → 輸入 → 按鍵綁定。"
 
@@ -1195,6 +1345,9 @@ msgstr "變更系統鍵盤請用：sudo voidbr-keyboard <KEYMAP>"
 
 msgid "Passar para o próximo modo de janelas"
 msgstr "切換到下一個視窗佈局"
+
+msgid "Perfil de energia"
+msgstr "電源設定檔"
 
 msgid "Perfil restaurado: %s"
 msgstr "設定檔已還原：%s"
@@ -1232,6 +1385,9 @@ msgstr "填滿（裁掉多餘部分）"
 msgid "Preferir modo escuro"
 msgstr "偏好深色模式"
 
+msgid "Privacidade"
+msgstr "隱私"
+
 msgid "Programas já abertos podem precisar ser reabertos para mostrar a hora nova."
 msgstr "已開啟的程式可能需要重新開啟才能顯示新時間。"
 
@@ -1247,8 +1403,17 @@ msgstr "按住按鍵時每秒重複的次數。"
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "固定顯示在列上的工作區數量，即使為空。其他工作區在使用時才出現。"
 
+msgid "Quantidade"
+msgstr "數量"
+
 msgid "Recarregando o Sway…"
 msgstr "正在重新載入 Sway…"
+
+msgid "Recarregando o labwc…"
+msgstr "正在重新載入 labwc…"
+
+msgid "Recarregar a configuração"
+msgstr "重新載入設定"
 
 msgid "Recarregar configuração"
 msgstr "重新載入設定"
@@ -1310,6 +1475,9 @@ msgstr "還原 VoidBR 預設？"
 msgid "Restaurar o padrão do Sway?"
 msgstr "還原 Sway 預設？"
 
+msgid "Restaurar o padrão do labwc?"
+msgstr "還原 labwc 預設？"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "滑鼠滾輪：切換佈局"
 
@@ -1321,6 +1489,12 @@ msgstr "登出後重新登入（或重新啟動）即可使用新語言。"
 
 msgid "Sair"
 msgstr "登出"
+
+msgid "Sair / Desligar..."
+msgstr "登出 / 關機..."
+
+msgid "Sair / reiniciar / desligar"
+msgstr "登出 / 重新啟動 / 關機"
 
 msgid "Sair do Sway?"
 msgstr "結束 Sway？"
@@ -1382,6 +1556,9 @@ msgstr "始終在列上"
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "以逗號分隔，依順序。缺少的只顯示編號。例如：Web, 程式碼, 聊天"
 
+msgid "Separados por vírgula, na ordem. O que faltar recebe o número. Aparecem na barra."
+msgstr "以逗號分隔，依順序。缺少的使用編號。顯示在列上。"
+
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "未知工作階段：%s（請見 --help）"
 
@@ -1409,6 +1586,9 @@ msgstr "關於 VoidBR"
 msgid "Sobre o VoidBR e o sistema"
 msgstr "關於 VoidBR 與系統"
 
+msgid "Som"
+msgstr "音效"
+
 msgid "Som desligado"
 msgstr "已靜音"
 
@@ -1418,8 +1598,17 @@ msgstr "已靜音 — 點擊以取消靜音"
 msgid "Somado ao espaço entre as janelas."
 msgstr "與視窗間距疊加。"
 
+msgid "Sombra embaixo das janelas flutuantes."
+msgstr "浮動視窗下方的陰影。"
+
+msgid "Sombras"
+msgstr "陰影"
+
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 切換到工作區；Super+Shift+1…0 帶著視窗一起移動。快速鍵隨名稱更新。"
+
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto. Os atalhos acompanham a quantidade."
+msgstr "Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。快速鍵隨數量更新。"
 
 msgid "Suspender"
 msgstr "暫停"
@@ -1432,6 +1621,9 @@ msgstr "僅邊框（無標題列）"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "僅與內容同寬"
+
+msgid "Só o botão fechar"
+msgstr "僅關閉按鈕"
 
 msgid "Só o nome (Web)"
 msgstr "僅名稱（Web）"
@@ -1453,6 +1645,12 @@ msgstr "大小和效能"
 
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "正常大小（Ctrl 0）"
+
+msgid "Também troca com Ctrl+Alt+← / → ou rolando o mouse na área de trabalho."
+msgstr "也可以用 Ctrl+Alt+← / → 或在桌面上捲動滑鼠切換。"
+
+msgid "Também usados na barra de título e no menu do labwc."
+msgstr "也用於標題列和 labwc 選單。"
 
 msgid "Taxa de atualização"
 msgstr "更新頻率"
@@ -1481,6 +1679,12 @@ msgstr "鍵盤維持不變。"
 msgid "Teclado mantido. Para usar o padrão do idioma: sudo voidbr-keyboard %s"
 msgstr "鍵盤維持不變。要使用該語言的預設配置：sudo voidbr-keyboard %s"
 
+msgid "Teclado…"
+msgstr "鍵盤…"
+
+msgid "Tela cheia"
+msgstr "全螢幕"
+
 msgid "Tela cheia falsa (dentro do espaço da janela)"
 msgstr "假全螢幕（在視窗範圍內）"
 
@@ -1505,6 +1709,9 @@ msgstr "已套用主題：%s。新開啟的終端機和 GTK 應用程式將使�
 msgid "Tema da tela de login"
 msgstr "登入畫面主題"
 
+msgid "Tema das janelas"
+msgstr "視窗主題"
+
 msgid "Tema do cursor"
 msgstr "游標主題"
 
@@ -1523,6 +1730,12 @@ msgstr "運行時間"
 msgid "Terminais e janelas novas já abrem com as cores novas."
 msgstr "新開啟的終端機和視窗將使用新顏色。"
 
+msgid "Terminal"
+msgstr "終端機"
+
+msgid "Terminal (foot)"
+msgstr "終端機（foot）"
+
 msgid "Tipo de sessão"
 msgstr "工作階段類型"
 
@@ -1535,8 +1748,14 @@ msgstr "輕觸點擊"
 msgid "Touchpad"
 msgstr "觸控板"
 
+msgid "Touchpad…"
+msgstr "觸控板…"
+
 msgid "Translúcida"
 msgstr "半透明"
+
+msgid "Trazer a janela para o mouse"
+msgstr "將視窗移到滑鼠處"
 
 msgid "Troca o fuso horário do sistema"
 msgstr "變更系統時區"
@@ -1573,6 +1792,13 @@ msgstr "使用我自己的圖片作為背景"
 
 msgid "Uso:"
 msgstr "用法："
+
+msgid ""
+"Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
+msgstr ""
+"用法：voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-labwc]"
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"
@@ -1623,6 +1849,9 @@ msgstr "GTK 應用程式（Firefox、Gparted、本程式…）的外觀，由 E 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK 應用程式（Thunar、Firefox、本應用程式…）的外觀。也會透過 xsettingsd 作用於 X11 應用程式，並顯示在 nwg-look 中。"
 
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
+msgstr "GTK 應用程式（Thunar、Firefox、本應用程式…）的外觀。也會透過 xsettingsd 作用於 X11 應用程式。"
+
 msgid "VoidBR"
 msgstr "VoidBR"
 
@@ -1647,14 +1876,23 @@ msgstr "還原完整的 VoidBR 外觀：島式列、快速鍵、主題和 Tokyo 
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "將 config 還原為 Sway 原版（Sway 自己的快速鍵、視窗和 swaybar，不含 VoidBR 的內容）。鍵盤、觸控板、游標和桌布保持不變。"
 
+msgid "Volta o rc.xml ao original do labwc (atalhos e janelas do próprio labwc, sem nada do VoidBR). Teclado, barra e papel de parede continuam."
+msgstr "將 rc.xml 還原為 labwc 原版（labwc 自己的快速鍵和視窗，不含 VoidBR 的內容）。鍵盤、列和桌布保持不變。"
+
 msgid "Voltando ao padrão VoidBR…"
 msgstr "正在還原 VoidBR 預設…"
 
 msgid "Voltando ao padrão do Sway…"
 msgstr "正在還原 Sway 預設…"
 
+msgid "Voltando ao padrão do labwc…"
+msgstr "正在還原 labwc 預設…"
+
 msgid "Voltar às configurações anteriores"
 msgstr "還原先前的設定"
+
+msgid "Volume"
+msgstr "音量"
 
 msgid "Volume do som"
 msgstr "音量"
@@ -1676,6 +1914,9 @@ msgstr "Web, 程式碼, 聊天"
 
 msgid "Wi-Fi, cabo e VPN no gadget da barra (E 0.28)"
 msgstr "列小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
+
+msgid "Xícara (tela sempre ligada)"
+msgstr "杯子（螢幕常亮）"
 
 msgid "aba %s desligada: %s"
 msgstr "分頁 %s 已關閉：%s"
@@ -1704,6 +1945,9 @@ msgstr "外觀"
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "透過 PackageKit 提示更新"
 
+msgid "aviso de microfone ou tela em uso"
+msgstr "麥克風或螢幕使用提示"
+
 msgid "barra"
 msgstr "列"
 
@@ -1721,6 +1965,9 @@ msgstr "顏色更濃烈"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
+
+msgid "eco / equilibrado / desempenho"
+msgstr "省電 / 平衡 / 效能"
 
 msgid "eet falhou em %s: %s"
 msgstr "eet 處理 %s 失敗：%s"
@@ -1799,6 +2046,9 @@ msgstr "靜音"
 
 msgid "módulos"
 msgstr "模組"
+
+msgid "música ou vídeo em reprodução"
+msgstr "正在播放的音樂或影片"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "在列中間顯示目前視窗名稱"
@@ -1897,8 +2147,17 @@ msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置�
 msgid "À direita"
 msgstr "右側"
 
+msgid "À direita (Windows/Linux)"
+msgstr "右側（Windows/Linux）"
+
+msgid "À direita, sem o ícone do app"
+msgstr "右側，不含應用程式圖示"
+
 msgid "À esquerda"
 msgstr "左側"
+
+msgid "À esquerda (estilo Mac)"
+msgstr "左側（Mac 風格）"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "上一個 / 下一個工作區"
@@ -1921,6 +2180,9 @@ msgstr "工作區"
 msgid "Áreas de trabalho (tags)"
 msgstr "工作區（標籤）"
 
+msgid "Áreas de trabalho…"
+msgstr "工作區…"
+
 msgid "Ícones"
 msgstr "圖示"
 
@@ -1935,6 +2197,9 @@ msgstr "工作區"
 
 msgid "ícones"
 msgstr "圖示"
+
+msgid "ícones das janelas; clique alterna, botão do meio fecha"
+msgstr "視窗圖示；點擊切換，中鍵關閉"
 
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 設定：點擊桌面 → 設定 → 設定面板。"
@@ -2059,6 +2324,9 @@ msgstr "👁️ 測試"
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 開啟 Sway 設定資料夾"
 
+msgid "📂 Abrir a pasta de configuração do labwc"
+msgstr "📂 開啟 labwc 設定資料夾"
+
 msgid "📂 Escolher imagem…"
 msgstr "📂 選擇圖片…"
 
@@ -2088,6 +2356,9 @@ msgstr "🔵 Enlightenment 預設"
 
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway 預設"
+
+msgid "🔵 Padrão labwc"
+msgstr "🔵 labwc 預設"
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 套用時區"
@@ -2120,6 +2391,10 @@ msgstr "關閉"
 msgctxt "voidbr-display"
 msgid "Fechar a janela"
 msgstr "關閉"
+
+msgctxt "voidbr-labwc-screenshot"
+msgid "Imagens"
+msgstr "圖片"
 
 msgctxt "voidbr-rofi"
 msgid "Ajustes"
