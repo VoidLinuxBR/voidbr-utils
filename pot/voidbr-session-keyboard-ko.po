@@ -1,0 +1,115 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-session-keyboard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-session-keyboard\n"
+"POT-Creation-Date: 2026-12-10 23:59-0400\n"
+"PO-Revision-Date: 2026-12-10 23:59-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:57
+msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
+msgstr "/etc/rc.conf에 저장된 키보드를 그래픽 세션에 적용합니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+msgid "Uso:"
+msgstr "사용법:"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+msgid "sessão"
+msgstr "세션"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:110
+msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
+msgstr "~/.config/sway/config.d/10-voidbr-keyboard.conf를 만들고 바뀌었으면 sway를 다시 불러옵니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+msgid "ARQUIVO"
+msgstr "파일"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+msgid "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou"
+msgstr "labwc environment에 XKB_DEFAULT_ 줄을 쓰고 바뀌었으면 다시 불러옵니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:112
+msgid "Aplica com riverctl keyboard-layout"
+msgstr "riverctl keyboard-layout로 적용합니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:113
+msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
+msgstr "GNOME 입력 소스를 씁니다 (/etc/rc.conf가 바뀔 때만)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:114
+msgid "Aplica com setxkbmap"
+msgstr "setxkbmap으로 적용합니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:115
+msgid "Wayland: environment do labwc do XFCE; X11: setxkbmap"
+msgstr "Wayland: XFCE용 labwc environment, X11: setxkbmap"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:116
+msgid "Mostra o teclado lido do /etc/rc.conf"
+msgstr "/etc/rc.conf에서 읽은 키보드를 보여 줍니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:117
+msgid "Não mostra mensagens"
+msgstr "메시지를 표시하지 않음"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:118
+msgid "Mostra a versão"
+msgstr "버전 표시"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:119
+msgid "Mostra esta ajuda"
+msgstr "이 도움말 표시"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:121
+msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
+msgstr "시스템 키보드를 바꾸려면: sudo voidbr-keyboard <KEYMAP>"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:122
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "질문은 그룹에 올려 주세요: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:181
+msgid "Teclado do sway: %s"
+msgstr "sway 키보드: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:212
+msgid "Teclado do labwc: %s"
+msgstr "labwc 키보드: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:224
+msgid "Teclado do river: %s"
+msgstr "river 키보드: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:235
+msgid "Teclado do X11: %s"
+msgstr "X11 키보드: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:259
+msgid "Teclado do GNOME: %s"
+msgstr "GNOME 키보드: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:284
+msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
+msgstr "/etc/rc.conf에 XKB_LAYOUT이 없습니다: 세션은 기본 키보드를 씁니다"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:298
+msgid "Opção inválida: %s (veja --help)"
+msgstr "잘못된 옵션: %s (--help 참고)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:311
+msgid "Informe a sessão (veja --help)"
+msgstr "세션을 지정하세요 (--help 참고)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:312
+msgid "Sessão desconhecida: %s (veja --help)"
+msgstr "알 수 없는 세션: %s (--help 참고)"

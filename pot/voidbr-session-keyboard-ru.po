@@ -1,0 +1,115 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-session-keyboard package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-session-keyboard\n"
+"POT-Creation-Date: 2026-12-10 23:59-0400\n"
+"PO-Revision-Date: 2026-12-10 23:59-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:57
+msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
+msgstr "Применяет в графическом сеансе клавиатуру, записанную в /etc/rc.conf"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+msgid "Uso:"
+msgstr "Использование:"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:108
+msgid "sessão"
+msgstr "сеанс"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:110
+msgid "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou"
+msgstr "Создаёт ~/.config/sway/config.d/10-voidbr-keyboard.conf и перезагружает sway, если он изменился"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+msgid "ARQUIVO"
+msgstr "ФАЙЛ"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:111
+msgid "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou"
+msgstr "Записывает строки XKB_DEFAULT_ в environment labwc и перезагружает, если он изменился"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:112
+msgid "Aplica com riverctl keyboard-layout"
+msgstr "Применяет через riverctl keyboard-layout"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:113
+msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
+msgstr "Записывает источники ввода GNOME (только при изменении /etc/rc.conf)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:114
+msgid "Aplica com setxkbmap"
+msgstr "Применяет через setxkbmap"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:115
+msgid "Wayland: environment do labwc do XFCE; X11: setxkbmap"
+msgstr "Wayland: environment labwc для XFCE; X11: setxkbmap"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:116
+msgid "Mostra o teclado lido do /etc/rc.conf"
+msgstr "Показывает клавиатуру, прочитанную из /etc/rc.conf"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:117
+msgid "Não mostra mensagens"
+msgstr "Не выводить сообщения"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:118
+msgid "Mostra a versão"
+msgstr "Показать версию"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:119
+msgid "Mostra esta ajuda"
+msgstr "Показать эту справку"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:121
+msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
+msgstr "Чтобы сменить клавиатуру системы, используйте: sudo voidbr-keyboard <KEYMAP>"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:122
+msgid "Dúvidas? Poste no grupo: %s"
+msgstr "Есть вопросы? Пишите в группу: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:181
+msgid "Teclado do sway: %s"
+msgstr "Клавиатура sway: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:212
+msgid "Teclado do labwc: %s"
+msgstr "Клавиатура labwc: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:224
+msgid "Teclado do river: %s"
+msgstr "Клавиатура river: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:235
+msgid "Teclado do X11: %s"
+msgstr "Клавиатура X11: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:259
+msgid "Teclado do GNOME: %s"
+msgstr "Клавиатура GNOME: %s"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:284
+msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
+msgstr "В /etc/rc.conf нет XKB_LAYOUT: сеанс использует свою клавиатуру по умолчанию"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:298
+msgid "Opção inválida: %s (veja --help)"
+msgstr "Неверный параметр: %s (см. --help)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:311
+msgid "Informe a sessão (veja --help)"
+msgstr "Укажите сеанс (см. --help)"
+
+#: voidbr-utils/usr/local/bin/voidbr-session-keyboard:312
+msgid "Sessão desconhecida: %s (veja --help)"
+msgstr "Неизвестный сеанс: %s (см. --help)"

@@ -1,0 +1,316 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-session-keyboard
+#  Aplica na sessão gráfica o teclado do sistema, gravado no /etc/rc.conf
+#  pelo voidbr-keyboard (XKB_LAYOUT, XKB_MODEL, XKB_VARIANT, XKB_OPTIONS).
+#  O /etc/rc.conf é a fonte única do teclado no VoidBR: terminal, tela de
+#  login e todas as sessões leem dele. Chamado no início de cada sessão.
+#  Void Linux / VoidBR focused
+#  Created: qui 10 dez 2026 23:59:20 -04
+#  Altered: qui 10 dez 2026 23:59:20 -04
+#  Updated: qui 10 dez 2026 23:59:20 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-session-keyboard
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+#system
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261210"
+declare APPDESC
+APPDESC="$(gettext "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf")"
+declare TELEGRAM_URL="https://t.me/voidlinux_br"
+
+# caminhos (podem ser sobrescritos por variável de ambiente para testes)
+: "${VOIDBR_RC_CONF:=/etc/rc.conf}"
+: "${XDG_CONFIG_HOME:=$HOME/.config}"
+
+declare -i QUIET=0
+declare XKB_LAYOUT="" XKB_MODEL="" XKB_VARIANT="" XKB_OPTIONS=""
+
+#=============================================================================
+# cores / mensagens
+#=============================================================================
+set_varcolors() {
+	if [[ -t 1 ]] && command -v tput >/dev/null 2>&1 && tput colors &>/dev/null; then
+		reset=$(tput sgr0)
+		bold=$(tput bold)
+		red=$(tput bold)$(tput setaf 196)
+		green=$(tput bold)$(tput setaf 2)
+		yellow=$(tput bold)$(tput setaf 3)
+		cyan=$(tput setaf 6)
+		orange=$(tput setaf 202)
+		white=$(tput setaf 15)
+	else
+		reset="" bold="" red="" green="" yellow="" cyan="" orange="" white=""
+	fi
+	tick="${white}[${green}✓${white}]${reset}"
+	cross="${white}[${red}✗${white}]${reset}"
+	warn_sign="${white}[${yellow}⚠${white}]${reset}"
+}
+
+log_ok() { ((QUIET)) || echo -e "${tick} ${*}${reset}"; }
+log_warn() { ((QUIET)) || echo -e "${warn_sign} ${yellow}${*}${reset}" >&2; }
+die() {
+	echo -e "${cross} ${red}${*}${reset}" >&2
+	exit 1
+}
+
+sh_version() {
+	cat <<-EOF
+		${bold}${cyan}${APP} v${_VERSION_}${reset}
+		${APPDESC}
+		${orange}Copyright (c) 2019-2026,${reset} Vilmar Catafesta <vcatafesta@gmail.com>
+		${orange}Copyright (c) 2019-2026,${reset} VoidBR Development Team <https://github.com/voidlinuxbr>
+	EOF
+}
+
+sh_usage() {
+	cat <<-EOF
+		$(sh_version)
+
+		${bold}$(gettext "Uso:")${reset} ${APP} [-q] <$(gettext "sessão")>
+
+		  ${green}sway${reset}            $(gettext "Gera ~/.config/sway/config.d/10-voidbr-keyboard.conf e recarrega o sway se mudou")
+		  ${green}labwc${reset} [$(gettext "ARQUIVO")]  $(gettext "Grava as linhas XKB_DEFAULT_ no environment do labwc e recarrega se mudou")
+		  ${green}river${reset}           $(gettext "Aplica com riverctl keyboard-layout")
+		  ${green}gnome${reset}           $(gettext "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)")
+		  ${green}x11${reset}             $(gettext "Aplica com setxkbmap")
+		  ${green}xfce${reset}            $(gettext "Wayland: environment do labwc do XFCE; X11: setxkbmap")
+		  ${green}-s, --show${reset}      $(gettext "Mostra o teclado lido do /etc/rc.conf")
+		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
+		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
+		  ${green}-h, --help${reset}      $(gettext "Mostra esta ajuda")
+
+		$(gettext "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>")
+		$(printf "$(gettext "Dúvidas? Poste no grupo: %s")" "${cyan}${TELEGRAM_URL}${reset}")
+	EOF
+}
+
+#=============================================================================
+# leitura do /etc/rc.conf
+#=============================================================================
+# Retorna 1 se não há XKB_LAYOUT (teclado fora da tabela): a sessão fica com o padrão dela.
+sh_ler_rcconf() {
+	local line var val
+	[[ -r "$VOIDBR_RC_CONF" ]] || return 1
+	while IFS= read -r line; do
+		var="${line%%=*}"
+		val="${line#*=}"
+		val="${val%%#*}"
+		val="${val%"${val##*[![:space:]]}"}"
+		val="${val#\"}" val="${val%\"}" val="${val#\'}" val="${val%\'}"
+		case "$var" in
+		XKB_LAYOUT) XKB_LAYOUT="$val" ;;
+		XKB_MODEL) XKB_MODEL="$val" ;;
+		XKB_VARIANT) XKB_VARIANT="$val" ;;
+		XKB_OPTIONS) XKB_OPTIONS="$val" ;;
+		esac
+	done < <(grep -E '^XKB_(LAYOUT|MODEL|VARIANT|OPTIONS)=' "$VOIDBR_RC_CONF")
+	[[ -n "$XKB_LAYOUT" ]]
+}
+
+sh_resumo() {
+	printf '%s%s' "$XKB_LAYOUT" "${XKB_VARIANT:+ ($XKB_VARIANT)}"
+}
+
+#=============================================================================
+# sessões
+#=============================================================================
+# grava $2 em $1 só se mudou; retorna 0 se gravou
+sh_gravar_se_mudou() {
+	local file="$1" novo="$2"
+	[[ -f "$file" && "$(cat "$file")" == "$novo" ]] && return 1
+	mkdir -p "${file%/*}"
+	printf '%s\n' "$novo" >"$file"
+}
+
+sh_sway() {
+	local file="$XDG_CONFIG_HOME/sway/config.d/10-voidbr-keyboard.conf" novo
+	if ! sh_ler_rcconf; then
+		[[ -e "$file" ]] && rm -f "$file" && [[ -n "$SWAYSOCK" ]] && swaymsg reload >/dev/null
+		return 0
+	fi
+	novo="# Gerado pelo voidbr-session-keyboard a partir do /etc/rc.conf. Não edite:
+# para trocar o teclado use a aba Idioma e região do app de ajustes
+# ou: sudo voidbr-keyboard <KEYMAP>
+input type:keyboard {
+    xkb_layout \"$XKB_LAYOUT\"
+    xkb_variant \"$XKB_VARIANT\"
+    xkb_model \"${XKB_MODEL:-pc105}\"
+    xkb_options \"$XKB_OPTIONS\"
+}"
+	if sh_gravar_se_mudou "$file" "$novo"; then
+		[[ -n "$SWAYSOCK" ]] && swaymsg reload >/dev/null
+		log_ok "$(printf "$(gettext "Teclado do sway: %s")" "$(sh_resumo)")"
+	fi
+	return 0
+}
+
+# sh_env_set <arquivo> <VAR> <valor>: troca/apaga a linha VAR= mantendo as outras
+sh_env_set() {
+	local file="$1" var="$2" value="$3"
+	awk -v v="$var" -v val="$value" '
+		$0 ~ "^[[:space:]]*" v "=" { if (!done && val != "") print v "=" val; done = 1; next }
+		{ print }
+		END { if (!done && val != "") print v "=" val }
+	' "$file"
+}
+
+sh_labwc() {
+	local file="${1:-$XDG_CONFIG_HOME/labwc/environment}" antes depois tmp
+	[[ -f "$file" ]] || { mkdir -p "${file%/*}" && : >"$file"; }
+	sh_ler_rcconf
+	antes="$(cat "$file")"
+	tmp="$(mktemp)"
+	cp "$file" "$tmp"
+	sh_env_set "$tmp" XKB_DEFAULT_LAYOUT "$XKB_LAYOUT" >"$tmp.1" && mv "$tmp.1" "$tmp"
+	sh_env_set "$tmp" XKB_DEFAULT_VARIANT "$XKB_VARIANT" >"$tmp.1" && mv "$tmp.1" "$tmp"
+	sh_env_set "$tmp" XKB_DEFAULT_MODEL "$XKB_MODEL" >"$tmp.1" && mv "$tmp.1" "$tmp"
+	sh_env_set "$tmp" XKB_DEFAULT_OPTIONS "$XKB_OPTIONS" >"$tmp.1" && mv "$tmp.1" "$tmp"
+	depois="$(cat "$tmp")"
+	if [[ "$antes" != "$depois" ]]; then
+		cat "$tmp" >"$file"
+		# o labwc relê o environment (inclusive o teclado) no --reconfigure
+		[[ -n "$LABWC_PID" ]] && labwc --reconfigure >/dev/null 2>&1
+		log_ok "$(printf "$(gettext "Teclado do labwc: %s")" "$(sh_resumo)")"
+	fi
+	rm -f "$tmp"
+	return 0
+}
+
+sh_river() {
+	sh_ler_rcconf || return 0
+	local args=()
+	[[ -n "$XKB_MODEL" ]] && args+=(-model "$XKB_MODEL")
+	[[ -n "$XKB_VARIANT" ]] && args+=(-variant "$XKB_VARIANT")
+	[[ -n "$XKB_OPTIONS" ]] && args+=(-options "$XKB_OPTIONS")
+	riverctl keyboard-layout "${args[@]}" "$XKB_LAYOUT" && log_ok "$(printf "$(gettext "Teclado do river: %s")" "$(sh_resumo)")"
+}
+
+sh_x11() {
+	sh_ler_rcconf || return 0
+	[[ -n "$DISPLAY" ]] && command -v setxkbmap >/dev/null || return 0
+	local args=(-layout "$XKB_LAYOUT" -variant "$XKB_VARIANT")
+	[[ -n "$XKB_MODEL" ]] && args+=(-model "$XKB_MODEL")
+	# -option "" limpa as opções antigas antes de pôr as novas
+	args+=(-option "")
+	[[ -n "$XKB_OPTIONS" ]] && args+=(-option "$XKB_OPTIONS")
+	setxkbmap "${args[@]}" && log_ok "$(printf "$(gettext "Teclado do X11: %s")" "$(sh_resumo)")"
+}
+
+# GNOME: as fontes de entrada são do usuário (Configurações do GNOME); só são trocadas
+# quando o teclado do /etc/rc.conf muda, para não desfazer o que ele acrescentou.
+sh_gnome() {
+	sh_ler_rcconf || return 0
+	command -v gsettings >/dev/null || return 0
+	local marca="$XDG_CONFIG_HOME/voidbr/keyboard-gnome" atual fontes="" opcoes="" i
+	local -a layouts variantes
+	atual="$XKB_LAYOUT|$XKB_VARIANT|$XKB_OPTIONS"
+	[[ -f "$marca" && "$(cat "$marca")" == "$atual" ]] && return 0
+	IFS=, read -ra layouts <<<"$XKB_LAYOUT"
+	IFS=, read -ra variantes <<<"$XKB_VARIANT"
+	for i in "${!layouts[@]}"; do
+		fontes+="${fontes:+, }('xkb', '${layouts[i]}${variantes[i]:++${variantes[i]}}')"
+	done
+	if [[ -n "$XKB_OPTIONS" ]]; then
+		IFS=, read -ra variantes <<<"$XKB_OPTIONS"
+		for i in "${variantes[@]}"; do opcoes+="${opcoes:+, }'$i'"; done
+	fi
+	gsettings set org.gnome.desktop.input-sources sources "[$fontes]" &&
+		gsettings set org.gnome.desktop.input-sources xkb-options "[$opcoes]" &&
+		mkdir -p "${marca%/*}" && printf '%s\n' "$atual" >"$marca" &&
+		log_ok "$(printf "$(gettext "Teclado do GNOME: %s")" "$(sh_resumo)")"
+}
+
+sh_xfce() {
+	if [[ "$XDG_SESSION_TYPE" == "wayland" || -n "$WAYLAND_DISPLAY" ]]; then
+		# o "lock" impede o startxfce4 de refazer o environment a partir do /etc/vconsole.conf
+		mkdir -p "$XDG_CONFIG_HOME/xfce4/labwc" && : >>"$XDG_CONFIG_HOME/xfce4/labwc/lock"
+		sh_labwc "$XDG_CONFIG_HOME/xfce4/labwc/environment"
+	else
+		# X11: o xfsettingsd não mexe no layout ("usar os padrões do sistema")
+		command -v xfconf-query >/dev/null &&
+			xfconf-query -c keyboard-layout -p /Default/XkbDisable -n -t bool -s true 2>/dev/null
+		sh_x11
+	fi
+}
+
+#=============================================================================
+# main
+#=============================================================================
+main() {
+	local sessao="" arquivo=""
+	set_varcolors
+	while (($#)); do
+		case "$1" in
+		-s | --show)
+			sh_ler_rcconf || log_warn "$(gettext "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela")"
+			printf 'XKB_LAYOUT="%s"\nXKB_MODEL="%s"\nXKB_VARIANT="%s"\nXKB_OPTIONS="%s"\n' \
+				"$XKB_LAYOUT" "$XKB_MODEL" "$XKB_VARIANT" "$XKB_OPTIONS"
+			exit 0
+			;;
+		-q | --quiet) QUIET=1 ;;
+		-V | --version)
+			sh_version
+			exit 0
+			;;
+		-h | --help)
+			sh_usage
+			exit 0
+			;;
+		-*) die "$(printf "$(gettext "Opção inválida: %s (veja --help)")" "$1")" ;;
+		*) if [[ -z "$sessao" ]]; then sessao="$1"; else arquivo="$1"; fi ;;
+		esac
+		shift
+	done
+
+	case "$sessao" in
+	sway) sh_sway ;;
+	labwc) sh_labwc "$arquivo" ;;
+	river) sh_river ;;
+	gnome) sh_gnome ;;
+	x11) sh_x11 ;;
+	xfce) sh_xfce ;;
+	'') die "$(gettext "Informe a sessão (veja --help)")" ;;
+	*) die "$(printf "$(gettext "Sessão desconhecida: %s (veja --help)")" "$sessao")" ;;
+	esac
+}
+
+main "$@"
