@@ -37,6 +37,12 @@ msgstr "找不到 %s（river 套件）。"
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "找不到 %s：請用 VoidBR 預設重新建立。"
 
+msgid "(nenhum tema encontrado)"
+msgstr "（找不到主題）"
+
+msgid "0 desliga o desfoque."
+msgstr "0 關閉模糊。"
+
 msgid "0 é o normal do libinput."
 msgstr "0 是 libinput 的預設值。"
 
@@ -52,6 +58,9 @@ msgstr "1 分鐘"
 msgid "10 minutos"
 msgstr "10 分鐘"
 
+msgid "100 % = opaca. Navegadores, vídeo, GIMP/Inkscape, terminal e tela cheia ficam sempre opacos."
+msgstr "100 % = 不透明。瀏覽器、影片、GIMP/Inkscape、終端機和全螢幕視窗始終不透明。"
+
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% 為不透明背景；調低可透出桌布。"
 
@@ -66,6 +75,15 @@ msgstr "30 分鐘"
 
 msgid "5 minutos"
 msgstr "5 分鐘"
+
+msgid ""
+"<b>Atalhos do cortile</b> (só com o mosaico ligado)\n"
+"Ctrl+Shift+T  liga/desliga   •   Ctrl+Shift+setas  muda o layout\n"
+"Ctrl+Shift+PgUp/PgDn  alterna layouts   •   Ctrl+Shift+BackSpace  reinicia proporções"
+msgstr ""
+"<b>cortile 快速鍵</b>（僅在並排開啟時）\n"
+"Ctrl+Shift+T  開/關   •   Ctrl+Shift+方向鍵  變更版面\n"
+"Ctrl+Shift+PgUp/PgDn  切換版面   •   Ctrl+Shift+BackSpace  重設比例"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "滑鼠碰到邊緣時列會出現，離開後隱藏。"
@@ -190,6 +208,15 @@ msgstr ""
 "視窗、島式列、外觀、\n"
 "桌布、鍵盤和工作區。"
 
+msgid ""
+"Ajustes visuais do VoidBR XFCE:\n"
+"picom, transparências, cortile, tema da moldura\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"VoidBR XFCE 外觀設定：\n"
+"picom、透明度、cortile、視窗邊框主題\n"
+"Mac 外觀（X11 和 Wayland）、縮放、語言和地區。"
+
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "在分頁和堆疊之間切換欄"
 
@@ -250,11 +277,20 @@ msgstr "黃色"
 msgid "Ambiente gráfico"
 msgstr "桌面環境"
 
+msgid "Animação ao abrir/fechar"
+msgstr "開啟/關閉動畫"
+
 msgid "Ao passar o mouse por cima"
 msgstr "滑鼠懸停時"
 
+msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
+msgstr "變更後，所有工作區都使用新版面。最大化視窗（或 Ctrl+Shift+空白鍵）會堆疊整個工作區；Ctrl+Shift+← 還原並排。"
+
 msgid "Apagar a tela depois de"
 msgstr "關閉螢幕的等待時間"
+
+msgid "Aparência"
+msgstr "外觀"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "外觀（GTK、圖示、游標）"
@@ -382,6 +418,9 @@ msgstr "放大 E 的選單、列和視窗（適用於高解析度螢幕）。"
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "放大螢幕上的一切：視窗、列、文字和游標（適合高解析度螢幕）。作用於所有顯示器。不是 100% 或 200% 時，舊應用程式（X11）可能略顯模糊。"
 
+msgid "Aumenta tudo na tela: janelas, painel, textos e ícones (útil em telas de alta resolução). Vale para todas as telas. No X11, fora de 100 % e 200 % a imagem pode ficar um pouco borrada."
+msgstr "放大螢幕上的一切：視窗、面板、文字和圖示（適用於高解析度螢幕）。對所有螢幕生效。在 X11 下，100 % 和 200 % 以外的值可能略顯模糊。"
+
 msgid "Aumentar / diminuir espaçamento"
 msgstr "增加 / 減少間距"
 
@@ -396,6 +435,9 @@ msgstr "提高亮度"
 
 msgid "Aumentar volume"
 msgstr "提高音量"
+
+msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
+msgstr "自動：有 3D 加速時（實體機或帶 virgl 的虛擬機）使用 picom，沒有時使用 xfwm4。"
 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "在螢幕中央短暫顯示目前工作區。"
@@ -420,6 +462,9 @@ msgstr "labwc 的標題列、邊框和選單。VoidBR 預設為 VoidBR-Labwc（T
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
+
+msgid "Barra no topo + dock"
+msgstr "頂部列 + Dock"
 
 msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
 msgstr "列、外觀、視窗、桌布、鍵盤、滑鼠和電源"
@@ -670,6 +715,9 @@ msgstr "新工作區中視窗的排列方式。Super+Q（分頁）、Super+S（�
 msgid "Comportamento"
 msgstr "行為"
 
+msgid "Compositor"
+msgstr "合成器"
+
 msgid "Conectada"
 msgstr "已連線"
 
@@ -732,6 +780,9 @@ msgstr "正在停用加密磁碟區..."
 
 msgid "Desconectada"
 msgstr "未連線"
+
+msgid "Desfoque (blur)"
+msgstr "模糊（blur）"
 
 msgid "Desligado"
 msgstr "關閉"
@@ -820,11 +871,24 @@ msgstr "編輯快速鍵和視窗（rc.xml）"
 msgid "Editar este menu (menu.xml)"
 msgstr "編輯此選單（menu.xml）"
 
+msgid ""
+"Efeitos, transparências, mosaico e Visual Mac.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+msgstr ""
+"效果、透明度、並排和 Mac 外觀。\n"
+"0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
+msgstr "效果、透明度、並排、邊框、縮放、Mac 外觀、語言和地區"
+
 msgid "Em abas"
 msgstr "分頁"
 
 msgid "Em cima"
 msgstr "頂部"
+
+msgid "Em uso agora: <b>%s</b>"
+msgstr "目前使用：<b>%s</b>"
 
 msgid "Em uso: %s"
 msgstr "目前：%s"
@@ -902,6 +966,9 @@ msgid "Espaço até as bordas"
 msgstr "到邊緣的間距"
 
 msgid "Espaço entre as janelas"
+msgstr "視窗間距"
+
+msgid "Espaço entre janelas"
 msgstr "視窗間距"
 
 msgid "Espaços entre as janelas"
@@ -1032,6 +1099,9 @@ msgstr "字型"
 
 msgid "Fonte da interface"
 msgstr "介面字型"
+
+msgid "Fonte do VoidBR XFCE Tweaks (o tamanho continua nos botões A− / A+). Escolha olhando o exemplo e clique em Salvar."
+msgstr "VoidBR XFCE Tweaks 的字型（大小仍用 A− / A+ 按鈕）。看著範例選擇後按一下儲存。"
 
 msgid "Fonte do título"
 msgstr "標題字型"
@@ -1234,6 +1304,9 @@ msgstr "上一個視窗"
 msgid "Janela de ajuda de atalhos"
 msgstr "快速鍵說明視窗"
 
+msgid "Janela em foco"
+msgstr "焦點視窗"
+
 msgid "Janela flutuante / encaixada"
 msgstr "視窗浮動 / 並排"
 
@@ -1263,6 +1336,9 @@ msgstr "視窗"
 
 msgid "Janelas abertas"
 msgstr "開啟的視窗"
+
+msgid "Janelas de fundo"
+msgstr "背景視窗"
 
 msgid "Janelas novas entram"
 msgstr "新視窗位置"
@@ -1305,6 +1381,9 @@ msgstr "分頁版面"
 
 msgid "Layout empilhado"
 msgstr "堆疊版面"
+
+msgid "Layout inicial"
+msgstr "初始版面"
 
 msgid "Layouts"
 msgstr "版面配置"
@@ -1373,6 +1452,9 @@ msgstr ""
 "保留這些設定嗎？\n"
 "%s 秒後還原先前的設定..."
 
+msgid "Maximizado"
+msgstr "最大化"
+
 msgid "Maximizar / encaixar"
 msgstr "最大化 / 貼靠"
 
@@ -1390,6 +1472,9 @@ msgstr "記憶體"
 
 msgid "Menu"
 msgstr "選單"
+
+msgid "Menu Whisker"
+msgstr "Whisker 選單"
 
 msgid "Menu da janela"
 msgstr "視窗選單"
@@ -1411,6 +1496,21 @@ msgstr "電源選單（登出、關機…）"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR 選單（同右鍵）"
+
+msgid "Menus e dicas"
+msgstr "選單和提示"
+
+msgid "Mestre em cima"
+msgstr "主視窗在上"
+
+msgid "Mestre embaixo"
+msgstr "主視窗在下"
+
+msgid "Mestre à direita"
+msgstr "主視窗在右"
+
+msgid "Mestre à esquerda (novas à direita, como no Hyprland)"
+msgstr "主視窗在左（新視窗在右，類似 Hyprland）"
 
 msgid "Microfone"
 msgstr "麥克風"
@@ -1451,6 +1551,9 @@ msgstr "視窗佈局：%s"
 msgid "Modos de janelas"
 msgstr "視窗佈局"
 
+msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
+msgstr "視窗邊框和標題列。立即變更，無需重新啟動工作階段。開啟 Mac 外觀時使用它的邊框。"
+
 msgid "Monitor do sistema (btop)"
 msgstr "系統監視器（btop）"
 
@@ -1474,6 +1577,9 @@ msgstr "正在掛載檔案系統..."
 
 msgid "Mosaico"
 msgstr "平鋪"
+
+msgid "Mosaico (cortile)"
+msgstr "並排（cortile）"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "等大小視窗網格"
@@ -1778,6 +1884,9 @@ msgstr "Sway 拒絕了該設定，未做任何變更：\n"
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "主題 %s 不存在。可用主題：%s"
 
+msgid "O texto do terminal continua nítido."
+msgstr "終端機文字保持清晰。"
+
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "主視窗的位置；其他視窗分享剩餘空間。"
 
@@ -1817,8 +1926,14 @@ msgstr "Enlightenment 預設"
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway 預設（灰藍色）"
 
+msgid "Padrão do sistema"
+msgstr "系統預設"
+
 msgid "Padrão restaurado. Backup em %s"
 msgstr "已還原預設。備份在 %s"
+
+msgid "Painel"
+msgstr "面板"
 
 msgid "Paleta de cores"
 msgstr "調色盤"
@@ -2060,6 +2175,9 @@ msgstr "縱向捲動"
 msgid "Scroller: empilhar janela"
 msgstr "Scroller：堆疊視窗"
 
+msgid "Seleções, botões principais e chaves ligadas."
+msgstr "選取範圍、主要按鈕和開啟的開關。"
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf 中沒有 XKB_LAYOUT：工作階段使用其預設鍵盤"
 
@@ -2285,8 +2403,14 @@ msgstr "視窗主題"
 msgid "Tema do cursor"
 msgstr "游標主題"
 
+msgid "Tema do xfwm4"
+msgstr "xfwm4 主題"
+
 msgid "Tema dos aplicativos"
 msgstr "應用程式主題"
+
+msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
+msgstr "macOS 風格主題（淺色或深色），左側紅綠燈按鈕和圓角，適用於 X11 和 Wayland。關閉後還原之前的外觀。"
 
 msgid "Tema personalizado"
 msgstr "自訂主題"
@@ -2344,6 +2468,9 @@ msgstr "變更系統時區"
 
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "變更系統語言（/etc/locale.conf）"
+
+msgid "Troca os painéis pelo layout do Mac: barra fina no topo e dock centralizada embaixo, com Downloads e Lixeira. Seus painéis ficam guardados e voltam ao desligar."
+msgstr "用 Mac 版面取代面板：頂部細列和底部置中的 Dock，含下載和垃圾桶。你的面板會被保存，關閉時還原。"
 
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "同時將鍵盤改為該語言的預設配置，不再詢問"
@@ -2432,6 +2559,9 @@ msgstr "公用程式"
 msgid "Vale no próximo login."
 msgstr "下次登入時生效。"
 
+msgid "Vale para menus abertos depois de aplicar."
+msgstr "對套用後開啟的選單生效。"
+
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "適用於所有工作區，也適用於鎖定畫面。"
 
@@ -2450,6 +2580,9 @@ msgstr "重複速度"
 msgid "Velocidade do ponteiro"
 msgstr "指標速度"
 
+msgid "Vem desligado de fábrica. Ao ligar aqui, vale agora e nos próximos logins. Pelo terminal: voidbr-tiling on (liga), voidbr-tiling off (desliga) e voidbr-tiling status (mostra o estado)."
+msgstr "預設關閉。在這裡開啟後立即生效，之後登入也生效。終端機命令：voidbr-tiling on（開啟）、voidbr-tiling off（關閉）和 voidbr-tiling status（顯示狀態）。"
+
 msgid "Verde"
 msgstr "綠色"
 
@@ -2461,6 +2594,9 @@ msgstr "紅色"
 
 msgid "Vibrante"
 msgstr "鮮豔"
+
+msgid "Visual Mac"
+msgstr "Mac 外觀"
 
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "GTK 應用程式（Firefox、Gparted、本程式…）的外觀，由 E 套用。"
@@ -2618,8 +2754,14 @@ msgstr "按一下開啟混音器，右鍵靜音"
 msgid "com som"
 msgstr "含聲音"
 
+msgid "compositor do xfwm4"
+msgstr "xfwm4 合成器"
+
 msgid "cores mais intensas"
 msgstr "顏色更濃烈"
+
+msgid "desligado"
+msgstr "已關閉"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
@@ -2654,6 +2796,9 @@ msgstr "縮放"
 msgid "escala da interface"
 msgstr "介面縮放"
 
+msgid "escala: %s"
+msgstr "縮放：%s"
+
 msgid "esconder a barra"
 msgstr "隱藏列"
 
@@ -2665,6 +2810,9 @@ msgstr "列樣式"
 
 msgid "falha ao converter %s: %s"
 msgstr "轉換 %s 失敗：%s"
+
+msgid "fonte voltou ao padrão do sistema"
+msgstr "字型已還原為系統預設"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "複製內容的記錄（E 0.28）"
@@ -2683,6 +2831,15 @@ msgstr "在所有工作區並排顯示視窗；Super+Shift+方向鍵移動，Sup
 
 msgid "largura da barra"
 msgstr "列寬度"
+
+msgid "layout Mac não encontrado em %s"
+msgstr "在 %s 中找不到 Mac 版面"
+
+msgid "layouts das áreas de trabalho reiniciados"
+msgstr "已重設工作區版面"
+
+msgid "ligado"
+msgstr "已開啟"
 
 msgid "ligado há %li d %li h"
 msgstr "已開機 %li 天 %li 小時"
@@ -2729,6 +2886,9 @@ msgstr "未設定"
 msgid "o mesmo do Android, tons suaves"
 msgstr "與 Android 相同，柔和色調"
 
+msgid "o mosaico (cortile) só funciona no X11; nada feito nesta sessão Wayland"
+msgstr "並排（cortile）僅在 X11 下可用；在此 Wayland 工作階段中未做任何操作"
+
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "Enlightenment 的「msgbus」模組已關閉。請在 設定 → 模組 → 系統 → Message Bus 中開啟後重新套用。"
 
@@ -2740,6 +2900,9 @@ msgstr "選項"
 
 msgid "padrão do SDDM"
 msgstr "SDDM 預設"
+
+msgid "padrão do sistema"
+msgstr "系統預設"
 
 msgid "paleta"
 msgstr "調色盤"
@@ -2767,6 +2930,9 @@ msgstr "網路、藍牙、隨身碟和背景應用程式"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "沿用桌布的真實顏色"
+
+msgid "sem compositor"
+msgstr "無合成器"
 
 msgid ""
 "sem prévia\n"
@@ -2814,6 +2980,9 @@ msgstr "鍵盤、滑鼠和邊框"
 msgid "tela de bloqueio"
 msgstr "鎖定畫面"
 
+msgid "tema %s não instalado (pacote voidbr-mac-themes)"
+msgstr "未安裝主題 %s（voidbr-mac-themes 套件）"
+
 msgid "tema GTK"
 msgstr "GTK 主題"
 
@@ -2825,6 +2994,12 @@ msgstr "全螢幕"
 
 msgid "touchpad"
 msgstr "觸控板"
+
+msgid "uso: %s {on|off|toggle|status|reset|start}"
+msgstr "用法：%s {on|off|toggle|status|reset|start}"
+
+msgid "visual Mac: %s"
+msgstr "Mac 外觀：%s"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置：%s）"
@@ -2901,6 +3076,9 @@ msgstr "視窗圖示；點擊切換，中鍵關閉"
 msgid "ícones de rede, Bluetooth etc."
 msgstr "網路、藍牙等圖示"
 
+msgid "última decisão do voidbr-picom: %s"
+msgstr "voidbr-picom 的最近決定：%s"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 設定：點擊桌面 → 設定 → 設定面板。"
 
@@ -2925,6 +3103,9 @@ msgstr "ℹ️ 登入畫面：請選擇背景圖片（或關閉此選項）。"
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 預設"
 
+msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
+msgstr "↩️ 已載入 VoidBR 預設值。請按一下 ✅ 套用。"
+
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ 套用鍵盤"
 
@@ -2937,6 +3118,9 @@ msgstr "⌨️ 鍵盤、滑鼠和快速鍵"
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 正在套用：%s…"
 
+msgid "⏳ Aplicando…"
+msgstr "⏳ 正在套用…"
+
 msgid "⏳ Gravando os ajustes…"
 msgstr "⏳ 正在儲存設定…"
 
@@ -2946,11 +3130,17 @@ msgstr "⏳ 正在把目前的檔案保存到 %s…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ 正在還原 VoidBR 設定…"
 
+msgid "☀️ Claro"
+msgstr "☀️ 淺色"
+
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 設定"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ 找不到 %s（voidbr-utils 套件）。"
+
+msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
+msgstr "⚠️ <b>未安裝主題。</b>要使用 Mac 外觀，請安裝 <b>voidbr-mac-themes</b> 套件。"
 
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 無法開啟編輯器：%s"
@@ -2975,6 +3165,15 @@ msgstr "⚠️ 找不到 sddm-greeter。"
 
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ 找不到 voidbr-sddm-theme（voidbr-sddm-themes 套件）。"
+
+msgid "⚪ Cinza"
+msgstr "⚪ 灰色"
+
+msgid "⛔ Nenhum compositor"
+msgstr "⛔ 不使用合成器"
+
+msgid "✅ Aplicado."
+msgstr "✅ 已套用。"
 
 msgid "✅ Aplicado: %s."
 msgstr "✅ 已套用：%s。"
@@ -3045,11 +3244,35 @@ msgstr "✔ 目前主題：%s。選擇其他主題後，使用下方的 ✅ 套�
 msgid "✔ em uso"
 msgstr "✔ 使用中"
 
+msgid "✨ Efeitos"
+msgstr "✨ 效果"
+
+msgid "✨ Picom sempre (blur, cantos, sombras)"
+msgstr "✨ 始終使用 picom（模糊、圓角、陰影）"
+
+msgid "✨ picom rodando"
+msgstr "✨ picom 正在執行"
+
+msgid "❌ Cancelar"
+msgstr "❌ 取消"
+
+msgid "❌ Não foi possível salvar: %s"
+msgstr "❌ 無法儲存：%s"
+
+msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
+msgstr "🌊 Wayland 工作階段（labwc）：圓角、陰影和邊框由 labwc 處理；模糊、視窗透明度和並排僅限 X11。"
+
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 套用語言"
 
 msgid "🌐 Idioma e região"
 msgstr "🌐 語言和地區"
+
+msgid "🌙 Escuro"
+msgstr "🌙 深色"
+
+msgid "🍎 Visual Mac"
+msgstr "🍎 Mac 外觀"
 
 msgid "🎨 Aparência"
 msgstr "🎨 外觀"
@@ -3059,6 +3282,12 @@ msgstr "👁️ 正在測試 %s：關閉測試視窗即可返回。"
 
 msgid "👁️ Testar"
 msgstr "👁️ 測試"
+
+msgid "💧 Transparência"
+msgstr "💧 透明度"
+
+msgid "💾 Salvar"
+msgstr "💾 儲存"
 
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 開啟 Sway 設定資料夾"
@@ -3096,6 +3325,18 @@ msgstr "🔐 登入畫面"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 登入畫面：正在等待管理員密碼…"
 
+msgid "🔤 Aparência"
+msgstr "🔤 外觀"
+
+msgid "🔤 Aparência (fonte)…"
+msgstr "🔤 外觀（字型）…"
+
+msgid "🔴 Vermelho"
+msgstr "🔴 紅色"
+
+msgid "🔵 Padrão (azul do Mac)"
+msgstr "🔵 預設（Mac 藍）"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 預設"
 
@@ -3111,6 +3352,9 @@ msgstr "🔵 labwc 預設"
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 套用時區"
 
+msgid "🖥️ Tela"
+msgstr "🖥️ 螢幕"
+
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 正在轉換桌布…"
 
@@ -3123,14 +3367,47 @@ msgstr "🗂️ 開啟應用程式的備份"
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 工作區"
 
+msgid "🟠 Laranja"
+msgstr "🟠 橙色"
+
+msgid "🟡 Amarelo"
+msgstr "🟡 黃色"
+
+msgid "🟢 Verde"
+msgstr "🟢 綠色"
+
+msgid "🟣 Roxo"
+msgstr "🟣 紫色"
+
+msgid "🤖 Automático (picom se houver aceleração 3D)"
+msgstr "🤖 自動（有 3D 加速時使用 picom）"
+
+msgid "🧩 Mosaico"
+msgstr "🧩 並排"
+
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 模組和快速鍵"
 
 msgid "🧱 Barra"
 msgstr "🧱 列"
 
+msgid "🩵 Azul"
+msgstr "🩵 藍色"
+
+msgid "🩷 Rosa"
+msgstr "🩷 粉紅色"
+
+msgid "🪟 Compositor do xfwm4 (leve, sem blur)"
+msgstr "🪟 xfwm4 合成器（輕量，無模糊）"
+
 msgid "🪟 Janelas"
 msgstr "🪟 視窗"
+
+msgid "🪟 Moldura"
+msgstr "🪟 邊框"
+
+msgid "🪟 picom parado"
+msgstr "🪟 picom 已停止"
 
 msgctxt "voidbr-about"
 msgid "Fechar a janela"

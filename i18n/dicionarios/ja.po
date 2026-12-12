@@ -37,6 +37,12 @@ msgstr "%s が見つかりません（river パッケージ）。"
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s が見つかりません。「VoidBR の既定」で作り直してください。"
 
+msgid "(nenhum tema encontrado)"
+msgstr "（テーマが見つかりません）"
+
+msgid "0 desliga o desfoque."
+msgstr "0 でぼかしをオフにします。"
+
 msgid "0 é o normal do libinput."
 msgstr "0 が libinput の標準です。"
 
@@ -52,6 +58,9 @@ msgstr "1 分"
 msgid "10 minutos"
 msgstr "10 分"
 
+msgid "100 % = opaca. Navegadores, vídeo, GIMP/Inkscape, terminal e tela cheia ficam sempre opacos."
+msgstr "100 % = 不透明。ブラウザー・動画・GIMP/Inkscape・端末・全画面は常に不透明です。"
+
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% で不透明、下げると壁紙が透けて見えます。"
 
@@ -66,6 +75,15 @@ msgstr "30 分"
 
 msgid "5 minutos"
 msgstr "5 分"
+
+msgid ""
+"<b>Atalhos do cortile</b> (só com o mosaico ligado)\n"
+"Ctrl+Shift+T  liga/desliga   •   Ctrl+Shift+setas  muda o layout\n"
+"Ctrl+Shift+PgUp/PgDn  alterna layouts   •   Ctrl+Shift+BackSpace  reinicia proporções"
+msgstr ""
+"<b>cortile のショートカット</b>（タイル表示がオンのときのみ）\n"
+"Ctrl+Shift+T  オン / オフ   •   Ctrl+Shift+矢印  配置を変更\n"
+"Ctrl+Shift+PgUp/PgDn  配置を切り替え   •   Ctrl+Shift+BackSpace  比率をリセット"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "マウスが端に触れるとバーが現れ、離れると隠れます。"
@@ -190,6 +208,15 @@ msgstr ""
 "ウィンドウ・アイランドバー・外観・\n"
 "壁紙・キーボード・ワークスペース。"
 
+msgid ""
+"Ajustes visuais do VoidBR XFCE:\n"
+"picom, transparências, cortile, tema da moldura\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"VoidBR XFCE の見た目の設定:\n"
+"picom・透明度・cortile・枠のテーマ\n"
+"Mac 風（X11 と Wayland）・拡大率・言語と地域。"
+
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "列をタブ表示と積み重ねで切り替え"
 
@@ -250,11 +277,20 @@ msgstr "黄"
 msgid "Ambiente gráfico"
 msgstr "デスクトップ環境"
 
+msgid "Animação ao abrir/fechar"
+msgstr "開く / 閉じるときのアニメーション"
+
 msgid "Ao passar o mouse por cima"
 msgstr "マウスを重ねたとき"
 
+msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
+msgstr "変更すると、すべてのワークスペースが新しい配置になります。ウィンドウを最大化（または Ctrl+Shift+Space）するとワークスペース全体が重なり、Ctrl+Shift+← で横並びに戻ります。"
+
 msgid "Apagar a tela depois de"
 msgstr "画面をオフにするまでの時間"
+
+msgid "Aparência"
+msgstr "外観"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "外観（GTK・アイコン・カーソル）"
@@ -382,6 +418,9 @@ msgstr "E のメニュー・バー・ウィンドウを大きくします（高�
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "画面のすべて（ウィンドウ・バー・文字・カーソル）を大きくします（高解像度の画面で便利）。すべてのモニターに適用されます。100% と 200% 以外では、古いアプリ（X11）が少しぼやけることがあります。"
 
+msgid "Aumenta tudo na tela: janelas, painel, textos e ícones (útil em telas de alta resolução). Vale para todas as telas. No X11, fora de 100 % e 200 % a imagem pode ficar um pouco borrada."
+msgstr "画面上のすべて（ウィンドウ・パネル・文字・アイコン）を拡大します（高解像度の画面で便利）。すべての画面に適用されます。X11 では 100 % と 200 % 以外だと少しぼやけることがあります。"
+
 msgid "Aumentar / diminuir espaçamento"
 msgstr "間隔を広げる / 狭める"
 
@@ -396,6 +435,9 @@ msgstr "明るさを上げる"
 
 msgid "Aumentar volume"
 msgstr "音量を上げる"
+
+msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
+msgstr "自動: 3D アクセラレーションがあるとき（実機または virgl 付き VM）は picom、ないときは xfwm4 を使います。"
 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "画面の中央に現在のワークスペースを短く表示します。"
@@ -420,6 +462,9 @@ msgstr "labwc のタイトルバー・枠・メニューです。VoidBR の既�
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "アイランドバー、外観、壁紙、モジュール、ショートカット"
+
+msgid "Barra no topo + dock"
+msgstr "上部バー + ドック"
 
 msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
 msgstr "バー・外観・ウィンドウ・壁紙・キーボード・マウス・電源"
@@ -670,6 +715,9 @@ msgstr "新しいワークスペースでのウィンドウの並べ方です。
 msgid "Comportamento"
 msgstr "動作"
 
+msgid "Compositor"
+msgstr "コンポジター"
+
 msgid "Conectada"
 msgstr "接続済み"
 
@@ -732,6 +780,9 @@ msgstr "暗号化ボリュームを無効にしています..."
 
 msgid "Desconectada"
 msgstr "未接続"
+
+msgid "Desfoque (blur)"
+msgstr "ぼかし（blur）"
 
 msgid "Desligado"
 msgstr "オフ"
@@ -820,11 +871,24 @@ msgstr "ショートカットとウィンドウを編集（rc.xml）"
 msgid "Editar este menu (menu.xml)"
 msgstr "このメニューを編集（menu.xml）"
 
+msgid ""
+"Efeitos, transparências, mosaico e Visual Mac.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+msgstr ""
+"効果・透明度・タイル表示・Mac 風。\n"
+"0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
+msgstr "効果・透明度・タイル表示・枠・拡大率・Mac 風・言語と地域"
+
 msgid "Em abas"
 msgstr "タブ"
 
 msgid "Em cima"
 msgstr "上"
+
+msgid "Em uso agora: <b>%s</b>"
+msgstr "現在使用中: <b>%s</b>"
 
 msgid "Em uso: %s"
 msgstr "使用中: %s"
@@ -902,6 +966,9 @@ msgid "Espaço até as bordas"
 msgstr "端までの隙間"
 
 msgid "Espaço entre as janelas"
+msgstr "ウィンドウの間隔"
+
+msgid "Espaço entre janelas"
 msgstr "ウィンドウの間隔"
 
 msgid "Espaços entre as janelas"
@@ -1032,6 +1099,9 @@ msgstr "フォント"
 
 msgid "Fonte da interface"
 msgstr "画面のフォント"
+
+msgid "Fonte do VoidBR XFCE Tweaks (o tamanho continua nos botões A− / A+). Escolha olhando o exemplo e clique em Salvar."
+msgstr "VoidBR XFCE Tweaks のフォント（サイズは A− / A+ ボタンで）。見本を見て選び、保存をクリックします。"
 
 msgid "Fonte do título"
 msgstr "タイトルのフォント"
@@ -1234,6 +1304,9 @@ msgstr "前のウィンドウ"
 msgid "Janela de ajuda de atalhos"
 msgstr "ショートカットのヘルプ画面"
 
+msgid "Janela em foco"
+msgstr "フォーカス中のウィンドウ"
+
 msgid "Janela flutuante / encaixada"
 msgstr "ウィンドウのフローティング / タイル切り替え"
 
@@ -1263,6 +1336,9 @@ msgstr "ウィンドウ"
 
 msgid "Janelas abertas"
 msgstr "開いているウィンドウ"
+
+msgid "Janelas de fundo"
+msgstr "背面のウィンドウ"
 
 msgid "Janelas novas entram"
 msgstr "新しいウィンドウの位置"
@@ -1305,6 +1381,9 @@ msgstr "タブレイアウト"
 
 msgid "Layout empilhado"
 msgstr "スタックレイアウト"
+
+msgid "Layout inicial"
+msgstr "初期の配置"
 
 msgid "Layouts"
 msgstr "レイアウト"
@@ -1373,6 +1452,9 @@ msgstr ""
 "この設定を保持しますか?\n"
 "%s 秒後に元の設定に戻します..."
 
+msgid "Maximizado"
+msgstr "最大化"
+
 msgid "Maximizar / encaixar"
 msgstr "最大化 / スナップ"
 
@@ -1390,6 +1472,9 @@ msgstr "メモリー"
 
 msgid "Menu"
 msgstr "メニュー"
+
+msgid "Menu Whisker"
+msgstr "Whisker メニュー"
 
 msgid "Menu da janela"
 msgstr "ウィンドウメニュー"
@@ -1411,6 +1496,21 @@ msgstr "電源メニュー（ログアウト、シャットダウン…）"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR のメニュー（右クリックと同じ）"
+
+msgid "Menus e dicas"
+msgstr "メニューとツールチップ"
+
+msgid "Mestre em cima"
+msgstr "メインを上に"
+
+msgid "Mestre embaixo"
+msgstr "メインを下に"
+
+msgid "Mestre à direita"
+msgstr "メインを右に"
+
+msgid "Mestre à esquerda (novas à direita, como no Hyprland)"
+msgstr "メインを左に（新しいものは右、Hyprland と同じ）"
 
 msgid "Microfone"
 msgstr "マイク"
@@ -1451,6 +1551,9 @@ msgstr "ウィンドウ配置: %s"
 msgid "Modos de janelas"
 msgstr "ウィンドウ配置"
 
+msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
+msgstr "ウィンドウの枠とタイトルバー。セッションを再起動せずにすぐ変わります。Mac 風がオンのときはその枠になります。"
+
 msgid "Monitor do sistema (btop)"
 msgstr "システムモニター（btop）"
 
@@ -1474,6 +1577,9 @@ msgstr "ファイルシステムをマウントしています..."
 
 msgid "Mosaico"
 msgstr "タイル表示"
+
+msgid "Mosaico (cortile)"
+msgstr "タイル表示（cortile）"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "同じサイズのウィンドウを格子状に配置"
@@ -1778,6 +1884,9 @@ msgstr "Sway が設定を受け付けなかったため、何も変更してい�
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "テーマ %s は存在しません。利用可能なテーマ: %s"
 
+msgid "O texto do terminal continua nítido."
+msgstr "端末の文字はくっきりしたままです。"
+
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "メインウィンドウの位置。ほかのウィンドウは残りを分け合います。"
 
@@ -1817,8 +1926,14 @@ msgstr "Enlightenment の既定"
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway の既定（灰色がかった青）"
 
+msgid "Padrão do sistema"
+msgstr "システムの既定"
+
 msgid "Padrão restaurado. Backup em %s"
 msgstr "既定に戻しました。バックアップは %s にあります"
+
+msgid "Painel"
+msgstr "パネル"
 
 msgid "Paleta de cores"
 msgstr "カラーパレット"
@@ -2060,6 +2175,9 @@ msgstr "縦スクロール"
 msgid "Scroller: empilhar janela"
 msgstr "Scroller: ウィンドウを重ねる"
 
+msgid "Seleções, botões principais e chaves ligadas."
+msgstr "選択・主要なボタン・オンのスイッチ。"
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf に XKB_LAYOUT がありません: セッションは既定のキーボードを使います"
 
@@ -2285,8 +2403,14 @@ msgstr "ウィンドウのテーマ"
 msgid "Tema do cursor"
 msgstr "カーソルのテーマ"
 
+msgid "Tema do xfwm4"
+msgstr "xfwm4 のテーマ"
+
 msgid "Tema dos aplicativos"
 msgstr "アプリのテーマ"
+
+msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
+msgstr "macOS 風のテーマ（ライトまたはダーク）。左側に信号機ボタン、角は丸く、X11 と Wayland の両方で使えます。オフにすると元の見た目に戻ります。"
 
 msgid "Tema personalizado"
 msgstr "カスタムテーマ"
@@ -2344,6 +2468,9 @@ msgstr "システムのタイムゾーンを変更"
 
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "システムの言語を変更 (/etc/locale.conf)"
+
+msgid "Troca os painéis pelo layout do Mac: barra fina no topo e dock centralizada embaixo, com Downloads e Lixeira. Seus painéis ficam guardados e voltam ao desligar."
+msgstr "パネルを Mac の配置に置き換えます。上部に細いバー、下部中央にドック（ダウンロードとゴミ箱付き）。元のパネルは保存され、オフにすると戻ります。"
 
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "確認せずにキーボードもその言語の既定に変更"
@@ -2432,6 +2559,9 @@ msgstr "ユーティリティ"
 msgid "Vale no próximo login."
 msgstr "次回のログインから有効です。"
 
+msgid "Vale para menus abertos depois de aplicar."
+msgstr "適用後に開いたメニューに反映されます。"
+
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "すべてのワークスペースとロック画面に適用されます。"
 
@@ -2450,6 +2580,9 @@ msgstr "リピート速度"
 msgid "Velocidade do ponteiro"
 msgstr "ポインターの速度"
 
+msgid "Vem desligado de fábrica. Ao ligar aqui, vale agora e nos próximos logins. Pelo terminal: voidbr-tiling on (liga), voidbr-tiling off (desliga) e voidbr-tiling status (mostra o estado)."
+msgstr "初期状態はオフです。ここでオンにすると、今すぐと次回以降のログインで有効になります。端末では voidbr-tiling on（オン）、voidbr-tiling off（オフ）、voidbr-tiling status（状態を表示）。"
+
 msgid "Verde"
 msgstr "グリーン"
 
@@ -2461,6 +2594,9 @@ msgstr "レッド"
 
 msgid "Vibrante"
 msgstr "ビビッド"
+
+msgid "Visual Mac"
+msgstr "Mac 風"
 
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "GTK アプリ（Firefox、Gparted、このアプリ…）の外観。E が適用します。"
@@ -2618,8 +2754,14 @@ msgstr "クリックでミキサー、右クリックでミュート"
 msgid "com som"
 msgstr "音声あり"
 
+msgid "compositor do xfwm4"
+msgstr "xfwm4 のコンポジター"
+
 msgid "cores mais intensas"
 msgstr "より鮮やかな色"
+
+msgid "desligado"
+msgstr "オフ"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "カラフルなアクセント、中間色の背景"
@@ -2654,6 +2796,9 @@ msgstr "倍率"
 msgid "escala da interface"
 msgstr "画面の倍率"
 
+msgid "escala: %s"
+msgstr "拡大率: %s"
+
 msgid "esconder a barra"
 msgstr "バーを隠す"
 
@@ -2665,6 +2810,9 @@ msgstr "バーのスタイル"
 
 msgid "falha ao converter %s: %s"
 msgstr "%s の変換に失敗しました: %s"
+
+msgid "fonte voltou ao padrão do sistema"
+msgstr "フォントをシステムの既定に戻しました"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "コピーした内容の履歴 (E 0.28)"
@@ -2683,6 +2831,15 @@ msgstr "すべてのワークスペースでウィンドウを並べて表示。
 
 msgid "largura da barra"
 msgstr "バーの幅"
+
+msgid "layout Mac não encontrado em %s"
+msgstr "%s に Mac の配置が見つかりません"
+
+msgid "layouts das áreas de trabalho reiniciados"
+msgstr "ワークスペースの配置をリセットしました"
+
+msgid "ligado"
+msgstr "オン"
 
 msgid "ligado há %li d %li h"
 msgstr "稼働 %li 日 %li 時間"
@@ -2729,6 +2886,9 @@ msgstr "未設定"
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android と同じ、やわらかい色調"
 
+msgid "o mosaico (cortile) só funciona no X11; nada feito nesta sessão Wayland"
+msgstr "タイル表示（cortile）は X11 でのみ動作します。この Wayland セッションでは何もしていません"
+
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度適用してください。"
 
@@ -2740,6 +2900,9 @@ msgstr "オプション"
 
 msgid "padrão do SDDM"
 msgstr "SDDM の既定"
+
+msgid "padrão do sistema"
+msgstr "システムの既定"
 
 msgid "paleta"
 msgstr "パレット"
@@ -2767,6 +2930,9 @@ msgstr "ネットワーク・Bluetooth・USB メモリー・バックグラウ�
 
 msgid "segue as cores reais do wallpaper"
 msgstr "壁紙の実際の色に合わせる"
+
+msgid "sem compositor"
+msgstr "コンポジターなし"
 
 msgid ""
 "sem prévia\n"
@@ -2814,6 +2980,9 @@ msgstr "キーボード・マウス・枠"
 msgid "tela de bloqueio"
 msgstr "ロック画面"
 
+msgid "tema %s não instalado (pacote voidbr-mac-themes)"
+msgstr "テーマ %s がインストールされていません（voidbr-mac-themes パッケージ）"
+
 msgid "tema GTK"
 msgstr "GTK テーマ"
 
@@ -2825,6 +2994,12 @@ msgstr "画面全体"
 
 msgid "touchpad"
 msgstr "タッチパッド"
+
+msgid "uso: %s {on|off|toggle|status|reset|start}"
+msgstr "使い方: %s {on|off|toggle|status|reset|start}"
+
+msgid "visual Mac: %s"
+msgstr "Mac 風: %s"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard が見つかりません: キーボードは変更していません（言語の既定: %s）"
@@ -2901,6 +3076,9 @@ msgstr "ウィンドウのアイコン。クリックで切り替え、中ボタ
 msgid "ícones de rede, Bluetooth etc."
 msgstr "ネットワークや Bluetooth などのアイコン"
 
+msgid "última decisão do voidbr-picom: %s"
+msgstr "voidbr-picom の最後の判断: %s"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment の設定: デスクトップをクリック → 設定 → 設定パネル。"
 
@@ -2925,6 +3103,9 @@ msgstr "ℹ️ ログイン画面: 背景の画像を選ぶか、オプション
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR の既定"
 
+msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
+msgstr "↩️ VoidBR の既定値を読み込みました。✅ 適用 をクリックしてください。"
+
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ キーボードを適用"
 
@@ -2937,6 +3118,9 @@ msgstr "⌨️ キーボード・マウス・ショートカット"
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 適用中: %s…"
 
+msgid "⏳ Aplicando…"
+msgstr "⏳ 適用中…"
+
 msgid "⏳ Gravando os ajustes…"
 msgstr "⏳ 設定を保存しています…"
 
@@ -2946,11 +3130,17 @@ msgstr "⏳ 今のファイルを %s に保存しています…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR の設定に戻しています…"
 
+msgid "☀️ Claro"
+msgstr "☀️ ライト"
+
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment の設定"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s が見つかりません（voidbr-utils パッケージ）。"
+
+msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
+msgstr "⚠️ <b>テーマがインストールされていません。</b>Mac 風を使うには <b>voidbr-mac-themes</b> パッケージをインストールしてください。"
 
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ エディターを開けませんでした: %s"
@@ -2975,6 +3165,15 @@ msgstr "⚠️ sddm-greeter が見つかりません。"
 
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ voidbr-sddm-theme が見つかりません（voidbr-sddm-themes パッケージ）。"
+
+msgid "⚪ Cinza"
+msgstr "⚪ グレー"
+
+msgid "⛔ Nenhum compositor"
+msgstr "⛔ コンポジターなし"
+
+msgid "✅ Aplicado."
+msgstr "✅ 適用しました。"
 
 msgid "✅ Aplicado: %s."
 msgstr "✅ 適用しました: %s。"
@@ -3045,11 +3244,35 @@ msgstr "✔ 現在のテーマ: %s。別のテーマを選び、下の ✅ 適�
 msgid "✔ em uso"
 msgstr "✔ 使用中"
 
+msgid "✨ Efeitos"
+msgstr "✨ 効果"
+
+msgid "✨ Picom sempre (blur, cantos, sombras)"
+msgstr "✨ 常に picom（ぼかし・角・影）"
+
+msgid "✨ picom rodando"
+msgstr "✨ picom 実行中"
+
+msgid "❌ Cancelar"
+msgstr "❌ キャンセル"
+
+msgid "❌ Não foi possível salvar: %s"
+msgstr "❌ 保存できませんでした: %s"
+
+msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
+msgstr "🌊 Wayland セッション（labwc）: 角・影・枠は labwc が担当し、ぼかし・ウィンドウの透明度・タイル表示は X11 のみです。"
+
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 言語を適用"
 
 msgid "🌐 Idioma e região"
 msgstr "🌐 言語と地域"
+
+msgid "🌙 Escuro"
+msgstr "🌙 ダーク"
+
+msgid "🍎 Visual Mac"
+msgstr "🍎 Mac 風"
 
 msgid "🎨 Aparência"
 msgstr "🎨 外観"
@@ -3059,6 +3282,12 @@ msgstr "👁️ %s をテスト中: 戻るにはテストのウィンドウを�
 
 msgid "👁️ Testar"
 msgstr "👁️ テスト"
+
+msgid "💧 Transparência"
+msgstr "💧 透明度"
+
+msgid "💾 Salvar"
+msgstr "💾 保存"
 
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway の設定フォルダーを開く"
@@ -3096,6 +3325,18 @@ msgstr "🔐 ログイン画面"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 ログイン画面: 管理者のパスワードを待っています…"
 
+msgid "🔤 Aparência"
+msgstr "🔤 外観"
+
+msgid "🔤 Aparência (fonte)…"
+msgstr "🔤 外観（フォント）…"
+
+msgid "🔴 Vermelho"
+msgstr "🔴 赤"
+
+msgid "🔵 Padrão (azul do Mac)"
+msgstr "🔵 既定（Mac の青）"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment の既定"
 
@@ -3111,6 +3352,9 @@ msgstr "🔵 labwc の既定"
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 タイムゾーンを適用"
 
+msgid "🖥️ Tela"
+msgstr "🖥️ 画面"
+
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 壁紙を変換しています…"
 
@@ -3123,14 +3367,47 @@ msgstr "🗂️ アプリのバックアップを開く"
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ ワークスペース"
 
+msgid "🟠 Laranja"
+msgstr "🟠 オレンジ"
+
+msgid "🟡 Amarelo"
+msgstr "🟡 黄"
+
+msgid "🟢 Verde"
+msgstr "🟢 緑"
+
+msgid "🟣 Roxo"
+msgstr "🟣 紫"
+
+msgid "🤖 Automático (picom se houver aceleração 3D)"
+msgstr "🤖 自動（3D アクセラレーションがあれば picom）"
+
+msgid "🧩 Mosaico"
+msgstr "🧩 タイル表示"
+
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 モジュールとショートカット"
 
 msgid "🧱 Barra"
 msgstr "🧱 バー"
 
+msgid "🩵 Azul"
+msgstr "🩵 青"
+
+msgid "🩷 Rosa"
+msgstr "🩷 ピンク"
+
+msgid "🪟 Compositor do xfwm4 (leve, sem blur)"
+msgstr "🪟 xfwm4 のコンポジター（軽量・ぼかしなし）"
+
 msgid "🪟 Janelas"
 msgstr "🪟 ウィンドウ"
+
+msgid "🪟 Moldura"
+msgstr "🪟 枠"
+
+msgid "🪟 picom parado"
+msgstr "🪟 picom 停止中"
 
 msgctxt "voidbr-about"
 msgid "Fechar a janela"

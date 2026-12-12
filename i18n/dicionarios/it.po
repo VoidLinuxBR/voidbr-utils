@@ -37,6 +37,12 @@ msgstr "%s non trovato (pacchetto river)."
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s non trovato: usa Predefinito di VoidBR per ricrearlo."
 
+msgid "(nenhum tema encontrado)"
+msgstr "(nessun tema trovato)"
+
+msgid "0 desliga o desfoque."
+msgstr "0 disattiva la sfocatura."
+
 msgid "0 é o normal do libinput."
 msgstr "0 è il valore normale di libinput."
 
@@ -52,6 +58,9 @@ msgstr "1 minuto"
 msgid "10 minutos"
 msgstr "10 minuti"
 
+msgid "100 % = opaca. Navegadores, vídeo, GIMP/Inkscape, terminal e tela cheia ficam sempre opacos."
+msgstr "100 % = opaca. Browser, video, GIMP/Inkscape, terminale e schermo intero restano sempre opachi."
+
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100% è lo sfondo pieno; meno lascia intravedere lo sfondo del desktop."
 
@@ -66,6 +75,15 @@ msgstr "30 minuti"
 
 msgid "5 minutos"
 msgstr "5 minuti"
+
+msgid ""
+"<b>Atalhos do cortile</b> (só com o mosaico ligado)\n"
+"Ctrl+Shift+T  liga/desliga   •   Ctrl+Shift+setas  muda o layout\n"
+"Ctrl+Shift+PgUp/PgDn  alterna layouts   •   Ctrl+Shift+BackSpace  reinicia proporções"
+msgstr ""
+"<b>Scorciatoie di cortile</b> (solo con l'affiancamento attivo)\n"
+"Ctrl+Shift+T  attiva/disattiva   •   Ctrl+Shift+frecce  cambia disposizione\n"
+"Ctrl+Shift+PagSu/PagGiù  alterna disposizioni   •   Ctrl+Shift+Backspace  ripristina proporzioni"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "La barra scompare e ricompare quando il mouse tocca il bordo."
@@ -190,6 +208,15 @@ msgstr ""
 "finestre, barra a isola, aspetto,\n"
 "sfondo, tastiera e aree di lavoro."
 
+msgid ""
+"Ajustes visuais do VoidBR XFCE:\n"
+"picom, transparências, cortile, tema da moldura\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"Impostazioni visive di VoidBR XFCE:\n"
+"picom, trasparenze, cortile, tema della cornice\n"
+"aspetto Mac (X11 e Wayland), scala, lingua e regione."
+
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "Alterna la colonna tra schede e impilamento"
 
@@ -250,11 +277,20 @@ msgstr "Giallo"
 msgid "Ambiente gráfico"
 msgstr "Ambiente grafico"
 
+msgid "Animação ao abrir/fechar"
+msgstr "Animazione all'apertura/chiusura"
+
 msgid "Ao passar o mouse por cima"
 msgstr "Al passaggio del mouse"
 
+msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
+msgstr "Cambiando, tutte le aree di lavoro usano la nuova disposizione. Massimizzare una finestra (o Ctrl+Shift+Spazio) impila tutta l'area; Ctrl+Shift+← torna affiancato."
+
 msgid "Apagar a tela depois de"
 msgstr "Spegni lo schermo dopo"
+
+msgid "Aparência"
+msgstr "Aspetto"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "Aspetto (GTK, icone, cursore)"
@@ -382,6 +418,9 @@ msgstr "Ingrandisce menu, barra e finestre di E (utile su schermi ad alta risolu
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "Ingrandisce tutto sullo schermo: finestre, barra, testi e cursore (utile sugli schermi ad alta risoluzione). Vale per tutti i monitor. Fuori da 100% e 200%, le app vecchie (X11) possono risultare un po' sfocate."
 
+msgid "Aumenta tudo na tela: janelas, painel, textos e ícones (útil em telas de alta resolução). Vale para todas as telas. No X11, fora de 100 % e 200 % a imagem pode ficar um pouco borrada."
+msgstr "Ingrandisce tutto sullo schermo: finestre, pannello, testi e icone (utile sugli schermi ad alta risoluzione). Vale per tutti gli schermi. Su X11, fuori da 100 % e 200 % l'immagine può risultare un po' sfocata."
+
 msgid "Aumentar / diminuir espaçamento"
 msgstr "Aumenta / riduci la spaziatura"
 
@@ -396,6 +435,9 @@ msgstr "Aumenta la luminosità"
 
 msgid "Aumentar volume"
 msgstr "Alza il volume"
+
+msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
+msgstr "Automatico: usa picom quando c'è accelerazione 3D (macchina reale o VM con virgl) e xfwm4 quando non c'è."
 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "Breve avviso al centro dello schermo con l'area attuale."
@@ -420,6 +462,9 @@ msgstr "Barra del titolo, bordi e menu di labwc. Il predefinito di VoidBR è Voi
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Barra a isola, aspetto, sfondo, moduli e scorciatoie"
+
+msgid "Barra no topo + dock"
+msgstr "Barra in alto + dock"
 
 msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
 msgstr "Barra, aspetto, finestre, sfondo, tastiera, mouse e alimentazione"
@@ -670,6 +715,9 @@ msgstr "Come si dispongono le finestre in una nuova area di lavoro. Super+Q (sch
 msgid "Comportamento"
 msgstr "Comportamento"
 
+msgid "Compositor"
+msgstr "Compositore"
+
 msgid "Conectada"
 msgstr "Connessa"
 
@@ -732,6 +780,9 @@ msgstr "Disattivazione dei volumi cifrati..."
 
 msgid "Desconectada"
 msgstr "Disconnessa"
+
+msgid "Desfoque (blur)"
+msgstr "Sfocatura (blur)"
 
 msgid "Desligado"
 msgstr "Spento"
@@ -820,11 +871,24 @@ msgstr "Modifica scorciatoie e finestre (rc.xml)"
 msgid "Editar este menu (menu.xml)"
 msgstr "Modifica questo menu (menu.xml)"
 
+msgid ""
+"Efeitos, transparências, mosaico e Visual Mac.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+msgstr ""
+"Effetti, trasparenze, affiancamento e aspetto Mac.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
+msgstr "Effetti, trasparenze, affiancamento, cornice, scala, aspetto Mac, lingua e regione"
+
 msgid "Em abas"
 msgstr "A schede"
 
 msgid "Em cima"
 msgstr "In alto"
+
+msgid "Em uso agora: <b>%s</b>"
+msgstr "In uso ora: <b>%s</b>"
 
 msgid "Em uso: %s"
 msgstr "In uso: %s"
@@ -902,6 +966,9 @@ msgid "Espaço até as bordas"
 msgstr "Spazio fino ai bordi"
 
 msgid "Espaço entre as janelas"
+msgstr "Spazio tra le finestre"
+
+msgid "Espaço entre janelas"
 msgstr "Spazio tra le finestre"
 
 msgid "Espaços entre as janelas"
@@ -1032,6 +1099,9 @@ msgstr "Carattere"
 
 msgid "Fonte da interface"
 msgstr "Carattere dell'interfaccia"
+
+msgid "Fonte do VoidBR XFCE Tweaks (o tamanho continua nos botões A− / A+). Escolha olhando o exemplo e clique em Salvar."
+msgstr "Carattere di VoidBR XFCE Tweaks (la dimensione resta sui pulsanti A− / A+). Scegli guardando l'esempio e fai clic su Salva."
 
 msgid "Fonte do título"
 msgstr "Carattere del titolo"
@@ -1234,6 +1304,9 @@ msgstr "Finestra precedente"
 msgid "Janela de ajuda de atalhos"
 msgstr "Finestra di aiuto delle scorciatoie"
 
+msgid "Janela em foco"
+msgstr "Finestra attiva"
+
 msgid "Janela flutuante / encaixada"
 msgstr "Finestra fluttuante / affiancata"
 
@@ -1263,6 +1336,9 @@ msgstr "Finestre"
 
 msgid "Janelas abertas"
 msgstr "Finestre aperte"
+
+msgid "Janelas de fundo"
+msgstr "Finestre in secondo piano"
 
 msgid "Janelas novas entram"
 msgstr "Le nuove finestre entrano"
@@ -1305,6 +1381,9 @@ msgstr "Layout a schede"
 
 msgid "Layout empilhado"
 msgstr "Layout impilato"
+
+msgid "Layout inicial"
+msgstr "Disposizione iniziale"
 
 msgid "Layouts"
 msgstr "Layout"
@@ -1373,6 +1452,9 @@ msgstr ""
 "Mantenere queste impostazioni?\n"
 "Ripristino delle precedenti tra %s s..."
 
+msgid "Maximizado"
+msgstr "Massimizzato"
+
 msgid "Maximizar / encaixar"
 msgstr "Massimizza / aggancia"
 
@@ -1390,6 +1472,9 @@ msgstr "Memoria"
 
 msgid "Menu"
 msgstr "Menu"
+
+msgid "Menu Whisker"
+msgstr "Menu Whisker"
 
 msgid "Menu da janela"
 msgstr "Menu della finestra"
@@ -1411,6 +1496,21 @@ msgstr "Menu alimentazione (esci, spegni…)"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "Menu di VoidBR (come il clic destro)"
+
+msgid "Menus e dicas"
+msgstr "Menu e suggerimenti"
+
+msgid "Mestre em cima"
+msgstr "Principale in alto"
+
+msgid "Mestre embaixo"
+msgstr "Principale in basso"
+
+msgid "Mestre à direita"
+msgstr "Principale a destra"
+
+msgid "Mestre à esquerda (novas à direita, como no Hyprland)"
+msgstr "Principale a sinistra (nuove a destra, come in Hyprland)"
 
 msgid "Microfone"
 msgstr "Microfono"
@@ -1451,6 +1551,9 @@ msgstr "Disposizione delle finestre: %s"
 msgid "Modos de janelas"
 msgstr "Disposizioni delle finestre"
 
+msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
+msgstr "Cornice e barra del titolo delle finestre. Cambia subito, senza riavviare la sessione. Con l'aspetto Mac attivo, si usa la sua cornice."
+
 msgid "Monitor do sistema (btop)"
 msgstr "Monitor di sistema (btop)"
 
@@ -1474,6 +1577,9 @@ msgstr "Montaggio dei filesystem..."
 
 msgid "Mosaico"
 msgstr "Affiancamento"
+
+msgid "Mosaico (cortile)"
+msgstr "Affiancamento (cortile)"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "Mosaico di finestre della stessa dimensione"
@@ -1778,6 +1884,9 @@ msgstr "Sway ha rifiutato la configurazione e non è stato cambiato nulla:\n"
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "Il tema %s non esiste. Temi disponibili: %s"
 
+msgid "O texto do terminal continua nítido."
+msgstr "Il testo del terminale resta nitido."
+
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "Dove sta la finestra principale; le altre si dividono il resto."
 
@@ -1817,8 +1926,14 @@ msgstr "Predefinito di Enlightenment"
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Predefinito di Sway (blu grigiastro)"
 
+msgid "Padrão do sistema"
+msgstr "Predefinito di sistema"
+
 msgid "Padrão restaurado. Backup em %s"
 msgstr "Predefinito ripristinato. Backup in %s"
+
+msgid "Painel"
+msgstr "Pannello"
 
 msgid "Paleta de cores"
 msgstr "Tavolozza dei colori"
@@ -2060,6 +2175,9 @@ msgstr "Scorrimento verticale"
 msgid "Scroller: empilhar janela"
 msgstr "Scroller: impila finestra"
 
+msgid "Seleções, botões principais e chaves ligadas."
+msgstr "Selezioni, pulsanti principali e interruttori attivi."
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "Nessun XKB_LAYOUT in /etc/rc.conf: la sessione usa la sua tastiera predefinita"
 
@@ -2285,8 +2403,14 @@ msgstr "Tema delle finestre"
 msgid "Tema do cursor"
 msgstr "Tema del cursore"
 
+msgid "Tema do xfwm4"
+msgstr "Tema di xfwm4"
+
 msgid "Tema dos aplicativos"
 msgstr "Tema delle applicazioni"
+
+msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
+msgstr "Tema in stile macOS (chiaro o scuro), pulsanti a semaforo a sinistra e angoli arrotondati, su X11 e Wayland. Disattivandolo torna l'aspetto precedente."
 
 msgid "Tema personalizado"
 msgstr "Tema personalizzato"
@@ -2344,6 +2468,9 @@ msgstr "Cambia il fuso orario del sistema"
 
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "Cambia la lingua del sistema (/etc/locale.conf)"
+
+msgid "Troca os painéis pelo layout do Mac: barra fina no topo e dock centralizada embaixo, com Downloads e Lixeira. Seus painéis ficam guardados e voltam ao desligar."
+msgstr "Sostituisce i pannelli con la disposizione Mac: barra sottile in alto e dock centrato in basso, con Download e Cestino. I tuoi pannelli vengono conservati e tornano quando lo disattivi."
 
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "Cambia anche la tastiera con quella predefinita della lingua, senza chiedere"
@@ -2432,6 +2559,9 @@ msgstr "Utilità"
 msgid "Vale no próximo login."
 msgstr "Vale dal prossimo accesso."
 
+msgid "Vale para menus abertos depois de aplicar."
+msgstr "Vale per i menu aperti dopo aver applicato."
+
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "Vale per tutte le aree di lavoro e anche per la schermata di blocco."
 
@@ -2450,6 +2580,9 @@ msgstr "Velocità di ripetizione"
 msgid "Velocidade do ponteiro"
 msgstr "Velocità del puntatore"
 
+msgid "Vem desligado de fábrica. Ao ligar aqui, vale agora e nos próximos logins. Pelo terminal: voidbr-tiling on (liga), voidbr-tiling off (desliga) e voidbr-tiling status (mostra o estado)."
+msgstr "Disattivato di fabbrica. Attivandolo qui vale subito e ai prossimi accessi. Dal terminale: voidbr-tiling on (attiva), voidbr-tiling off (disattiva) e voidbr-tiling status (mostra lo stato)."
+
 msgid "Verde"
 msgstr "Verde"
 
@@ -2461,6 +2594,9 @@ msgstr "Rosso"
 
 msgid "Vibrante"
 msgstr "Vivace"
+
+msgid "Visual Mac"
+msgstr "Aspetto Mac"
 
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "Aspetto delle app GTK (Firefox, Gparted, questa app…), applicato da E."
@@ -2618,8 +2754,14 @@ msgstr "clic apre il mixer, destro toglie l'audio"
 msgid "com som"
 msgstr "con audio"
 
+msgid "compositor do xfwm4"
+msgstr "compositore di xfwm4"
+
 msgid "cores mais intensas"
 msgstr "colori più intensi"
+
+msgid "desligado"
+msgstr "disattivato"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "accenti colorati, sfondo neutro"
@@ -2654,6 +2796,9 @@ msgstr "scala"
 msgid "escala da interface"
 msgstr "scala dell'interfaccia"
 
+msgid "escala: %s"
+msgstr "scala: %s"
+
 msgid "esconder a barra"
 msgstr "nascondi la barra"
 
@@ -2665,6 +2810,9 @@ msgstr "stile della barra"
 
 msgid "falha ao converter %s: %s"
 msgstr "conversione di %s non riuscita: %s"
+
+msgid "fonte voltou ao padrão do sistema"
+msgstr "carattere tornato al predefinito di sistema"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "cronologia di ciò che è stato copiato (E 0.28)"
@@ -2683,6 +2831,15 @@ msgstr "finestre affiancate in tutte le aree di lavoro; Super+Shift+frecce spost
 
 msgid "largura da barra"
 msgstr "larghezza della barra"
+
+msgid "layout Mac não encontrado em %s"
+msgstr "disposizione Mac non trovata in %s"
+
+msgid "layouts das áreas de trabalho reiniciados"
+msgstr "disposizioni delle aree di lavoro ripristinate"
+
+msgid "ligado"
+msgstr "attivo"
 
 msgid "ligado há %li d %li h"
 msgstr "acceso da %li g %li h"
@@ -2729,6 +2886,9 @@ msgstr "non impostato"
 msgid "o mesmo do Android, tons suaves"
 msgstr "come Android, toni tenui"
 
+msgid "o mosaico (cortile) só funciona no X11; nada feito nesta sessão Wayland"
+msgstr "l'affiancamento (cortile) funziona solo su X11; nulla fatto in questa sessione Wayland"
+
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "il modulo \"msgbus\" di Enlightenment è disattivato. Attivalo in Impostazioni → Moduli → Sistema → Message Bus e applica di nuovo."
 
@@ -2740,6 +2900,9 @@ msgstr "opzioni"
 
 msgid "padrão do SDDM"
 msgstr "predefinito di SDDM"
+
+msgid "padrão do sistema"
+msgstr "predefinito di sistema"
 
 msgid "paleta"
 msgstr "tavolozza"
@@ -2767,6 +2930,9 @@ msgstr "rete, Bluetooth, chiavette USB e app in background"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "segue i colori reali dello sfondo"
+
+msgid "sem compositor"
+msgstr "nessun compositore"
 
 msgid ""
 "sem prévia\n"
@@ -2814,6 +2980,9 @@ msgstr "tastiera, mouse e bordi"
 msgid "tela de bloqueio"
 msgstr "schermata di blocco"
 
+msgid "tema %s não instalado (pacote voidbr-mac-themes)"
+msgstr "tema %s non installato (pacchetto voidbr-mac-themes)"
+
 msgid "tema GTK"
 msgstr "tema GTK"
 
@@ -2825,6 +2994,12 @@ msgstr "intero schermo"
 
 msgid "touchpad"
 msgstr "touchpad"
+
+msgid "uso: %s {on|off|toggle|status|reset|start}"
+msgstr "uso: %s {on|off|toggle|status|reset|start}"
+
+msgid "visual Mac: %s"
+msgstr "aspetto Mac: %s"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard non trovato: tastiera non modificata (predefinita della lingua: %s)"
@@ -2901,6 +3076,9 @@ msgstr "icone delle finestre; clic per passare, pulsante centrale per chiudere"
 msgid "ícones de rede, Bluetooth etc."
 msgstr "icone di rete, Bluetooth ecc."
 
+msgid "última decisão do voidbr-picom: %s"
+msgstr "ultima decisione di voidbr-picom: %s"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Impostazioni di Enlightenment: fai clic sulla scrivania → Impostazioni → Pannello delle impostazioni."
 
@@ -2925,6 +3103,9 @@ msgstr "ℹ️ Schermata di accesso: scegli l'immagine di sfondo (o disattiva l'
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ Predefinito di VoidBR"
 
+msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
+msgstr "↩️ Valori predefiniti di VoidBR caricati. Fai clic su ✅ Applica."
+
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ Applica tastiera"
 
@@ -2937,6 +3118,9 @@ msgstr "⌨️ Tastiera, mouse e scorciatoie"
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ Applicazione: %s…"
 
+msgid "⏳ Aplicando…"
+msgstr "⏳ Applicazione…"
+
 msgid "⏳ Gravando os ajustes…"
 msgstr "⏳ Salvataggio delle impostazioni…"
 
@@ -2946,11 +3130,17 @@ msgstr "⏳ Conservazione dei file attuali in %s…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ Ripristino della configurazione di VoidBR…"
 
+msgid "☀️ Claro"
+msgstr "☀️ Chiaro"
+
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Impostazioni di Enlightenment"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s non trovato (pacchetto voidbr-utils)."
+
+msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
+msgstr "⚠️ <b>Temi non installati.</b> Installa il pacchetto <b>voidbr-mac-themes</b> per usare l'aspetto Mac."
 
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Impossibile aprire l'editor: %s"
@@ -2975,6 +3165,15 @@ msgstr "⚠️ sddm-greeter non trovato."
 
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ voidbr-sddm-theme non trovato (pacchetto voidbr-sddm-themes)."
+
+msgid "⚪ Cinza"
+msgstr "⚪ Grigio"
+
+msgid "⛔ Nenhum compositor"
+msgstr "⛔ Nessun compositore"
+
+msgid "✅ Aplicado."
+msgstr "✅ Applicato."
 
 msgid "✅ Aplicado: %s."
 msgstr "✅ Applicato: %s."
@@ -3045,11 +3244,35 @@ msgstr "✔ Tema attuale: %s. Scegline un altro e usa ✅ Applica in basso."
 msgid "✔ em uso"
 msgstr "✔ in uso"
 
+msgid "✨ Efeitos"
+msgstr "✨ Effetti"
+
+msgid "✨ Picom sempre (blur, cantos, sombras)"
+msgstr "✨ Sempre picom (sfocatura, angoli, ombre)"
+
+msgid "✨ picom rodando"
+msgstr "✨ picom in esecuzione"
+
+msgid "❌ Cancelar"
+msgstr "❌ Annulla"
+
+msgid "❌ Não foi possível salvar: %s"
+msgstr "❌ Impossibile salvare: %s"
+
+msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
+msgstr "🌊 Sessione Wayland (labwc): angoli, ombre e cornice vanno a labwc; sfocatura, trasparenza delle finestre e affiancamento sono solo per X11."
+
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 Applica lingua"
 
 msgid "🌐 Idioma e região"
 msgstr "🌐 Lingua e regione"
+
+msgid "🌙 Escuro"
+msgstr "🌙 Scuro"
+
+msgid "🍎 Visual Mac"
+msgstr "🍎 Aspetto Mac"
 
 msgid "🎨 Aparência"
 msgstr "🎨 Aspetto"
@@ -3059,6 +3282,12 @@ msgstr "👁️ Prova di %s: chiudi la finestra di prova per tornare."
 
 msgid "👁️ Testar"
 msgstr "👁️ Prova"
+
+msgid "💧 Transparência"
+msgstr "💧 Trasparenza"
+
+msgid "💾 Salvar"
+msgstr "💾 Salva"
 
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Apri la cartella di configurazione di Sway"
@@ -3096,6 +3325,18 @@ msgstr "🔐 Schermata di accesso"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 Schermata di accesso: in attesa della password di amministratore…"
 
+msgid "🔤 Aparência"
+msgstr "🔤 Aspetto"
+
+msgid "🔤 Aparência (fonte)…"
+msgstr "🔤 Aspetto (carattere)…"
+
+msgid "🔴 Vermelho"
+msgstr "🔴 Rosso"
+
+msgid "🔵 Padrão (azul do Mac)"
+msgstr "🔵 Predefinito (blu Mac)"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Predefinito di Enlightenment"
 
@@ -3111,6 +3352,9 @@ msgstr "🔵 Predefinito di labwc"
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Applica fuso orario"
 
+msgid "🖥️ Tela"
+msgstr "🖥️ Schermo"
+
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ Conversione dello sfondo…"
 
@@ -3123,14 +3367,47 @@ msgstr "🗂️ Apri i backup dell'app"
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Aree di lavoro"
 
+msgid "🟠 Laranja"
+msgstr "🟠 Arancione"
+
+msgid "🟡 Amarelo"
+msgstr "🟡 Giallo"
+
+msgid "🟢 Verde"
+msgstr "🟢 Verde"
+
+msgid "🟣 Roxo"
+msgstr "🟣 Viola"
+
+msgid "🤖 Automático (picom se houver aceleração 3D)"
+msgstr "🤖 Automatico (picom se c'è accelerazione 3D)"
+
+msgid "🧩 Mosaico"
+msgstr "🧩 Affiancamento"
+
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 Moduli e scorciatoie"
 
 msgid "🧱 Barra"
 msgstr "🧱 Barra"
 
+msgid "🩵 Azul"
+msgstr "🩵 Blu"
+
+msgid "🩷 Rosa"
+msgstr "🩷 Rosa"
+
+msgid "🪟 Compositor do xfwm4 (leve, sem blur)"
+msgstr "🪟 Compositore di xfwm4 (leggero, senza sfocatura)"
+
 msgid "🪟 Janelas"
 msgstr "🪟 Finestre"
+
+msgid "🪟 Moldura"
+msgstr "🪟 Cornice"
+
+msgid "🪟 picom parado"
+msgstr "🪟 picom fermo"
 
 msgctxt "voidbr-about"
 msgid "Fechar a janela"

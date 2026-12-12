@@ -37,6 +37,12 @@ msgstr "%s을(를) 찾을 수 없습니다 (river 패키지)."
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s을(를) 찾을 수 없습니다. VoidBR 기본값으로 다시 만드세요."
 
+msgid "(nenhum tema encontrado)"
+msgstr "(테마를 찾지 못함)"
+
+msgid "0 desliga o desfoque."
+msgstr "0이면 흐림 효과를 끕니다."
+
 msgid "0 é o normal do libinput."
 msgstr "0이 libinput 기본값입니다."
 
@@ -52,6 +58,9 @@ msgstr "1분"
 msgid "10 minutos"
 msgstr "10분"
 
+msgid "100 % = opaca. Navegadores, vídeo, GIMP/Inkscape, terminal e tela cheia ficam sempre opacos."
+msgstr "100 % = 불투명. 브라우저, 동영상, GIMP/Inkscape, 터미널, 전체 화면은 항상 불투명합니다."
+
 msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
 msgstr "100%는 불투명한 배경이고, 낮추면 배경 화면이 비칩니다."
 
@@ -66,6 +75,15 @@ msgstr "30분"
 
 msgid "5 minutos"
 msgstr "5분"
+
+msgid ""
+"<b>Atalhos do cortile</b> (só com o mosaico ligado)\n"
+"Ctrl+Shift+T  liga/desliga   •   Ctrl+Shift+setas  muda o layout\n"
+"Ctrl+Shift+PgUp/PgDn  alterna layouts   •   Ctrl+Shift+BackSpace  reinicia proporções"
+msgstr ""
+"<b>cortile 단축키</b> (타일 모드가 켜져 있을 때만)\n"
+"Ctrl+Shift+T  켜기/끄기   •   Ctrl+Shift+화살표  배치 변경\n"
+"Ctrl+Shift+PgUp/PgDn  배치 전환   •   Ctrl+Shift+BackSpace  비율 초기화"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "마우스가 가장자리에 닿으면 바가 나타났다가 다시 숨습니다."
@@ -190,6 +208,15 @@ msgstr ""
 "창, 섬 모양 바, 모양,\n"
 "배경 화면, 키보드, 작업 공간."
 
+msgid ""
+"Ajustes visuais do VoidBR XFCE:\n"
+"picom, transparências, cortile, tema da moldura\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"VoidBR XFCE 화면 설정:\n"
+"picom, 투명도, cortile, 창 테두리 테마\n"
+"Mac 스타일 (X11, Wayland), 배율, 언어 및 지역."
+
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "열을 탭과 쌓기 사이에서 전환"
 
@@ -250,11 +277,20 @@ msgstr "노랑"
 msgid "Ambiente gráfico"
 msgstr "데스크톱 환경"
 
+msgid "Animação ao abrir/fechar"
+msgstr "열기/닫기 애니메이션"
+
 msgid "Ao passar o mouse por cima"
 msgstr "마우스를 올렸을 때"
 
+msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
+msgstr "바꾸면 모든 작업 공간이 새 배치를 사용합니다. 창을 최대화하면(또는 Ctrl+Shift+Space) 작업 공간 전체가 쌓이고, Ctrl+Shift+←로 나란히 보기로 돌아갑니다."
+
 msgid "Apagar a tela depois de"
 msgstr "화면 끄기 대기 시간"
+
+msgid "Aparência"
+msgstr "모양"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "모양 (GTK, 아이콘, 커서)"
@@ -382,6 +418,9 @@ msgstr "E의 메뉴, 바, 창을 크게 합니다 (고해상도 화면에서 유
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "화면의 모든 것(창, 바, 글자, 커서)을 크게 합니다 (고해상도 화면에 유용). 모든 모니터에 적용됩니다. 100%와 200%가 아니면 오래된 앱(X11)이 조금 흐릿할 수 있습니다."
 
+msgid "Aumenta tudo na tela: janelas, painel, textos e ícones (útil em telas de alta resolução). Vale para todas as telas. No X11, fora de 100 % e 200 % a imagem pode ficar um pouco borrada."
+msgstr "창, 패널, 글자, 아이콘 등 화면의 모든 것을 키웁니다(고해상도 화면에 유용). 모든 화면에 적용됩니다. X11에서는 100 %와 200 % 외의 값에서 약간 흐릿할 수 있습니다."
+
 msgid "Aumentar / diminuir espaçamento"
 msgstr "간격 늘리기 / 줄이기"
 
@@ -396,6 +435,9 @@ msgstr "밝기 높이기"
 
 msgid "Aumentar volume"
 msgstr "볼륨 높이기"
+
+msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
+msgstr "자동: 3D 가속이 있으면(실제 컴퓨터 또는 virgl이 있는 VM) picom을, 없으면 xfwm4를 사용합니다."
 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "화면 가운데에 현재 작업 공간을 잠깐 보여 줍니다."
@@ -420,6 +462,9 @@ msgstr "labwc의 제목 표시줄, 테두리, 메뉴입니다. VoidBR 기본값�
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "아일랜드 바, 모양, 배경 화면, 모듈, 단축키"
+
+msgid "Barra no topo + dock"
+msgstr "상단 바 + 독"
 
 msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
 msgstr "바, 모양, 창, 배경 화면, 키보드, 마우스, 전원"
@@ -670,6 +715,9 @@ msgstr "새 작업 공간에서 창이 배치되는 방식입니다. Super+Q(탭
 msgid "Comportamento"
 msgstr "동작"
 
+msgid "Compositor"
+msgstr "컴포지터"
+
 msgid "Conectada"
 msgstr "연결됨"
 
@@ -732,6 +780,9 @@ msgstr "암호화된 볼륨을 비활성화하는 중..."
 
 msgid "Desconectada"
 msgstr "연결 끊김"
+
+msgid "Desfoque (blur)"
+msgstr "흐림 (blur)"
 
 msgid "Desligado"
 msgstr "꺼짐"
@@ -820,11 +871,24 @@ msgstr "단축키와 창 편집 (rc.xml)"
 msgid "Editar este menu (menu.xml)"
 msgstr "이 메뉴 편집 (menu.xml)"
 
+msgid ""
+"Efeitos, transparências, mosaico e Visual Mac.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+msgstr ""
+"효과, 투명도, 타일, Mac 스타일.\n"
+"0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
+msgstr "효과, 투명도, 타일, 테두리, 배율, Mac 스타일, 언어 및 지역"
+
 msgid "Em abas"
 msgstr "탭"
 
 msgid "Em cima"
 msgstr "위"
+
+msgid "Em uso agora: <b>%s</b>"
+msgstr "현재 사용 중: <b>%s</b>"
 
 msgid "Em uso: %s"
 msgstr "사용 중: %s"
@@ -902,6 +966,9 @@ msgid "Espaço até as bordas"
 msgstr "가장자리까지 간격"
 
 msgid "Espaço entre as janelas"
+msgstr "창 사이 간격"
+
+msgid "Espaço entre janelas"
 msgstr "창 사이 간격"
 
 msgid "Espaços entre as janelas"
@@ -1032,6 +1099,9 @@ msgstr "글꼴"
 
 msgid "Fonte da interface"
 msgstr "인터페이스 글꼴"
+
+msgid "Fonte do VoidBR XFCE Tweaks (o tamanho continua nos botões A− / A+). Escolha olhando o exemplo e clique em Salvar."
+msgstr "VoidBR XFCE Tweaks 글꼴 (크기는 A− / A+ 버튼으로). 예시를 보고 고른 뒤 저장을 누르세요."
 
 msgid "Fonte do título"
 msgstr "제목 글꼴"
@@ -1234,6 +1304,9 @@ msgstr "이전 창"
 msgid "Janela de ajuda de atalhos"
 msgstr "단축키 도움말 창"
 
+msgid "Janela em foco"
+msgstr "포커스된 창"
+
 msgid "Janela flutuante / encaixada"
 msgstr "창 띄우기 / 타일"
 
@@ -1263,6 +1336,9 @@ msgstr "창"
 
 msgid "Janelas abertas"
 msgstr "열린 창"
+
+msgid "Janelas de fundo"
+msgstr "배경 창"
 
 msgid "Janelas novas entram"
 msgstr "새 창 위치"
@@ -1305,6 +1381,9 @@ msgstr "탭 레이아웃"
 
 msgid "Layout empilhado"
 msgstr "쌓기 레이아웃"
+
+msgid "Layout inicial"
+msgstr "초기 배치"
 
 msgid "Layouts"
 msgstr "레이아웃"
@@ -1373,6 +1452,9 @@ msgstr ""
 "이 설정을 유지할까요?\n"
 "%s초 후 이전 설정으로 돌아갑니다..."
 
+msgid "Maximizado"
+msgstr "최대화"
+
 msgid "Maximizar / encaixar"
 msgstr "최대화 / 맞추기"
 
@@ -1390,6 +1472,9 @@ msgstr "메모리"
 
 msgid "Menu"
 msgstr "메뉴"
+
+msgid "Menu Whisker"
+msgstr "Whisker 메뉴"
 
 msgid "Menu da janela"
 msgstr "창 메뉴"
@@ -1411,6 +1496,21 @@ msgstr "전원 메뉴 (로그아웃, 시스템 종료…)"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR 메뉴 (오른쪽 클릭과 같음)"
+
+msgid "Menus e dicas"
+msgstr "메뉴와 도움말"
+
+msgid "Mestre em cima"
+msgstr "주 창 위쪽"
+
+msgid "Mestre embaixo"
+msgstr "주 창 아래쪽"
+
+msgid "Mestre à direita"
+msgstr "주 창 오른쪽"
+
+msgid "Mestre à esquerda (novas à direita, como no Hyprland)"
+msgstr "주 창 왼쪽 (새 창은 오른쪽, Hyprland처럼)"
 
 msgid "Microfone"
 msgstr "마이크"
@@ -1451,6 +1551,9 @@ msgstr "창 배치: %s"
 msgid "Modos de janelas"
 msgstr "창 배치"
 
+msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
+msgstr "창 테두리와 제목 표시줄. 세션을 다시 시작하지 않고 바로 바뀝니다. Mac 스타일을 켜면 그 테두리를 씁니다."
+
 msgid "Monitor do sistema (btop)"
 msgstr "시스템 모니터 (btop)"
 
@@ -1474,6 +1577,9 @@ msgstr "파일 시스템을 마운트하는 중..."
 
 msgid "Mosaico"
 msgstr "타일"
+
+msgid "Mosaico (cortile)"
+msgstr "타일 (cortile)"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "같은 크기 창의 격자 배치"
@@ -1778,6 +1884,9 @@ msgstr "Sway가 설정을 거부해 아무것도 바뀌지 않았습니다:\n"
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "테마 %s이(가) 없습니다. 사용 가능한 테마: %s"
 
+msgid "O texto do terminal continua nítido."
+msgstr "터미널 글자는 선명하게 유지됩니다."
+
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "주 창의 위치입니다. 나머지 창은 남은 공간을 나눕니다."
 
@@ -1817,8 +1926,14 @@ msgstr "Enlightenment 기본값"
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway 기본값 (회청색)"
 
+msgid "Padrão do sistema"
+msgstr "시스템 기본값"
+
 msgid "Padrão restaurado. Backup em %s"
 msgstr "기본값으로 되돌렸습니다. 백업: %s"
+
+msgid "Painel"
+msgstr "패널"
 
 msgid "Paleta de cores"
 msgstr "색 팔레트"
@@ -2060,6 +2175,9 @@ msgstr "세로 스크롤"
 msgid "Scroller: empilhar janela"
 msgstr "Scroller: 창 쌓기"
 
+msgid "Seleções, botões principais e chaves ligadas."
+msgstr "선택 영역, 주요 버튼, 켜진 스위치."
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf에 XKB_LAYOUT이 없습니다: 세션은 기본 키보드를 씁니다"
 
@@ -2285,8 +2403,14 @@ msgstr "창 테마"
 msgid "Tema do cursor"
 msgstr "커서 테마"
 
+msgid "Tema do xfwm4"
+msgstr "xfwm4 테마"
+
 msgid "Tema dos aplicativos"
 msgstr "앱 테마"
+
+msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
+msgstr "macOS 스타일 테마(밝게 또는 어둡게), 왼쪽 신호등 버튼과 둥근 모서리, X11과 Wayland 모두 지원. 끄면 이전 모양으로 돌아갑니다."
 
 msgid "Tema personalizado"
 msgstr "사용자 테마"
@@ -2344,6 +2468,9 @@ msgstr "시스템 시간대 변경"
 
 msgid "Troca o idioma do sistema (/etc/locale.conf)"
 msgstr "시스템 언어 변경 (/etc/locale.conf)"
+
+msgid "Troca os painéis pelo layout do Mac: barra fina no topo e dock centralizada embaixo, com Downloads e Lixeira. Seus painéis ficam guardados e voltam ao desligar."
+msgstr "패널을 Mac 배치로 바꿉니다: 위쪽에 얇은 바, 아래 가운데에 독(다운로드와 휴지통 포함). 기존 패널은 보관되었다가 끄면 돌아옵니다."
 
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "묻지 않고 키보드도 해당 언어의 기본값으로 변경"
@@ -2432,6 +2559,9 @@ msgstr "유틸리티"
 msgid "Vale no próximo login."
 msgstr "다음 로그인부터 적용됩니다."
 
+msgid "Vale para menus abertos depois de aplicar."
+msgstr "적용한 뒤에 연 메뉴부터 반영됩니다."
+
 msgid "Vale para todas as áreas de trabalho e também para a tela de bloqueio."
 msgstr "모든 작업 공간과 잠금 화면에 적용됩니다."
 
@@ -2450,6 +2580,9 @@ msgstr "반복 속도"
 msgid "Velocidade do ponteiro"
 msgstr "포인터 속도"
 
+msgid "Vem desligado de fábrica. Ao ligar aqui, vale agora e nos próximos logins. Pelo terminal: voidbr-tiling on (liga), voidbr-tiling off (desliga) e voidbr-tiling status (mostra o estado)."
+msgstr "기본값은 꺼짐입니다. 여기서 켜면 지금부터, 그리고 다음 로그인부터 적용됩니다. 터미널: voidbr-tiling on(켜기), voidbr-tiling off(끄기), voidbr-tiling status(상태 표시)."
+
 msgid "Verde"
 msgstr "초록"
 
@@ -2461,6 +2594,9 @@ msgstr "빨강"
 
 msgid "Vibrante"
 msgstr "선명함"
+
+msgid "Visual Mac"
+msgstr "Mac 스타일"
 
 msgid "Visual dos apps GTK (Firefox, Gparted, este app…), aplicado pelo E."
 msgstr "GTK 앱(Firefox, Gparted, 이 앱…)의 모양. E가 적용합니다."
@@ -2618,8 +2754,14 @@ msgstr "클릭하면 믹서, 오른쪽 클릭은 음소거"
 msgid "com som"
 msgstr "소리 포함"
 
+msgid "compositor do xfwm4"
+msgstr "xfwm4 컴포지터"
+
 msgid "cores mais intensas"
 msgstr "더 진한 색"
+
+msgid "desligado"
+msgstr "꺼짐"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "다채로운 강조색, 중립 배경"
@@ -2654,6 +2796,9 @@ msgstr "배율"
 msgid "escala da interface"
 msgstr "인터페이스 배율"
 
+msgid "escala: %s"
+msgstr "배율: %s"
+
 msgid "esconder a barra"
 msgstr "바 숨기기"
 
@@ -2665,6 +2810,9 @@ msgstr "바 스타일"
 
 msgid "falha ao converter %s: %s"
 msgstr "%s 변환 실패: %s"
+
+msgid "fonte voltou ao padrão do sistema"
+msgstr "글꼴을 시스템 기본값으로 되돌렸습니다"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "복사한 내용 기록 (E 0.28)"
@@ -2683,6 +2831,15 @@ msgstr "모든 작업 공간에서 창을 나란히 배치. Super+Shift+화살�
 
 msgid "largura da barra"
 msgstr "바 너비"
+
+msgid "layout Mac não encontrado em %s"
+msgstr "%s에서 Mac 배치를 찾을 수 없습니다"
+
+msgid "layouts das áreas de trabalho reiniciados"
+msgstr "작업 공간 배치를 초기화했습니다"
+
+msgid "ligado"
+msgstr "켜짐"
 
 msgid "ligado há %li d %li h"
 msgstr "%li일 %li시간째 켜짐"
@@ -2729,6 +2886,9 @@ msgstr "설정 안 됨"
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android와 동일, 부드러운 색조"
 
+msgid "o mosaico (cortile) só funciona no X11; nada feito nesta sessão Wayland"
+msgstr "타일(cortile)은 X11에서만 동작합니다. 이 Wayland 세션에서는 아무것도 하지 않았습니다"
+
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e aplique de novo."
 msgstr "Enlightenment의 \"msgbus\" 모듈이 꺼져 있습니다. 설정 → 모듈 → 시스템 → Message Bus에서 켠 뒤 다시 적용하세요."
 
@@ -2740,6 +2900,9 @@ msgstr "옵션"
 
 msgid "padrão do SDDM"
 msgstr "SDDM 기본값"
+
+msgid "padrão do sistema"
+msgstr "시스템 기본값"
 
 msgid "paleta"
 msgstr "팔레트"
@@ -2767,6 +2930,9 @@ msgstr "네트워크, 블루투스, USB 드라이브, 백그라운드 앱"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "배경 화면의 실제 색을 따름"
+
+msgid "sem compositor"
+msgstr "컴포지터 없음"
 
 msgid ""
 "sem prévia\n"
@@ -2814,6 +2980,9 @@ msgstr "키보드, 마우스, 테두리"
 msgid "tela de bloqueio"
 msgstr "잠금 화면"
 
+msgid "tema %s não instalado (pacote voidbr-mac-themes)"
+msgstr "테마 %s이(가) 설치되지 않았습니다 (voidbr-mac-themes 패키지)"
+
 msgid "tema GTK"
 msgstr "GTK 테마"
 
@@ -2825,6 +2994,12 @@ msgstr "전체 화면"
 
 msgid "touchpad"
 msgstr "터치패드"
+
+msgid "uso: %s {on|off|toggle|status|reset|start}"
+msgstr "사용법: %s {on|off|toggle|status|reset|start}"
+
+msgid "visual Mac: %s"
+msgstr "Mac 스타일: %s"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard를 찾을 수 없음: 키보드를 바꾸지 않았습니다 (언어 기본값: %s)"
@@ -2901,6 +3076,9 @@ msgstr "창 아이콘. 클릭하면 전환, 가운데 버튼은 닫기"
 msgid "ícones de rede, Bluetooth etc."
 msgstr "네트워크, 블루투스 등의 아이콘"
 
+msgid "última decisão do voidbr-picom: %s"
+msgstr "voidbr-picom의 마지막 결정: %s"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 설정: 바탕 화면 클릭 → 설정 → 설정 패널."
 
@@ -2925,6 +3103,9 @@ msgstr "ℹ️ 로그인 화면: 배경 이미지를 고르거나 옵션을 끄�
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 기본값"
 
+msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
+msgstr "↩️ VoidBR 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
 msgid "⌨️ Aplicar teclado"
 msgstr "⌨️ 키보드 적용"
 
@@ -2937,6 +3118,9 @@ msgstr "⌨️ 키보드, 마우스, 단축키"
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 적용 중: %s…"
 
+msgid "⏳ Aplicando…"
+msgstr "⏳ 적용 중…"
+
 msgid "⏳ Gravando os ajustes…"
 msgstr "⏳ 설정 저장 중…"
 
@@ -2946,11 +3130,17 @@ msgstr "⏳ 현재 파일을 %s에 보관하는 중…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR 설정으로 되돌리는 중…"
 
+msgid "☀️ Claro"
+msgstr "☀️ 밝게"
+
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 설정"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s을(를) 찾을 수 없습니다 (voidbr-utils 패키지)."
+
+msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
+msgstr "⚠️ <b>테마가 설치되지 않았습니다.</b> Mac 스타일을 쓰려면 <b>voidbr-mac-themes</b> 패키지를 설치하세요."
 
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 편집기를 열 수 없습니다: %s"
@@ -2975,6 +3165,15 @@ msgstr "⚠️ sddm-greeter를 찾을 수 없습니다."
 
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ voidbr-sddm-theme를 찾을 수 없습니다 (voidbr-sddm-themes 패키지)."
+
+msgid "⚪ Cinza"
+msgstr "⚪ 회색"
+
+msgid "⛔ Nenhum compositor"
+msgstr "⛔ 컴포지터 없음"
+
+msgid "✅ Aplicado."
+msgstr "✅ 적용됨."
 
 msgid "✅ Aplicado: %s."
 msgstr "✅ 적용됨: %s."
@@ -3045,11 +3244,35 @@ msgstr "✔ 현재 테마: %s. 다른 테마를 고른 뒤 아래의 ✅ 적용�
 msgid "✔ em uso"
 msgstr "✔ 사용 중"
 
+msgid "✨ Efeitos"
+msgstr "✨ 효과"
+
+msgid "✨ Picom sempre (blur, cantos, sombras)"
+msgstr "✨ 항상 picom (흐림, 모서리, 그림자)"
+
+msgid "✨ picom rodando"
+msgstr "✨ picom 실행 중"
+
+msgid "❌ Cancelar"
+msgstr "❌ 취소"
+
+msgid "❌ Não foi possível salvar: %s"
+msgstr "❌ 저장할 수 없습니다: %s"
+
+msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
+msgstr "🌊 Wayland 세션 (labwc): 모서리, 그림자, 테두리는 labwc가 맡고, 흐림, 창 투명도, 타일은 X11 전용입니다."
+
 msgid "🌐 Aplicar idioma"
 msgstr "🌐 언어 적용"
 
 msgid "🌐 Idioma e região"
 msgstr "🌐 언어 및 지역"
+
+msgid "🌙 Escuro"
+msgstr "🌙 어둡게"
+
+msgid "🍎 Visual Mac"
+msgstr "🍎 Mac 스타일"
 
 msgid "🎨 Aparência"
 msgstr "🎨 모양"
@@ -3059,6 +3282,12 @@ msgstr "👁️ %s 테스트 중: 돌아가려면 테스트 창을 닫으세요.
 
 msgid "👁️ Testar"
 msgstr "👁️ 테스트"
+
+msgid "💧 Transparência"
+msgstr "💧 투명도"
+
+msgid "💾 Salvar"
+msgstr "💾 저장"
 
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Sway 설정 폴더 열기"
@@ -3096,6 +3325,18 @@ msgstr "🔐 로그인 화면"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 로그인 화면: 관리자 암호를 기다리는 중…"
 
+msgid "🔤 Aparência"
+msgstr "🔤 모양"
+
+msgid "🔤 Aparência (fonte)…"
+msgstr "🔤 모양 (글꼴)…"
+
+msgid "🔴 Vermelho"
+msgstr "🔴 빨강"
+
+msgid "🔵 Padrão (azul do Mac)"
+msgstr "🔵 기본값 (Mac 파랑)"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 기본값"
 
@@ -3111,6 +3352,9 @@ msgstr "🔵 labwc 기본값"
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 시간대 적용"
 
+msgid "🖥️ Tela"
+msgstr "🖥️ 화면"
+
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 배경 화면을 변환하는 중…"
 
@@ -3123,14 +3367,47 @@ msgstr "🗂️ 앱 백업 열기"
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 작업 공간"
 
+msgid "🟠 Laranja"
+msgstr "🟠 주황"
+
+msgid "🟡 Amarelo"
+msgstr "🟡 노랑"
+
+msgid "🟢 Verde"
+msgstr "🟢 초록"
+
+msgid "🟣 Roxo"
+msgstr "🟣 보라"
+
+msgid "🤖 Automático (picom se houver aceleração 3D)"
+msgstr "🤖 자동 (3D 가속이 있으면 picom)"
+
+msgid "🧩 Mosaico"
+msgstr "🧩 타일"
+
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 모듈과 단축키"
 
 msgid "🧱 Barra"
 msgstr "🧱 바"
 
+msgid "🩵 Azul"
+msgstr "🩵 파랑"
+
+msgid "🩷 Rosa"
+msgstr "🩷 분홍"
+
+msgid "🪟 Compositor do xfwm4 (leve, sem blur)"
+msgstr "🪟 xfwm4 컴포지터 (가벼움, 흐림 없음)"
+
 msgid "🪟 Janelas"
 msgstr "🪟 창"
+
+msgid "🪟 Moldura"
+msgstr "🪟 테두리"
+
+msgid "🪟 picom parado"
+msgstr "🪟 picom 중지됨"
 
 msgctxt "voidbr-about"
 msgid "Fechar a janela"
