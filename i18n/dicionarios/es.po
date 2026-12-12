@@ -772,6 +772,9 @@ msgstr "Estableciendo la zona horaria..."
 msgid "Definindo nome da máquina..."
 msgstr "Estableciendo el nombre del equipo..."
 
+msgid "Depois"
+msgstr "Más tarde"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Desactivando los grupos de volúmenes LVM %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "Zona horaria"
 msgid "Fuso horário gravado: %s"
 msgstr "Zona horaria guardada: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Zona horaria: %s.\n"
+"Si el reloj de la barra o algún programa abierto muestra la hora antigua, cierra la sesión y vuelve a iniciarla."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Galería de fondos de pantalla"
 
@@ -1225,6 +1235,13 @@ msgstr "Idioma, teclado y zona horaria del sistema"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Idioma, teclado, zona horaria y pantalla de inicio de sesión"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Idioma: %s.\n"
+"Para ver todo en el nuevo idioma, cierra la sesión y vuelve a iniciarla."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Isla VoidBR (flotante, esquinas redondeadas)"
@@ -2145,6 +2162,9 @@ msgstr "Cerrar sesión / Apagar..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Cerrar sesión / reiniciar / apagar"
 
+msgid "Sair agora"
+msgstr "Cerrar sesión ahora"
+
 msgid "Sair do River"
 msgstr "Salir de River"
 
@@ -2367,6 +2387,13 @@ msgstr "Teclado sin cambios. Para usar el predeterminado del idioma: sudo voidbr
 msgid "Teclado virtual"
 msgstr "Teclado virtual"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Teclado: %s.\n"
+"Se aplica cuando cierres la sesión y vuelvas a iniciarla."
+
 msgid "Teclado…"
 msgstr "Teclado…"
 
@@ -2570,6 +2597,9 @@ msgstr "Vale para todas las áreas de trabajo y todos los monitores."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Se aplican a todos los usuarios y piden la contraseña de administrador. Cada parte cambia solo cuando haces clic en su botón."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "Se aplican a todos los usuarios y piden la contraseña de administrador. Cada parte cambia solo cuando haces clic en su botón. El idioma y el teclado se aplican después de cerrar sesión y volver a iniciarla."
 
 msgid "Velocidade da repetição"
 msgstr "Velocidad de repetición"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Temas no instalados.</b> Instale el paquete <b>voidbr-mac-them
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ No se pudo abrir el editor: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ No pude cerrar la sesión por mi cuenta. Ciérrala desde el menú del sistema y vuelve a iniciarla."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ La zona horaria no cambió: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Aplicado: %s. Se aplica en el próximo inicio de sesión."
 msgid "✅ Aplicar"
 msgstr "✅ Aplicar"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Zona horaria cambiada"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Zona horaria: %s. Si algún programa abierto muestra la hora antigua, ciérralo y ábrelo de nuevo."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Idioma cambiado"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Idioma: %s. Cierra la sesión y vuelve a entrar para ver todo en el nuevo idioma."
@@ -3210,6 +3249,9 @@ msgstr "✅ Perfil \"%s\" restaurado. Enlightenment se está reiniciando."
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Perfil \"%s\" restaurado; se aplica en el próximo inicio de sesión."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Teclado cambiado"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Teclado: %s. Se aplica a partir del próximo inicio de sesión."

@@ -772,6 +772,9 @@ msgstr "Zeitzone wird gesetzt..."
 msgid "Definindo nome da máquina..."
 msgstr "Rechnername wird gesetzt..."
 
+msgid "Depois"
+msgstr "Später"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM-Volumegruppen %s werden deaktiviert..."
 
@@ -1124,6 +1127,13 @@ msgstr "Zeitzone"
 msgid "Fuso horário gravado: %s"
 msgstr "Zeitzone gespeichert: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Zeitzone: %s.\n"
+"Wenn die Uhr in der Leiste oder ein offenes Programm die alte Zeit zeigt, melden Sie sich ab und wieder an."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Hintergrundbild-Galerie"
 
@@ -1225,6 +1235,13 @@ msgstr "Sprache, Tastatur und Zeitzone des Systems"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Sprache, Tastatur, Zeitzone und Anmeldebildschirm"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Sprache: %s.\n"
+"Um alles in der neuen Sprache zu sehen, melden Sie sich ab und wieder an."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR-Insel (schwebend, abgerundete Ecken)"
@@ -2145,6 +2162,9 @@ msgstr "Abmelden / Ausschalten..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Abmelden / neu starten / ausschalten"
 
+msgid "Sair agora"
+msgstr "Jetzt abmelden"
+
 msgid "Sair do River"
 msgstr "River beenden"
 
@@ -2367,6 +2387,13 @@ msgstr "Tastatur unverändert. Für die Standardbelegung der Sprache: sudo voidb
 msgid "Teclado virtual"
 msgstr "Bildschirmtastatur"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Tastatur: %s.\n"
+"Sie gilt, sobald Sie sich ab- und wieder anmelden."
+
 msgid "Teclado…"
 msgstr "Tastatur…"
 
@@ -2570,6 +2597,9 @@ msgstr "Gilt für alle Arbeitsflächen und alle Bildschirme."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Gilt für alle Benutzer und fragt nach dem Administratorpasswort. Jeder Teil ändert sich erst, wenn Sie auf seine eigene Schaltfläche klicken."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "Gilt für alle Benutzer und fragt nach dem Administratorpasswort. Jeder Teil ändert sich erst, wenn Sie auf seine eigene Schaltfläche klicken. Sprache und Tastatur gelten nach dem Abmelden und erneuten Anmelden."
 
 msgid "Velocidade da repetição"
 msgstr "Wiederholrate"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Designs nicht installiert.</b> Installieren Sie das Paket <b>v
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Editor konnte nicht geöffnet werden: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ Abmelden war nicht automatisch möglich. Melden Sie sich über das Systemmenü ab und wieder an."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ Die Zeitzone wurde nicht geändert: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Angewendet: %s. Gilt ab der nächsten Anmeldung."
 msgid "✅ Aplicar"
 msgstr "✅ Anwenden"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Zeitzone geändert"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Zeitzone: %s. Wenn ein geöffnetes Programm noch die alte Uhrzeit zeigt, schließen und neu öffnen."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Sprache geändert"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Sprache: %s. Ab- und wieder anmelden, um alles in der neuen Sprache zu sehen."
@@ -3210,6 +3249,9 @@ msgstr "✅ Profil „%s“ wiederhergestellt. Enlightenment wird neu gestartet.
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profil „%s“ wiederhergestellt; gilt ab der nächsten Anmeldung."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Tastatur geändert"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Tastatur: %s. Gilt ab der nächsten Anmeldung."

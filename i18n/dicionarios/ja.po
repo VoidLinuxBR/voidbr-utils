@@ -772,6 +772,9 @@ msgstr "タイムゾーンを設定しています..."
 msgid "Definindo nome da máquina..."
 msgstr "ホスト名を設定しています..."
 
+msgid "Depois"
+msgstr "後で"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM ボリュームグループ %s を無効にしています..."
 
@@ -1124,6 +1127,13 @@ msgstr "タイムゾーン"
 msgid "Fuso horário gravado: %s"
 msgstr "タイムゾーンを保存しました: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"タイムゾーン: %s。\n"
+"バーの時計や開いているプログラムが古い時刻を表示する場合は、ログアウトしてもう一度ログインしてください。"
+
 msgid "Galeria de imagens de fundo"
 msgstr "壁紙ギャラリー"
 
@@ -1225,6 +1235,13 @@ msgstr "システムの言語・キーボード・タイムゾーン"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "言語・キーボード・タイムゾーン・ログイン画面"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"言語: %s。\n"
+"新しい言語ですべてを表示するには、ログアウトしてもう一度ログインしてください。"
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR アイランド（フローティング、角丸）"
@@ -2145,6 +2162,9 @@ msgstr "ログアウト / シャットダウン..."
 msgid "Sair / reiniciar / desligar"
 msgstr "ログアウト / 再起動 / シャットダウン"
 
+msgid "Sair agora"
+msgstr "今すぐログアウト"
+
 msgid "Sair do River"
 msgstr "River を終了"
 
@@ -2367,6 +2387,13 @@ msgstr "キーボードはそのままです。言語の既定にするには: s
 msgid "Teclado virtual"
 msgstr "仮想キーボード"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"キーボード: %s。\n"
+"ログアウトしてもう一度ログインすると反映されます。"
+
 msgid "Teclado…"
 msgstr "キーボード…"
 
@@ -2570,6 +2597,9 @@ msgstr "すべてのワークスペースとモニターに適用されます。
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "すべてのユーザーに適用され、管理者のパスワードが必要です。各項目は、それぞれのボタンを押したときだけ変更されます。"
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "すべてのユーザーに適用され、管理者のパスワードが必要です。各項目は、それぞれのボタンを押したときだけ変更されます。言語とキーボードは、ログアウトしてもう一度ログインすると反映されます。"
 
 msgid "Velocidade da repetição"
 msgstr "リピートの速さ"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>テーマがインストールされていません。</b>Mac 
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ エディターを開けませんでした: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ 自動でログアウトできませんでした。システムメニューからログアウトして、もう一度ログインしてください。"
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ タイムゾーンは変更されませんでした: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ 適用しました: %s。次回のログインから有効です。"
 msgid "✅ Aplicar"
 msgstr "✅ 適用"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ タイムゾーンを変更しました"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ タイムゾーン: %s。開いているプログラムが古い時刻のままなら、閉じてからもう一度開いてください。"
+
+msgid "✅ Idioma alterado"
+msgstr "✅ 言語を変更しました"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 言語: %s。新しい言語ですべてを表示するには、ログアウトしてもう一度ログインしてください。"
@@ -3210,6 +3249,9 @@ msgstr "✅ プロファイル「%s」を戻しました。Enlightenment を再�
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ プロファイル「%s」を戻しました。次回ログイン時に反映されます。"
+
+msgid "✅ Teclado alterado"
+msgstr "✅ キーボードを変更しました"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ キーボード: %s。次回のログインから有効になります。"

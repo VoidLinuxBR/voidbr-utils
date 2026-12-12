@@ -2,7 +2,7 @@
 #
 #   voidbr_regiao_aba.py
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Updated: qui 10 dez 2026 23:55:00 -04
+#   Updated: sáb 12 dez 2026 08:50:00 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -15,6 +15,13 @@
 #     horário), cada uma com o próprio botão Aplicar. Usa os comandos do
 #     voidbr-utils pelo pkexec: voidbr-language --no-keyboard, voidbr-keyboard
 #     e voidbr-timezone. Textos traduzidos (gettext, domínio voidbr_regiao_aba).
+#   - v1.1 (2026-12-12): Depois de aplicar, um aviso pergunta se quer sair da
+#     sessão agora ("Depois" ou "Sair agora"); a frase do topo diz que idioma e
+#     teclado valem depois de sair e entrar. Nova esconder_na_aba(): o app some
+#     com a barra de botões dele (Aplicar, Padrão...) enquanto esta aba está
+#     aberta, para não haver dois "Aplicar". Botão de aplicar desativado (o
+#     escolhido já é o que está em uso) agora aparece cinza: antes o verde dos
+#     apps escondia que ele estava desligado.
 #
 #   Licença BSD (a mesma dos voidbr-*-tweaks).
 ##############################################################################
@@ -32,7 +39,9 @@ Cada parte tem o próprio botão e muda só ela:
     Fuso horário  pkexec voidbr-timezone <FUSO>                  (/etc/rc.conf e /etc/localtime)
 
 São configurações do sistema (todos os usuários), por isso pedem a senha de
-administrador. O botão Aplicar geral do app não mexe nesta aba.
+administrador. O botão Aplicar geral do app não mexe nesta aba; para não
+confundir, o app esconde a barra de botões dele enquanto esta aba está aberta:
+    voidbr_regiao_aba.esconder_na_aba(notebook, indice_da_aba, barra_de_botoes)
 """
 
 import gettext
@@ -45,9 +54,9 @@ import threading
 import gi
 
 gi.require_version("Gtk", "4.0")
-from gi.repository import Gtk, GLib  # noqa: E402
+from gi.repository import Gdk, Gtk, GLib  # noqa: E402
 
-VERSAO = "1.0"
+VERSAO = "1.1"
 DOMINIO = "voidbr_regiao_aba"
 _ = gettext.translation(DOMINIO, "/usr/share/locale", fallback=True).gettext
 
@@ -167,13 +176,16 @@ def _lista_com_busca(rotulos):
 class AbaRegiao(Gtk.Box):
     def __init__(self, janela):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        self.add_css_class("aba-regiao")
         self.janela = janela
         self.ocupado = False
         for lado in ("top", "bottom", "start", "end"):
             getattr(self, f"set_margin_{lado}")(14)
 
         dica = Gtk.Label(label=_("Valem para todos os usuários e pedem a senha de administrador. "
-                                 "Cada parte muda só quando você clica no botão dela."),
+                                 "Cada parte muda só quando você clica no botão dela. "
+                                 "Idioma e teclado valem depois de sair da sessão e entrar "
+                                 "de novo."),
                          xalign=0, wrap=True)
         dica.add_css_class("dica")
         self.append(dica)
@@ -318,21 +330,26 @@ class AbaRegiao(Gtk.Box):
         cod = self.idioma_escolhido()
         nome = dict(self.idiomas).get(cod, cod)
         self._rodar("idioma", "voidbr-language", ["--no-keyboard", "-q", cod],
-                    _("✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no "
-                      "idioma novo.") % nome,
+                    (_("✅ Idioma alterado"),
+                     _("Idioma: %s.\nPara ver tudo no idioma novo, saia da sessão e entre "
+                       "de novo.") % nome),
                     _("⚠️ O idioma não mudou: %s"))
 
     def _aplicar_teclado(self):
         keymap = self.teclado_escolhido()
         self._rodar("teclado", "voidbr-keyboard", ["-q", keymap],
-                    _("✅ Teclado: %s. Vale a partir do próximo login.") % keymap,
+                    (_("✅ Teclado alterado"),
+                     _("Teclado: %s.\nEle passa a valer quando você sair da sessão e entrar "
+                       "de novo.") % keymap),
                     _("⚠️ O teclado não mudou: %s"))
 
     def _aplicar_fuso(self):
         fuso = self.fuso_escolhido()
         self._rodar("fuso", "voidbr-timezone", ["-q", fuso],
-                    _("✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, "
-                      "feche e abra de novo.") % fuso.replace("_", " "),
+                    (_("✅ Fuso horário alterado"),
+                     _("Fuso horário: %s.\nSe o relógio da barra ou algum programa aberto "
+                       "mostrar a hora antiga, saia da sessão e entre de novo.")
+                     % fuso.replace("_", " ")),
                     _("⚠️ O fuso horário não mudou: %s"))
 
     def _rodar(self, parte, nome, args, msg_ok, msg_erro):
@@ -362,12 +379,118 @@ class AbaRegiao(Gtk.Box):
         self.ocupado = False
         self.recarregar((parte,))
         if ok:
-            self.status(msg_ok)
+            titulo, texto = msg_ok
+            self.status(f"{titulo}\n{texto}")
+            self._perguntar_sair(titulo, texto)
         else:
             limpo = re.sub(r"\x1b\[[0-9;]*m", "", msg) or _("erro desconhecido")
             self.status(msg_erro % limpo)
         return False
 
 
+    def _perguntar_sair(self, titulo, texto):
+        """Aviso depois de aplicar: "Depois" fecha; "Sair agora" encerra a sessão."""
+        raiz = self.get_root()
+        if hasattr(Gtk, "AlertDialog"):  # GTK 4.10+
+            dlg = Gtk.AlertDialog(message=titulo, detail=texto, modal=True,
+                                  buttons=[_("Depois"), _("Sair agora")],
+                                  cancel_button=0, default_button=1)
+
+            def fim(d, res):
+                try:
+                    escolha = d.choose_finish(res)
+                except GLib.Error:
+                    return
+                if escolha == 1:
+                    self._sair()
+            dlg.choose(raiz, None, fim)
+            return
+        dlg = Gtk.MessageDialog(transient_for=raiz, modal=True,
+                                message_type=Gtk.MessageType.INFO, text=titulo,
+                                secondary_text=texto)
+        dlg.add_button(_("Depois"), Gtk.ResponseType.CANCEL)
+        dlg.add_button(_("Sair agora"), Gtk.ResponseType.ACCEPT)
+
+        def resposta(d, r):
+            d.destroy()
+            if r == Gtk.ResponseType.ACCEPT:
+                self._sair()
+        dlg.connect("response", resposta)
+        dlg.present()
+
+    def _sair(self):
+        if not sair_da_sessao():
+            self.status(_("⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema "
+                          "e entre de novo."))
+
+
+# como sair de cada sessão (XDG_CURRENT_DESKTOP), do jeito dela; o que não estiver
+# aqui sai pelo loginctl (elogind)
+SAIR = {
+    "gnome": ["gnome-session-quit", "--logout", "--no-prompt"],
+    "xfce": ["xfce4-session-logout", "--logout"],
+    "mate": ["mate-session-save", "--logout"],
+    "x-cinnamon": ["cinnamon-session-quit", "--logout", "--no-prompt"],
+    "sway": ["swaymsg", "exit"],
+    "hyprland": ["hyprctl", "dispatch", "exit"],
+    "river": ["riverctl", "exit"],
+    "labwc": ["labwc", "--exit"],
+}
+
+
+def sair_da_sessao():
+    """Encerra a sessão gráfica atual. Devolve False se não achou como."""
+    desktops = [d.strip().lower() for d in
+                os.environ.get("XDG_CURRENT_DESKTOP", "").split(":") if d.strip()]
+    tentativas = [SAIR[d] for d in desktops if d in SAIR]
+    sessao = os.environ.get("XDG_SESSION_ID")
+    if sessao:
+        tentativas.append(["loginctl", "terminate-session", sessao])
+    for cmd in tentativas:
+        if not shutil.which(cmd[0]):
+            continue
+        try:
+            subprocess.Popen(cmd, start_new_session=True,
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            return True
+        except OSError:
+            continue
+    return False
+
+
+def esconder_na_aba(abas, pagina, *widgets):
+    """Esconde os widgets (a barra de botões do app) enquanto a aba de índice
+    `pagina` do Gtk.Notebook `abas` estiver aberta."""
+    if pagina is None:
+        return
+
+    def trocar(_nb, _w, n):
+        for w in widgets:
+            w.set_visible(n != pagina)
+    abas.connect("switch-page", trocar)
+    trocar(abas, None, abas.get_current_page())
+
+
+# botão desligado em cinza, por cima do verde do CSS de cada app
+CSS = b"""
+.aba-regiao button.botao-verde:disabled { background: #2a2b3a; box-shadow: none; }
+.aba-regiao button.botao-verde:disabled label { color: #6b7280; }
+"""
+_css_ok = False
+
+
+def _instalar_css():
+    global _css_ok
+    tela = Gdk.Display.get_default()
+    if _css_ok or tela is None:
+        return
+    prov = Gtk.CssProvider()
+    prov.load_from_data(CSS)
+    Gtk.StyleContext.add_provider_for_display(
+        tela, prov, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION + 1)
+    _css_ok = True
+
+
 def criar_aba(janela):
+    _instalar_css()
     return AbaRegiao(janela)

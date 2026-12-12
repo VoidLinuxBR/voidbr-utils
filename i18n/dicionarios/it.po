@@ -772,6 +772,9 @@ msgstr "Impostazione del fuso orario..."
 msgid "Definindo nome da máquina..."
 msgstr "Impostazione del nome della macchina..."
 
+msgid "Depois"
+msgstr "Più tardi"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Disattivazione dei gruppi di volumi LVM %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "Fuso orario"
 msgid "Fuso horário gravado: %s"
 msgstr "Fuso orario impostato: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Fuso orario: %s.\n"
+"Se l'orologio della barra o un programma aperto mostra l'ora vecchia, esci dalla sessione e rientra."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Galleria di sfondi"
 
@@ -1225,6 +1235,13 @@ msgstr "Lingua, tastiera e fuso orario del sistema"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Lingua, tastiera, fuso orario e schermata di accesso"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Lingua: %s.\n"
+"Per vedere tutto nella nuova lingua, esci dalla sessione e rientra."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Isola VoidBR (fluttuante, angoli arrotondati)"
@@ -2145,6 +2162,9 @@ msgstr "Esci / Spegni..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Esci / riavvia / spegni"
 
+msgid "Sair agora"
+msgstr "Esci ora"
+
 msgid "Sair do River"
 msgstr "Esci da River"
 
@@ -2367,6 +2387,13 @@ msgstr "Tastiera non modificata. Per usare quella predefinita della lingua: sudo
 msgid "Teclado virtual"
 msgstr "Tastiera virtuale"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Tastiera: %s.\n"
+"Vale quando esci dalla sessione e rientri."
+
 msgid "Teclado…"
 msgstr "Tastiera…"
 
@@ -2570,6 +2597,9 @@ msgstr "Vale per tutte le aree di lavoro e tutti i monitor."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Valgono per tutti gli utenti e chiedono la password di amministratore. Ogni parte cambia solo quando fai clic sul suo pulsante."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "Valgono per tutti gli utenti e chiedono la password di amministratore. Ogni parte cambia solo quando fai clic sul suo pulsante. Lingua e tastiera valgono dopo essere usciti dalla sessione e rientrati."
 
 msgid "Velocidade da repetição"
 msgstr "Velocità di ripetizione"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Temi non installati.</b> Installa il pacchetto <b>voidbr-mac-t
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Impossibile aprire l'editor: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ Non sono riuscito a uscire dalla sessione da solo. Esci dal menu di sistema e rientra."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ Il fuso orario non è cambiato: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Applicato: %s. Vale dal prossimo accesso."
 msgid "✅ Aplicar"
 msgstr "✅ Applica"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Fuso orario cambiato"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Fuso orario: %s. Se un programma aperto mostra ancora l'ora vecchia, chiudilo e riaprilo."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Lingua cambiata"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Lingua: %s. Esci dalla sessione e rientra per vedere tutto nella nuova lingua."
@@ -3210,6 +3249,9 @@ msgstr "✅ Profilo \"%s\" ripristinato. Enlightenment si sta riavviando."
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profilo \"%s\" ripristinato; vale dal prossimo accesso."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Tastiera cambiata"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Tastiera: %s. Vale dal prossimo accesso."

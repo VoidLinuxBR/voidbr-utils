@@ -772,6 +772,9 @@ msgstr "正在设置时区..."
 msgid "Definindo nome da máquina..."
 msgstr "正在设置主机名..."
 
+msgid "Depois"
+msgstr "稍后"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "正在停用 LVM 卷组 %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "时区"
 msgid "Fuso horário gravado: %s"
 msgstr "时区已设置：%s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"时区：%s。\n"
+"如果状态栏时钟或已打开的程序仍显示旧时间，请注销并重新登录。"
+
 msgid "Galeria de imagens de fundo"
 msgstr "壁纸库"
 
@@ -1225,6 +1235,13 @@ msgstr "系统语言、键盘和时区"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "语言、键盘、时区和登录界面"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"语言：%s。\n"
+"要以新语言显示所有内容，请注销并重新登录。"
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 悬浮岛（浮动，圆角）"
@@ -2145,6 +2162,9 @@ msgstr "注销 / 关机..."
 msgid "Sair / reiniciar / desligar"
 msgstr "注销 / 重启 / 关机"
 
+msgid "Sair agora"
+msgstr "立即注销"
+
 msgid "Sair do River"
 msgstr "退出 River"
 
@@ -2367,6 +2387,13 @@ msgstr "键盘保持不变。要使用该语言的默认布局：sudo voidbr-key
 msgid "Teclado virtual"
 msgstr "虚拟键盘"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"键盘：%s。\n"
+"注销并重新登录后生效。"
+
 msgid "Teclado…"
 msgstr "键盘…"
 
@@ -2570,6 +2597,9 @@ msgstr "作用于所有工作区和所有显示器。"
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "对所有用户生效，需要管理员密码。每一项只在点击它自己的按钮时才会更改。"
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "对所有用户生效，需要管理员密码。每一项只在点击它自己的按钮时才会更改。语言和键盘在注销并重新登录后生效。"
 
 msgid "Velocidade da repetição"
 msgstr "重复速度"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>未安装主题。</b>要使用 Mac 外观，请安装 <b>void
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 无法打开编辑器：%s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ 无法自动注销。请从系统菜单注销并重新登录。"
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 时区未更改：%s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ 已应用：%s。下次登录时生效。"
 msgid "✅ Aplicar"
 msgstr "✅ 应用"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ 时区已更改"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ 时区：%s。如果已打开的程序仍显示旧时间，请关闭后重新打开。"
+
+msgid "✅ Idioma alterado"
+msgstr "✅ 语言已更改"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 语言：%s。注销后重新登录，即可看到全部使用新语言。"
@@ -3210,6 +3249,9 @@ msgstr "✅ 已恢复配置文件“%s”。Enlightenment 正在重启。"
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 已恢复配置文件“%s”；将在下次登录时生效。"
+
+msgid "✅ Teclado alterado"
+msgstr "✅ 键盘已更改"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 键盘：%s。下次登录时生效。"

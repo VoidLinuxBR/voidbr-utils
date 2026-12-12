@@ -772,6 +772,9 @@ msgstr "Установка часового пояса..."
 msgid "Definindo nome da máquina..."
 msgstr "Установка имени компьютера..."
 
+msgid "Depois"
+msgstr "Позже"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Отключение групп томов LVM %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "Часовой пояс"
 msgid "Fuso horário gravado: %s"
 msgstr "Часовой пояс записан: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Часовой пояс: %s.\n"
+"Если часы на панели или открытая программа показывают старое время, выйдите из сеанса и войдите снова."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Галерея обоев"
 
@@ -1225,6 +1235,13 @@ msgstr "Язык, клавиатура и часовой пояс системы
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Язык, клавиатура, часовой пояс и экран входа"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Язык: %s.\n"
+"Чтобы всё отображалось на новом языке, выйдите из сеанса и войдите снова."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Остров VoidBR (плавающая, скруглённые углы)"
@@ -2145,6 +2162,9 @@ msgstr "Выйти / Выключить..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Выйти / перезагрузить / выключить"
 
+msgid "Sair agora"
+msgstr "Выйти сейчас"
+
 msgid "Sair do River"
 msgstr "Выйти из River"
 
@@ -2367,6 +2387,13 @@ msgstr "Раскладка не изменена. Чтобы включить с
 msgid "Teclado virtual"
 msgstr "Виртуальная клавиатура"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Клавиатура: %s.\n"
+"Она начнёт действовать после выхода из сеанса и повторного входа."
+
 msgid "Teclado…"
 msgstr "Клавиатура…"
 
@@ -2570,6 +2597,9 @@ msgstr "Действует для всех рабочих столов и все
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Действуют для всех пользователей и требуют пароль администратора. Каждая часть меняется только по нажатию её собственной кнопки."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "Действуют для всех пользователей и требуют пароль администратора. Каждая часть меняется только по нажатию её собственной кнопки. Язык и клавиатура начинают действовать после выхода из сеанса и повторного входа."
 
 msgid "Velocidade da repetição"
 msgstr "Скорость повтора"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Темы не установлены.</b> Установите
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Не удалось открыть редактор: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ Не удалось выйти из сеанса автоматически. Выйдите через системное меню и войдите снова."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ Часовой пояс не изменён: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Применено: %s. Начнёт действовать при �
 msgid "✅ Aplicar"
 msgstr "✅ Применить"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Часовой пояс изменён"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Часовой пояс: %s. Если открытая программа показывает старое время, закройте её и откройте снова."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Язык изменён"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Язык: %s. Выйдите из сеанса и войдите снова, чтобы всё отображалось на новом языке."
@@ -3210,6 +3249,9 @@ msgstr "✅ Профиль «%s» восстановлен. Enlightenment пер
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Профиль «%s» восстановлен; вступит в силу при следующем входе."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Клавиатура изменена"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Клавиатура: %s. Начнёт действовать при следующем входе."

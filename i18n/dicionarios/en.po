@@ -772,6 +772,9 @@ msgstr "Setting the time zone..."
 msgid "Definindo nome da máquina..."
 msgstr "Setting the hostname..."
 
+msgid "Depois"
+msgstr "Later"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Deactivating LVM volume groups %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "Time zone"
 msgid "Fuso horário gravado: %s"
 msgstr "Time zone set: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Time zone: %s.\n"
+"If the bar clock or an open program shows the old time, log out and log in again."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Wallpaper gallery"
 
@@ -1225,6 +1235,13 @@ msgstr "System language, keyboard and time zone"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Language, keyboard, time zone and login screen"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Language: %s.\n"
+"To see everything in the new language, log out and log in again."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR island (floating, rounded corners)"
@@ -2145,6 +2162,9 @@ msgstr "Log out / Shut down..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Log out / restart / shut down"
 
+msgid "Sair agora"
+msgstr "Log out now"
+
 msgid "Sair do River"
 msgstr "Exit River"
 
@@ -2367,6 +2387,13 @@ msgstr "Keyboard unchanged. To use the language default: sudo voidbr-keyboard %s
 msgid "Teclado virtual"
 msgstr "Virtual keyboard"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Keyboard: %s.\n"
+"It takes effect when you log out and log in again."
+
 msgid "Teclado…"
 msgstr "Keyboard…"
 
@@ -2570,6 +2597,9 @@ msgstr "Applies to all workspaces and all monitors."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "These apply to all users and ask for the administrator password. Each part changes only when you click its own button."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "These apply to all users and ask for the administrator password. Each part changes only when you click its own button. Language and keyboard take effect after you log out and log in again."
 
 msgid "Velocidade da repetição"
 msgstr "Repeat rate"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Themes not installed.</b> Install the <b>voidbr-mac-themes</b>
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Could not open the editor: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ Could not log out on my own. Log out from the system menu and log in again."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ The time zone did not change: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Applied: %s. Takes effect at the next login."
 msgid "✅ Aplicar"
 msgstr "✅ Apply"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Time zone changed"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Time zone: %s. If an open program still shows the old time, close it and open it again."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Language changed"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Language: %s. Log out and log back in to see everything in the new language."
@@ -3210,6 +3249,9 @@ msgstr "✅ Profile \"%s\" restored. Enlightenment is restarting."
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profile \"%s\" restored; it takes effect at the next login."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Keyboard changed"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Keyboard: %s. Takes effect at the next login."

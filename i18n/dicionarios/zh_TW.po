@@ -772,6 +772,9 @@ msgstr "正在設定時區..."
 msgid "Definindo nome da máquina..."
 msgstr "正在設定主機名稱..."
 
+msgid "Depois"
+msgstr "稍後"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "正在停用 LVM 磁碟區群組 %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "時區"
 msgid "Fuso horário gravado: %s"
 msgstr "時區已設定：%s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"時區：%s。\n"
+"如果工作列時鐘或已開啟的程式仍顯示舊時間，請登出並重新登入。"
+
 msgid "Galeria de imagens de fundo"
 msgstr "桌布庫"
 
@@ -1225,6 +1235,13 @@ msgstr "系統語言、鍵盤和時區"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "語言、鍵盤、時區和登入畫面"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"語言：%s。\n"
+"要以新語言顯示所有內容，請登出並重新登入。"
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 懸浮島（浮動，圓角）"
@@ -2145,6 +2162,9 @@ msgstr "登出 / 關機..."
 msgid "Sair / reiniciar / desligar"
 msgstr "登出 / 重新啟動 / 關機"
 
+msgid "Sair agora"
+msgstr "立即登出"
+
 msgid "Sair do River"
 msgstr "結束 River"
 
@@ -2367,6 +2387,13 @@ msgstr "鍵盤維持不變。要使用該語言的預設配置：sudo voidbr-key
 msgid "Teclado virtual"
 msgstr "虛擬鍵盤"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"鍵盤：%s。\n"
+"登出並重新登入後生效。"
+
 msgid "Teclado…"
 msgstr "鍵盤…"
 
@@ -2570,6 +2597,9 @@ msgstr "作用於所有工作區和所有顯示器。"
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。語言和鍵盤在登出並重新登入後生效。"
 
 msgid "Velocidade da repetição"
 msgstr "重複速度"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>未安裝主題。</b>要使用 Mac 外觀，請安裝 <b>void
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 無法開啟編輯器：%s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ 無法自動登出。請從系統選單登出並重新登入。"
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 時區未變更：%s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ 已套用：%s。下次登入時生效。"
 msgid "✅ Aplicar"
 msgstr "✅ 套用"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ 時區已變更"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ 時區：%s。如果已開啟的程式仍顯示舊時間，請關閉後重新開啟。"
+
+msgid "✅ Idioma alterado"
+msgstr "✅ 語言已變更"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 語言：%s。登出後重新登入，即可看到全部使用新語言。"
@@ -3210,6 +3249,9 @@ msgstr "✅ 已還原設定檔「%s」。Enlightenment 正在重新啟動。"
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 已還原設定檔「%s」；將在下次登入時生效。"
+
+msgid "✅ Teclado alterado"
+msgstr "✅ 鍵盤已變更"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 鍵盤：%s。下次登入時生效。"

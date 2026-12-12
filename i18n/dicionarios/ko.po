@@ -772,6 +772,9 @@ msgstr "시간대를 설정하는 중..."
 msgid "Definindo nome da máquina..."
 msgstr "호스트 이름을 설정하는 중..."
 
+msgid "Depois"
+msgstr "나중에"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM 볼륨 그룹 %s를 비활성화하는 중..."
 
@@ -1124,6 +1127,13 @@ msgstr "시간대"
 msgid "Fuso horário gravado: %s"
 msgstr "시간대를 저장했습니다: %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"시간대: %s.\n"
+"바의 시계나 열려 있는 프로그램이 이전 시간을 보여 주면 로그아웃한 뒤 다시 로그인하세요."
+
 msgid "Galeria de imagens de fundo"
 msgstr "배경 화면 갤러리"
 
@@ -1225,6 +1235,13 @@ msgstr "시스템 언어, 키보드, 시간대"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "언어, 키보드, 시간대, 로그인 화면"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"언어: %s.\n"
+"모든 것을 새 언어로 보려면 로그아웃한 뒤 다시 로그인하세요."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
@@ -2145,6 +2162,9 @@ msgstr "로그아웃 / 시스템 종료..."
 msgid "Sair / reiniciar / desligar"
 msgstr "로그아웃 / 다시 시작 / 시스템 종료"
 
+msgid "Sair agora"
+msgstr "지금 로그아웃"
+
 msgid "Sair do River"
 msgstr "River 종료"
 
@@ -2367,6 +2387,13 @@ msgstr "키보드를 그대로 둡니다. 언어 기본값을 쓰려면: sudo vo
 msgid "Teclado virtual"
 msgstr "가상 키보드"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"키보드: %s.\n"
+"로그아웃한 뒤 다시 로그인하면 적용됩니다."
+
 msgid "Teclado…"
 msgstr "키보드…"
 
@@ -2570,6 +2597,9 @@ msgstr "모든 작업 공간과 모든 모니터에 적용됩니다."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "모든 사용자에게 적용되며 관리자 암호가 필요합니다. 각 항목은 해당 버튼을 눌렀을 때만 바뀝니다."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "모든 사용자에게 적용되며 관리자 암호가 필요합니다. 각 항목은 해당 버튼을 눌렀을 때만 바뀝니다. 언어와 키보드는 로그아웃 후 다시 로그인하면 적용됩니다."
 
 msgid "Velocidade da repetição"
 msgstr "반복 속도"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>테마가 설치되지 않았습니다.</b> Mac 스타일을 �
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 편집기를 열 수 없습니다: %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ 자동으로 로그아웃하지 못했습니다. 시스템 메뉴에서 로그아웃한 뒤 다시 로그인하세요."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 시간대가 바뀌지 않았습니다: %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ 적용됨: %s. 다음 로그인부터 적용됩니다."
 msgid "✅ Aplicar"
 msgstr "✅ 적용"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ 시간대를 변경했습니다"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ 시간대: %s. 열려 있는 프로그램이 이전 시간을 보여 주면 닫았다가 다시 여세요."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ 언어를 변경했습니다"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ 언어: %s. 모두 새 언어로 보려면 로그아웃했다가 다시 로그인하세요."
@@ -3210,6 +3249,9 @@ msgstr "✅ 프로필 \"%s\"을(를) 되돌렸습니다. Enlightenment를 다시
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 프로필 \"%s\"을(를) 되돌렸습니다. 다음 로그인 때 적용됩니다."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ 키보드를 변경했습니다"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 키보드: %s. 다음 로그인부터 적용됩니다."

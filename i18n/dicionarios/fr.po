@@ -772,6 +772,9 @@ msgstr "Définition du fuseau horaire..."
 msgid "Definindo nome da máquina..."
 msgstr "Définition du nom de la machine..."
 
+msgid "Depois"
+msgstr "Plus tard"
+
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Désactivation des groupes de volumes LVM %s..."
 
@@ -1124,6 +1127,13 @@ msgstr "Fuseau horaire"
 msgid "Fuso horário gravado: %s"
 msgstr "Fuseau horaire enregistré : %s"
 
+msgid ""
+"Fuso horário: %s.\n"
+"Se o relógio da barra ou algum programa aberto mostrar a hora antiga, saia da sessão e entre de novo."
+msgstr ""
+"Fuseau horaire : %s.\n"
+"Si l'horloge de la barre ou un programme ouvert affiche l'ancienne heure, déconnectez-vous puis reconnectez-vous."
+
 msgid "Galeria de imagens de fundo"
 msgstr "Galerie de fonds d'écran"
 
@@ -1225,6 +1235,13 @@ msgstr "Langue, clavier et fuseau horaire du système"
 
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Langue, clavier, fuseau horaire et écran de connexion"
+
+msgid ""
+"Idioma: %s.\n"
+"Para ver tudo no idioma novo, saia da sessão e entre de novo."
+msgstr ""
+"Langue : %s.\n"
+"Pour tout voir dans la nouvelle langue, déconnectez-vous puis reconnectez-vous."
 
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Îlot VoidBR (flottant, coins arrondis)"
@@ -2145,6 +2162,9 @@ msgstr "Se déconnecter / Éteindre..."
 msgid "Sair / reiniciar / desligar"
 msgstr "Se déconnecter / redémarrer / éteindre"
 
+msgid "Sair agora"
+msgstr "Se déconnecter maintenant"
+
 msgid "Sair do River"
 msgstr "Quitter River"
 
@@ -2367,6 +2387,13 @@ msgstr "Clavier inchangé. Pour utiliser celui de la langue : sudo voidbr-keyboa
 msgid "Teclado virtual"
 msgstr "Clavier virtuel"
 
+msgid ""
+"Teclado: %s.\n"
+"Ele passa a valer quando você sair da sessão e entrar de novo."
+msgstr ""
+"Clavier : %s.\n"
+"Il prend effet quand vous vous déconnectez puis reconnectez."
+
 msgid "Teclado…"
 msgstr "Clavier…"
 
@@ -2570,6 +2597,9 @@ msgstr "Vaut pour tous les espaces de travail et tous les écrans."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Ces réglages s'appliquent à tous les utilisateurs et demandent le mot de passe administrateur. Chaque partie change uniquement quand vous cliquez sur son bouton."
+
+msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela. Idioma e teclado valem depois de sair da sessão e entrar de novo."
+msgstr "Ces réglages s'appliquent à tous les utilisateurs et demandent le mot de passe administrateur. Chaque partie change uniquement quand vous cliquez sur son bouton. La langue et le clavier prennent effet après vous être déconnecté puis reconnecté."
 
 msgid "Velocidade da repetição"
 msgstr "Vitesse de répétition"
@@ -3145,6 +3175,9 @@ msgstr "⚠️ <b>Thèmes non installés.</b> Installez le paquet <b>voidbr-mac-
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ Impossible d'ouvrir l'éditeur : %s"
 
+msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
+msgstr "⚠️ Impossible de fermer la session automatiquement. Déconnectez-vous depuis le menu du système puis reconnectez-vous."
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ Le fuseau horaire n'a pas changé : %s"
 
@@ -3190,8 +3223,14 @@ msgstr "✅ Appliqué : %s. Pris en compte à la prochaine connexion."
 msgid "✅ Aplicar"
 msgstr "✅ Appliquer"
 
+msgid "✅ Fuso horário alterado"
+msgstr "✅ Fuseau horaire modifié"
+
 msgid "✅ Fuso horário: %s. Se algum programa aberto mostrar a hora antiga, feche e abra de novo."
 msgstr "✅ Fuseau horaire : %s. Si un programme ouvert affiche encore l'ancienne heure, fermez-le puis rouvrez-le."
+
+msgid "✅ Idioma alterado"
+msgstr "✅ Langue modifiée"
 
 msgid "✅ Idioma: %s. Saia da sessão e entre de novo para ver tudo no idioma novo."
 msgstr "✅ Langue : %s. Déconnectez-vous puis reconnectez-vous pour tout voir dans la nouvelle langue."
@@ -3210,6 +3249,9 @@ msgstr "✅ Profil « %s » restauré. Enlightenment redémarre."
 
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profil « %s » restauré ; il s'appliquera à la prochaine connexion."
+
+msgid "✅ Teclado alterado"
+msgstr "✅ Clavier modifié"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Clavier : %s. Pris en compte à la prochaine connexion."
