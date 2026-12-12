@@ -10,11 +10,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid " (atual)"
+msgstr "（目前）"
+
+msgid " Algumas mudanças valem no próximo login."
+msgstr " 部分變更將在下次登入時生效。"
+
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway 未執行：變更將在下次登入時生效。"
 
 msgid " — o labwc não está rodando: as mudanças valem no próximo login."
 msgstr " — labwc 未執行：變更將在下次登入時生效。"
+
+msgid " — o resto foi aplicado: %s."
+msgstr " — 其餘已套用：%s。"
+
+msgid "%a %-d %b"
+msgstr "%-m月%-d日 %a"
 
 msgid "%d d %d h %02d min"
 msgstr "%d天 %d小時 %02d分鐘"
@@ -36,6 +48,9 @@ msgstr "找不到 %s（river 套件）。"
 
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "找不到 %s：請用 VoidBR 預設重新建立。"
+
+msgid "%s — não instalada"
+msgstr "%s — 未安裝"
 
 msgid "(nenhum tema encontrado)"
 msgstr "（找不到主題）"
@@ -118,6 +133,9 @@ msgstr "開啟應用程式（fuzzel）"
 msgid "Abrir lançador de aplicativos"
 msgstr "開啟應用程式啟動器"
 
+msgid "Abrir na área de trabalho"
+msgstr "啟動時顯示桌面"
+
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "開啟 VoidBR Sway Tweaks"
 
@@ -159,6 +177,15 @@ msgstr ""
 "VoidBR 的 Enlightenment 調整：\n"
 "懸浮島列、外觀、桌布、\n"
 "模組和快速鍵。"
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, aparência, papel de parede,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"VoidBR 的 GNOME 調整：\n"
+"島式列、外觀、桌布、\n"
+"類別、擴充功能和登入耗時。"
 
 msgid ""
 "Ajustes do River do VoidBR:\n"
@@ -307,6 +334,9 @@ msgstr "用 setxkbmap 套用"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "將 /etc/rc.conf 中儲存的鍵盤套用到圖形工作階段"
 
+msgid "Aplicado: "
+msgstr "已套用："
+
 msgid "Aplicando configurações do kernel..."
 msgstr "正在套用核心設定..."
 
@@ -415,6 +445,9 @@ msgstr "到螢幕邊緣"
 msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
 msgstr "放大 E 的選單、列和視窗（適用於高解析度螢幕）。"
 
+msgid "Aumenta tudo na tela (útil em telas de alta resolução). Só aparecem as escalas que todos os seus monitores aceitam; vale para todos."
+msgstr "放大螢幕上的所有內容（適合高解析度螢幕）。只列出所有螢幕都支援的縮放比例，並套用到全部螢幕。"
+
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "放大螢幕上的一切：視窗、列、文字和游標（適合高解析度螢幕）。作用於所有顯示器。不是 100% 或 200% 時，舊應用程式（X11）可能略顯模糊。"
 
@@ -454,6 +487,9 @@ msgstr "系統匣"
 msgid "Bandeja do sistema"
 msgstr "系統匣"
 
+msgid "Barra (Dash to Panel)"
+msgstr "列（Dash to Panel）"
+
 msgid "Barra (Waybar)"
 msgstr "列（Waybar）"
 
@@ -462,6 +498,21 @@ msgstr "labwc 的標題列、邊框和選單。VoidBR 預設為 VoidBR-Labwc（T
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
+
+msgid "Barra em ilhas"
+msgstr "島式列"
+
+msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
+msgstr "島式列、外觀、桌布、類別、擴充功能和登入耗時"
+
+msgid ""
+"Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"頂部列（關閉 Dash to Panel）、Adwaita 主題、藍色強調色、單行時鐘、登入時顯示概覽、應用程式網格使用 GNOME 資料夾，不啟用任何擴充功能。\n"
+"\n"
+"在按下 ✅ 套用之前不會儲存任何內容。桌布不會改變。"
 
 msgid "Barra no topo + dock"
 msgstr "頂部列 + Dock"
@@ -655,6 +706,15 @@ msgstr "系統負載"
 msgid "Carregando módulos do kernel..."
 msgstr "正在載入核心模組..."
 
+msgid "Carregar"
+msgstr "載入"
+
+msgid "Carregar o padrão do GNOME?"
+msgstr "載入 GNOME 預設設定？"
+
+msgid "Categorias"
+msgstr "類別"
+
 msgid "Central VoidBR"
 msgstr "VoidBR 中心"
 
@@ -700,6 +760,9 @@ msgstr "按一下：應用程式"
 msgid "Colada na borda (largura toda, sem cantos)"
 msgstr "貼邊（全寬，無圓角）"
 
+msgid "Colocar as categorias no início da grade"
+msgstr "把類別放在網格開頭"
+
 msgid "Com barra de título"
 msgstr "含標題列"
 
@@ -717,6 +780,9 @@ msgstr "行為"
 
 msgid "Compositor"
 msgstr "合成器"
+
+msgid "Comprimento"
+msgstr "長度"
 
 msgid "Conectada"
 msgstr "已連線"
@@ -748,6 +814,9 @@ msgstr "目前視窗顏色"
 msgid "Cor de destaque"
 msgstr "強調色"
 
+msgid "Cores"
+msgstr "顏色"
+
 msgid "Cores atuais: %s"
 msgstr "目前顏色：%s"
 
@@ -766,11 +835,20 @@ msgstr "從桌布擷取的顏色（Esc 取消）"
 msgid "Cursor"
 msgstr "游標"
 
+msgid "Dash to Dock não está instalado"
+msgstr "未安裝 Dash to Dock"
+
+msgid "Dash to Dock não está instalado: instale pelo Extension Manager."
+msgstr "未安裝 Dash to Dock：請用 Extension Manager 安裝。"
+
 msgid "Definindo fuso horário..."
 msgstr "正在設定時區..."
 
 msgid "Definindo nome da máquina..."
 msgstr "正在設定主機名稱..."
+
+msgid "Dentro das extensões"
+msgstr "擴充功能內部"
 
 msgid "Depois"
 msgstr "稍後"
@@ -783,6 +861,9 @@ msgstr "正在停用加密磁碟區..."
 
 msgid "Desconectada"
 msgstr "未連線"
+
+msgid "Desenvolvimento"
+msgstr "開發"
 
 msgid "Desfoque (blur)"
 msgstr "模糊（blur）"
@@ -822,6 +903,15 @@ msgstr "降低亮度"
 
 msgid "Diminuir volume"
 msgstr "降低音量"
+
+msgid "Dinâmico (do tamanho do conteúdo)"
+msgstr "動態（配合內容）"
+
+msgid "Direita: só ✕ (padrão GNOME)"
+msgstr "右側：僅 ✕（GNOME 預設）"
+
+msgid "Direita: – □ ✕"
+msgstr "右側：– □ ✕"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "右鍵：VoidBR River Tweaks"
@@ -953,6 +1043,9 @@ msgstr "已選擇：%s。「測試」先預覽，「套用」進行更換。"
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "已選擇：%s。「測試」先預覽，下方的 ✅ 套用 進行更換。"
 
+msgid "Esconder a barra automaticamente"
+msgstr "自動隱藏列"
+
 msgid "Esconder a borda com uma janela só"
 msgstr "只有一個視窗時隱藏邊框"
 
@@ -961,6 +1054,9 @@ msgstr "自動隱藏 Dock"
 
 msgid "Esconder sozinha"
 msgstr "自動隱藏"
+
+msgid "Escritório"
+msgstr "辦公"
 
 msgid "Espaço"
 msgstr "空白鍵"
@@ -991,6 +1087,9 @@ msgstr "動態二分螺旋"
 
 msgid "Esquema de cores"
 msgstr "配色方案"
+
+msgid "Esquerda: ✕ – □ (estilo Mac)"
+msgstr "左側：✕ – □（Mac 風格）"
 
 msgid "Este é o BASH %s - DISPLAY em %s"
 msgstr "這是 BASH %s - DISPLAY 為 %s"
@@ -1030,6 +1129,15 @@ msgstr "顯示暫存區"
 
 msgid "Expressivo"
 msgstr "富表現力"
+
+msgid "Extensões %s. Saia e entre na sessão, depois rode: voidbr-gnome-diag"
+msgstr "擴充功能：%s。請登出並重新登入，然後執行：voidbr-gnome-diag"
+
+msgid "Extensões ligadas"
+msgstr "已啟用的擴充功能"
+
+msgid "Extensões restauradas. Saia e entre na sessão para voltar ao normal."
+msgstr "擴充功能已恢復。請登出並重新登入以恢復正常。"
 
 msgid "FUSO"
 msgstr "時區"
@@ -1112,6 +1220,15 @@ msgstr "標題字型"
 msgid "Fonte do título e dos menus"
 msgstr "標題和選單字型"
 
+msgid "Fonte monoespaçada"
+msgstr "等寬字型"
+
+msgid "Fontes e janelas"
+msgstr "字型和視窗"
+
+msgid "Forge: mosaico ligado"
+msgstr "Forge：並排開啟"
+
 msgid "Fundo"
 msgstr "背景"
 
@@ -1134,6 +1251,12 @@ msgstr ""
 "時區：%s。\n"
 "如果工作列時鐘或已開啟的程式仍顯示舊時間，請登出並重新登入。"
 
+msgid "GNOME Shell iniciando:"
+msgstr "GNOME Shell 啟動："
+
+msgid "GSConnect: serviço ligado"
+msgstr "GSConnect：服務開啟"
+
 msgid "Galeria de imagens de fundo"
 msgstr "桌布庫"
 
@@ -1151,6 +1274,9 @@ msgstr "檔案管理員"
 
 msgid "Gerenciar janelas"
 msgstr "視窗管理"
+
+msgid "Grade de apps"
+msgstr "應用程式網格"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "寫入 GNOME 輸入來源（僅在 /etc/rc.conf 變更時）"
@@ -1190,6 +1316,9 @@ msgstr "錄影已儲存"
 
 msgid "Gravações"
 msgstr "錄影"
+
+msgid "Gráficos"
+msgstr "圖形"
 
 msgid "Guardando a configuração atual…"
 msgstr "正在保存目前設定…"
@@ -1279,6 +1408,9 @@ msgstr "來自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的圖片。"
 msgid "Inatividade"
 msgstr "閒置"
 
+msgid "Indicador de áreas de trabalho"
+msgstr "工作區指示器"
+
 msgid "Informe a sessão (veja --help)"
 msgstr "請指定工作階段（請見 --help）"
 
@@ -1291,6 +1423,9 @@ msgstr "初始化完成，正在進入第 2 階段..."
 msgid "Iniciando a interface gráfica..."
 msgstr "正在啟動圖形介面..."
 
+msgid "Instale o Dash to Dock pelo Extension Manager (botão 🧩 Gerenciar extensões…, na aba Extensões) e clique de novo em 🧭 Clássico."
+msgstr "請用 Extension Manager 安裝 Dash to Dock（擴充功能 分頁中的 🧩 管理擴充功能… 按鈕），然後再按一次 🧭 經典。"
+
 msgid "Instale o pacote necessário com:"
 msgstr "請用以下指令安裝所需的套件："
 
@@ -1299,6 +1434,9 @@ msgstr "全寬（從邊到邊，貼著螢幕邊緣）"
 
 msgid "Internet"
 msgstr "網際網路"
+
+msgid "Intervalo"
+msgstr "間隔"
 
 msgid "Invisível (só os ícones)"
 msgstr "隱形（僅圖示）"
@@ -1366,6 +1504,9 @@ msgstr "視窗、島式列、外觀、桌布、鍵盤和工作區"
 msgid "Janelas…"
 msgstr "視窗…"
 
+msgid "Jogos"
+msgstr "遊戲"
+
 msgid "Juntar a janela à coluna da direita (vira aba)"
 msgstr "將視窗併入右側欄（成為分頁）"
 
@@ -1431,6 +1572,9 @@ msgstr "列出 VoidBR 的語言"
 
 msgid "Localização"
 msgstr "位置"
+
+msgid "Login atual"
+msgstr "本次登入"
 
 msgid "Luz noturna"
 msgstr "夜間模式"
@@ -1832,6 +1976,12 @@ msgstr "登入時開啟數字鎖定"
 msgid "Nunca"
 msgstr "永不"
 
+msgid "Não achei os horários do login. Saia, entre na sessão e rode de novo."
+msgstr "找不到登入時間。請登出、重新登入後再執行。"
+
+msgid "Não consegui medir este login. Saia, entre na sessão e rode de novo."
+msgstr "無法測量本次登入。請登出、重新登入後再執行。"
+
 msgid "Não iniciada"
 msgstr "未啟動"
 
@@ -1919,6 +2069,12 @@ msgstr "無效選項：%s（請見 --help）"
 msgid "Opções de energia"
 msgstr "電源選項"
 
+msgid "Ordem"
+msgstr "順序"
+
+msgid "Organizar apps por categoria"
+msgstr "依類別整理應用程式"
+
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "圖示隨之放大；距邊緣的間隙為 8 px。"
 
@@ -1958,8 +2114,14 @@ msgstr "調色盤"
 msgid "Papel de parede"
 msgstr "桌布"
 
+msgid "Papel de parede fixo"
+msgstr "固定桌布"
+
 msgid "Papel de parede…"
 msgstr "桌布…"
+
+msgid "Papel fixo"
+msgstr "固定桌布"
 
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "變更快速鍵：選單 ☰ → Enlightenment 設定 → 輸入 → 按鍵綁定。"
@@ -1973,6 +2135,12 @@ msgstr "變更系統鍵盤請用：sudo voidbr-keyboard <KEYMAP>"
 msgid "Passar para o próximo modo de janelas"
 msgstr "切換到下一個視窗佈局"
 
+msgid "Pasta das imagens"
+msgstr "圖片資料夾"
+
+msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
+msgstr "空資料夾不會顯示。要重新命名資料夾或把應用程式移入/移出，請直接在 GNOME 網格中操作。"
+
 msgid "Perfil %s gravado em %s"
 msgstr "設定檔 %s 已儲存到 %s"
 
@@ -1984,6 +2152,9 @@ msgstr "設定檔已還原：%s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "設定檔已還原：%s（下次登入時生效）"
+
+msgid "Permitir escalas quebradas (125%, 150%…)"
+msgstr "允許分數縮放（125%、150%…）"
 
 msgid "Pesquisar atalho de teclado..."
 msgstr "搜尋鍵盤快速鍵..."
@@ -2005,6 +2176,9 @@ msgstr "像一副牌一樣堆疊的視窗"
 
 msgid "Player de mídia"
 msgstr "媒體播放器"
+
+msgid "Posição"
+msgstr "位置"
 
 msgid "Posição e tamanho"
 msgstr "位置和大小"
@@ -2066,6 +2240,9 @@ msgstr "重新載入設定"
 msgid "Recarregar configuração do Sway"
 msgstr "重新載入 Sway 設定"
 
+msgid "Recurso do GNOME ainda experimental. Depois de ligar e Aplicar, as escalas novas entram na lista (se não entrarem, saia e entre de novo). Apps antigos (X11) podem ficar um pouco borrados."
+msgstr "GNOME 的實驗性功能。開啟並按下套用後，新的縮放比例會加入清單（如果沒有，請登出並重新登入）。舊應用程式（X11）可能會略顯模糊。"
+
 msgid "Rede"
 msgstr "網路"
 
@@ -2095,6 +2272,9 @@ msgstr "重新啟動"
 
 msgid "Relógio e calendário"
 msgstr "時鐘和日曆"
+
+msgid "Relógio em duas linhas"
+msgstr "兩行時鐘"
 
 msgid "Remontando a raiz somente para leitura..."
 msgstr "正在以唯讀模式重新掛載根目錄..."
@@ -2132,6 +2312,9 @@ msgstr "還原 Sway 預設？"
 msgid "Restaurar o padrão do labwc?"
 msgstr "還原 labwc 預設？"
 
+msgid "Resultado (cada extensão sozinha)"
+msgstr "結果（每個擴充功能單獨測量）"
+
 msgid "River original"
 msgstr "原版 River"
 
@@ -2152,6 +2335,9 @@ msgstr "紫色"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "登出後重新登入（或重新啟動）即可使用新語言。"
+
+msgid "Saia e entre na sessão, depois rode de novo: voidbr-gnome-diag teste"
+msgstr "請登出並重新登入，然後再次執行：voidbr-gnome-diag teste"
 
 msgid "Sair"
 msgstr "登出"
@@ -2216,6 +2402,9 @@ msgstr "只有一個視窗時無間距"
 msgid "Sem microfone"
 msgstr "無麥克風"
 
+msgid "Sem papel fixo"
+msgstr "不固定桌布"
+
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "沒有寫入 %s 的權限（請以 root 執行）"
 
@@ -2266,6 +2455,9 @@ msgstr "系統"
 
 msgid "Site da distro"
 msgstr "發行版網站"
+
+msgid "Slideshow (voidbr-change-gnome-wallpaper)"
+msgstr "幻燈片（voidbr-change-gnome-wallpaper）"
 
 msgid "Sobre o VoidBR"
 msgstr "關於 VoidBR"
@@ -2336,6 +2528,9 @@ msgstr "標籤（工作區）"
 msgid "Tamanho"
 msgstr "大小"
 
+msgid "Tamanho da barra"
+msgstr "列大小"
+
 msgid "Tamanho da área principal"
 msgstr "主區域大小"
 
@@ -2403,6 +2598,9 @@ msgstr "全螢幕"
 msgid "Tela cheia falsa (dentro do espaço da janela)"
 msgstr "假全螢幕（在視窗範圍內）"
 
+msgid "Tela inteira"
+msgstr "全螢幕"
+
 msgid "Tela ou área"
 msgstr "螢幕或區域"
 
@@ -2436,6 +2634,9 @@ msgstr "xfwm4 主題"
 msgid "Tema dos aplicativos"
 msgstr "應用程式主題"
 
+msgid "Tema dos apps (GTK3)"
+msgstr "應用程式主題（GTK3）"
+
 msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
 msgstr "macOS 風格主題（淺色或深色），左側紅綠燈按鈕和圓角，適用於 X11 和 Wayland。關閉後還原之前的外觀。"
 
@@ -2444,6 +2645,9 @@ msgstr "自訂主題"
 
 msgid "Temas"
 msgstr "主題"
+
+msgid "Tempo do login"
+msgstr "登入耗時"
 
 msgid "Tempo ligado"
 msgstr "運行時間"
@@ -2456,6 +2660,9 @@ msgstr "終端機"
 
 msgid "Terminal (foot)"
 msgstr "終端機（foot）"
+
+msgid "Teste iniciado: %s extensões para medir."
+msgstr "測試開始：需要測量 %s 個擴充功能。"
 
 msgid "Tipo de sessão"
 msgstr "工作階段類型"
@@ -2523,6 +2730,9 @@ msgstr "切換工作區"
 msgid "Trocar o papel de parede"
 msgstr "更換桌布"
 
+msgid "Trocar o papel de parede sozinho"
+msgstr "自動更換桌布"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "同時將鍵盤從 %s 改為 %s（該語言的預設配置）嗎？[y/N]"
 
@@ -2549,6 +2759,13 @@ msgstr "用法："
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "用法：%s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"用法：voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -2640,6 +2857,9 @@ msgstr "GTK 應用程式（Thunar、Firefox、本應用程式…）的外觀。�
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "GTK 應用程式（Thunar、Firefox、本應用程式…）的外觀。也會透過 xsettingsd 作用於 X11 應用程式。"
 
+msgid "Visão Geral no login"
+msgstr "登入時顯示概覽"
+
 msgid "Visão geral"
 msgstr "概覽"
 
@@ -2727,6 +2947,12 @@ msgstr "列小工具中的 Wi-Fi、有線和 VPN（E 0.28）"
 msgid "Xícara (tela sempre ligada)"
 msgstr "杯子（螢幕常亮）"
 
+msgid "a barra some quando uma janela encosta nela"
+msgstr "有視窗碰到時列會隱藏"
+
+msgid "a mesma de Configurações › Aparência"
+msgstr "與 設定 › 外觀 相同"
+
 msgid "aba %s desligada: %s"
 msgstr "分頁 %s 已關閉：%s"
 
@@ -2751,6 +2977,9 @@ msgstr "更接近圖片"
 msgid "aparência"
 msgstr "外觀"
 
+msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
+msgstr "應用程式、擴充功能、系統匣和時鐘分開顯示（VoidBR-Tokyonight 主題）"
+
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "透過 PackageKit 提示更新"
 
@@ -2759,6 +2988,9 @@ msgstr "麥克風或螢幕使用提示"
 
 msgid "barra"
 msgstr "列"
+
+msgid "barra única com apps, bandeja e relógio"
+msgstr "包含應用程式、系統匣和時鐘的單一列"
 
 msgid "bem colorido"
 msgstr "色彩豐富"
@@ -2772,8 +3004,17 @@ msgstr "中鍵"
 msgid "botão esquerdo"
 msgstr "左鍵"
 
+msgid "botões da janela"
+msgstr "視窗按鈕"
+
 msgid "busca de apps, arquivos e janelas (Super+Espaço)"
 msgstr "搜尋應用程式、檔案和視窗（Super+空白鍵）"
+
+msgid "calculadora, caracteres, relógios"
+msgstr "計算機、字元、時鐘"
+
+msgid "carrega o tema do Shell (ilhas)"
+msgstr "載入 Shell 主題（島式）"
 
 msgid "clique abre o htop"
 msgstr "按一下開啟 htop"
@@ -2784,17 +3025,44 @@ msgstr "按一下開啟混音器，右鍵靜音"
 msgid "com som"
 msgstr "含聲音"
 
+msgid "com uma imagem escolhida, o slideshow fica parado nela"
+msgstr "選定一張圖片後，幻燈片會停在這張圖片上"
+
 msgid "compositor do xfwm4"
 msgstr "xfwm4 合成器"
+
+msgid "comprimento da barra"
+msgstr "列長度"
+
+msgid "cor de destaque"
+msgstr "強調色"
 
 msgid "cores mais intensas"
 msgstr "顏色更濃烈"
 
+msgid "desligadas"
+msgstr "已關閉"
+
 msgid "desligado"
 msgstr "已關閉"
 
+msgid "desligado: as janelas ficam soltas, como no GNOME normal"
+msgstr "關閉：視窗自由擺放，和一般 GNOME 一樣"
+
+msgid "desligado: o botão aparece nas configurações rápidas, mas não procura celulares"
+msgstr "關閉：快速設定中有按鈕，但不會搜尋手機"
+
+msgid "desligado: volta às pastas do GNOME (Sistema e Utilitários)"
+msgstr "關閉：恢復 GNOME 的資料夾（系統和公用程式）"
+
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
+
+msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
+msgstr "底部 Dock，頂部為 GNOME 列（經典）"
+
+msgid "documentos, planilhas, calendário"
+msgstr "文件、試算表、行事曆"
 
 msgid "dois botões"
 msgstr "兩個按鈕"
@@ -2804,6 +3072,9 @@ msgstr "右鍵按兩下"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "省電 / 平衡 / 效能"
+
+msgid "editores e IDEs"
+msgstr "編輯器和 IDE"
 
 msgid "eet falhou em %s: %s"
 msgstr "eet 處理 %s 失敗：%s"
@@ -2817,6 +3088,12 @@ msgstr "電源"
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
 msgstr "找不到 enlightenment_wallpaper_gen 或 edje_cc"
 
+msgid "erro ao gravar o papel de parede"
+msgstr "儲存桌布時發生錯誤"
+
+msgid "erro ao rodar voidbr-gnome-diag: %s"
+msgstr "執行 voidbr-gnome-diag 發生錯誤：%s"
+
 msgid "erro desconhecido"
 msgstr "未知錯誤"
 
@@ -2826,8 +3103,14 @@ msgstr "縮放"
 msgid "escala da interface"
 msgstr "介面縮放"
 
+msgid "escala da interface (%s)"
+msgstr "介面縮放（%s）"
+
 msgid "escala: %s"
 msgstr "縮放：%s"
+
+msgid "escalas quebradas "
+msgstr "分數縮放 "
 
 msgid "esconder a barra"
 msgstr "隱藏列"
@@ -2838,8 +3121,26 @@ msgstr "隱藏 Dock"
 msgid "estilo da barra"
 msgstr "列樣式"
 
+msgid "extensões"
+msgstr "擴充功能"
+
+msgid "extensões: %s"
+msgstr "擴充功能：%s"
+
+msgid "falha ao chamar o pkexec: %s"
+msgstr "呼叫 pkexec 失敗：%s"
+
 msgid "falha ao converter %s: %s"
 msgstr "轉換 %s 失敗：%s"
+
+msgid "favoritos do VoidBR na barra"
+msgstr "列中的 VoidBR 我的最愛"
+
+msgid "ferramentas da distro (apps chili-*, voidbr-*)"
+msgstr "發行版工具（chili-*、voidbr-* 應用程式）"
+
+msgid "fonte mono"
+msgstr "等寬字型"
 
 msgid "fonte voltou ao padrão do sistema"
 msgstr "字型已還原為系統預設"
@@ -2847,8 +3148,20 @@ msgstr "字型已還原為系統預設"
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "複製內容的記錄（E 0.28）"
 
+msgid "hora em cima, data embaixo"
+msgstr "上方時間，下方日期"
+
+msgid "imagens, desenho, digitalização"
+msgstr "圖片、繪圖、掃描"
+
 msgid "indicador de uso da localização"
 msgstr "位置使用指示器"
+
+msgid "indicador de áreas de trabalho"
+msgstr "工作區指示器"
+
+msgid "integração com o celular (KDE Connect)"
+msgstr "手機整合（KDE Connect）"
 
 msgid "janela"
 msgstr "視窗"
@@ -2868,6 +3181,9 @@ msgstr "在 %s 中找不到 Mac 版面"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "已重設工作區版面"
 
+msgid "ligadas"
+msgstr "已開啟"
+
 msgid "ligado"
 msgstr "已開啟"
 
@@ -2880,11 +3196,20 @@ msgstr "已開機 %li 小時 %li 分鐘"
 msgid "ligado há %li min"
 msgstr "已開機 %li 分鐘"
 
+msgid "lista de extensões no painel"
+msgstr "面板上的擴充功能清單"
+
 msgid "lista dos atalhos (Super+F1)"
 msgstr "快速鍵清單（Super+F1）"
 
+msgid "lugar do indicador na barra"
+msgstr "指示器在列中的位置"
+
 msgid "matugen falhou:"
 msgstr "matugen 執行失敗："
+
+msgid "medido: %s -> %s s"
+msgstr "已測量：%s -> %s 秒"
 
 msgid "metade direita"
 msgstr "右半邊"
@@ -2895,6 +3220,12 @@ msgstr "左半邊"
 msgid "mistura tons inesperados"
 msgstr "混合意想不到的色調"
 
+msgid "mosaico de janelas"
+msgstr "視窗並排"
+
+msgid "mosaico do Forge"
+msgstr "Forge 並排"
+
 msgid "mudo"
 msgstr "靜音"
 
@@ -2904,14 +3235,32 @@ msgstr "模組"
 msgid "música ou vídeo em reprodução"
 msgstr "正在播放的音樂或影片"
 
+msgid "música, vídeos, câmera"
+msgstr "音樂、影片、相機"
+
 msgid "música/vídeo tocando (some sozinho sem player)"
 msgstr "正在播放的音樂/影片（沒有播放器時自動隱藏）"
+
+msgid "nada mudou"
+msgstr "沒有變更"
+
+msgid "navegador, e-mail, mensagens"
+msgstr "瀏覽器、電子郵件、訊息"
+
+msgid "nenhuma extensão"
+msgstr "無擴充功能"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "在列中間顯示目前視窗名稱"
 
 msgid "não definido"
 msgstr "未設定"
+
+msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
+msgstr "登入後不顯示概覽（下次登入時生效）"
+
+msgid "o GNOME não respondeu (DisplayConfig)"
+msgstr "GNOME 沒有回應（DisplayConfig）"
 
 msgid "o mesmo do Android, tons suaves"
 msgstr "與 Android 相同，柔和色調"
@@ -2928,6 +3277,12 @@ msgstr "Enlightenment 的「msgbus」模組已關閉。請在 設定 → 模組 
 msgid "opções"
 msgstr "選項"
 
+msgid "ordem da grade"
+msgstr "網格順序"
+
+msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
+msgstr "GTK4/libadwaita 應用程式只跟隨樣式和強調色"
+
 msgid "padrão do SDDM"
 msgstr "SDDM 預設"
 
@@ -2940,14 +3295,23 @@ msgstr "調色盤"
 msgid "papel de parede"
 msgstr "桌布"
 
+msgid "papel de parede gravado"
+msgstr "桌布已儲存"
+
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "在 %s 中找不到設定檔「%s」"
 
 msgid "player na barra (MPRIS)"
 msgstr "列上的播放器（MPRIS）"
 
+msgid "pontos numa ilha da barra; some com uma área só"
+msgstr "以圓點顯示在列的一個島中；只有一個工作區時隱藏"
+
 msgid "posição da barra"
 msgstr "列位置"
+
+msgid "próxima: %s (faltam %s depois dela)"
+msgstr "下一個：%s（之後還剩 %s 個）"
 
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "列上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
@@ -2957,6 +3321,18 @@ msgstr "幾乎無色"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "網路、藍牙、隨身碟和背景應用程式"
+
+msgid "religadas"
+msgstr "已重新開啟"
+
+msgid "relógio"
+msgstr "時鐘"
+
+msgid "relógio em 2 linhas e login sem Visão Geral"
+msgstr "兩行時鐘，登入時不顯示概覽"
+
+msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
+msgstr "重新排列網格：先按上面的順序放類別，其他應用程式按字母順序排在後面"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "沿用桌布的真實顏色"
@@ -2971,11 +3347,20 @@ msgstr ""
 "無預覽\n"
 "（請用「測試」）"
 
+msgid "senha cancelada: papel de parede não foi gravado"
+msgstr "已取消密碼：桌布未儲存"
+
 msgid "senha não confirmada"
 msgstr "密碼未確認"
 
+msgid "serviço do GSConnect"
+msgstr "GSConnect 服務"
+
 msgid "sessão"
 msgstr "工作階段"
+
+msgid "sessão iniciada:"
+msgstr "工作階段開始："
 
 msgid "sino da central (Super+N)"
 msgstr "通知中心鈴鐺（Super+N）"
@@ -3019,8 +3404,14 @@ msgstr "GTK 主題"
 msgid "tema e ícones"
 msgstr "主題和圖示"
 
+msgid "terminal, configurações, monitor"
+msgstr "終端機、設定、監視器"
+
 msgid "toda a tela"
 msgstr "全螢幕"
+
+msgid "total: %.1f s"
+msgstr "總計：%.1f 秒"
 
 msgid "touchpad"
 msgstr "觸控板"
@@ -3030,6 +3421,12 @@ msgstr "用法：%s {on|off|toggle|status|reset|start}"
 
 msgid "visual Mac: %s"
 msgstr "Mac 外觀：%s"
+
+msgid "voidbr-change-gnome-wallpaper não está instalado."
+msgstr "未安裝 voidbr-change-gnome-wallpaper。"
+
+msgid "voidbr-gnome-diag não encontrado (voidbr-gnome-config)."
+msgstr "找不到 voidbr-gnome-diag（voidbr-gnome-config）。"
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置：%s）"
@@ -3051,6 +3448,9 @@ msgstr "左側"
 
 msgid "À esquerda (estilo Mac)"
 msgstr "左側（Mac 風格）"
+
+msgid "Área %d de %d"
+msgstr "工作區 %d / %d"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "上一個 / 下一個工作區"
@@ -3094,6 +3494,9 @@ msgstr "應用程式和啟動器（fuzzel）的圖示。"
 msgid "área"
 msgstr "區域"
 
+msgid "área de trabalho pronta:"
+msgstr "桌面就緒："
+
 msgid "áreas de trabalho"
 msgstr "工作區"
 
@@ -3103,11 +3506,23 @@ msgstr "圖示"
 msgid "ícones das janelas; clique alterna, botão do meio fecha"
 msgstr "視窗圖示；點擊切換，中鍵關閉"
 
+msgid "ícones de bandeja dos apps"
+msgstr "應用程式系統匣圖示"
+
 msgid "ícones de rede, Bluetooth etc."
 msgstr "網路、藍牙等圖示"
 
 msgid "última decisão do voidbr-picom: %s"
 msgstr "voidbr-picom 的最近決定：%s"
+
+msgid "— nenhum (slideshow) —"
+msgstr "— 無（幻燈片）—"
+
+msgid "— o GNOME não informou (rodando fora do GNOME?) —"
+msgstr "— GNOME 未提供（不在 GNOME 中執行？）—"
+
+msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
+msgstr "「逐一測量擴充功能」：每次登入只啟用一個擴充功能。請登出並重新登入，再次點擊，直到出現表格；結束後你的擴充功能會自動恢復。"
 
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 設定：點擊桌面 → 設定 → 設定面板。"
@@ -3145,6 +3560,9 @@ msgstr "⌨️ 鍵盤和觸控板"
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ 鍵盤、滑鼠和快速鍵"
 
+msgid "⏱️ Diagnóstico"
+msgstr "⏱️ 診斷"
+
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 正在套用：%s…"
 
@@ -3172,6 +3590,15 @@ msgstr "⚠️ 找不到 %s（voidbr-utils 套件）。"
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>未安裝主題。</b>要使用 Mac 外觀，請安裝 <b>voidbr-mac-themes</b> 套件。"
 
+msgid "⚠️ Dash to Panel não instalado: instale o pacote voidbr-gnome-shell-extension-dash-to-panel."
+msgstr "⚠️ 未安裝 Dash to Panel：請安裝 voidbr-gnome-shell-extension-dash-to-panel 套件。"
+
+msgid "⚠️ Extension Manager não está instalado."
+msgstr "⚠️ 未安裝 Extension Manager。"
+
+msgid "⚠️ Log não encontrado: %s"
+msgstr "⚠️ 找不到記錄：%s"
+
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ 無法開啟編輯器：%s"
 
@@ -3187,8 +3614,17 @@ msgstr "⚠️ 語言未變更：%s"
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ 鍵盤未變更：%s"
 
+msgid "⚠️ Schema do VoidBR Shell Tweaks não encontrado (voidbr-gnome-config)."
+msgstr "⚠️ 找不到 VoidBR Shell Tweaks 的結構描述（voidbr-gnome-config）。"
+
+msgid "⚠️ Schema org.gnome.desktop.app-folders não encontrado (gsettings-desktop-schemas)."
+msgstr "⚠️ 找不到 org.gnome.desktop.app-folders 結構描述（gsettings-desktop-schemas）。"
+
 msgid "⚠️ Tela de login não trocou: %s"
 msgstr "⚠️ 登入畫面未變更：%s"
+
+msgid "⚠️ escala não mudou: %s"
+msgstr "⚠️ 縮放沒有變更：%s"
 
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ 找不到 pkexec（polkit 套件）。"
@@ -3196,8 +3632,14 @@ msgstr "⚠️ 找不到 pkexec（polkit 套件）。"
 msgid "⚠️ sddm-greeter não encontrado."
 msgstr "⚠️ 找不到 sddm-greeter。"
 
+msgid "⚠️ voidbr-change-gnome-wallpaper não instalado."
+msgstr "⚠️ 未安裝 voidbr-change-gnome-wallpaper。"
+
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ 找不到 voidbr-sddm-theme（voidbr-sddm-themes 套件）。"
+
+msgid "⚪ Ardósia"
+msgstr "⚪ 石板灰"
 
 msgid "⚪ Cinza"
 msgstr "⚪ 灰色"
@@ -3265,6 +3707,9 @@ msgstr "✍️ 正在儲存設定…"
 msgid "✔ Configuração atual carregada."
 msgstr "✔ 已載入目前設定。"
 
+msgid "✔ Configurações atuais carregadas."
+msgstr "✔ 已載入目前設定。"
+
 msgid "✔ Perfil atual: %s"
 msgstr "✔ 目前設定檔：%s"
 
@@ -3301,6 +3746,18 @@ msgstr "❌ 取消"
 msgid "❌ Não foi possível salvar: %s"
 msgstr "❌ 無法儲存：%s"
 
+msgid "➡️ Direita"
+msgstr "➡️ 右側"
+
+msgid "⬅️ Esquerda"
+msgstr "⬅️ 左側"
+
+msgid "⬆️ Em cima"
+msgstr "⬆️ 頂部"
+
+msgid "⬇️ Embaixo"
+msgstr "⬇️ 底部"
+
 msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
 msgstr "🌊 Wayland 工作階段（labwc）：圓角、陰影和邊框由 labwc 處理；模糊、視窗透明度和並排僅限 X11。"
 
@@ -3331,6 +3788,9 @@ msgstr "💧 透明度"
 msgid "💾 Salvar"
 msgstr "💾 儲存"
 
+msgid "📁 Categorias"
+msgstr "📁 類別"
+
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 開啟 Sway 設定資料夾"
 
@@ -3343,11 +3803,20 @@ msgstr "📂 選擇圖片…"
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 選擇其他圖片…"
 
+msgid "📂 Escolher…"
+msgstr "📂 選擇…"
+
+msgid "📄 Abrir log da sessão"
+msgstr "📄 開啟工作階段記錄"
+
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 正在複製預設設定檔…"
 
 msgid "📝 Editar o init do River"
 msgstr "📝 編輯 River 的 init"
+
+msgid "🔄 Atualizar"
+msgstr "🔄 重新整理"
 
 msgid "🔄 Reiniciando o Enlightenment…"
 msgstr "🔄 正在重新啟動 Enlightenment…"
@@ -3367,6 +3836,12 @@ msgstr "🔐 登入畫面"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 登入畫面：正在等待管理員密碼…"
 
+msgid "🔒 Esta aba grava em /etc: ao aplicar, o sistema pede a sua senha."
+msgstr "🔒 此分頁會寫入 /etc：套用時系統會要求輸入密碼。"
+
+msgid "🔒 Gravando o papel de parede (pode pedir senha)…"
+msgstr "🔒 正在儲存桌布（可能需要密碼）…"
+
 msgid "🔤 Aparência"
 msgstr "🔤 外觀"
 
@@ -3376,11 +3851,17 @@ msgstr "🔤 外觀（字型）…"
 msgid "🔴 Vermelho"
 msgstr "🔴 紅色"
 
+msgid "🔵 Azul"
+msgstr "🔵 藍色"
+
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 預設（Mac 藍）"
 
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 預設"
+
+msgid "🔵 Padrão GNOME"
+msgstr "🔵 GNOME 預設"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 River 預設"
@@ -3391,6 +3872,9 @@ msgstr "🔵 Sway 預設"
 msgid "🔵 Padrão labwc"
 msgstr "🔵 labwc 預設"
 
+msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
+msgstr "🔵 已載入 GNOME 預設值。請按一下 ✅ 套用。"
+
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 套用時區"
 
@@ -3400,6 +3884,9 @@ msgstr "🖥️ 螢幕"
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 正在轉換桌布…"
 
+msgid "🖼️ Escolher…"
+msgstr "🖼️ 選擇…"
+
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ 桌布"
 
@@ -3408,6 +3895,9 @@ msgstr "🗂️ 開啟應用程式的備份"
 
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 工作區"
+
+msgid "🛠️ VoidBR GNOME Tweaks"
+msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 橙色"
@@ -3424,17 +3914,35 @@ msgstr "🟣 紫色"
 msgid "🤖 Automático (picom se houver aceleração 3D)"
 msgstr "🤖 自動（有 3D 加速時使用 picom）"
 
+msgid "🧩 Extensões"
+msgstr "🧩 擴充功能"
+
+msgid "🧩 Gerenciar extensões…"
+msgstr "🧩 管理擴充功能…"
+
 msgid "🧩 Mosaico"
 msgstr "🧩 並排"
 
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 模組和快速鍵"
 
+msgid "🧪 Medir extensões uma a uma"
+msgstr "🧪 逐一測量擴充功能"
+
+msgid "🧭 Clássico (Dash to Dock)"
+msgstr "🧭 經典（Dash to Dock）"
+
+msgid "🧭 Visual Clássico carregado (barra do GNOME no topo + Dash to Dock). Clique em ✅ Aplicar."
+msgstr "🧭 已載入經典外觀（頂部 GNOME 列 + Dash to Dock）。請按一下 ✅ 套用。"
+
 msgid "🧱 Barra"
 msgstr "🧱 列"
 
 msgid "🩵 Azul"
 msgstr "🩵 藍色"
+
+msgid "🩵 Turquesa"
+msgstr "🩵 青色"
 
 msgid "🩷 Rosa"
 msgstr "🩷 粉紅色"

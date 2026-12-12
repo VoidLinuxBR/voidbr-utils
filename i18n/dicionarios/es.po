@@ -10,11 +10,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid " (atual)"
+msgstr " (actual)"
+
+msgid " Algumas mudanças valem no próximo login."
+msgstr " Algunos cambios se aplican en el próximo inicio de sesión."
+
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway no se está ejecutando: los cambios se aplican en el próximo inicio de sesión."
 
 msgid " — o labwc não está rodando: as mudanças valem no próximo login."
 msgstr " — labwc no se está ejecutando: los cambios se aplican en el próximo inicio de sesión."
+
+msgid " — o resto foi aplicado: %s."
+msgstr " — el resto se aplicó: %s."
+
+msgid "%a %-d %b"
+msgstr "%a %-d %b"
 
 msgid "%d d %d h %02d min"
 msgstr "%d d %d h %02d min"
@@ -36,6 +48,9 @@ msgstr "No se encontró %s (paquete river)."
 
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "No se encontró %s: use Predeterminado de VoidBR para recrearlo."
+
+msgid "%s — não instalada"
+msgstr "%s — no instalada"
 
 msgid "(nenhum tema encontrado)"
 msgstr "(no se encontró ningún tema)"
@@ -118,6 +133,9 @@ msgstr "Abrir aplicaciones (fuzzel)"
 msgid "Abrir lançador de aplicativos"
 msgstr "Abrir el lanzador de aplicaciones"
 
+msgid "Abrir na área de trabalho"
+msgstr "Abrir en el escritorio"
+
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Abrir VoidBR Sway Tweaks"
 
@@ -159,6 +177,15 @@ msgstr ""
 "Ajustes de Enlightenment de VoidBR:\n"
 "barra en isla, apariencia, fondo de pantalla,\n"
 "módulos y atajos."
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, aparência, papel de parede,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"Ajustes de GNOME de VoidBR:\n"
+"barra en islas, apariencia, fondo de pantalla,\n"
+"categorías, extensiones y tiempo de inicio de sesión."
 
 msgid ""
 "Ajustes do River do VoidBR:\n"
@@ -307,6 +334,9 @@ msgstr "Aplica con setxkbmap"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "Aplica en la sesión gráfica el teclado guardado en /etc/rc.conf"
 
+msgid "Aplicado: "
+msgstr "Aplicado: "
+
 msgid "Aplicando configurações do kernel..."
 msgstr "Aplicando la configuración del kernel..."
 
@@ -415,6 +445,9 @@ msgstr "Hasta el borde de la pantalla"
 msgid "Aumenta menus, barra e janelas do E (útil em telas de alta resolução)."
 msgstr "Agranda los menús, la barra y las ventanas de E (útil en pantallas de alta resolución)."
 
+msgid "Aumenta tudo na tela (útil em telas de alta resolução). Só aparecem as escalas que todos os seus monitores aceitam; vale para todos."
+msgstr "Agranda todo en la pantalla (útil en pantallas de alta resolución). Solo aparecen las escalas que aceptan todos tus monitores; se aplica a todos."
+
 msgid "Aumenta tudo na tela: janelas, barra, textos e cursor (útil em telas de alta resolução). Vale para todos os monitores. Fora de 100% e 200%, apps antigos (X11) podem ficar um pouco borrados."
 msgstr "Agranda todo en la pantalla: ventanas, barra, textos y cursor (útil en pantallas de alta resolución). Vale para todos los monitores. Fuera de 100% y 200%, las apps antiguas (X11) pueden verse algo borrosas."
 
@@ -454,6 +487,9 @@ msgstr "Bandeja"
 msgid "Bandeja do sistema"
 msgstr "Bandeja del sistema"
 
+msgid "Barra (Dash to Panel)"
+msgstr "Barra (Dash to Panel)"
+
 msgid "Barra (Waybar)"
 msgstr "Barra (Waybar)"
 
@@ -462,6 +498,21 @@ msgstr "Barra de título, bordes y menús de labwc. El predeterminado de VoidBR 
 
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Barra en isla, apariencia, fondo de pantalla, módulos y atajos"
+
+msgid "Barra em ilhas"
+msgstr "Barra en islas"
+
+msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
+msgstr "Barra en islas, apariencia, fondo de pantalla, categorías, extensiones y tiempo de inicio de sesión"
+
+msgid ""
+"Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Barra arriba (Dash to Panel desactivado), tema Adwaita, resalte azul, reloj en una línea, Vista general al iniciar sesión, carpetas de GNOME en la cuadrícula y ninguna extensión activada.\n"
+"\n"
+"No se guarda nada hasta que hagas clic en ✅ Aplicar. El fondo de pantalla no cambia."
 
 msgid "Barra no topo + dock"
 msgstr "Barra arriba + dock"
@@ -655,6 +706,15 @@ msgstr "Carga del sistema"
 msgid "Carregando módulos do kernel..."
 msgstr "Cargando módulos del kernel..."
 
+msgid "Carregar"
+msgstr "Cargar"
+
+msgid "Carregar o padrão do GNOME?"
+msgstr "¿Cargar el predeterminado de GNOME?"
+
+msgid "Categorias"
+msgstr "Categorías"
+
 msgid "Central VoidBR"
 msgstr "Centro VoidBR"
 
@@ -700,6 +760,9 @@ msgstr "Clic: aplicaciones"
 msgid "Colada na borda (largura toda, sem cantos)"
 msgstr "Pegada al borde (ancho completo, sin esquinas)"
 
+msgid "Colocar as categorias no início da grade"
+msgstr "Poner las categorías al principio de la cuadrícula"
+
 msgid "Com barra de título"
 msgstr "Con barra de título"
 
@@ -717,6 +780,9 @@ msgstr "Comportamiento"
 
 msgid "Compositor"
 msgstr "Compositor"
+
+msgid "Comprimento"
+msgstr "Longitud"
 
 msgid "Conectada"
 msgstr "Conectada"
@@ -748,6 +814,9 @@ msgstr "Color de la ventana enfocada"
 msgid "Cor de destaque"
 msgstr "Color de acento"
 
+msgid "Cores"
+msgstr "Colores"
+
 msgid "Cores atuais: %s"
 msgstr "Colores actuales: %s"
 
@@ -766,11 +835,20 @@ msgstr "Colores tomados del fondo (Esc cancela)"
 msgid "Cursor"
 msgstr "Cursor"
 
+msgid "Dash to Dock não está instalado"
+msgstr "Dash to Dock no está instalado"
+
+msgid "Dash to Dock não está instalado: instale pelo Extension Manager."
+msgstr "Dash to Dock no está instalado: instálalo con Extension Manager."
+
 msgid "Definindo fuso horário..."
 msgstr "Estableciendo la zona horaria..."
 
 msgid "Definindo nome da máquina..."
 msgstr "Estableciendo el nombre del equipo..."
+
+msgid "Dentro das extensões"
+msgstr "Dentro de las extensiones"
 
 msgid "Depois"
 msgstr "Más tarde"
@@ -783,6 +861,9 @@ msgstr "Desactivando volúmenes cifrados..."
 
 msgid "Desconectada"
 msgstr "Desconectada"
+
+msgid "Desenvolvimento"
+msgstr "Desarrollo"
 
 msgid "Desfoque (blur)"
 msgstr "Desenfoque (blur)"
@@ -822,6 +903,15 @@ msgstr "Bajar el brillo"
 
 msgid "Diminuir volume"
 msgstr "Bajar el volumen"
+
+msgid "Dinâmico (do tamanho do conteúdo)"
+msgstr "Dinámico (según el contenido)"
+
+msgid "Direita: só ✕ (padrão GNOME)"
+msgstr "Derecha: solo ✕ (predeterminado de GNOME)"
+
+msgid "Direita: – □ ✕"
+msgstr "Derecha: – □ ✕"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "Clic derecho: VoidBR River Tweaks"
@@ -953,6 +1043,9 @@ msgstr "Elegido: %s. Probar lo muestra antes; Aplicar lo cambia."
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "Elegido: %s. Probar lo muestra antes; ✅ Aplicar abajo lo cambia."
 
+msgid "Esconder a barra automaticamente"
+msgstr "Ocultar la barra automáticamente"
+
 msgid "Esconder a borda com uma janela só"
 msgstr "Ocultar el borde con una sola ventana"
 
@@ -961,6 +1054,9 @@ msgstr "Ocultar el dock automáticamente"
 
 msgid "Esconder sozinha"
 msgstr "Ocultar automáticamente"
+
+msgid "Escritório"
+msgstr "Oficina"
 
 msgid "Espaço"
 msgstr "Espacio"
@@ -991,6 +1087,9 @@ msgstr "Espiral binaria dinámica"
 
 msgid "Esquema de cores"
 msgstr "Esquema de colores"
+
+msgid "Esquerda: ✕ – □ (estilo Mac)"
+msgstr "Izquierda: ✕ – □ (estilo Mac)"
 
 msgid "Este é o BASH %s - DISPLAY em %s"
 msgstr "Este es BASH %s - DISPLAY en %s"
@@ -1030,6 +1129,15 @@ msgstr "Mostrar el scratchpad"
 
 msgid "Expressivo"
 msgstr "Expresivo"
+
+msgid "Extensões %s. Saia e entre na sessão, depois rode: voidbr-gnome-diag"
+msgstr "Extensiones %s. Cierra la sesión y vuelve a iniciarla; después ejecuta: voidbr-gnome-diag"
+
+msgid "Extensões ligadas"
+msgstr "Extensiones activadas"
+
+msgid "Extensões restauradas. Saia e entre na sessão para voltar ao normal."
+msgstr "Extensiones restauradas. Cierra la sesión y vuelve a iniciarla para volver a la normalidad."
 
 msgid "FUSO"
 msgstr "ZONA"
@@ -1112,6 +1220,15 @@ msgstr "Fuente del título"
 msgid "Fonte do título e dos menus"
 msgstr "Fuente del título y de los menús"
 
+msgid "Fonte monoespaçada"
+msgstr "Fuente monoespaciada"
+
+msgid "Fontes e janelas"
+msgstr "Fuentes y ventanas"
+
+msgid "Forge: mosaico ligado"
+msgstr "Forge: mosaico activado"
+
 msgid "Fundo"
 msgstr "Fondo"
 
@@ -1134,6 +1251,12 @@ msgstr ""
 "Zona horaria: %s.\n"
 "Si el reloj de la barra o algún programa abierto muestra la hora antigua, cierra la sesión y vuelve a iniciarla."
 
+msgid "GNOME Shell iniciando:"
+msgstr "GNOME Shell iniciando:"
+
+msgid "GSConnect: serviço ligado"
+msgstr "GSConnect: servicio activado"
+
 msgid "Galeria de imagens de fundo"
 msgstr "Galería de fondos de pantalla"
 
@@ -1151,6 +1274,9 @@ msgstr "Gestor de archivos"
 
 msgid "Gerenciar janelas"
 msgstr "Gestión de ventanas"
+
+msgid "Grade de apps"
+msgstr "Cuadrícula de aplicaciones"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "Escribe las fuentes de entrada de GNOME (solo cuando cambia /etc/rc.conf)"
@@ -1190,6 +1316,9 @@ msgstr "Grabación guardada"
 
 msgid "Gravações"
 msgstr "Grabaciones"
+
+msgid "Gráficos"
+msgstr "Gráficos"
 
 msgid "Guardando a configuração atual…"
 msgstr "Guardando la configuración actual…"
@@ -1279,6 +1408,9 @@ msgstr "Imágenes de voidbr-wallpapers y de ~/.local/share/backgrounds."
 msgid "Inatividade"
 msgstr "Inactividad"
 
+msgid "Indicador de áreas de trabalho"
+msgstr "Indicador de áreas de trabajo"
+
 msgid "Informe a sessão (veja --help)"
 msgstr "Indique la sesión (vea --help)"
 
@@ -1291,6 +1423,9 @@ msgstr "Inicialización completa, entrando en la etapa 2..."
 msgid "Iniciando a interface gráfica..."
 msgstr "Iniciando la interfaz gráfica..."
 
+msgid "Instale o Dash to Dock pelo Extension Manager (botão 🧩 Gerenciar extensões…, na aba Extensões) e clique de novo em 🧭 Clássico."
+msgstr "Instala Dash to Dock con Extension Manager (botón 🧩 Gestionar extensiones…, en la pestaña Extensiones) y haz clic de nuevo en 🧭 Clásico."
+
 msgid "Instale o pacote necessário com:"
 msgstr "Instale el paquete necesario con:"
 
@@ -1299,6 +1434,9 @@ msgstr "Completa (de punta a punta, pegada al borde)"
 
 msgid "Internet"
 msgstr "Internet"
+
+msgid "Intervalo"
+msgstr "Intervalo"
 
 msgid "Invisível (só os ícones)"
 msgstr "Invisible (solo los iconos)"
@@ -1366,6 +1504,9 @@ msgstr "Ventanas, barra en isla, apariencia, fondo de pantalla, teclado y áreas
 msgid "Janelas…"
 msgstr "Ventanas…"
 
+msgid "Jogos"
+msgstr "Juegos"
+
 msgid "Juntar a janela à coluna da direita (vira aba)"
 msgstr "Unir la ventana a la columna de la derecha (se vuelve pestaña)"
 
@@ -1431,6 +1572,9 @@ msgstr "Lista los idiomas de VoidBR"
 
 msgid "Localização"
 msgstr "Ubicación"
+
+msgid "Login atual"
+msgstr "Inicio de sesión actual"
 
 msgid "Luz noturna"
 msgstr "Luz nocturna"
@@ -1832,6 +1976,12 @@ msgstr "Bloq Num activado al entrar"
 msgid "Nunca"
 msgstr "Nunca"
 
+msgid "Não achei os horários do login. Saia, entre na sessão e rode de novo."
+msgstr "No encontré los horarios del inicio de sesión. Cierra la sesión, vuelve a iniciarla y ejecútalo de nuevo."
+
+msgid "Não consegui medir este login. Saia, entre na sessão e rode de novo."
+msgstr "No pude medir este inicio de sesión. Cierra la sesión, vuelve a iniciarla y ejecútalo de nuevo."
+
 msgid "Não iniciada"
 msgstr "No iniciada"
 
@@ -1919,6 +2069,12 @@ msgstr "Opción no válida: %s (vea --help)"
 msgid "Opções de energia"
 msgstr "Opciones de energía"
 
+msgid "Ordem"
+msgstr "Orden"
+
+msgid "Organizar apps por categoria"
+msgstr "Organizar aplicaciones por categoría"
+
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "Los iconos crecen con él; 8 px son el espacio hasta el borde."
 
@@ -1958,8 +2114,14 @@ msgstr "Paleta de colores"
 msgid "Papel de parede"
 msgstr "Fondo de pantalla"
 
+msgid "Papel de parede fixo"
+msgstr "Fondo de pantalla fijo"
+
 msgid "Papel de parede…"
 msgstr "Fondo de pantalla…"
+
+msgid "Papel fixo"
+msgstr "Fondo fijo"
 
 msgid "Para mudar atalhos: menu ☰ → Configurações do Enlightenment → Entrada → Atalhos de teclado."
 msgstr "Para cambiar atajos: menú ☰ → Configuración de Enlightenment → Entrada → Atajos de teclado."
@@ -1973,6 +2135,12 @@ msgstr "Para cambiar el teclado del sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgid "Passar para o próximo modo de janelas"
 msgstr "Pasar a la siguiente disposición de ventanas"
 
+msgid "Pasta das imagens"
+msgstr "Carpeta de imágenes"
+
+msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
+msgstr "Las carpetas vacías no aparecen. Para renombrar una carpeta o mover una aplicación dentro/fuera de ella, usa la propia cuadrícula de GNOME."
+
 msgid "Perfil %s gravado em %s"
 msgstr "Perfil %s guardado en %s"
 
@@ -1984,6 +2152,9 @@ msgstr "Perfil restaurado: %s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "Perfil restaurado: %s (se aplica en el próximo inicio de sesión)"
+
+msgid "Permitir escalas quebradas (125%, 150%…)"
+msgstr "Permitir escalas fraccionarias (125 %, 150 %…)"
 
 msgid "Pesquisar atalho de teclado..."
 msgstr "Buscar atajo de teclado..."
@@ -2005,6 +2176,9 @@ msgstr "Ventanas apiladas como una baraja"
 
 msgid "Player de mídia"
 msgstr "Reproductor multimedia"
+
+msgid "Posição"
+msgstr "Posición"
 
 msgid "Posição e tamanho"
 msgstr "Posición y tamaño"
@@ -2066,6 +2240,9 @@ msgstr "Recargar la configuración"
 msgid "Recarregar configuração do Sway"
 msgstr "Recargar la configuración de Sway"
 
+msgid "Recurso do GNOME ainda experimental. Depois de ligar e Aplicar, as escalas novas entram na lista (se não entrarem, saia e entre de novo). Apps antigos (X11) podem ficar um pouco borrados."
+msgstr "Función de GNOME aún experimental. Después de activarla y Aplicar, las nuevas escalas aparecen en la lista (si no, cierra la sesión y vuelve a iniciarla). Las aplicaciones antiguas (X11) pueden verse algo borrosas."
+
 msgid "Rede"
 msgstr "Red"
 
@@ -2095,6 +2272,9 @@ msgstr "Reiniciar"
 
 msgid "Relógio e calendário"
 msgstr "Reloj y calendario"
+
+msgid "Relógio em duas linhas"
+msgstr "Reloj en dos líneas"
 
 msgid "Remontando a raiz somente para leitura..."
 msgstr "Remontando la raíz en solo lectura..."
@@ -2132,6 +2312,9 @@ msgstr "¿Restaurar el predeterminado de Sway?"
 msgid "Restaurar o padrão do labwc?"
 msgstr "¿Restaurar el predeterminado de labwc?"
 
+msgid "Resultado (cada extensão sozinha)"
+msgstr "Resultado (cada extensión sola)"
+
 msgid "River original"
 msgstr "River original"
 
@@ -2152,6 +2335,9 @@ msgstr "Morado"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Cierre la sesión y vuelva a entrar (o reinicie) para usar el nuevo idioma."
+
+msgid "Saia e entre na sessão, depois rode de novo: voidbr-gnome-diag teste"
+msgstr "Cierra la sesión y vuelve a iniciarla; después ejecuta de nuevo: voidbr-gnome-diag teste"
 
 msgid "Sair"
 msgstr "Cerrar sesión"
@@ -2216,6 +2402,9 @@ msgstr "Sin espacio con una sola ventana"
 msgid "Sem microfone"
 msgstr "Sin micrófono"
 
+msgid "Sem papel fixo"
+msgstr "Sin fondo fijo"
+
 msgid "Sem permissão para gravar em %s (rode como root)"
 msgstr "Sin permiso para escribir en %s (ejecute como root)"
 
@@ -2266,6 +2455,9 @@ msgstr "Sistema"
 
 msgid "Site da distro"
 msgstr "Sitio de la distro"
+
+msgid "Slideshow (voidbr-change-gnome-wallpaper)"
+msgstr "Presentación (voidbr-change-gnome-wallpaper)"
 
 msgid "Sobre o VoidBR"
 msgstr "Acerca de VoidBR"
@@ -2336,6 +2528,9 @@ msgstr "Etiquetas (áreas de trabajo)"
 msgid "Tamanho"
 msgstr "Tamaño"
 
+msgid "Tamanho da barra"
+msgstr "Tamaño de la barra"
+
 msgid "Tamanho da área principal"
 msgstr "Tamaño del área principal"
 
@@ -2403,6 +2598,9 @@ msgstr "Pantalla completa"
 msgid "Tela cheia falsa (dentro do espaço da janela)"
 msgstr "Pantalla completa simulada (dentro del espacio de la ventana)"
 
+msgid "Tela inteira"
+msgstr "Pantalla completa"
+
 msgid "Tela ou área"
 msgstr "Pantalla o área"
 
@@ -2436,6 +2634,9 @@ msgstr "Tema de xfwm4"
 msgid "Tema dos aplicativos"
 msgstr "Tema de las aplicaciones"
 
+msgid "Tema dos apps (GTK3)"
+msgstr "Tema de las aplicaciones (GTK3)"
+
 msgid "Tema estilo macOS (claro ou escuro), botões semáforo à esquerda e cantos arredondados, no X11 e no Wayland. Desligar volta ao visual de antes."
 msgstr "Tema estilo macOS (claro u oscuro), botones semáforo a la izquierda y esquinas redondeadas, en X11 y Wayland. Al desactivarlo vuelve el aspecto anterior."
 
@@ -2444,6 +2645,9 @@ msgstr "Tema personalizado"
 
 msgid "Temas"
 msgstr "Temas"
+
+msgid "Tempo do login"
+msgstr "Tiempo de inicio de sesión"
 
 msgid "Tempo ligado"
 msgstr "Tiempo encendido"
@@ -2456,6 +2660,9 @@ msgstr "Terminal"
 
 msgid "Terminal (foot)"
 msgstr "Terminal (foot)"
+
+msgid "Teste iniciado: %s extensões para medir."
+msgstr "Prueba iniciada: %s extensiones por medir."
 
 msgid "Tipo de sessão"
 msgstr "Tipo de sesión"
@@ -2523,6 +2730,9 @@ msgstr "Cambiar de área de trabajo"
 msgid "Trocar o papel de parede"
 msgstr "Cambiar el fondo de pantalla"
 
+msgid "Trocar o papel de parede sozinho"
+msgstr "Cambiar el fondo de pantalla automáticamente"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "¿Cambiar también el teclado de %s a %s (predeterminado del idioma)? [s/N]"
 
@@ -2549,6 +2759,13 @@ msgstr "Uso:"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -2640,6 +2857,9 @@ msgstr "Aspecto de las apps GTK (Thunar, Firefox, esta app…). También vale pa
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd."
 msgstr "Aspecto de las apps GTK (Thunar, Firefox, esta app…). También vale para las apps X11 mediante xsettingsd."
 
+msgid "Visão Geral no login"
+msgstr "Vista general al iniciar sesión"
+
 msgid "Visão geral"
 msgstr "Vista general"
 
@@ -2727,6 +2947,12 @@ msgstr "Wi-Fi, cable y VPN en el gadget de la barra (E 0.28)"
 msgid "Xícara (tela sempre ligada)"
 msgstr "Taza (pantalla siempre encendida)"
 
+msgid "a barra some quando uma janela encosta nela"
+msgstr "la barra se oculta cuando una ventana la toca"
+
+msgid "a mesma de Configurações › Aparência"
+msgstr "la misma de Configuración › Apariencia"
+
 msgid "aba %s desligada: %s"
 msgstr "pestaña %s desactivada: %s"
 
@@ -2751,6 +2977,9 @@ msgstr "aún más cerca de la imagen"
 msgid "aparência"
 msgstr "apariencia"
 
+msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
+msgstr "aplicaciones, extensiones, bandeja y reloj separados (tema VoidBR-Tokyonight)"
+
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "aviso de actualizaciones mediante PackageKit"
 
@@ -2759,6 +2988,9 @@ msgstr "aviso de micrófono o pantalla en uso"
 
 msgid "barra"
 msgstr "barra"
+
+msgid "barra única com apps, bandeja e relógio"
+msgstr "barra única con aplicaciones, bandeja y reloj"
 
 msgid "bem colorido"
 msgstr "muy colorido"
@@ -2772,8 +3004,17 @@ msgstr "botón central"
 msgid "botão esquerdo"
 msgstr "botón izquierdo"
 
+msgid "botões da janela"
+msgstr "botones de la ventana"
+
 msgid "busca de apps, arquivos e janelas (Super+Espaço)"
 msgstr "búsqueda de aplicaciones, archivos y ventanas (Super+Espacio)"
+
+msgid "calculadora, caracteres, relógios"
+msgstr "calculadora, caracteres, relojes"
+
+msgid "carrega o tema do Shell (ilhas)"
+msgstr "carga el tema del Shell (islas)"
 
 msgid "clique abre o htop"
 msgstr "clic abre htop"
@@ -2784,17 +3025,44 @@ msgstr "clic abre el mezclador, derecho silencia"
 msgid "com som"
 msgstr "con sonido"
 
+msgid "com uma imagem escolhida, o slideshow fica parado nela"
+msgstr "con una imagen elegida, la presentación se queda en ella"
+
 msgid "compositor do xfwm4"
 msgstr "compositor de xfwm4"
+
+msgid "comprimento da barra"
+msgstr "longitud de la barra"
+
+msgid "cor de destaque"
+msgstr "color de resalte"
 
 msgid "cores mais intensas"
 msgstr "colores más intensos"
 
+msgid "desligadas"
+msgstr "desactivadas"
+
 msgid "desligado"
 msgstr "desactivado"
 
+msgid "desligado: as janelas ficam soltas, como no GNOME normal"
+msgstr "desactivado: las ventanas quedan sueltas, como en GNOME normal"
+
+msgid "desligado: o botão aparece nas configurações rápidas, mas não procura celulares"
+msgstr "desactivado: el botón aparece en los ajustes rápidos, pero no busca móviles"
+
+msgid "desligado: volta às pastas do GNOME (Sistema e Utilitários)"
+msgstr "desactivado: vuelve a las carpetas de GNOME (Sistema y Utilidades)"
+
 msgid "destaque colorido, fundo neutro"
 msgstr "detalles coloridos, fondo neutro"
+
+msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
+msgstr "dock abajo, con la barra de GNOME arriba (Clásico)"
+
+msgid "documentos, planilhas, calendário"
+msgstr "documentos, hojas de cálculo, calendario"
 
 msgid "dois botões"
 msgstr "dos botones"
@@ -2804,6 +3072,9 @@ msgstr "doble clic derecho"
 
 msgid "eco / equilibrado / desempenho"
 msgstr "ahorro / equilibrado / rendimiento"
+
+msgid "editores e IDEs"
+msgstr "editores e IDE"
 
 msgid "eet falhou em %s: %s"
 msgstr "eet falló en %s: %s"
@@ -2817,6 +3088,12 @@ msgstr "energía"
 msgid "enlightenment_wallpaper_gen ou edje_cc não encontrado"
 msgstr "no se encontró enlightenment_wallpaper_gen ni edje_cc"
 
+msgid "erro ao gravar o papel de parede"
+msgstr "error al guardar el fondo de pantalla"
+
+msgid "erro ao rodar voidbr-gnome-diag: %s"
+msgstr "error al ejecutar voidbr-gnome-diag: %s"
+
 msgid "erro desconhecido"
 msgstr "error desconocido"
 
@@ -2826,8 +3103,14 @@ msgstr "escala"
 msgid "escala da interface"
 msgstr "escala de la interfaz"
 
+msgid "escala da interface (%s)"
+msgstr "escala de la interfaz (%s)"
+
 msgid "escala: %s"
 msgstr "escala: %s"
+
+msgid "escalas quebradas "
+msgstr "escalas fraccionarias "
 
 msgid "esconder a barra"
 msgstr "ocultar la barra"
@@ -2838,8 +3121,26 @@ msgstr "ocultar el dock"
 msgid "estilo da barra"
 msgstr "estilo de la barra"
 
+msgid "extensões"
+msgstr "extensiones"
+
+msgid "extensões: %s"
+msgstr "extensiones: %s"
+
+msgid "falha ao chamar o pkexec: %s"
+msgstr "error al llamar a pkexec: %s"
+
 msgid "falha ao converter %s: %s"
 msgstr "error al convertir %s: %s"
+
+msgid "favoritos do VoidBR na barra"
+msgstr "favoritos de VoidBR en la barra"
+
+msgid "ferramentas da distro (apps chili-*, voidbr-*)"
+msgstr "herramientas de la distro (aplicaciones chili-*, voidbr-*)"
+
+msgid "fonte mono"
+msgstr "fuente monoespaciada"
 
 msgid "fonte voltou ao padrão do sistema"
 msgstr "la fuente volvió al predeterminado del sistema"
@@ -2847,8 +3148,20 @@ msgstr "la fuente volvió al predeterminado del sistema"
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "historial de lo copiado (E 0.28)"
 
+msgid "hora em cima, data embaixo"
+msgstr "hora arriba, fecha abajo"
+
+msgid "imagens, desenho, digitalização"
+msgstr "imágenes, dibujo, escaneo"
+
 msgid "indicador de uso da localização"
 msgstr "indicador de uso de la ubicación"
+
+msgid "indicador de áreas de trabalho"
+msgstr "indicador de áreas de trabajo"
+
+msgid "integração com o celular (KDE Connect)"
+msgstr "integración con el móvil (KDE Connect)"
 
 msgid "janela"
 msgstr "ventana"
@@ -2868,6 +3181,9 @@ msgstr "no se encontró la disposición Mac en %s"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "disposiciones de las áreas de trabajo reiniciadas"
 
+msgid "ligadas"
+msgstr "activadas"
+
 msgid "ligado"
 msgstr "activado"
 
@@ -2880,11 +3196,20 @@ msgstr "encendido hace %li h %li min"
 msgid "ligado há %li min"
 msgstr "encendido hace %li min"
 
+msgid "lista de extensões no painel"
+msgstr "lista de extensiones en el panel"
+
 msgid "lista dos atalhos (Super+F1)"
 msgstr "lista de atajos (Super+F1)"
 
+msgid "lugar do indicador na barra"
+msgstr "lugar del indicador en la barra"
+
 msgid "matugen falhou:"
 msgstr "matugen falló:"
+
+msgid "medido: %s -> %s s"
+msgstr "medido: %s -> %s s"
 
 msgid "metade direita"
 msgstr "mitad derecha"
@@ -2895,6 +3220,12 @@ msgstr "mitad izquierda"
 msgid "mistura tons inesperados"
 msgstr "mezcla tonos inesperados"
 
+msgid "mosaico de janelas"
+msgstr "mosaico de ventanas"
+
+msgid "mosaico do Forge"
+msgstr "mosaico de Forge"
+
 msgid "mudo"
 msgstr "silenciado"
 
@@ -2904,14 +3235,32 @@ msgstr "módulos"
 msgid "música ou vídeo em reprodução"
 msgstr "música o vídeo en reproducción"
 
+msgid "música, vídeos, câmera"
+msgstr "música, vídeos, cámara"
+
 msgid "música/vídeo tocando (some sozinho sem player)"
 msgstr "música/vídeo en reproducción (se oculta solo sin reproductor)"
+
+msgid "nada mudou"
+msgstr "no cambió nada"
+
+msgid "navegador, e-mail, mensagens"
+msgstr "navegador, correo, mensajería"
+
+msgid "nenhuma extensão"
+msgstr "ninguna extensión"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "nombre de la ventana enfocada en el centro de la barra"
 
 msgid "não definido"
 msgstr "sin definir"
+
+msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
+msgstr "no muestra la Vista general tras iniciar sesión (se aplica en el próximo inicio)"
+
+msgid "o GNOME não respondeu (DisplayConfig)"
+msgstr "GNOME no respondió (DisplayConfig)"
 
 msgid "o mesmo do Android, tons suaves"
 msgstr "igual que Android, tonos suaves"
@@ -2928,6 +3277,12 @@ msgstr "el módulo \"msgbus\" de Enlightenment está desactivado. Actívelo en C
 msgid "opções"
 msgstr "opciones"
 
+msgid "ordem da grade"
+msgstr "orden de la cuadrícula"
+
+msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
+msgstr "las aplicaciones GTK4/libadwaita siguen solo el estilo y el color de resalte"
+
 msgid "padrão do SDDM"
 msgstr "predeterminado de SDDM"
 
@@ -2940,14 +3295,23 @@ msgstr "paleta"
 msgid "papel de parede"
 msgstr "fondo de pantalla"
 
+msgid "papel de parede gravado"
+msgstr "fondo de pantalla guardado"
+
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "perfil \"%s\" no encontrado en %s"
 
 msgid "player na barra (MPRIS)"
 msgstr "reproductor en la barra (MPRIS)"
 
+msgid "pontos numa ilha da barra; some com uma área só"
+msgstr "puntos en una isla de la barra; se oculta con una sola área"
+
 msgid "posição da barra"
 msgstr "posición de la barra"
+
+msgid "próxima: %s (faltam %s depois dela)"
+msgstr "siguiente: %s (quedan %s después)"
 
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "píldora de Wi-Fi/volumen/batería, centro de control y título de la ventana en la barra"
@@ -2957,6 +3321,18 @@ msgstr "casi sin color"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "red, Bluetooth, memorias USB y apps en segundo plano"
+
+msgid "religadas"
+msgstr "reactivadas"
+
+msgid "relógio"
+msgstr "reloj"
+
+msgid "relógio em 2 linhas e login sem Visão Geral"
+msgstr "reloj en 2 líneas e inicio sin Vista general"
+
+msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
+msgstr "reorganiza la cuadrícula: primero las categorías, en el orden de arriba, y las demás aplicaciones en orden alfabético"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "sigue los colores reales del fondo"
@@ -2971,11 +3347,20 @@ msgstr ""
 "sin vista previa\n"
 "(usa Probar)"
 
+msgid "senha cancelada: papel de parede não foi gravado"
+msgstr "contraseña cancelada: no se guardó el fondo de pantalla"
+
 msgid "senha não confirmada"
 msgstr "contraseña no confirmada"
 
+msgid "serviço do GSConnect"
+msgstr "servicio de GSConnect"
+
 msgid "sessão"
 msgstr "sesión"
+
+msgid "sessão iniciada:"
+msgstr "sesión iniciada:"
 
 msgid "sino da central (Super+N)"
 msgstr "campana del centro (Super+N)"
@@ -3019,8 +3404,14 @@ msgstr "tema GTK"
 msgid "tema e ícones"
 msgstr "tema e iconos"
 
+msgid "terminal, configurações, monitor"
+msgstr "terminal, configuración, monitor"
+
 msgid "toda a tela"
 msgstr "toda la pantalla"
+
+msgid "total: %.1f s"
+msgstr "total: %.1f s"
 
 msgid "touchpad"
 msgstr "touchpad"
@@ -3030,6 +3421,12 @@ msgstr "uso: %s {on|off|toggle|status|reset|start}"
 
 msgid "visual Mac: %s"
 msgstr "Visual Mac: %s"
+
+msgid "voidbr-change-gnome-wallpaper não está instalado."
+msgstr "voidbr-change-gnome-wallpaper no está instalado."
+
+msgid "voidbr-gnome-diag não encontrado (voidbr-gnome-config)."
+msgstr "no se encontró voidbr-gnome-diag (voidbr-gnome-config)."
 
 msgid "voidbr-keyboard não encontrado: teclado não alterado (padrão do idioma: %s)"
 msgstr "voidbr-keyboard no encontrado: teclado sin cambios (predeterminado del idioma: %s)"
@@ -3051,6 +3448,9 @@ msgstr "A la izquierda"
 
 msgid "À esquerda (estilo Mac)"
 msgstr "A la izquierda (estilo Mac)"
+
+msgid "Área %d de %d"
+msgstr "Área %d de %d"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "Área de trabajo anterior / siguiente"
@@ -3094,6 +3494,9 @@ msgstr "Iconos de las apps y del lanzador (fuzzel)."
 msgid "área"
 msgstr "área"
 
+msgid "área de trabalho pronta:"
+msgstr "escritorio listo:"
+
 msgid "áreas de trabalho"
 msgstr "áreas de trabajo"
 
@@ -3103,11 +3506,23 @@ msgstr "iconos"
 msgid "ícones das janelas; clique alterna, botão do meio fecha"
 msgstr "iconos de las ventanas; clic cambia, botón central cierra"
 
+msgid "ícones de bandeja dos apps"
+msgstr "iconos de bandeja de las aplicaciones"
+
 msgid "ícones de rede, Bluetooth etc."
 msgstr "iconos de red, Bluetooth, etc."
 
 msgid "última decisão do voidbr-picom: %s"
 msgstr "última decisión de voidbr-picom: %s"
+
+msgid "— nenhum (slideshow) —"
+msgstr "— ninguno (presentación) —"
+
+msgid "— o GNOME não informou (rodando fora do GNOME?) —"
+msgstr "— GNOME no lo informó (¿fuera de GNOME?) —"
+
+msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
+msgstr "«Medir extensiones una a una»: en cada inicio de sesión queda activada una sola extensión. Cierra la sesión, vuelve a iniciarla y haz clic de nuevo hasta que aparezca la tabla; al final tus extensiones vuelven solas."
 
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Configuración de Enlightenment: haga clic en el escritorio → Configuración → Panel de configuración."
@@ -3145,6 +3560,9 @@ msgstr "⌨️ Teclado y touchpad"
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ Teclado, ratón y atajos"
 
+msgid "⏱️ Diagnóstico"
+msgstr "⏱️ Diagnóstico"
+
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ Aplicando: %s…"
 
@@ -3172,6 +3590,15 @@ msgstr "⚠️ No se encontró %s (paquete voidbr-utils)."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>Temas no instalados.</b> Instale el paquete <b>voidbr-mac-themes</b> para usar Visual Mac."
 
+msgid "⚠️ Dash to Panel não instalado: instale o pacote voidbr-gnome-shell-extension-dash-to-panel."
+msgstr "⚠️ Dash to Panel no instalado: instala el paquete voidbr-gnome-shell-extension-dash-to-panel."
+
+msgid "⚠️ Extension Manager não está instalado."
+msgstr "⚠️ Extension Manager no está instalado."
+
+msgid "⚠️ Log não encontrado: %s"
+msgstr "⚠️ No se encontró el registro: %s"
+
 msgid "⚠️ Não consegui abrir o editor: %s"
 msgstr "⚠️ No se pudo abrir el editor: %s"
 
@@ -3187,8 +3614,17 @@ msgstr "⚠️ El idioma no cambió: %s"
 msgid "⚠️ O teclado não mudou: %s"
 msgstr "⚠️ El teclado no cambió: %s"
 
+msgid "⚠️ Schema do VoidBR Shell Tweaks não encontrado (voidbr-gnome-config)."
+msgstr "⚠️ No se encontró el esquema de VoidBR Shell Tweaks (voidbr-gnome-config)."
+
+msgid "⚠️ Schema org.gnome.desktop.app-folders não encontrado (gsettings-desktop-schemas)."
+msgstr "⚠️ No se encontró el esquema org.gnome.desktop.app-folders (gsettings-desktop-schemas)."
+
 msgid "⚠️ Tela de login não trocou: %s"
 msgstr "⚠️ La pantalla de inicio de sesión no cambió: %s"
+
+msgid "⚠️ escala não mudou: %s"
+msgstr "⚠️ la escala no cambió: %s"
 
 msgid "⚠️ pkexec não encontrado (pacote polkit)."
 msgstr "⚠️ No se encontró pkexec (paquete polkit)."
@@ -3196,8 +3632,14 @@ msgstr "⚠️ No se encontró pkexec (paquete polkit)."
 msgid "⚠️ sddm-greeter não encontrado."
 msgstr "⚠️ No se encontró sddm-greeter."
 
+msgid "⚠️ voidbr-change-gnome-wallpaper não instalado."
+msgstr "⚠️ voidbr-change-gnome-wallpaper no instalado."
+
 msgid "⚠️ voidbr-sddm-theme não encontrado (pacote voidbr-sddm-themes)."
 msgstr "⚠️ No se encontró voidbr-sddm-theme (paquete voidbr-sddm-themes)."
+
+msgid "⚪ Ardósia"
+msgstr "⚪ Pizarra"
 
 msgid "⚪ Cinza"
 msgstr "⚪ Gris"
@@ -3265,6 +3707,9 @@ msgstr "✍️ Guardando la configuración…"
 msgid "✔ Configuração atual carregada."
 msgstr "✔ Configuración actual cargada."
 
+msgid "✔ Configurações atuais carregadas."
+msgstr "✔ Configuración actual cargada."
+
 msgid "✔ Perfil atual: %s"
 msgstr "✔ Perfil actual: %s"
 
@@ -3301,6 +3746,18 @@ msgstr "❌ Cancelar"
 msgid "❌ Não foi possível salvar: %s"
 msgstr "❌ No se pudo guardar: %s"
 
+msgid "➡️ Direita"
+msgstr "➡️ Derecha"
+
+msgid "⬅️ Esquerda"
+msgstr "⬅️ Izquierda"
+
+msgid "⬆️ Em cima"
+msgstr "⬆️ Arriba"
+
+msgid "⬇️ Embaixo"
+msgstr "⬇️ Abajo"
+
 msgid "🌊 Sessão Wayland (labwc): cantos, sombras e moldura vão para o labwc; desfoque, transparência de janelas e mosaico são só do X11."
 msgstr "🌊 Sesión Wayland (labwc): esquinas, sombras y marco van a labwc; desenfoque, transparencia de ventanas y mosaico son solo de X11."
 
@@ -3331,6 +3788,9 @@ msgstr "💧 Transparencia"
 msgid "💾 Salvar"
 msgstr "💾 Guardar"
 
+msgid "📁 Categorias"
+msgstr "📁 Categorías"
+
 msgid "📂 Abrir a pasta de configuração do Sway"
 msgstr "📂 Abrir la carpeta de configuración de Sway"
 
@@ -3343,11 +3803,20 @@ msgstr "📂 Elegir imagen…"
 msgid "📂 Escolher outra imagem…"
 msgstr "📂 Elegir otra imagen…"
 
+msgid "📂 Escolher…"
+msgstr "📂 Elegir…"
+
+msgid "📄 Abrir log da sessão"
+msgstr "📄 Abrir registro de la sesión"
+
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Copiando el perfil predeterminado…"
 
 msgid "📝 Editar o init do River"
 msgstr "📝 Editar el init de River"
+
+msgid "🔄 Atualizar"
+msgstr "🔄 Actualizar"
 
 msgid "🔄 Reiniciando o Enlightenment…"
 msgstr "🔄 Reiniciando Enlightenment…"
@@ -3367,6 +3836,12 @@ msgstr "🔐 Pantalla de inicio de sesión"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 Pantalla de inicio de sesión: esperando la contraseña de administrador…"
 
+msgid "🔒 Esta aba grava em /etc: ao aplicar, o sistema pede a sua senha."
+msgstr "🔒 Esta pestaña escribe en /etc: al aplicar, el sistema pide tu contraseña."
+
+msgid "🔒 Gravando o papel de parede (pode pedir senha)…"
+msgstr "🔒 Guardando el fondo de pantalla (puede pedir contraseña)…"
+
 msgid "🔤 Aparência"
 msgstr "🔤 Apariencia"
 
@@ -3376,11 +3851,17 @@ msgstr "🔤 Apariencia (fuente)…"
 msgid "🔴 Vermelho"
 msgstr "🔴 Rojo"
 
+msgid "🔵 Azul"
+msgstr "🔵 Azul"
+
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 Predeterminado (azul de Mac)"
 
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Predeterminado de Enlightenment"
+
+msgid "🔵 Padrão GNOME"
+msgstr "🔵 Predeterminado de GNOME"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 Predeterminado de River"
@@ -3391,6 +3872,9 @@ msgstr "🔵 Predeterminado de Sway"
 msgid "🔵 Padrão labwc"
 msgstr "🔵 Predeterminado de labwc"
 
+msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Valores predeterminados de GNOME cargados. Haz clic en ✅ Aplicar."
+
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Aplicar zona horaria"
 
@@ -3400,6 +3884,9 @@ msgstr "🖥️ Pantalla"
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ Convirtiendo el fondo de pantalla…"
 
+msgid "🖼️ Escolher…"
+msgstr "🖼️ Elegir…"
+
 msgid "🖼️ Papel de parede"
 msgstr "🖼️ Fondo de pantalla"
 
@@ -3408,6 +3895,9 @@ msgstr "🗂️ Abrir las copias de seguridad de la app"
 
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Áreas de trabajo"
+
+msgid "🛠️ VoidBR GNOME Tweaks"
+msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 Naranja"
@@ -3424,17 +3914,35 @@ msgstr "🟣 Morado"
 msgid "🤖 Automático (picom se houver aceleração 3D)"
 msgstr "🤖 Automático (picom si hay aceleración 3D)"
 
+msgid "🧩 Extensões"
+msgstr "🧩 Extensiones"
+
+msgid "🧩 Gerenciar extensões…"
+msgstr "🧩 Gestionar extensiones…"
+
 msgid "🧩 Mosaico"
 msgstr "🧩 Mosaico"
 
 msgid "🧩 Módulos e atalhos"
 msgstr "🧩 Módulos y atajos"
 
+msgid "🧪 Medir extensões uma a uma"
+msgstr "🧪 Medir extensiones una a una"
+
+msgid "🧭 Clássico (Dash to Dock)"
+msgstr "🧭 Clásico (Dash to Dock)"
+
+msgid "🧭 Visual Clássico carregado (barra do GNOME no topo + Dash to Dock). Clique em ✅ Aplicar."
+msgstr "🧭 Aspecto Clásico cargado (barra de GNOME arriba + Dash to Dock). Haz clic en ✅ Aplicar."
+
 msgid "🧱 Barra"
 msgstr "🧱 Barra"
 
 msgid "🩵 Azul"
 msgstr "🩵 Azul"
+
+msgid "🩵 Turquesa"
+msgstr "🩵 Turquesa"
 
 msgid "🩷 Rosa"
 msgstr "🩷 Rosa"
