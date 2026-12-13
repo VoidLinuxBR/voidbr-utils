@@ -25,6 +25,9 @@ msgstr " — labwc が動いていません: 変更は次回のログインか�
 msgid " — o resto foi aplicado: %s."
 msgstr " — ほかは適用しました: %s。"
 
+msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
+msgstr "# VoidBR Umbriel Tweaks が生成。編集しないでください。アプリを使ってください。\n"
+
 msgid "%a %-d %b"
 msgstr "%-m月%-d日(%a)"
 
@@ -103,6 +106,9 @@ msgstr ""
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "マウスが端に触れるとバーが現れ、離れると隠れます。"
 
+msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
+msgstr "バー・壁紙・ログイン画面は Noctalia の設定にあります。"
+
 msgid "A configuração atual fica guardada em %s."
 msgstr "現在の設定は %s に保存されます。"
 
@@ -138,6 +144,9 @@ msgstr "デスクトップで開始"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks を開く"
+
+msgid "Abrir o VoidBR Umbriel Tweaks"
+msgstr "VoidBR Umbriel Tweaks を開く"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Noctalia のアプリランチャーを開く"
@@ -207,6 +216,15 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock,\n"
+"janelas, idioma e região."
+msgstr ""
+"COSMIC 向けの VoidBR の調整:\n"
+"外観、パネルとドック、\n"
+"ウィンドウ、言語と地域。"
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -224,6 +242,24 @@ msgstr ""
 "とログイン画面。"
 
 msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"idioma e tela de login."
+msgstr ""
+"Plasma 向けの VoidBR の調整:\n"
+"外観、パネル、ウィンドウ、\n"
+"言語、ログイン画面。"
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Plasma 向けの VoidBR の調整:\n"
+"システムの言語・キーボード・\n"
+"タイムゾーン。"
+
+msgid ""
 "Ajustes do VoidBR no Umbriel:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
@@ -231,6 +267,15 @@ msgstr ""
 "Umbriel 用の VoidBR 設定:\n"
 "システムの言語・キーボード・\n"
 "タイムゾーン。"
+
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas,\n"
+"idioma e região."
+msgstr ""
+"Umbriel 向けの VoidBR の調整:\n"
+"レイアウト、ウィンドウ、\n"
+"言語と地域。"
 
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR の設定: 言語・キーボード・タイムゾーン・ログイン画面"
@@ -316,6 +361,9 @@ msgstr "デスクトップ環境"
 msgid "Animação ao abrir/fechar"
 msgstr "開く / 閉じるときのアニメーション"
 
+msgid "Animações"
+msgstr "アニメーション"
+
 msgid "Ao passar o mouse por cima"
 msgstr "マウスを重ねたとき"
 
@@ -330,6 +378,12 @@ msgstr "外観"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "外観（GTK・アイコン・カーソル）"
+
+msgid "Aparência, painel e dock, janelas, idioma e região"
+msgstr "外観、パネルとドック、ウィンドウ、言語と地域"
+
+msgid "Aparência, painel, janelas, idioma e tela de login"
+msgstr "外観、パネル、ウィンドウ、言語、ログイン画面"
 
 msgid "Aparência…"
 msgstr "外観…"
@@ -502,6 +556,9 @@ msgstr "バー（Dash to Panel）"
 msgid "Barra (Waybar)"
 msgstr "バー（Waybar）"
 
+msgid "Barra de título"
+msgstr "タイトルバー"
+
 msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
 msgstr "labwc のタイトルバー・枠・メニューです。VoidBR の既定は VoidBR-Labwc（Tokyo Night）です。"
 
@@ -577,6 +634,9 @@ msgstr "ロック・ログアウト・サスペンド・再起動・シャット
 msgid "Bloqueio de tela"
 msgstr "画面ロック"
 
+msgid "Borda"
+msgstr "枠の太さ"
+
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "フォーカス中のウィンドウの枠とバーの現在のタグ。"
 
@@ -621,6 +681,15 @@ msgstr "左クリック: 次の配置"
 
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "左クリック: VoidBR のカラーテーマを変更"
+
+msgid "Botão maximizar"
+msgstr "最大化ボタン"
+
+msgid "Botão minimizar"
+msgstr "最小化ボタン"
+
+msgid "Botões"
+msgstr "ボタン"
 
 msgid "Botões da janela"
 msgstr "ウィンドウのボタン"
@@ -718,8 +787,14 @@ msgstr "カーネルモジュールを読み込んでいます..."
 msgid "Carregar"
 msgstr "読み込む"
 
+msgid "Carregar o padrão do COSMIC?"
+msgstr "COSMIC の既定を読み込みますか？"
+
 msgid "Carregar o padrão do GNOME?"
 msgstr "GNOME の既定を読み込みますか？"
+
+msgid "Carregar o padrão do Plasma?"
+msgstr "Plasma の既定を読み込みますか？"
 
 msgid "Categorias"
 msgstr "カテゴリー"
@@ -783,6 +858,9 @@ msgstr "画像のサイズが画面と合わないときの表示方法です。
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新しいワークスペースでのウィンドウの並べ方です。Super+Q（タブ）、Super+S（スタック）、Super+E ですぐに切り替わります。"
+
+msgid "Compacta"
+msgstr "コンパクト"
 
 msgid "Comportamento"
 msgstr "動作"
@@ -856,6 +934,9 @@ msgstr "タイムゾーンを設定しています..."
 msgid "Definindo nome da máquina..."
 msgstr "ホスト名を設定しています..."
 
+msgid "Densidade da interface"
+msgstr "インターフェースの密度"
+
 msgid "Dentro das extensões"
 msgstr "拡張機能の中"
 
@@ -876,6 +957,12 @@ msgstr "開発"
 
 msgid "Desfoque (blur)"
 msgstr "ぼかし（blur）"
+
+msgid "Desfoque atrás de painéis e menus"
+msgstr "パネルとメニューの背後をぼかす"
+
+msgid "Desligadas"
+msgstr "オフ"
 
 msgid "Desligado"
 msgstr "オフ"
@@ -916,11 +1003,17 @@ msgstr "音量を下げる"
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "可変（内容に合わせる）"
 
+msgid "Direita: só ✕"
+msgstr "右: ✕ のみ"
+
 msgid "Direita: só ✕ (padrão GNOME)"
 msgstr "右: ✕ のみ（GNOME の既定）"
 
 msgid "Direita: – □ ✕"
 msgstr "右: – □ ✕"
+
+msgid "Direita: – □ ✕ (sem o ?)"
+msgstr "右: – □ ✕（? なし）"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "右クリック: VoidBR River Tweaks"
@@ -955,6 +1048,12 @@ msgstr "水平分割"
 msgid "Divisão vertical"
 msgstr "垂直分割"
 
+msgid "Do esquema de cores"
+msgstr "配色から"
+
+msgid "Dock"
+msgstr "ドック"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "ドック（アプリ、下）"
 
@@ -972,6 +1071,9 @@ msgstr "ショートカットとウィンドウを編集（rc.xml）"
 
 msgid "Editar este menu (menu.xml)"
 msgstr "このメニューを編集（menu.xml）"
+
+msgid "Efeitos"
+msgstr "効果"
 
 msgid ""
 "Efeitos, transparências, mosaico e Visual Mac.\n"
@@ -1052,6 +1154,9 @@ msgstr "選択: %s。テストで事前に確認、適用で切り替えます�
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "選択: %s。テストで事前に確認、下の ✅ 適用 で切り替えます。"
 
+msgid "Esconder"
+msgstr "隠す"
+
 msgid "Esconder a barra automaticamente"
 msgstr "バーを自動的に隠す"
 
@@ -1060,6 +1165,12 @@ msgstr "ウィンドウが 1 つなら枠を隠す"
 
 msgid "Esconder o dock sozinho"
 msgstr "ドックを自動的に隠す"
+
+msgid "Esconder quando uma janela encostar"
+msgstr "ウィンドウが触れたら隠す"
+
+msgid "Esconder sempre (aparece ao passar o mouse)"
+msgstr "常に隠す（マウスを近づけると表示）"
 
 msgid "Esconder sozinha"
 msgstr "自動的に隠す"
@@ -1082,11 +1193,17 @@ msgstr "ウィンドウの間隔"
 msgid "Espaços entre as janelas"
 msgstr "ウィンドウ間の隙間"
 
+msgid "Espaçosa"
+msgstr "ゆったり"
+
 msgid "Espera antes de repetir"
 msgstr "リピートまでの待ち時間"
 
 msgid "Espessura da borda"
 msgstr "枠の太さ"
+
+msgid "Espiral (divide a tela ao meio)"
+msgstr "スパイラル（画面を半分に分割）"
 
 msgid "Espiral Binária"
 msgstr "二分割スパイラル"
@@ -1109,11 +1226,23 @@ msgstr "引き伸ばす"
 msgid "Estilo"
 msgstr "スタイル"
 
+msgid ""
+"Estilo Breeze claro, ícones Breeze, cor de destaque do esquema, painel embaixo, botões e animações de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Breeze ライトのテーマ、Breeze アイコン、配色のアクセントカラー、下のパネル、出荷時のボタンとアニメーション。\n"
+"\n"
+"✅ 適用 をクリックするまで何も保存されません。壁紙は変わりません。"
+
 msgid "Estilo da barra"
 msgstr "バーのスタイル"
 
 msgid "Estilo da borda"
 msgstr "枠のスタイル"
+
+msgid "Estilo global"
+msgstr "グローバルテーマ"
 
 msgid "Everything (busca)"
 msgstr "Everything（検索）"
@@ -1195,6 +1324,9 @@ msgstr "画像に忠実"
 
 msgid "Fixar ou desafixar a janela"
 msgstr "ウィンドウを固定 / 固定解除"
+
+msgid "Flutuante (janelas soltas)"
+msgstr "フローティング（自由なウィンドウ）"
 
 msgid "Focar a aba anterior"
 msgstr "前のタブにフォーカス"
@@ -1286,6 +1418,9 @@ msgstr "ウィンドウ操作"
 
 msgid "Grade de apps"
 msgstr "アプリグリッド"
+
+msgid "Grande"
+msgstr "大"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "GNOME の入力ソースを書き込みます（/etc/rc.conf が変わったときだけ）"
@@ -1534,6 +1669,9 @@ msgstr "横並び"
 msgid "Lado a lado (divide a tela)"
 msgstr "並べる（画面を分割）"
 
+msgid "Lado dos botões"
+msgstr "ボタンの位置"
+
 msgid "Lançador de aplicativos (Rofi)"
 msgstr "アプリケーションランチャー (Rofi)"
 
@@ -1542,6 +1680,9 @@ msgstr "オレンジ"
 
 msgid "Largura da borda"
 msgstr "枠の幅"
+
+msgid "Layout"
+msgstr "レイアウト"
 
 msgid "Layout das áreas novas"
 msgstr "新しいワークスペースのレイアウト"
@@ -1555,8 +1696,14 @@ msgstr "スタックレイアウト"
 msgid "Layout inicial"
 msgstr "初期の配置"
 
+msgid "Layout, janelas, idioma e região"
+msgstr "レイアウト、ウィンドウ、言語と地域"
+
 msgid "Layouts"
 msgstr "レイアウト"
+
+msgid "Lentas"
+msgstr "遅い"
 
 msgid "Levar a janela junto"
 msgstr "ウィンドウごと移動"
@@ -1673,6 +1820,9 @@ msgstr "VoidBR のメニュー（右クリックと同じ）"
 msgid "Menus e dicas"
 msgstr "メニューとツールチップ"
 
+msgid "Mestre (uma principal e uma pilha)"
+msgstr "マスター（メイン 1 つとスタック）"
+
 msgid "Mestre em cima"
 msgstr "メインを上に"
 
@@ -1721,8 +1871,14 @@ msgstr "ウィンドウ配置 %s"
 msgid "Modo de janelas: %s"
 msgstr "ウィンドウ配置: %s"
 
+msgid "Modo escuro"
+msgstr "ダークモード"
+
 msgid "Modos de janelas"
 msgstr "ウィンドウ配置"
+
+msgid "Moldura"
+msgstr "枠"
 
 msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
 msgstr "ウィンドウの枠とタイトルバー。セッションを再起動せずにすぐ変わります。Mac 風がオンのときはその枠になります。"
@@ -1753,6 +1909,9 @@ msgstr "タイル表示"
 
 msgid "Mosaico (cortile)"
 msgstr "タイル表示（cortile）"
+
+msgid "Mosaico automático"
+msgstr "自動タイル表示"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "同じサイズのウィンドウを格子状に配置"
@@ -1796,14 +1955,23 @@ msgstr "/etc/locale.conf に保存された言語を表示"
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "/etc/rc.conf から読んだキーボードを表示します"
 
+msgid "Mostrar"
+msgstr "表示"
+
 msgid "Mostrar / esconder a janela oculta (scratchpad)"
 msgstr "隠しウィンドウの表示 / 非表示 (scratchpad)"
 
 msgid "Mostrar a área de trabalho"
 msgstr "デスクトップを表示"
 
+msgid "Mostrar o dock"
+msgstr "ドックを表示"
+
 msgid "Mostrar o nome ao trocar"
 msgstr "切り替え時に名前を表示"
+
+msgid "Mostrar o painel"
+msgstr "パネルを表示"
 
 msgid "Mostrar ou ocultar a visão geral"
 msgstr "オーバービューを表示 / 非表示"
@@ -1916,8 +2084,17 @@ msgstr "別のモニターへフォーカスを移動"
 msgid "Mudo"
 msgstr "ミュート"
 
+msgid "Muito grande"
+msgstr "とても大きい"
+
+msgid "Muito pequeno"
+msgstr "とても小さい"
+
 msgid "Multimídia"
 msgstr "マルチメディア"
+
+msgid "Médio"
+msgstr "中"
 
 msgid "Mídia"
 msgstr "マルチメディア"
@@ -1972,6 +2149,9 @@ msgstr "先頭（メインウィンドウになる）"
 
 msgid "Nomes"
 msgstr "名前"
+
+msgid "Normais"
+msgstr "普通"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "すでに開いているアプリでは、次回のログインでカーソルが変わります。"
@@ -2096,6 +2276,9 @@ msgstr "その他"
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "glibc のほかの言語も使えます（全一覧は /etc/default/libc-locales）。"
 
+msgid "Padrão"
+msgstr "既定"
+
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s の既定に戻しました。バックアップは %s にあります"
 
@@ -2108,6 +2291,9 @@ msgstr "EFL の既定（グレー）"
 msgid "Padrão do Enlightenment"
 msgstr "Enlightenment の既定"
 
+msgid "Padrão do KDE: – □ ✕ à direita"
+msgstr "KDE の既定: 右に – □ ✕"
+
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway の既定（灰色がかった青）"
 
@@ -2119,6 +2305,18 @@ msgstr "既定に戻しました。バックアップは %s にあります"
 
 msgid "Painel"
 msgstr "パネル"
+
+msgid ""
+"Painel em cima, dock embaixo, botões e mosaico como vêm de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"上にパネル、下にドック、ボタンとタイル表示は出荷時のまま。\n"
+"\n"
+"✅ 適用 をクリックするまで何も保存されません。壁紙は変わりません。"
+
+msgid "Painel flutuante"
+msgstr "フローティングパネル"
 
 msgid "Paleta de cores"
 msgstr "カラーパレット"
@@ -2152,6 +2350,9 @@ msgstr "画像のフォルダー"
 
 msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
 msgstr "空のフォルダーは表示されません。フォルダーの名前変更やアプリの出し入れは、GNOME のグリッドで行ってください。"
+
+msgid "Pequeno"
+msgstr "小"
 
 msgid "Perfil %s gravado em %s"
 msgstr "プロファイル %s を %s に保存しました"
@@ -2330,6 +2531,9 @@ msgstr "結果（拡張機能ごとに単独で）"
 msgid "River original"
 msgstr "元の River"
 
+msgid "Rolagem (colunas lado a lado)"
+msgstr "スクロール（列を横に並べる）"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "マウスホイール: 配置を切り替え"
 
@@ -2344,6 +2548,9 @@ msgstr "タブの上でスクロール"
 
 msgid "Roxo"
 msgstr "紫"
+
+msgid "Rápidas"
+msgstr "速い"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "新しい言語を使うには、ログアウトして再ログイン（または再起動）してください。"
@@ -2402,6 +2609,9 @@ msgstr "/etc/rc.conf に XKB_LAYOUT がありません: セッションは既定
 msgid "Sem adaptador"
 msgstr "アダプターなし"
 
+msgid "Sem barra de título"
+msgstr "タイトルバーなし"
+
 msgid "Sem borda"
 msgstr "枠なし"
 
@@ -2431,6 +2641,9 @@ msgstr "常にバーに表示"
 
 msgid "Sempre segue o mouse"
 msgstr "常にマウスに追従"
+
+msgid "Sempre visível"
+msgstr "常に表示"
 
 msgid "Senha"
 msgstr "パスワード"
@@ -2524,6 +2737,9 @@ msgstr "名前だけ（Web）"
 
 msgid "Só para touchpads."
 msgstr "タッチパッドのみ。"
+
+msgid "Só quando o app pedir"
+msgstr "アプリが求めたときだけ"
 
 msgid "TECLADO"
 msgstr "キーボード"
@@ -2775,6 +2991,9 @@ msgstr "使い方:"
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "使い方: %s river|layout|papel|inatividade|barra|tudo|args"
 
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+msgstr "使い方: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+
 msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
 msgstr "使い方: voidbr-cosmic-tweaks [--aba regiao]"
 
@@ -2795,6 +3014,12 @@ msgstr ""
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "使い方: voidbr-mango-tweaks [--aba regiao|login]"
 
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+msgstr "使い方: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba regiao]"
+msgstr "使い方: voidbr-plasma-tweaks [--aba regiao]"
+
 msgid ""
 "Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-river]"
@@ -2808,6 +3033,9 @@ msgid ""
 msgstr ""
 "使い方: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
+msgstr "使い方: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
 msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
 msgstr "使い方: voidbr-umbriel-tweaks [--aba regiao]"
@@ -2965,6 +3193,9 @@ msgstr "バーのガジェットで Wi-Fi・有線・VPN (E 0.28)"
 msgid "Xícara (tela sempre ligada)"
 msgstr "カップ（画面を常にオン）"
 
+msgid "a barra com relógio, bandeja e menus"
+msgstr "時計・トレイ・メニューのあるバー"
+
 msgid "a barra some quando uma janela encosta nela"
 msgstr "ウィンドウが触れるとバーが隠れます"
 
@@ -2992,11 +3223,20 @@ msgstr "バーのガジェットでアダプターとデバイス"
 msgid "ainda mais próximo da imagem"
 msgstr "さらに画像に近い"
 
+msgid "animações"
+msgstr "アニメーション"
+
 msgid "aparência"
 msgstr "外観"
 
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "アプリ・拡張機能・トレイ・時計を分けて表示（テーマ VoidBR-Tokyonight）"
+
+msgid "as janelas novas se encaixam lado a lado, sem se sobrepor"
+msgstr "新しいウィンドウは重ならずに並んで配置されます"
+
+msgid "atalho no dock"
+msgstr "ドックのショートカット"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "PackageKit によるアップデートの通知"
@@ -3007,11 +3247,17 @@ msgstr "マイクや画面の使用中表示"
 msgid "barra"
 msgstr "バー"
 
+msgid "barra de título"
+msgstr "タイトルバー"
+
 msgid "barra única com apps, bandeja e relógio"
 msgstr "アプリ・トレイ・時計をまとめた 1 本のバー"
 
 msgid "bem colorido"
 msgstr "とてもカラフル"
+
+msgid "borda"
+msgstr "枠"
 
 msgid "botão direito"
 msgstr "右ボタン"
@@ -3031,6 +3277,9 @@ msgstr "アプリ・ファイル・ウィンドウの検索 (Super+Space)"
 msgid "calculadora, caracteres, relógios"
 msgstr "電卓、文字、時計"
 
+msgid "cantos"
+msgstr "角"
+
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "Shell のテーマ（アイランド）を読み込みます"
 
@@ -3046,17 +3295,32 @@ msgstr "音声あり"
 msgid "com uma imagem escolhida, o slideshow fica parado nela"
 msgstr "画像を選ぶと、スライドショーはその画像で止まります"
 
+msgid "como as janelas novas dividem a área de trabalho"
+msgstr "新しいウィンドウがワークスペースをどう分けるか"
+
 msgid "compositor do xfwm4"
 msgstr "xfwm4 のコンポジター"
 
 msgid "comprimento da barra"
 msgstr "バーの長さ"
 
+msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
+msgstr "VoidBR の config.toml と noctalia.toml（コピーは *.bak-voidbr）"
+
 msgid "cor de destaque"
 msgstr "アクセントカラー"
 
 msgid "cores mais intensas"
 msgstr "より鮮やかな色"
+
+msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
+msgstr "色・Plasma のスタイル・カーソルをまとめて（設定 › グローバルテーマ と同じ）"
+
+msgid "densidade"
+msgstr "密度"
+
+msgid "desfoque"
+msgstr "ぼかし"
 
 msgid "desligadas"
 msgstr "オフ"
@@ -3075,6 +3339,9 @@ msgstr "オフ: GNOME のフォルダー（システム、ユーティリティ�
 
 msgid "destaque colorido, fundo neutro"
 msgstr "カラフルなアクセント、中間色の背景"
+
+msgid "dock"
+msgstr "ドック"
 
 msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
 msgstr "下にドック、上に GNOME のバー（クラシック）"
@@ -3136,8 +3403,17 @@ msgstr "バーを隠す"
 msgid "esconder o dock"
 msgstr "ドックを隠す"
 
+msgid "espaço entre janelas"
+msgstr "ウィンドウの間隔"
+
+msgid "espaço entre os elementos dos apps do COSMIC"
+msgstr "COSMIC アプリの要素どうしの間隔"
+
 msgid "estilo da barra"
 msgstr "バーのスタイル"
+
+msgid "estilo global"
+msgstr "グローバルテーマ"
 
 msgid "extensões"
 msgstr "拡張機能"
@@ -3190,8 +3466,17 @@ msgstr "ウィンドウ"
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "すべてのワークスペースでウィンドウを並べて表示。Super+Shift+矢印で移動、Super+F でフローティング、Super+S で分割方向を切り替え"
 
+msgid "kwriteconfig6 não encontrado (pacote kconfig)."
+msgstr "kwriteconfig6 が見つかりません（kconfig パッケージ）。"
+
+msgid "lado dos botões"
+msgstr "ボタンの位置"
+
 msgid "largura da barra"
 msgstr "バーの幅"
+
+msgid "layout"
+msgstr "レイアウト"
 
 msgid "layout Mac não encontrado em %s"
 msgstr "%s に Mac の配置が見つかりません"
@@ -3238,6 +3523,12 @@ msgstr "左半分"
 msgid "mistura tons inesperados"
 msgstr "意外な色を組み合わせる"
 
+msgid "modo escuro"
+msgstr "ダークモード"
+
+msgid "mosaico"
+msgstr "タイル表示"
+
 msgid "mosaico de janelas"
 msgstr "ウィンドウのタイル表示"
 
@@ -3280,6 +3571,9 @@ msgstr "ログイン後にアクティビティ画面を表示しません（次
 msgid "o GNOME não respondeu (DisplayConfig)"
 msgstr "GNOME が応答しませんでした（DisplayConfig）"
 
+msgid "o Plasma não respondeu (plasmashell)"
+msgstr "Plasma が応答しませんでした（plasmashell）"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android と同じ、やわらかい色調"
 
@@ -3291,6 +3585,9 @@ msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 →
 
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 → モジュール → システム → Message Bus でオンにして、もう一度試してください。"
+
+msgid "o painel fica solto da borda quando não há janela maximizada"
+msgstr "最大化されたウィンドウがないとき、パネルは端から離れます"
 
 msgid "opções"
 msgstr "オプション"
@@ -3306,6 +3603,12 @@ msgstr "SDDM の既定"
 
 msgid "padrão do sistema"
 msgstr "システムの既定"
+
+msgid "painel"
+msgstr "パネル"
+
+msgid "painel e dock"
+msgstr "パネルとドック"
 
 msgid "paleta"
 msgstr "パレット"
@@ -3539,6 +3842,9 @@ msgstr "— なし（スライドショー）—"
 msgid "— o GNOME não informou (rodando fora do GNOME?) —"
 msgstr "— GNOME から情報がありません（GNOME 外で実行中？）—"
 
+msgid "— o atual —"
+msgstr "— 現在のもの —"
+
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "「拡張機能を 1 つずつ計測」: ログインのたびに拡張機能が 1 つだけ有効になります。ログアウトしてログインし、表が出るまでもう一度クリックしてください。最後に拡張機能は自動で元に戻ります。"
 
@@ -3565,6 +3871,9 @@ msgstr "ℹ️ ログイン画面: 背景の画像を選ぶか、オプション
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR の既定"
+
+msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
+msgstr "↩️ VoidBR の既定値を読み込みました。✅ 適用 をクリックすると config.toml と noctalia.toml が VoidBR のものに戻ります（今のものは *.bak-voidbr に残ります）。"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
 msgstr "↩️ VoidBR の既定値を読み込みました。✅ 適用 をクリックしてください。"
@@ -3595,6 +3904,9 @@ msgstr "⏳ 今のファイルを %s に保存しています…"
 
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR の設定に戻しています…"
+
+msgid "☀️ Breeze claro"
+msgstr "☀️ Breeze ライト"
 
 msgid "☀️ Claro"
 msgstr "☀️ ライト"
@@ -3785,6 +4097,12 @@ msgstr "🌐 言語を適用"
 msgid "🌐 Idioma e região"
 msgstr "🌐 言語と地域"
 
+msgid "🌗 Breeze crepúsculo"
+msgstr "🌗 Breeze トワイライト"
+
+msgid "🌙 Breeze escuro"
+msgstr "🌙 Breeze ダーク"
+
 msgid "🌙 Escuro"
 msgstr "🌙 ダーク"
 
@@ -3826,6 +4144,12 @@ msgstr "📂 選択…"
 
 msgid "📄 Abrir log da sessão"
 msgstr "📄 セッションのログを開く"
+
+msgid "📊 Painel"
+msgstr "📊 パネル"
+
+msgid "📊 Painel e dock"
+msgstr "📊 パネルとドック"
 
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 既定のプロファイルをコピーしています…"
@@ -3875,11 +4199,17 @@ msgstr "🔵 青"
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 既定（Mac の青）"
 
+msgid "🔵 Padrão COSMIC"
+msgstr "🔵 COSMIC の既定"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment の既定"
 
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME の既定"
+
+msgid "🔵 Padrão Plasma"
+msgstr "🔵 Plasma の既定"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 River の既定"
@@ -3887,11 +4217,23 @@ msgstr "🔵 River の既定"
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway の既定"
 
+msgid "🔵 Padrão Umbriel"
+msgstr "🔵 Umbriel の既定"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 labwc の既定"
 
+msgid "🔵 Valores padrão do COSMIC carregados. Clique em ✅ Aplicar."
+msgstr "🔵 COSMIC の既定値を読み込みました。✅ 適用 をクリックしてください。"
+
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 GNOME の既定値を読み込みました。✅ 適用 をクリックしてください。"
+
+msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Plasma の既定値を読み込みました。✅ 適用 をクリックしてください。"
+
+msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Umbriel の既定値を読み込みました。✅ 適用 をクリックしてください。"
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 タイムゾーンを適用"
@@ -3919,6 +4261,9 @@ msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 オレンジ"
+
+msgid "🟠 Laranja (VoidBR)"
+msgstr "🟠 オレンジ（VoidBR）"
 
 msgid "🟡 Amarelo"
 msgstr "🟡 黄"
@@ -3955,6 +4300,9 @@ msgstr "🧭 クラシックの見た目を読み込みました（上に GNOME 
 
 msgid "🧱 Barra"
 msgstr "🧱 バー"
+
+msgid "🧱 Layout"
+msgstr "🧱 レイアウト"
 
 msgid "🩵 Azul"
 msgstr "🩵 青"

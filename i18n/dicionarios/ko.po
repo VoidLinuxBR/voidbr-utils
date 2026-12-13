@@ -25,6 +25,9 @@ msgstr " — labwc가 실행 중이 아닙니다: 변경 사항은 다음 로그
 msgid " — o resto foi aplicado: %s."
 msgstr " — 나머지는 적용했습니다: %s."
 
+msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
+msgstr "# VoidBR Umbriel Tweaks가 생성함. 편집하지 말고 앱을 사용하세요.\n"
+
 msgid "%a %-d %b"
 msgstr "%-m월 %-d일 (%a)"
 
@@ -103,6 +106,9 @@ msgstr ""
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "마우스가 가장자리에 닿으면 바가 나타났다가 다시 숨습니다."
 
+msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
+msgstr "바, 배경 화면, 로그인 화면은 Noctalia 설정에 있습니다."
+
 msgid "A configuração atual fica guardada em %s."
 msgstr "현재 설정은 %s에 보관됩니다."
 
@@ -138,6 +144,9 @@ msgstr "바탕 화면으로 시작"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks 열기"
+
+msgid "Abrir o VoidBR Umbriel Tweaks"
+msgstr "VoidBR Umbriel Tweaks 열기"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Noctalia 앱 실행기 열기"
@@ -207,6 +216,15 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock,\n"
+"janelas, idioma e região."
+msgstr ""
+"COSMIC용 VoidBR 조정:\n"
+"모양, 패널과 독,\n"
+"창, 언어 및 지역."
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -224,6 +242,24 @@ msgstr ""
 "그리고 로그인 화면."
 
 msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"idioma e tela de login."
+msgstr ""
+"Plasma용 VoidBR 조정:\n"
+"모양, 패널, 창,\n"
+"언어, 로그인 화면."
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Plasma용 VoidBR 조정:\n"
+"시스템 언어, 키보드,\n"
+"시간대."
+
+msgid ""
 "Ajustes do VoidBR no Umbriel:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
@@ -231,6 +267,15 @@ msgstr ""
 "Umbriel용 VoidBR 설정:\n"
 "시스템 언어, 키보드,\n"
 "시간대."
+
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas,\n"
+"idioma e região."
+msgstr ""
+"Umbriel용 VoidBR 조정:\n"
+"레이아웃, 창,\n"
+"언어 및 지역."
 
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 설정: 언어, 키보드, 시간대, 로그인 화면"
@@ -316,6 +361,9 @@ msgstr "데스크톱 환경"
 msgid "Animação ao abrir/fechar"
 msgstr "열기/닫기 애니메이션"
 
+msgid "Animações"
+msgstr "애니메이션"
+
 msgid "Ao passar o mouse por cima"
 msgstr "마우스를 올렸을 때"
 
@@ -330,6 +378,12 @@ msgstr "모양"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "모양 (GTK, 아이콘, 커서)"
+
+msgid "Aparência, painel e dock, janelas, idioma e região"
+msgstr "모양, 패널과 독, 창, 언어 및 지역"
+
+msgid "Aparência, painel, janelas, idioma e tela de login"
+msgstr "모양, 패널, 창, 언어, 로그인 화면"
 
 msgid "Aparência…"
 msgstr "모양…"
@@ -502,6 +556,9 @@ msgstr "바 (Dash to Panel)"
 msgid "Barra (Waybar)"
 msgstr "바 (Waybar)"
 
+msgid "Barra de título"
+msgstr "제목 표시줄"
+
 msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
 msgstr "labwc의 제목 표시줄, 테두리, 메뉴입니다. VoidBR 기본값은 VoidBR-Labwc(Tokyo Night)입니다."
 
@@ -577,6 +634,9 @@ msgstr "잠금, 로그아웃, 절전, 다시 시작 또는 시스템 종료"
 msgid "Bloqueio de tela"
 msgstr "화면 잠금"
 
+msgid "Borda"
+msgstr "테두리 두께"
+
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "포커스된 창의 테두리와 바의 현재 태그."
 
@@ -621,6 +681,15 @@ msgstr "왼쪽 클릭: 다음 배치"
 
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "왼쪽 클릭: VoidBR 색상 테마 변경"
+
+msgid "Botão maximizar"
+msgstr "최대화 단추"
+
+msgid "Botão minimizar"
+msgstr "최소화 단추"
+
+msgid "Botões"
+msgstr "단추"
 
 msgid "Botões da janela"
 msgstr "창 버튼"
@@ -718,8 +787,14 @@ msgstr "커널 모듈을 불러오는 중..."
 msgid "Carregar"
 msgstr "불러오기"
 
+msgid "Carregar o padrão do COSMIC?"
+msgstr "COSMIC 기본값을 불러올까요?"
+
 msgid "Carregar o padrão do GNOME?"
 msgstr "GNOME 기본값을 불러올까요?"
+
+msgid "Carregar o padrão do Plasma?"
+msgstr "Plasma 기본값을 불러올까요?"
 
 msgid "Categorias"
 msgstr "카테고리"
@@ -783,6 +858,9 @@ msgstr "이미지 크기가 맞지 않을 때 화면을 채우는 방식입니�
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "새 작업 공간에서 창이 배치되는 방식입니다. Super+Q(탭), Super+S(쌓기), Super+E로 바로 바뀝니다."
+
+msgid "Compacta"
+msgstr "좁게"
 
 msgid "Comportamento"
 msgstr "동작"
@@ -856,6 +934,9 @@ msgstr "시간대를 설정하는 중..."
 msgid "Definindo nome da máquina..."
 msgstr "호스트 이름을 설정하는 중..."
 
+msgid "Densidade da interface"
+msgstr "인터페이스 밀도"
+
 msgid "Dentro das extensões"
 msgstr "확장 내부"
 
@@ -876,6 +957,12 @@ msgstr "개발"
 
 msgid "Desfoque (blur)"
 msgstr "흐림 (blur)"
+
+msgid "Desfoque atrás de painéis e menus"
+msgstr "패널과 메뉴 뒤 흐림"
+
+msgid "Desligadas"
+msgstr "끔"
 
 msgid "Desligado"
 msgstr "꺼짐"
@@ -916,11 +1003,17 @@ msgstr "볼륨 낮추기"
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "동적 (내용에 맞춤)"
 
+msgid "Direita: só ✕"
+msgstr "오른쪽: ✕만"
+
 msgid "Direita: só ✕ (padrão GNOME)"
 msgstr "오른쪽: ✕만 (GNOME 기본값)"
 
 msgid "Direita: – □ ✕"
 msgstr "오른쪽: – □ ✕"
+
+msgid "Direita: – □ ✕ (sem o ?)"
+msgstr "오른쪽: – □ ✕ (? 없음)"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "오른쪽 클릭: VoidBR River Tweaks"
@@ -955,6 +1048,12 @@ msgstr "가로 분할"
 msgid "Divisão vertical"
 msgstr "세로 분할"
 
+msgid "Do esquema de cores"
+msgstr "색 구성표에서"
+
+msgid "Dock"
+msgstr "독"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "독 (응용 프로그램, 아래)"
 
@@ -972,6 +1071,9 @@ msgstr "단축키와 창 편집 (rc.xml)"
 
 msgid "Editar este menu (menu.xml)"
 msgstr "이 메뉴 편집 (menu.xml)"
+
+msgid "Efeitos"
+msgstr "효과"
 
 msgid ""
 "Efeitos, transparências, mosaico e Visual Mac.\n"
@@ -1052,6 +1154,9 @@ msgstr "선택: %s. 테스트로 미리 보고, 적용으로 바꿉니다."
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "선택: %s. 테스트로 미리 보고, 아래의 ✅ 적용으로 바꿉니다."
 
+msgid "Esconder"
+msgstr "숨기기"
+
 msgid "Esconder a barra automaticamente"
 msgstr "바 자동 숨기기"
 
@@ -1060,6 +1165,12 @@ msgstr "창이 하나면 테두리 숨기기"
 
 msgid "Esconder o dock sozinho"
 msgstr "독 자동으로 숨기기"
+
+msgid "Esconder quando uma janela encostar"
+msgstr "창이 닿으면 숨기기"
+
+msgid "Esconder sempre (aparece ao passar o mouse)"
+msgstr "항상 숨기기 (마우스를 올리면 나타남)"
 
 msgid "Esconder sozinha"
 msgstr "자동으로 숨기기"
@@ -1082,11 +1193,17 @@ msgstr "창 사이 간격"
 msgid "Espaços entre as janelas"
 msgstr "창 사이 간격"
 
+msgid "Espaçosa"
+msgstr "넓게"
+
 msgid "Espera antes de repetir"
 msgstr "반복 전 대기 시간"
 
 msgid "Espessura da borda"
 msgstr "테두리 두께"
+
+msgid "Espiral (divide a tela ao meio)"
+msgstr "나선 (화면을 반으로 나눔)"
 
 msgid "Espiral Binária"
 msgstr "이진 나선"
@@ -1109,11 +1226,23 @@ msgstr "늘이기"
 msgid "Estilo"
 msgstr "스타일"
 
+msgid ""
+"Estilo Breeze claro, ícones Breeze, cor de destaque do esquema, painel embaixo, botões e animações de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Breeze 밝은 테마, Breeze 아이콘, 구성표의 강조 색, 아래쪽 패널, 출고 상태의 단추와 애니메이션.\n"
+"\n"
+"✅ 적용을 누를 때까지 아무것도 저장되지 않습니다. 배경 화면은 바뀌지 않습니다."
+
 msgid "Estilo da barra"
 msgstr "바 스타일"
 
 msgid "Estilo da borda"
 msgstr "테두리 스타일"
+
+msgid "Estilo global"
+msgstr "전역 테마"
 
 msgid "Everything (busca)"
 msgstr "Everything (검색)"
@@ -1195,6 +1324,9 @@ msgstr "이미지에 충실"
 
 msgid "Fixar ou desafixar a janela"
 msgstr "창 고정 / 고정 해제"
+
+msgid "Flutuante (janelas soltas)"
+msgstr "플로팅 (자유로운 창)"
 
 msgid "Focar a aba anterior"
 msgstr "이전 탭에 포커스"
@@ -1286,6 +1418,9 @@ msgstr "창 관리"
 
 msgid "Grade de apps"
 msgstr "앱 그리드"
+
+msgid "Grande"
+msgstr "크게"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "GNOME 입력 소스를 씁니다 (/etc/rc.conf가 바뀔 때만)"
@@ -1534,6 +1669,9 @@ msgstr "나란히"
 msgid "Lado a lado (divide a tela)"
 msgstr "나란히 (화면 분할)"
 
+msgid "Lado dos botões"
+msgstr "단추 위치"
+
 msgid "Lançador de aplicativos (Rofi)"
 msgstr "응용 프로그램 실행기 (Rofi)"
 
@@ -1542,6 +1680,9 @@ msgstr "주황"
 
 msgid "Largura da borda"
 msgstr "테두리 너비"
+
+msgid "Layout"
+msgstr "레이아웃"
 
 msgid "Layout das áreas novas"
 msgstr "새 작업 공간 레이아웃"
@@ -1555,8 +1696,14 @@ msgstr "쌓기 레이아웃"
 msgid "Layout inicial"
 msgstr "초기 배치"
 
+msgid "Layout, janelas, idioma e região"
+msgstr "레이아웃, 창, 언어 및 지역"
+
 msgid "Layouts"
 msgstr "레이아웃"
+
+msgid "Lentas"
+msgstr "느리게"
 
 msgid "Levar a janela junto"
 msgstr "창을 함께 옮기기"
@@ -1673,6 +1820,9 @@ msgstr "VoidBR 메뉴 (오른쪽 클릭과 같음)"
 msgid "Menus e dicas"
 msgstr "메뉴와 도움말"
 
+msgid "Mestre (uma principal e uma pilha)"
+msgstr "마스터 (주 창 하나와 스택)"
+
 msgid "Mestre em cima"
 msgstr "주 창 위쪽"
 
@@ -1721,8 +1871,14 @@ msgstr "창 배치 %s"
 msgid "Modo de janelas: %s"
 msgstr "창 배치: %s"
 
+msgid "Modo escuro"
+msgstr "어두운 모드"
+
 msgid "Modos de janelas"
 msgstr "창 배치"
+
+msgid "Moldura"
+msgstr "테두리"
 
 msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
 msgstr "창 테두리와 제목 표시줄. 세션을 다시 시작하지 않고 바로 바뀝니다. Mac 스타일을 켜면 그 테두리를 씁니다."
@@ -1753,6 +1909,9 @@ msgstr "타일"
 
 msgid "Mosaico (cortile)"
 msgstr "타일 (cortile)"
+
+msgid "Mosaico automático"
+msgstr "자동 타일"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "같은 크기 창의 격자 배치"
@@ -1796,14 +1955,23 @@ msgstr "/etc/locale.conf에 저장된 언어 표시"
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "/etc/rc.conf에서 읽은 키보드를 보여 줍니다"
 
+msgid "Mostrar"
+msgstr "보이기"
+
 msgid "Mostrar / esconder a janela oculta (scratchpad)"
 msgstr "숨긴 창 보이기 / 숨기기 (scratchpad)"
 
 msgid "Mostrar a área de trabalho"
 msgstr "바탕 화면 보기"
 
+msgid "Mostrar o dock"
+msgstr "독 보이기"
+
 msgid "Mostrar o nome ao trocar"
 msgstr "전환할 때 이름 보기"
+
+msgid "Mostrar o painel"
+msgstr "패널 보이기"
 
 msgid "Mostrar ou ocultar a visão geral"
 msgstr "개요 표시 또는 숨기기"
@@ -1916,8 +2084,17 @@ msgstr "다른 모니터로 포커스 이동"
 msgid "Mudo"
 msgstr "음소거"
 
+msgid "Muito grande"
+msgstr "아주 크게"
+
+msgid "Muito pequeno"
+msgstr "아주 작게"
+
 msgid "Multimídia"
 msgstr "멀티미디어"
+
+msgid "Médio"
+msgstr "보통"
 
 msgid "Mídia"
 msgstr "멀티미디어"
@@ -1972,6 +2149,9 @@ msgstr "맨 위 (주 창이 됨)"
 
 msgid "Nomes"
 msgstr "이름"
+
+msgid "Normais"
+msgstr "보통"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "이미 열린 앱에서는 다음 로그인 때 커서가 바뀝니다."
@@ -2096,6 +2276,9 @@ msgstr "기타"
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "glibc의 다른 언어도 사용할 수 있습니다 (전체 목록: /etc/default/libc-locales)."
 
+msgid "Padrão"
+msgstr "기본값"
+
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s 기본값으로 되돌렸습니다. 백업: %s"
 
@@ -2108,6 +2291,9 @@ msgstr "EFL 기본값 (회색)"
 msgid "Padrão do Enlightenment"
 msgstr "Enlightenment 기본값"
 
+msgid "Padrão do KDE: – □ ✕ à direita"
+msgstr "KDE 기본값: 오른쪽에 – □ ✕"
+
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway 기본값 (회청색)"
 
@@ -2119,6 +2305,18 @@ msgstr "기본값으로 되돌렸습니다. 백업: %s"
 
 msgid "Painel"
 msgstr "패널"
+
+msgid ""
+"Painel em cima, dock embaixo, botões e mosaico como vêm de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"위쪽 패널, 아래쪽 독, 단추와 타일은 출고 상태 그대로.\n"
+"\n"
+"✅ 적용을 누를 때까지 아무것도 저장되지 않습니다. 배경 화면은 바뀌지 않습니다."
+
+msgid "Painel flutuante"
+msgstr "떠 있는 패널"
 
 msgid "Paleta de cores"
 msgstr "색 팔레트"
@@ -2152,6 +2350,9 @@ msgstr "이미지 폴더"
 
 msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
 msgstr "빈 폴더는 보이지 않습니다. 폴더 이름을 바꾸거나 앱을 넣고 빼려면 GNOME 그리드에서 직접 하세요."
+
+msgid "Pequeno"
+msgstr "작게"
 
 msgid "Perfil %s gravado em %s"
 msgstr "프로필 %s을(를) %s에 저장했습니다"
@@ -2330,6 +2531,9 @@ msgstr "결과 (확장 하나씩 단독으로)"
 msgid "River original"
 msgstr "원래 River"
 
+msgid "Rolagem (colunas lado a lado)"
+msgstr "스크롤 (열을 나란히)"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "마우스 휠: 배치 변경"
 
@@ -2344,6 +2548,9 @@ msgstr "탭 위에서 스크롤"
 
 msgid "Roxo"
 msgstr "보라"
+
+msgid "Rápidas"
+msgstr "빠르게"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "새 언어를 쓰려면 로그아웃 후 다시 로그인하세요 (또는 다시 시작)."
@@ -2402,6 +2609,9 @@ msgstr "/etc/rc.conf에 XKB_LAYOUT이 없습니다: 세션은 기본 키보드�
 msgid "Sem adaptador"
 msgstr "어댑터 없음"
 
+msgid "Sem barra de título"
+msgstr "제목 표시줄 없음"
+
 msgid "Sem borda"
 msgstr "테두리 없음"
 
@@ -2431,6 +2641,9 @@ msgstr "항상 바에 표시"
 
 msgid "Sempre segue o mouse"
 msgstr "항상 마우스를 따라감"
+
+msgid "Sempre visível"
+msgstr "항상 보이기"
 
 msgid "Senha"
 msgstr "비밀번호"
@@ -2524,6 +2737,9 @@ msgstr "이름만 (Web)"
 
 msgid "Só para touchpads."
 msgstr "터치패드 전용."
+
+msgid "Só quando o app pedir"
+msgstr "앱이 요청할 때만"
 
 msgid "TECLADO"
 msgstr "키보드"
@@ -2775,6 +2991,9 @@ msgstr "사용법:"
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "사용법: %s river|layout|papel|inatividade|barra|tudo|args"
 
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+msgstr "사용법: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+
 msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
 msgstr "사용법: voidbr-cosmic-tweaks [--aba regiao]"
 
@@ -2795,6 +3014,12 @@ msgstr ""
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "사용법: voidbr-mango-tweaks [--aba regiao|login]"
 
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+msgstr "사용법: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba regiao]"
+msgstr "사용법: voidbr-plasma-tweaks [--aba regiao]"
+
 msgid ""
 "Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-river]"
@@ -2808,6 +3033,9 @@ msgid ""
 msgstr ""
 "사용법: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
+msgstr "사용법: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
 msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
 msgstr "사용법: voidbr-umbriel-tweaks [--aba regiao]"
@@ -2965,6 +3193,9 @@ msgstr "바 가젯에서 Wi-Fi, 유선, VPN (E 0.28)"
 msgid "Xícara (tela sempre ligada)"
 msgstr "컵 (화면 항상 켜짐)"
 
+msgid "a barra com relógio, bandeja e menus"
+msgstr "시계, 트레이, 메뉴가 있는 바"
+
 msgid "a barra some quando uma janela encosta nela"
 msgstr "창이 닿으면 바가 숨겨집니다"
 
@@ -2992,11 +3223,20 @@ msgstr "바 가젯에서 어댑터와 장치"
 msgid "ainda mais próximo da imagem"
 msgstr "이미지에 더욱 가깝게"
 
+msgid "animações"
+msgstr "애니메이션"
+
 msgid "aparência"
 msgstr "모양"
 
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "앱, 확장, 트레이, 시계를 따로 표시 (VoidBR-Tokyonight 테마)"
+
+msgid "as janelas novas se encaixam lado a lado, sem se sobrepor"
+msgstr "새 창이 겹치지 않고 나란히 놓입니다"
+
+msgid "atalho no dock"
+msgstr "독 바로 가기"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "PackageKit를 통한 업데이트 알림"
@@ -3007,11 +3247,17 @@ msgstr "마이크나 화면 사용 중 표시"
 msgid "barra"
 msgstr "바"
 
+msgid "barra de título"
+msgstr "제목 표시줄"
+
 msgid "barra única com apps, bandeja e relógio"
 msgstr "앱, 트레이, 시계를 담은 하나의 바"
 
 msgid "bem colorido"
 msgstr "매우 다채로움"
+
+msgid "borda"
+msgstr "테두리"
 
 msgid "botão direito"
 msgstr "오른쪽 버튼"
@@ -3031,6 +3277,9 @@ msgstr "앱, 파일, 창 검색 (Super+Space)"
 msgid "calculadora, caracteres, relógios"
 msgstr "계산기, 문자, 시계"
 
+msgid "cantos"
+msgstr "모서리"
+
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "Shell 테마(아일랜드)를 불러옵니다"
 
@@ -3046,17 +3295,32 @@ msgstr "소리 포함"
 msgid "com uma imagem escolhida, o slideshow fica parado nela"
 msgstr "이미지를 고르면 슬라이드 쇼가 그 이미지에 멈춥니다"
 
+msgid "como as janelas novas dividem a área de trabalho"
+msgstr "새 창이 작업 공간을 나누는 방식"
+
 msgid "compositor do xfwm4"
 msgstr "xfwm4 컴포지터"
 
 msgid "comprimento da barra"
 msgstr "바 길이"
 
+msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
+msgstr "VoidBR config.toml과 noctalia.toml (사본은 *.bak-voidbr)"
+
 msgid "cor de destaque"
 msgstr "강조 색"
 
 msgid "cores mais intensas"
 msgstr "더 진한 색"
+
+msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
+msgstr "색, Plasma 스타일, 커서를 함께 (설정 › 전역 테마와 같음)"
+
+msgid "densidade"
+msgstr "밀도"
+
+msgid "desfoque"
+msgstr "흐림"
 
 msgid "desligadas"
 msgstr "꺼짐"
@@ -3075,6 +3339,9 @@ msgstr "끔: GNOME 폴더(시스템, 유틸리티)로 돌아갑니다"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "다채로운 강조색, 중립 배경"
+
+msgid "dock"
+msgstr "독"
 
 msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
 msgstr "아래에 독, 위에 GNOME 바 (클래식)"
@@ -3136,8 +3403,17 @@ msgstr "바 숨기기"
 msgid "esconder o dock"
 msgstr "독 숨기기"
 
+msgid "espaço entre janelas"
+msgstr "창 사이 간격"
+
+msgid "espaço entre os elementos dos apps do COSMIC"
+msgstr "COSMIC 앱 요소 사이의 간격"
+
 msgid "estilo da barra"
 msgstr "바 스타일"
+
+msgid "estilo global"
+msgstr "전역 테마"
 
 msgid "extensões"
 msgstr "확장"
@@ -3190,8 +3466,17 @@ msgstr "창"
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "모든 작업 공간에서 창을 나란히 배치. Super+Shift+화살표로 이동, Super+F로 창 띄우기, Super+S로 분할 방향 변경"
 
+msgid "kwriteconfig6 não encontrado (pacote kconfig)."
+msgstr "kwriteconfig6을 찾을 수 없습니다 (kconfig 패키지)."
+
+msgid "lado dos botões"
+msgstr "단추 위치"
+
 msgid "largura da barra"
 msgstr "바 너비"
+
+msgid "layout"
+msgstr "레이아웃"
 
 msgid "layout Mac não encontrado em %s"
 msgstr "%s에서 Mac 배치를 찾을 수 없습니다"
@@ -3238,6 +3523,12 @@ msgstr "왼쪽 절반"
 msgid "mistura tons inesperados"
 msgstr "예상 밖의 색조를 섞음"
 
+msgid "modo escuro"
+msgstr "어두운 모드"
+
+msgid "mosaico"
+msgstr "타일"
+
 msgid "mosaico de janelas"
 msgstr "창 타일"
 
@@ -3280,6 +3571,9 @@ msgstr "로그인 후 현재 활동을 보여 주지 않음 (다음 로그인부
 msgid "o GNOME não respondeu (DisplayConfig)"
 msgstr "GNOME이 응답하지 않았습니다 (DisplayConfig)"
 
+msgid "o Plasma não respondeu (plasmashell)"
+msgstr "Plasma가 응답하지 않았습니다 (plasmashell)"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android와 동일, 부드러운 색조"
 
@@ -3291,6 +3585,9 @@ msgstr "Enlightenment의 \"msgbus\" 모듈이 꺼져 있습니다. 설정 → �
 
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "Enlightenment의 \"msgbus\" 모듈이 꺼져 있습니다. 설정 → 모듈 → 시스템 → Message Bus에서 켠 뒤 다시 시도하세요."
+
+msgid "o painel fica solto da borda quando não há janela maximizada"
+msgstr "최대화된 창이 없으면 패널이 가장자리에서 떨어집니다"
 
 msgid "opções"
 msgstr "옵션"
@@ -3306,6 +3603,12 @@ msgstr "SDDM 기본값"
 
 msgid "padrão do sistema"
 msgstr "시스템 기본값"
+
+msgid "painel"
+msgstr "패널"
+
+msgid "painel e dock"
+msgstr "패널과 독"
 
 msgid "paleta"
 msgstr "팔레트"
@@ -3539,6 +3842,9 @@ msgstr "— 없음 (슬라이드 쇼) —"
 msgid "— o GNOME não informou (rodando fora do GNOME?) —"
 msgstr "— GNOME이 알려 주지 않았습니다 (GNOME 밖에서 실행 중?) —"
 
+msgid "— o atual —"
+msgstr "— 현재 것 —"
+
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "“확장을 하나씩 측정”: 로그인할 때마다 확장 하나만 켜집니다. 로그아웃 후 다시 로그인해 표가 나올 때까지 다시 누르세요. 끝나면 확장이 저절로 돌아옵니다."
 
@@ -3565,6 +3871,9 @@ msgstr "ℹ️ 로그인 화면: 배경 이미지를 고르거나 옵션을 끄�
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 기본값"
+
+msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
+msgstr "↩️ VoidBR 기본값을 불러왔습니다. ✅ 적용을 누르면 config.toml과 noctalia.toml이 VoidBR 것으로 돌아갑니다 (지금 것은 *.bak-voidbr에 남습니다)."
 
 msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
 msgstr "↩️ VoidBR 기본값을 불러왔습니다. ✅ 적용을 누르세요."
@@ -3595,6 +3904,9 @@ msgstr "⏳ 현재 파일을 %s에 보관하는 중…"
 
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR 설정으로 되돌리는 중…"
+
+msgid "☀️ Breeze claro"
+msgstr "☀️ Breeze 밝게"
 
 msgid "☀️ Claro"
 msgstr "☀️ 밝게"
@@ -3785,6 +4097,12 @@ msgstr "🌐 언어 적용"
 msgid "🌐 Idioma e região"
 msgstr "🌐 언어 및 지역"
 
+msgid "🌗 Breeze crepúsculo"
+msgstr "🌗 Breeze 황혼"
+
+msgid "🌙 Breeze escuro"
+msgstr "🌙 Breeze 어둡게"
+
 msgid "🌙 Escuro"
 msgstr "🌙 어둡게"
 
@@ -3826,6 +4144,12 @@ msgstr "📂 선택…"
 
 msgid "📄 Abrir log da sessão"
 msgstr "📄 세션 로그 열기"
+
+msgid "📊 Painel"
+msgstr "📊 패널"
+
+msgid "📊 Painel e dock"
+msgstr "📊 패널과 독"
 
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 기본 프로필을 복사하는 중…"
@@ -3875,11 +4199,17 @@ msgstr "🔵 파랑"
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 기본값 (Mac 파랑)"
 
+msgid "🔵 Padrão COSMIC"
+msgstr "🔵 COSMIC 기본값"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment 기본값"
 
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME 기본값"
+
+msgid "🔵 Padrão Plasma"
+msgstr "🔵 Plasma 기본값"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 River 기본값"
@@ -3887,11 +4217,23 @@ msgstr "🔵 River 기본값"
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway 기본값"
 
+msgid "🔵 Padrão Umbriel"
+msgstr "🔵 Umbriel 기본값"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 labwc 기본값"
 
+msgid "🔵 Valores padrão do COSMIC carregados. Clique em ✅ Aplicar."
+msgstr "🔵 COSMIC 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 GNOME 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
+msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Plasma 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
+msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Umbriel 기본값을 불러왔습니다. ✅ 적용을 누르세요."
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 시간대 적용"
@@ -3919,6 +4261,9 @@ msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 주황"
+
+msgid "🟠 Laranja (VoidBR)"
+msgstr "🟠 주황 (VoidBR)"
 
 msgid "🟡 Amarelo"
 msgstr "🟡 노랑"
@@ -3955,6 +4300,9 @@ msgstr "🧭 클래식 모양을 불러왔습니다 (위에 GNOME 바 + Dash to 
 
 msgid "🧱 Barra"
 msgstr "🧱 바"
+
+msgid "🧱 Layout"
+msgstr "🧱 레이아웃"
 
 msgid "🩵 Azul"
 msgstr "🩵 파랑"

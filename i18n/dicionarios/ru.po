@@ -25,6 +25,9 @@ msgstr " — labwc не запущен: изменения вступят в с�
 msgid " — o resto foi aplicado: %s."
 msgstr " — остальное применено: %s."
 
+msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
+msgstr "# Создано VoidBR Umbriel Tweaks. Не редактируйте: используйте приложение.\n"
+
 msgid "%a %-d %b"
 msgstr "%a, %-d %b"
 
@@ -103,6 +106,9 @@ msgstr ""
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "Панель исчезает и появляется, когда мышь касается края."
 
+msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
+msgstr "Панель, обои и экран входа — в настройках Noctalia."
+
 msgid "A configuração atual fica guardada em %s."
 msgstr "Текущие настройки сохраняются в %s."
 
@@ -138,6 +144,9 @@ msgstr "Открывать рабочий стол"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Открыть VoidBR Sway Tweaks"
+
+msgid "Abrir o VoidBR Umbriel Tweaks"
+msgstr "Открыть VoidBR Umbriel Tweaks"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Открыть лаунчер приложений Noctalia"
@@ -207,6 +216,15 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock,\n"
+"janelas, idioma e região."
+msgstr ""
+"Настройки VoidBR для COSMIC:\n"
+"внешний вид, панель и док,\n"
+"окна, язык и регион."
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -224,6 +242,24 @@ msgstr ""
 "и экран входа."
 
 msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"idioma e tela de login."
+msgstr ""
+"Настройки VoidBR для Plasma:\n"
+"внешний вид, панель, окна,\n"
+"язык и экран входа."
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"Настройки VoidBR для Plasma:\n"
+"язык, клавиатура и часовой пояс\n"
+"системы."
+
+msgid ""
 "Ajustes do VoidBR no Umbriel:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
@@ -231,6 +267,15 @@ msgstr ""
 "Настройки VoidBR для Umbriel:\n"
 "язык, клавиатура и часовой пояс\n"
 "системы."
+
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas,\n"
+"idioma e região."
+msgstr ""
+"Настройки VoidBR для Umbriel:\n"
+"раскладка окон, окна,\n"
+"язык и регион."
 
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "Настройки VoidBR: язык, клавиатура, часовой пояс и экран входа"
@@ -316,6 +361,9 @@ msgstr "Графическая среда"
 msgid "Animação ao abrir/fechar"
 msgstr "Анимация открытия/закрытия"
 
+msgid "Animações"
+msgstr "Анимация"
+
 msgid "Ao passar o mouse por cima"
 msgstr "При наведении мыши"
 
@@ -330,6 +378,12 @@ msgstr "Внешний вид"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "Внешний вид (GTK, значки, курсор)"
+
+msgid "Aparência, painel e dock, janelas, idioma e região"
+msgstr "Внешний вид, панель и док, окна, язык и регион"
+
+msgid "Aparência, painel, janelas, idioma e tela de login"
+msgstr "Внешний вид, панель, окна, язык и экран входа"
 
 msgid "Aparência…"
 msgstr "Внешний вид…"
@@ -502,6 +556,9 @@ msgstr "Панель (Dash to Panel)"
 msgid "Barra (Waybar)"
 msgstr "Панель (Waybar)"
 
+msgid "Barra de título"
+msgstr "Заголовок окна"
+
 msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
 msgstr "Заголовок, рамки и меню labwc. По умолчанию в VoidBR — VoidBR-Labwc (Tokyo Night)."
 
@@ -577,6 +634,9 @@ msgstr "Заблокировать, выйти, ждущий режим, пер�
 msgid "Bloqueio de tela"
 msgstr "Блокировка экрана"
 
+msgid "Borda"
+msgstr "Рамка"
+
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "Рамка активного окна и текущий тег на панели."
 
@@ -621,6 +681,15 @@ msgstr "Левый клик: следующее расположение"
 
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "Левый клик: сменить цветовую тему VoidBR"
+
+msgid "Botão maximizar"
+msgstr "Кнопка «Развернуть»"
+
+msgid "Botão minimizar"
+msgstr "Кнопка «Свернуть»"
+
+msgid "Botões"
+msgstr "Кнопки"
 
 msgid "Botões da janela"
 msgstr "Кнопки окна"
@@ -718,8 +787,14 @@ msgstr "Загрузка модулей ядра..."
 msgid "Carregar"
 msgstr "Загрузить"
 
+msgid "Carregar o padrão do COSMIC?"
+msgstr "Загрузить стандарт COSMIC?"
+
 msgid "Carregar o padrão do GNOME?"
 msgstr "Загрузить стандарт GNOME?"
+
+msgid "Carregar o padrão do Plasma?"
+msgstr "Загрузить стандарт Plasma?"
 
 msgid "Categorias"
 msgstr "Категории"
@@ -783,6 +858,9 @@ msgstr "Как изображение занимает экран, если ра
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "Как окна располагаются на новом рабочем столе. Super+Q (вкладки), Super+S (стопка) и Super+E переключают сразу."
+
+msgid "Compacta"
+msgstr "Компактная"
 
 msgid "Comportamento"
 msgstr "Поведение"
@@ -856,6 +934,9 @@ msgstr "Установка часового пояса..."
 msgid "Definindo nome da máquina..."
 msgstr "Установка имени компьютера..."
 
+msgid "Densidade da interface"
+msgstr "Плотность интерфейса"
+
 msgid "Dentro das extensões"
 msgstr "Внутри расширений"
 
@@ -876,6 +957,12 @@ msgstr "Разработка"
 
 msgid "Desfoque (blur)"
 msgstr "Размытие (blur)"
+
+msgid "Desfoque atrás de painéis e menus"
+msgstr "Размытие за панелями и меню"
+
+msgid "Desligadas"
+msgstr "Выключены"
 
 msgid "Desligado"
 msgstr "Выкл."
@@ -916,11 +1003,17 @@ msgstr "Тише"
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "Динамический (по содержимому)"
 
+msgid "Direita: só ✕"
+msgstr "Справа: только ✕"
+
 msgid "Direita: só ✕ (padrão GNOME)"
 msgstr "Справа: только ✕ (как в GNOME)"
 
 msgid "Direita: – □ ✕"
 msgstr "Справа: – □ ✕"
+
+msgid "Direita: – □ ✕ (sem o ?)"
+msgstr "Справа: – □ ✕ (без ?)"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "Правый щелчок: VoidBR River Tweaks"
@@ -955,6 +1048,12 @@ msgstr "Горизонтальное разделение"
 msgid "Divisão vertical"
 msgstr "Вертикальное разделение"
 
+msgid "Do esquema de cores"
+msgstr "Из цветовой схемы"
+
+msgid "Dock"
+msgstr "Док"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Док (приложения, внизу)"
 
@@ -972,6 +1071,9 @@ msgstr "Изменить горячие клавиши и окна (rc.xml)"
 
 msgid "Editar este menu (menu.xml)"
 msgstr "Изменить это меню (menu.xml)"
+
+msgid "Efeitos"
+msgstr "Эффекты"
 
 msgid ""
 "Efeitos, transparências, mosaico e Visual Mac.\n"
@@ -1052,6 +1154,9 @@ msgstr "Выбрано: %s. «Проверить» покажет заранее
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "Выбрано: %s. «Проверить» покажет заранее; ✅ Применить внизу сменит тему."
 
+msgid "Esconder"
+msgstr "Скрывать"
+
 msgid "Esconder a barra automaticamente"
 msgstr "Автоматически скрывать панель"
 
@@ -1060,6 +1165,12 @@ msgstr "Скрывать рамку, если окно одно"
 
 msgid "Esconder o dock sozinho"
 msgstr "Автоматически скрывать док"
+
+msgid "Esconder quando uma janela encostar"
+msgstr "Скрывать, когда окно касается её"
+
+msgid "Esconder sempre (aparece ao passar o mouse)"
+msgstr "Скрывать всегда (появляется при наведении мыши)"
 
 msgid "Esconder sozinha"
 msgstr "Автоматически скрывать"
@@ -1082,11 +1193,17 @@ msgstr "Отступ между окнами"
 msgid "Espaços entre as janelas"
 msgstr "Отступы между окнами"
 
+msgid "Espaçosa"
+msgstr "Просторная"
+
 msgid "Espera antes de repetir"
 msgstr "Задержка перед повтором"
 
 msgid "Espessura da borda"
 msgstr "Толщина рамки"
+
+msgid "Espiral (divide a tela ao meio)"
+msgstr "Спираль (делит экран пополам)"
 
 msgid "Espiral Binária"
 msgstr "Двоичная спираль"
@@ -1109,11 +1226,23 @@ msgstr "Растянуть"
 msgid "Estilo"
 msgstr "Стиль"
 
+msgid ""
+"Estilo Breeze claro, ícones Breeze, cor de destaque do esquema, painel embaixo, botões e animações de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Тема Breeze, светлая; значки Breeze; цвет акцента из схемы; панель снизу; кнопки и анимация — как с завода.\n"
+"\n"
+"Ничего не сохраняется, пока вы не нажмёте ✅ Применить. Обои не меняются."
+
 msgid "Estilo da barra"
 msgstr "Стиль панели"
 
 msgid "Estilo da borda"
 msgstr "Стиль рамки"
+
+msgid "Estilo global"
+msgstr "Глобальная тема"
 
 msgid "Everything (busca)"
 msgstr "Everything (поиск)"
@@ -1195,6 +1324,9 @@ msgstr "Как на изображении"
 
 msgid "Fixar ou desafixar a janela"
 msgstr "Закрепить или открепить окно"
+
+msgid "Flutuante (janelas soltas)"
+msgstr "Плавающий (свободные окна)"
 
 msgid "Focar a aba anterior"
 msgstr "Фокус на предыдущую вкладку"
@@ -1286,6 +1418,9 @@ msgstr "Управление окнами"
 
 msgid "Grade de apps"
 msgstr "Сетка приложений"
+
+msgid "Grande"
+msgstr "Большой"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "Записывает источники ввода GNOME (только при изменении /etc/rc.conf)"
@@ -1534,6 +1669,9 @@ msgstr "Рядом"
 msgid "Lado a lado (divide a tela)"
 msgstr "Рядом (делит экран)"
 
+msgid "Lado dos botões"
+msgstr "Сторона кнопок"
+
 msgid "Lançador de aplicativos (Rofi)"
 msgstr "Запуск приложений (Rofi)"
 
@@ -1542,6 +1680,9 @@ msgstr "Оранжевый"
 
 msgid "Largura da borda"
 msgstr "Ширина рамки"
+
+msgid "Layout"
+msgstr "Раскладка окон"
 
 msgid "Layout das áreas novas"
 msgstr "Раскладка новых столов"
@@ -1555,8 +1696,14 @@ msgstr "Стопка"
 msgid "Layout inicial"
 msgstr "Начальная раскладка"
 
+msgid "Layout, janelas, idioma e região"
+msgstr "Раскладка окон, окна, язык и регион"
+
 msgid "Layouts"
 msgstr "Раскладки окон"
+
+msgid "Lentas"
+msgstr "Медленные"
 
 msgid "Levar a janela junto"
 msgstr "Перенести окно вместе"
@@ -1673,6 +1820,9 @@ msgstr "Меню VoidBR (как по правому щелчку)"
 msgid "Menus e dicas"
 msgstr "Меню и подсказки"
 
+msgid "Mestre (uma principal e uma pilha)"
+msgstr "Мастер (главное окно и стопка)"
+
 msgid "Mestre em cima"
 msgstr "Главное сверху"
 
@@ -1721,8 +1871,14 @@ msgstr "Расположение окон %s"
 msgid "Modo de janelas: %s"
 msgstr "Расположение окон: %s"
 
+msgid "Modo escuro"
+msgstr "Тёмный режим"
+
 msgid "Modos de janelas"
 msgstr "Расположение окон"
+
+msgid "Moldura"
+msgstr "Рамка"
 
 msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
 msgstr "Рамка и заголовок окон. Меняется сразу, без перезапуска сеанса. При включённом виде Mac используется его рамка."
@@ -1753,6 +1909,9 @@ msgstr "Мозаика"
 
 msgid "Mosaico (cortile)"
 msgstr "Мозаика (cortile)"
+
+msgid "Mosaico automático"
+msgstr "Автоматическая мозаика"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "Сетка окон одинакового размера"
@@ -1796,14 +1955,23 @@ msgstr "Показать язык, записанный в /etc/locale.conf"
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "Показывает клавиатуру, прочитанную из /etc/rc.conf"
 
+msgid "Mostrar"
+msgstr "Показывать"
+
 msgid "Mostrar / esconder a janela oculta (scratchpad)"
 msgstr "Показать / скрыть спрятанное окно (scratchpad)"
 
 msgid "Mostrar a área de trabalho"
 msgstr "Показать рабочий стол"
 
+msgid "Mostrar o dock"
+msgstr "Показывать док"
+
 msgid "Mostrar o nome ao trocar"
 msgstr "Показывать имя при переключении"
+
+msgid "Mostrar o painel"
+msgstr "Показывать панель"
 
 msgid "Mostrar ou ocultar a visão geral"
 msgstr "Показать или скрыть обзор"
@@ -1916,8 +2084,17 @@ msgstr "Перевести фокус на другой монитор"
 msgid "Mudo"
 msgstr "Выкл. звук"
 
+msgid "Muito grande"
+msgstr "Очень большой"
+
+msgid "Muito pequeno"
+msgstr "Очень маленький"
+
 msgid "Multimídia"
 msgstr "Мультимедиа"
+
+msgid "Médio"
+msgstr "Средний"
 
 msgid "Mídia"
 msgstr "Мультимедиа"
@@ -1972,6 +2149,9 @@ msgstr "Наверх (становится основным окном)"
 
 msgid "Nomes"
 msgstr "Имена"
+
+msgid "Normais"
+msgstr "Обычные"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "В уже открытых приложениях курсор сменится при следующем входе."
@@ -2096,6 +2276,9 @@ msgstr "Прочее"
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "Другие языки glibc тоже работают (полный список в /etc/default/libc-locales)."
 
+msgid "Padrão"
+msgstr "По умолчанию"
+
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "Настройки %s восстановлены. Резервная копия в %s"
 
@@ -2108,6 +2291,9 @@ msgstr "Стандартная EFL (серая)"
 msgid "Padrão do Enlightenment"
 msgstr "Стандартная Enlightenment"
 
+msgid "Padrão do KDE: – □ ✕ à direita"
+msgstr "Как в KDE: – □ ✕ справа"
+
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "По умолчанию Sway (серо-синий)"
 
@@ -2119,6 +2305,18 @@ msgstr "Настройки по умолчанию восстановлены. �
 
 msgid "Painel"
 msgstr "Панель"
+
+msgid ""
+"Painel em cima, dock embaixo, botões e mosaico como vêm de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Панель сверху, док снизу, кнопки и мозаика — как с завода.\n"
+"\n"
+"Ничего не сохраняется, пока вы не нажмёте ✅ Применить. Обои не меняются."
+
+msgid "Painel flutuante"
+msgstr "Плавающая панель"
 
 msgid "Paleta de cores"
 msgstr "Цветовая палитра"
@@ -2152,6 +2350,9 @@ msgstr "Папка с изображениями"
 
 msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
 msgstr "Пустые папки не показываются. Чтобы переименовать папку или переместить в неё приложение (или из неё), используйте саму сетку GNOME."
+
+msgid "Pequeno"
+msgstr "Маленький"
 
 msgid "Perfil %s gravado em %s"
 msgstr "Профиль %s записан в %s"
@@ -2330,6 +2531,9 @@ msgstr "Результат (каждое расширение отдельно)"
 msgid "River original"
 msgstr "Исходный River"
 
+msgid "Rolagem (colunas lado a lado)"
+msgstr "Прокрутка (столбцы рядом)"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "Колесо мыши: сменить расположение"
 
@@ -2344,6 +2548,9 @@ msgstr "Прокрутка над вкладками"
 
 msgid "Roxo"
 msgstr "Фиолетовый"
+
+msgid "Rápidas"
+msgstr "Быстрые"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Выйдите из сеанса и войдите снова (или перезагрузитесь), чтобы включить новый язык."
@@ -2402,6 +2609,9 @@ msgstr "В /etc/rc.conf нет XKB_LAYOUT: сеанс использует св�
 msgid "Sem adaptador"
 msgstr "Нет адаптера"
 
+msgid "Sem barra de título"
+msgstr "Без заголовка"
+
 msgid "Sem borda"
 msgstr "Без рамки"
 
@@ -2431,6 +2641,9 @@ msgstr "Всегда на панели"
 
 msgid "Sempre segue o mouse"
 msgstr "Всегда следует за мышью"
+
+msgid "Sempre visível"
+msgstr "Всегда видна"
 
 msgid "Senha"
 msgstr "Пароль"
@@ -2524,6 +2737,9 @@ msgstr "Только имя (Web)"
 
 msgid "Só para touchpads."
 msgstr "Только для тачпадов."
+
+msgid "Só quando o app pedir"
+msgstr "Только когда приложение просит"
 
 msgid "TECLADO"
 msgstr "РАСКЛАДКА"
@@ -2775,6 +2991,9 @@ msgstr "Использование:"
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Использование: %s river|layout|papel|inatividade|barra|tudo|args"
 
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+msgstr "Использование: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+
 msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
 msgstr "Использование: voidbr-cosmic-tweaks [--aba regiao]"
 
@@ -2795,6 +3014,12 @@ msgstr ""
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "Использование: voidbr-mango-tweaks [--aba regiao|login]"
 
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+msgstr "Использование: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba regiao]"
+msgstr "Использование: voidbr-plasma-tweaks [--aba regiao]"
+
 msgid ""
 "Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-river]"
@@ -2808,6 +3033,9 @@ msgid ""
 msgstr ""
 "Использование: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
+msgstr "Использование: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
 msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
 msgstr "Использование: voidbr-umbriel-tweaks [--aba regiao]"
@@ -2965,6 +3193,9 @@ msgstr "Wi-Fi, кабель и VPN в гаджете панели (E 0.28)"
 msgid "Xícara (tela sempre ligada)"
 msgstr "Чашка (экран всегда включён)"
 
+msgid "a barra com relógio, bandeja e menus"
+msgstr "панель с часами, треем и меню"
+
 msgid "a barra some quando uma janela encosta nela"
 msgstr "панель скрывается, когда к ней прижимается окно"
 
@@ -2992,11 +3223,20 @@ msgstr "адаптеры и устройства в гаджете панели"
 msgid "ainda mais próximo da imagem"
 msgstr "ещё ближе к изображению"
 
+msgid "animações"
+msgstr "анимация"
+
 msgid "aparência"
 msgstr "внешний вид"
 
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "приложения, расширения, трей и часы отдельно (тема VoidBR-Tokyonight)"
+
+msgid "as janelas novas se encaixam lado a lado, sem se sobrepor"
+msgstr "новые окна встают рядом, не перекрываясь"
+
+msgid "atalho no dock"
+msgstr "ярлык в доке"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "уведомления об обновлениях через PackageKit"
@@ -3007,11 +3247,17 @@ msgstr "значок использования микрофона или экр
 msgid "barra"
 msgstr "панель"
 
+msgid "barra de título"
+msgstr "заголовок окна"
+
 msgid "barra única com apps, bandeja e relógio"
 msgstr "одна панель с приложениями, треем и часами"
 
 msgid "bem colorido"
 msgstr "очень красочная"
+
+msgid "borda"
+msgstr "рамка"
 
 msgid "botão direito"
 msgstr "правая кнопка"
@@ -3031,6 +3277,9 @@ msgstr "поиск приложений, файлов и окон (Super+Про�
 msgid "calculadora, caracteres, relógios"
 msgstr "калькулятор, символы, часы"
 
+msgid "cantos"
+msgstr "углы"
+
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "загружает тему Shell (острова)"
 
@@ -3046,17 +3295,32 @@ msgstr "со звуком"
 msgid "com uma imagem escolhida, o slideshow fica parado nela"
 msgstr "если выбрано изображение, слайд-шоу останавливается на нём"
 
+msgid "como as janelas novas dividem a área de trabalho"
+msgstr "как новые окна делят рабочий стол"
+
 msgid "compositor do xfwm4"
 msgstr "композитор xfwm4"
 
 msgid "comprimento da barra"
 msgstr "длина панели"
 
+msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
+msgstr "config.toml и noctalia.toml от VoidBR (копия в *.bak-voidbr)"
+
 msgid "cor de destaque"
 msgstr "цвет акцента"
 
 msgid "cores mais intensas"
 msgstr "более насыщенные цвета"
+
+msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
+msgstr "цвета, оформление Plasma и курсор вместе (как в Параметры › Глобальная тема)"
+
+msgid "densidade"
+msgstr "плотность"
+
+msgid "desfoque"
+msgstr "размытие"
 
 msgid "desligadas"
 msgstr "выключены"
@@ -3075,6 +3339,9 @@ msgstr "выключено: возврат к папкам GNOME (Система
 
 msgid "destaque colorido, fundo neutro"
 msgstr "цветные акценты, нейтральный фон"
+
+msgid "dock"
+msgstr "док"
 
 msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
 msgstr "док внизу, панель GNOME сверху (Классический)"
@@ -3136,8 +3403,17 @@ msgstr "скрытие панели"
 msgid "esconder o dock"
 msgstr "скрытие дока"
 
+msgid "espaço entre janelas"
+msgstr "отступ между окнами"
+
+msgid "espaço entre os elementos dos apps do COSMIC"
+msgstr "расстояние между элементами в приложениях COSMIC"
+
 msgid "estilo da barra"
 msgstr "стиль панели"
+
+msgid "estilo global"
+msgstr "глобальная тема"
 
 msgid "extensões"
 msgstr "расширения"
@@ -3190,8 +3466,17 @@ msgstr "окна"
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "окна рядом на всех рабочих столах; Super+Shift+стрелки перемещают, Super+F делает окно плавающим, Super+S меняет разделение"
 
+msgid "kwriteconfig6 não encontrado (pacote kconfig)."
+msgstr "kwriteconfig6 не найден (пакет kconfig)."
+
+msgid "lado dos botões"
+msgstr "сторона кнопок"
+
 msgid "largura da barra"
 msgstr "ширина панели"
+
+msgid "layout"
+msgstr "раскладка окон"
 
 msgid "layout Mac não encontrado em %s"
 msgstr "раскладка Mac не найдена в %s"
@@ -3238,6 +3523,12 @@ msgstr "левая половина"
 msgid "mistura tons inesperados"
 msgstr "смешивает неожиданные оттенки"
 
+msgid "modo escuro"
+msgstr "тёмный режим"
+
+msgid "mosaico"
+msgstr "мозаика"
+
 msgid "mosaico de janelas"
 msgstr "мозаика окон"
 
@@ -3280,6 +3571,9 @@ msgstr "не показывать Обзор после входа (начнёт
 msgid "o GNOME não respondeu (DisplayConfig)"
 msgstr "GNOME не ответил (DisplayConfig)"
 
+msgid "o Plasma não respondeu (plasmashell)"
+msgstr "Plasma не ответил (plasmashell)"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "как в Android, мягкие тона"
 
@@ -3291,6 +3585,9 @@ msgstr "модуль Enlightenment «msgbus» выключен. Включите
 
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "модуль Enlightenment «msgbus» выключен. Включите его в Настройки → Модули → Система → Message Bus и попробуйте снова."
+
+msgid "o painel fica solto da borda quando não há janela maximizada"
+msgstr "панель отходит от края, когда нет развёрнутых окон"
 
 msgid "opções"
 msgstr "параметры"
@@ -3306,6 +3603,12 @@ msgstr "по умолчанию SDDM"
 
 msgid "padrão do sistema"
 msgstr "системный по умолчанию"
+
+msgid "painel"
+msgstr "панель"
+
+msgid "painel e dock"
+msgstr "панель и док"
 
 msgid "paleta"
 msgstr "палитра"
@@ -3539,6 +3842,9 @@ msgstr "— нет (слайд-шоу) —"
 msgid "— o GNOME não informou (rodando fora do GNOME?) —"
 msgstr "— GNOME не сообщил (запущено вне GNOME?) —"
 
+msgid "— o atual —"
+msgstr "— текущие —"
+
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "«Измерить расширения по одному»: при каждом входе включено только одно расширение. Выйдите из сеанса, войдите и нажмите снова, пока не появится таблица; в конце ваши расширения вернутся сами."
 
@@ -3565,6 +3871,9 @@ msgstr "ℹ️ Экран входа: выберите изображение д
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ Стандарт VoidBR"
+
+msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
+msgstr "↩️ Значения VoidBR по умолчанию загружены. При нажатии ✅ Применить config.toml и noctalia.toml вернутся к варианту VoidBR (текущие сохранятся в *.bak-voidbr)."
 
 msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
 msgstr "↩️ Значения VoidBR по умолчанию загружены. Нажмите ✅ Применить."
@@ -3595,6 +3904,9 @@ msgstr "⏳ Текущие файлы сохраняются в %s…"
 
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ Восстановление настроек VoidBR…"
+
+msgid "☀️ Breeze claro"
+msgstr "☀️ Breeze, светлый"
 
 msgid "☀️ Claro"
 msgstr "☀️ Светлый"
@@ -3785,6 +4097,12 @@ msgstr "🌐 Применить язык"
 msgid "🌐 Idioma e região"
 msgstr "🌐 Язык и регион"
 
+msgid "🌗 Breeze crepúsculo"
+msgstr "🌗 Breeze, сумерки"
+
+msgid "🌙 Breeze escuro"
+msgstr "🌙 Breeze, тёмный"
+
 msgid "🌙 Escuro"
 msgstr "🌙 Тёмный"
 
@@ -3826,6 +4144,12 @@ msgstr "📂 Выбрать…"
 
 msgid "📄 Abrir log da sessão"
 msgstr "📄 Открыть журнал сеанса"
+
+msgid "📊 Painel"
+msgstr "📊 Панель"
+
+msgid "📊 Painel e dock"
+msgstr "📊 Панель и док"
 
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Копирование профиля по умолчанию…"
@@ -3875,11 +4199,17 @@ msgstr "🔵 Синий"
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 По умолчанию (синий Mac)"
 
+msgid "🔵 Padrão COSMIC"
+msgstr "🔵 Стандарт COSMIC"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Стандарт Enlightenment"
 
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 Стандарт GNOME"
+
+msgid "🔵 Padrão Plasma"
+msgstr "🔵 Стандарт Plasma"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 Стандарт River"
@@ -3887,11 +4217,23 @@ msgstr "🔵 Стандарт River"
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Стандарт Sway"
 
+msgid "🔵 Padrão Umbriel"
+msgstr "🔵 Стандарт Umbriel"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 Стандарт labwc"
 
+msgid "🔵 Valores padrão do COSMIC carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Значения COSMIC по умолчанию загружены. Нажмите ✅ Применить."
+
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Значения GNOME по умолчанию загружены. Нажмите ✅ Применить."
+
+msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Значения Plasma по умолчанию загружены. Нажмите ✅ Применить."
+
+msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Значения Umbriel по умолчанию загружены. Нажмите ✅ Применить."
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Применить часовой пояс"
@@ -3919,6 +4261,9 @@ msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 Оранжевый"
+
+msgid "🟠 Laranja (VoidBR)"
+msgstr "🟠 Оранжевый (VoidBR)"
 
 msgid "🟡 Amarelo"
 msgstr "🟡 Жёлтый"
@@ -3955,6 +4300,9 @@ msgstr "🧭 Классический вид загружен (панель GNOM
 
 msgid "🧱 Barra"
 msgstr "🧱 Панель"
+
+msgid "🧱 Layout"
+msgstr "🧱 Раскладка окон"
 
 msgid "🩵 Azul"
 msgstr "🩵 Голубой"

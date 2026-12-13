@@ -25,6 +25,9 @@ msgstr " — labwc läuft nicht: Änderungen gelten ab der nächsten Anmeldung."
 msgid " — o resto foi aplicado: %s."
 msgstr " — der Rest wurde angewendet: %s."
 
+msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
+msgstr "# Erzeugt von VoidBR Umbriel Tweaks. Nicht bearbeiten: die App verwenden.\n"
+
 msgid "%a %-d %b"
 msgstr "%a, %-d. %b"
 
@@ -103,6 +106,9 @@ msgstr ""
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "Die Leiste verschwindet und erscheint wieder, wenn die Maus den Rand berührt."
 
+msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
+msgstr "Leiste, Hintergrundbild und Anmeldebildschirm sind in den Noctalia-Einstellungen."
+
 msgid "A configuração atual fica guardada em %s."
 msgstr "Die aktuelle Konfiguration wird in %s gesichert."
 
@@ -138,6 +144,9 @@ msgstr "Auf dem Schreibtisch starten"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks öffnen"
+
+msgid "Abrir o VoidBR Umbriel Tweaks"
+msgstr "VoidBR Umbriel Tweaks öffnen"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Anwendungsstarter von Noctalia öffnen"
@@ -207,6 +216,15 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock,\n"
+"janelas, idioma e região."
+msgstr ""
+"VoidBR-Anpassungen für COSMIC:\n"
+"Erscheinungsbild, Leiste und Dock,\n"
+"Fenster, Sprache und Region."
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -224,6 +242,24 @@ msgstr ""
 "und Anmeldebildschirm."
 
 msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"idioma e tela de login."
+msgstr ""
+"VoidBR-Anpassungen für Plasma:\n"
+"Erscheinungsbild, Leiste, Fenster,\n"
+"Sprache und Anmeldebildschirm."
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"VoidBR-Anpassungen für Plasma:\n"
+"Sprache, Tastatur und Zeitzone\n"
+"des Systems."
+
+msgid ""
 "Ajustes do VoidBR no Umbriel:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
@@ -231,6 +267,15 @@ msgstr ""
 "VoidBR-Einstellungen für Umbriel:\n"
 "Sprache, Tastatur und Zeitzone\n"
 "des Systems."
+
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas,\n"
+"idioma e região."
+msgstr ""
+"VoidBR-Anpassungen für Umbriel:\n"
+"Layout, Fenster,\n"
+"Sprache und Region."
 
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR-Einstellungen: Sprache, Tastatur, Zeitzone und Anmeldebildschirm"
@@ -316,6 +361,9 @@ msgstr "Desktop-Umgebung"
 msgid "Animação ao abrir/fechar"
 msgstr "Animation beim Öffnen/Schließen"
 
+msgid "Animações"
+msgstr "Animationen"
+
 msgid "Ao passar o mouse por cima"
 msgstr "Beim Überfahren mit der Maus"
 
@@ -330,6 +378,12 @@ msgstr "Erscheinungsbild"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "Erscheinungsbild (GTK, Symbole, Mauszeiger)"
+
+msgid "Aparência, painel e dock, janelas, idioma e região"
+msgstr "Erscheinungsbild, Leiste und Dock, Fenster, Sprache und Region"
+
+msgid "Aparência, painel, janelas, idioma e tela de login"
+msgstr "Erscheinungsbild, Leiste, Fenster, Sprache und Anmeldebildschirm"
 
 msgid "Aparência…"
 msgstr "Erscheinungsbild…"
@@ -502,6 +556,9 @@ msgstr "Leiste (Dash to Panel)"
 msgid "Barra (Waybar)"
 msgstr "Leiste (Waybar)"
 
+msgid "Barra de título"
+msgstr "Titelleiste"
+
 msgid "Barra de título, bordas e menus do labwc. O padrão do VoidBR é o VoidBR-Labwc (Tokyo Night)."
 msgstr "Titelleiste, Rahmen und Menüs von labwc. Der VoidBR-Standard ist VoidBR-Labwc (Tokyo Night)."
 
@@ -577,6 +634,9 @@ msgstr "Sperren, abmelden, Bereitschaft, neu starten oder ausschalten"
 msgid "Bloqueio de tela"
 msgstr "Bildschirmsperre"
 
+msgid "Borda"
+msgstr "Rahmenbreite"
+
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "Rahmen des aktiven Fensters und aktuelles Tag in der Leiste."
 
@@ -621,6 +681,15 @@ msgstr "Linksklick: nächste Anordnung"
 
 msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
 msgstr "Linksklick: VoidBR-Farbschema wechseln"
+
+msgid "Botão maximizar"
+msgstr "Maximieren-Knopf"
+
+msgid "Botão minimizar"
+msgstr "Minimieren-Knopf"
+
+msgid "Botões"
+msgstr "Knöpfe"
 
 msgid "Botões da janela"
 msgstr "Fensterknöpfe"
@@ -718,8 +787,14 @@ msgstr "Kernelmodule werden geladen..."
 msgid "Carregar"
 msgstr "Laden"
 
+msgid "Carregar o padrão do COSMIC?"
+msgstr "COSMIC-Standard laden?"
+
 msgid "Carregar o padrão do GNOME?"
 msgstr "GNOME-Standard laden?"
+
+msgid "Carregar o padrão do Plasma?"
+msgstr "Plasma-Standard laden?"
 
 msgid "Categorias"
 msgstr "Kategorien"
@@ -783,6 +858,9 @@ msgstr "Wie das Bild den Bildschirm füllt, wenn die Größe nicht passt."
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "Wie sich Fenster auf einer neuen Arbeitsfläche anordnen. Super+Q (Reiter), Super+S (gestapelt) und Super+E wechseln sofort."
+
+msgid "Compacta"
+msgstr "Kompakt"
 
 msgid "Comportamento"
 msgstr "Verhalten"
@@ -856,6 +934,9 @@ msgstr "Zeitzone wird gesetzt..."
 msgid "Definindo nome da máquina..."
 msgstr "Rechnername wird gesetzt..."
 
+msgid "Densidade da interface"
+msgstr "Oberflächendichte"
+
 msgid "Dentro das extensões"
 msgstr "Innerhalb der Erweiterungen"
 
@@ -876,6 +957,12 @@ msgstr "Entwicklung"
 
 msgid "Desfoque (blur)"
 msgstr "Unschärfe (Blur)"
+
+msgid "Desfoque atrás de painéis e menus"
+msgstr "Unschärfe hinter Leisten und Menüs"
+
+msgid "Desligadas"
+msgstr "Aus"
 
 msgid "Desligado"
 msgstr "Aus"
@@ -916,11 +1003,17 @@ msgstr "Leiser"
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "Dynamisch (passt sich dem Inhalt an)"
 
+msgid "Direita: só ✕"
+msgstr "Rechts: nur ✕"
+
 msgid "Direita: só ✕ (padrão GNOME)"
 msgstr "Rechts: nur ✕ (GNOME-Standard)"
 
 msgid "Direita: – □ ✕"
 msgstr "Rechts: – □ ✕"
+
+msgid "Direita: – □ ✕ (sem o ?)"
+msgstr "Rechts: – □ ✕ (ohne ?)"
 
 msgid "Direito: VoidBR River Tweaks"
 msgstr "Rechtsklick: VoidBR River Tweaks"
@@ -955,6 +1048,12 @@ msgstr "Horizontal teilen"
 msgid "Divisão vertical"
 msgstr "Vertikal teilen"
 
+msgid "Do esquema de cores"
+msgstr "Aus dem Farbschema"
+
+msgid "Dock"
+msgstr "Dock"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Dock (Anwendungen, unten)"
 
@@ -972,6 +1071,9 @@ msgstr "Tastenkürzel und Fenster bearbeiten (rc.xml)"
 
 msgid "Editar este menu (menu.xml)"
 msgstr "Dieses Menü bearbeiten (menu.xml)"
+
+msgid "Efeitos"
+msgstr "Effekte"
 
 msgid ""
 "Efeitos, transparências, mosaico e Visual Mac.\n"
@@ -1052,6 +1154,9 @@ msgstr "Ausgewählt: %s. Testen zeigt es vorher; Anwenden wechselt."
 msgid "Escolhido: %s. Testar mostra antes; o ✅ Aplicar lá embaixo troca."
 msgstr "Ausgewählt: %s. Testen zeigt es vorher; ✅ Anwenden unten wechselt."
 
+msgid "Esconder"
+msgstr "Ausblenden"
+
 msgid "Esconder a barra automaticamente"
 msgstr "Leiste automatisch ausblenden"
 
@@ -1060,6 +1165,12 @@ msgstr "Rahmen bei nur einem Fenster ausblenden"
 
 msgid "Esconder o dock sozinho"
 msgstr "Dock automatisch ausblenden"
+
+msgid "Esconder quando uma janela encostar"
+msgstr "Ausblenden, wenn ein Fenster sie berührt"
+
+msgid "Esconder sempre (aparece ao passar o mouse)"
+msgstr "Immer ausblenden (erscheint beim Darüberfahren)"
 
 msgid "Esconder sozinha"
 msgstr "Automatisch ausblenden"
@@ -1082,11 +1193,17 @@ msgstr "Abstand zwischen Fenstern"
 msgid "Espaços entre as janelas"
 msgstr "Abstände zwischen Fenstern"
 
+msgid "Espaçosa"
+msgstr "Großzügig"
+
 msgid "Espera antes de repetir"
 msgstr "Verzögerung vor der Wiederholung"
 
 msgid "Espessura da borda"
 msgstr "Rahmenbreite"
+
+msgid "Espiral (divide a tela ao meio)"
+msgstr "Spirale (teilt den Bildschirm in zwei)"
 
 msgid "Espiral Binária"
 msgstr "Binäre Spirale"
@@ -1109,11 +1226,23 @@ msgstr "Strecken"
 msgid "Estilo"
 msgstr "Stil"
 
+msgid ""
+"Estilo Breeze claro, ícones Breeze, cor de destaque do esquema, painel embaixo, botões e animações de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Design Breeze Hell, Breeze-Symbole, Akzentfarbe aus dem Schema, Leiste unten, Knöpfe und Animationen ab Werk.\n"
+"\n"
+"Es wird nichts gespeichert, bevor Sie auf ✅ Anwenden klicken. Das Hintergrundbild bleibt."
+
 msgid "Estilo da barra"
 msgstr "Leistenstil"
 
 msgid "Estilo da borda"
 msgstr "Rahmenstil"
+
+msgid "Estilo global"
+msgstr "Globales Design"
 
 msgid "Everything (busca)"
 msgstr "Everything (Suche)"
@@ -1195,6 +1324,9 @@ msgstr "Bildgetreu"
 
 msgid "Fixar ou desafixar a janela"
 msgstr "Fenster anheften oder lösen"
+
+msgid "Flutuante (janelas soltas)"
+msgstr "Schwebend (freie Fenster)"
 
 msgid "Focar a aba anterior"
 msgstr "Vorherigen Tab fokussieren"
@@ -1286,6 +1418,9 @@ msgstr "Fensterverwaltung"
 
 msgid "Grade de apps"
 msgstr "App-Raster"
+
+msgid "Grande"
+msgstr "Groß"
 
 msgid "Grava as fontes de entrada do GNOME (só quando o /etc/rc.conf muda)"
 msgstr "Schreibt die Eingabequellen von GNOME (nur wenn sich /etc/rc.conf ändert)"
@@ -1534,6 +1669,9 @@ msgstr "Nebeneinander"
 msgid "Lado a lado (divide a tela)"
 msgstr "Nebeneinander (teilt den Bildschirm)"
 
+msgid "Lado dos botões"
+msgstr "Seite der Knöpfe"
+
 msgid "Lançador de aplicativos (Rofi)"
 msgstr "Anwendungsstarter (Rofi)"
 
@@ -1542,6 +1680,9 @@ msgstr "Orange"
 
 msgid "Largura da borda"
 msgstr "Rahmenbreite"
+
+msgid "Layout"
+msgstr "Layout"
 
 msgid "Layout das áreas novas"
 msgstr "Layout neuer Arbeitsflächen"
@@ -1555,8 +1696,14 @@ msgstr "Gestapeltes Layout"
 msgid "Layout inicial"
 msgstr "Anfängliche Anordnung"
 
+msgid "Layout, janelas, idioma e região"
+msgstr "Layout, Fenster, Sprache und Region"
+
 msgid "Layouts"
 msgstr "Layouts"
+
+msgid "Lentas"
+msgstr "Langsam"
 
 msgid "Levar a janela junto"
 msgstr "Fenster mitnehmen"
@@ -1673,6 +1820,9 @@ msgstr "VoidBR-Menü (wie Rechtsklick)"
 msgid "Menus e dicas"
 msgstr "Menüs und Kurzinfos"
 
+msgid "Mestre (uma principal e uma pilha)"
+msgstr "Master (ein Hauptfenster und ein Stapel)"
+
 msgid "Mestre em cima"
 msgstr "Haupt oben"
 
@@ -1721,8 +1871,14 @@ msgstr "Fensteranordnung %s"
 msgid "Modo de janelas: %s"
 msgstr "Fensteranordnung: %s"
 
+msgid "Modo escuro"
+msgstr "Dunkler Modus"
+
 msgid "Modos de janelas"
 msgstr "Fensteranordnungen"
+
+msgid "Moldura"
+msgstr "Rahmen"
 
 msgid "Moldura e barra de título das janelas. Muda na hora, sem reiniciar a sessão. Com o Visual Mac ligado, a moldura é a dele."
 msgstr "Fensterrahmen und Titelleiste. Ändert sich sofort, ohne Sitzungsneustart. Bei aktivem Mac-Look wird dessen Rahmen verwendet."
@@ -1753,6 +1909,9 @@ msgstr "Kacheln"
 
 msgid "Mosaico (cortile)"
 msgstr "Kachelung (cortile)"
+
+msgid "Mosaico automático"
+msgstr "Automatische Kacheln"
 
 msgid "Mosaico com janelas do mesmo tamanho"
 msgstr "Raster aus gleich großen Fenstern"
@@ -1796,14 +1955,23 @@ msgstr "In /etc/locale.conf eingetragene Sprache anzeigen"
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "Zeigt die aus /etc/rc.conf gelesene Tastatur"
 
+msgid "Mostrar"
+msgstr "Anzeigen"
+
 msgid "Mostrar / esconder a janela oculta (scratchpad)"
 msgstr "Verstecktes Fenster ein-/ausblenden (Scratchpad)"
 
 msgid "Mostrar a área de trabalho"
 msgstr "Schreibtisch anzeigen"
 
+msgid "Mostrar o dock"
+msgstr "Dock anzeigen"
+
 msgid "Mostrar o nome ao trocar"
 msgstr "Namen beim Wechseln anzeigen"
+
+msgid "Mostrar o painel"
+msgstr "Leiste anzeigen"
 
 msgid "Mostrar ou ocultar a visão geral"
 msgstr "Übersicht ein- oder ausblenden"
@@ -1916,8 +2084,17 @@ msgstr "Fokus auf einen anderen Bildschirm verschieben"
 msgid "Mudo"
 msgstr "Stumm"
 
+msgid "Muito grande"
+msgstr "Sehr groß"
+
+msgid "Muito pequeno"
+msgstr "Sehr klein"
+
 msgid "Multimídia"
 msgstr "Multimedia"
+
+msgid "Médio"
+msgstr "Mittel"
 
 msgid "Mídia"
 msgstr "Multimedia"
@@ -1972,6 +2149,9 @@ msgstr "Oben (wird zum Hauptfenster)"
 
 msgid "Nomes"
 msgstr "Namen"
+
+msgid "Normais"
+msgstr "Normal"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "In bereits geöffneten Apps ändert sich der Mauszeiger bei der nächsten Anmeldung."
@@ -2096,6 +2276,9 @@ msgstr "Sonstiges"
 msgid "Outros idiomas do glibc também funcionam (lista completa em /etc/default/libc-locales)."
 msgstr "Andere glibc-Sprachen funktionieren auch (vollständige Liste in /etc/default/libc-locales)."
 
+msgid "Padrão"
+msgstr "Standard"
+
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s-Standard wiederhergestellt. Sicherung in %s"
 
@@ -2108,6 +2291,9 @@ msgstr "EFL-Standard (grau)"
 msgid "Padrão do Enlightenment"
 msgstr "Enlightenment-Standard"
 
+msgid "Padrão do KDE: – □ ✕ à direita"
+msgstr "KDE-Standard: – □ ✕ rechts"
+
 msgid "Padrão do Sway (azul acinzentado)"
 msgstr "Sway-Standard (graublau)"
 
@@ -2119,6 +2305,18 @@ msgstr "Standard wiederhergestellt. Sicherung in %s"
 
 msgid "Painel"
 msgstr "Leiste"
+
+msgid ""
+"Painel em cima, dock embaixo, botões e mosaico como vêm de fábrica.\n"
+"\n"
+"Nada é gravado até você clicar em ✅ Aplicar. O papel de parede não muda."
+msgstr ""
+"Leiste oben, Dock unten, Knöpfe und Kacheln wie ab Werk.\n"
+"\n"
+"Es wird nichts gespeichert, bevor Sie auf ✅ Anwenden klicken. Das Hintergrundbild bleibt."
+
+msgid "Painel flutuante"
+msgstr "Schwebende Leiste"
 
 msgid "Paleta de cores"
 msgstr "Farbpalette"
@@ -2152,6 +2350,9 @@ msgstr "Bilderordner"
 
 msgid "Pasta vazia não aparece. Para renomear uma pasta ou mover um app para dentro/fora dela, use a própria grade do GNOME."
 msgstr "Leere Ordner werden nicht angezeigt. Zum Umbenennen eines Ordners oder Verschieben einer App hinein/heraus das GNOME-Raster selbst verwenden."
+
+msgid "Pequeno"
+msgstr "Klein"
 
 msgid "Perfil %s gravado em %s"
 msgstr "Profil %s gespeichert in %s"
@@ -2330,6 +2531,9 @@ msgstr "Ergebnis (jede Erweiterung allein)"
 msgid "River original"
 msgstr "Original-River"
 
+msgid "Rolagem (colunas lado a lado)"
+msgstr "Scrollen (Spalten nebeneinander)"
+
 msgid "Rolagem do mouse: trocar o modo de janelas"
 msgstr "Mausrad: Anordnung wechseln"
 
@@ -2344,6 +2548,9 @@ msgstr "Über den Tabs scrollen"
 
 msgid "Roxo"
 msgstr "Lila"
+
+msgid "Rápidas"
+msgstr "Schnell"
 
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Ab- und wieder anmelden (oder neu starten), um die neue Sprache zu verwenden."
@@ -2402,6 +2609,9 @@ msgstr "Kein XKB_LAYOUT in /etc/rc.conf: die Sitzung nutzt ihre Standardtastatur
 msgid "Sem adaptador"
 msgstr "Kein Adapter"
 
+msgid "Sem barra de título"
+msgstr "Keine Titelleiste"
+
 msgid "Sem borda"
 msgstr "Ohne Rahmen"
 
@@ -2431,6 +2641,9 @@ msgstr "Immer in der Leiste"
 
 msgid "Sempre segue o mouse"
 msgstr "Folgt immer der Maus"
+
+msgid "Sempre visível"
+msgstr "Immer sichtbar"
 
 msgid "Senha"
 msgstr "Passwort"
@@ -2524,6 +2737,9 @@ msgstr "Nur der Name (Web)"
 
 msgid "Só para touchpads."
 msgstr "Nur für Touchpads."
+
+msgid "Só quando o app pedir"
+msgstr "Nur wenn die App es verlangt"
 
 msgid "TECLADO"
 msgstr "TASTATUR"
@@ -2775,6 +2991,9 @@ msgstr "Aufruf:"
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Aufruf: %s river|layout|papel|inatividade|barra|tudo|args"
 
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+msgstr "Aufruf: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
+
 msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
 msgstr "Aufruf: voidbr-cosmic-tweaks [--aba regiao]"
 
@@ -2795,6 +3014,12 @@ msgstr ""
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "Aufruf: voidbr-mango-tweaks [--aba regiao|login]"
 
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+msgstr "Aufruf: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba regiao]"
+msgstr "Aufruf: voidbr-plasma-tweaks [--aba regiao]"
+
 msgid ""
 "Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-river]"
@@ -2808,6 +3033,9 @@ msgid ""
 msgstr ""
 "Aufruf: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
+
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
+msgstr "Aufruf: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
 msgid "Uso: voidbr-umbriel-tweaks [--aba regiao]"
 msgstr "Aufruf: voidbr-umbriel-tweaks [--aba regiao]"
@@ -2965,6 +3193,9 @@ msgstr "WLAN, Kabel und VPN im Leisten-Gadget (E 0.28)"
 msgid "Xícara (tela sempre ligada)"
 msgstr "Tasse (Bildschirm immer an)"
 
+msgid "a barra com relógio, bandeja e menus"
+msgstr "die Leiste mit Uhr, Infobereich und Menüs"
+
 msgid "a barra some quando uma janela encosta nela"
 msgstr "die Leiste verschwindet, wenn ein Fenster sie berührt"
 
@@ -2992,11 +3223,20 @@ msgstr "Adapter und Geräte im Leisten-Gadget"
 msgid "ainda mais próximo da imagem"
 msgstr "noch näher am Bild"
 
+msgid "animações"
+msgstr "Animationen"
+
 msgid "aparência"
 msgstr "Erscheinungsbild"
 
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "Apps, Erweiterungen, Infobereich und Uhr getrennt (Design VoidBR-Tokyonight)"
+
+msgid "as janelas novas se encaixam lado a lado, sem se sobrepor"
+msgstr "neue Fenster ordnen sich nebeneinander an, ohne sich zu überlappen"
+
+msgid "atalho no dock"
+msgstr "Dock-Verknüpfung"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "Hinweis auf Aktualisierungen über PackageKit"
@@ -3007,11 +3247,17 @@ msgstr "Hinweis auf benutztes Mikrofon oder Bildschirm"
 msgid "barra"
 msgstr "Leiste"
 
+msgid "barra de título"
+msgstr "Titelleiste"
+
 msgid "barra única com apps, bandeja e relógio"
 msgstr "eine Leiste mit Apps, Infobereich und Uhr"
 
 msgid "bem colorido"
 msgstr "sehr bunt"
+
+msgid "borda"
+msgstr "Rahmen"
 
 msgid "botão direito"
 msgstr "rechte Maustaste"
@@ -3031,6 +3277,9 @@ msgstr "Suche nach Anwendungen, Dateien und Fenstern (Super+Leertaste)"
 msgid "calculadora, caracteres, relógios"
 msgstr "Rechner, Zeichen, Uhren"
 
+msgid "cantos"
+msgstr "Ecken"
+
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "lädt das Shell-Design (Inseln)"
 
@@ -3046,17 +3295,32 @@ msgstr "mit Ton"
 msgid "com uma imagem escolhida, o slideshow fica parado nela"
 msgstr "mit einem gewählten Bild bleibt die Diashow darauf stehen"
 
+msgid "como as janelas novas dividem a área de trabalho"
+msgstr "wie neue Fenster die Arbeitsfläche aufteilen"
+
 msgid "compositor do xfwm4"
 msgstr "xfwm4-Compositor"
 
 msgid "comprimento da barra"
 msgstr "Leistenlänge"
 
+msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
+msgstr "config.toml und noctalia.toml von VoidBR (Kopie in *.bak-voidbr)"
+
 msgid "cor de destaque"
 msgstr "Akzentfarbe"
 
 msgid "cores mais intensas"
 msgstr "intensivere Farben"
+
+msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
+msgstr "Farben, Plasma-Stil und Zeiger zusammen (wie unter Einstellungen › Globales Design)"
+
+msgid "densidade"
+msgstr "Dichte"
+
+msgid "desfoque"
+msgstr "Unschärfe"
 
 msgid "desligadas"
 msgstr "aus"
@@ -3075,6 +3339,9 @@ msgstr "aus: zurück zu den GNOME-Ordnern (System und Dienstprogramme)"
 
 msgid "destaque colorido, fundo neutro"
 msgstr "farbige Akzente, neutraler Hintergrund"
+
+msgid "dock"
+msgstr "Dock"
 
 msgid "dock embaixo, com a barra do GNOME no topo (Clássico)"
 msgstr "Dock unten, GNOME-Leiste oben (Klassisch)"
@@ -3136,8 +3403,17 @@ msgstr "Leiste ausblenden"
 msgid "esconder o dock"
 msgstr "Dock ausblenden"
 
+msgid "espaço entre janelas"
+msgstr "Abstand zwischen Fenstern"
+
+msgid "espaço entre os elementos dos apps do COSMIC"
+msgstr "Abstand zwischen den Elementen der COSMIC-Apps"
+
 msgid "estilo da barra"
 msgstr "Leistenstil"
+
+msgid "estilo global"
+msgstr "globales Design"
 
 msgid "extensões"
 msgstr "Erweiterungen"
@@ -3190,8 +3466,17 @@ msgstr "Fenster"
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "Fenster nebeneinander auf allen Arbeitsflächen; Super+Umschalt+Pfeile verschiebt, Super+F macht das Fenster schwebend, Super+S wechselt die Teilung"
 
+msgid "kwriteconfig6 não encontrado (pacote kconfig)."
+msgstr "kwriteconfig6 nicht gefunden (Paket kconfig)."
+
+msgid "lado dos botões"
+msgstr "Seite der Knöpfe"
+
 msgid "largura da barra"
 msgstr "Leistenbreite"
+
+msgid "layout"
+msgstr "Layout"
 
 msgid "layout Mac não encontrado em %s"
 msgstr "Mac-Layout nicht gefunden in %s"
@@ -3238,6 +3523,12 @@ msgstr "linke Hälfte"
 msgid "mistura tons inesperados"
 msgstr "mischt unerwartete Töne"
 
+msgid "modo escuro"
+msgstr "dunkler Modus"
+
+msgid "mosaico"
+msgstr "Kacheln"
+
 msgid "mosaico de janelas"
 msgstr "Fensterkacheln"
 
@@ -3280,6 +3571,9 @@ msgstr "zeigt nach der Anmeldung nicht die Übersicht (gilt ab der nächsten Anm
 msgid "o GNOME não respondeu (DisplayConfig)"
 msgstr "GNOME hat nicht geantwortet (DisplayConfig)"
 
+msgid "o Plasma não respondeu (plasmashell)"
+msgstr "Plasma hat nicht geantwortet (plasmashell)"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "wie bei Android, sanfte Töne"
 
@@ -3291,6 +3585,9 @@ msgstr "das Enlightenment-Modul „msgbus“ ist ausgeschaltet. Schalten Sie es 
 
 msgid "o módulo \"msgbus\" do Enlightenment está desligado. Ligue em Configurações → Módulos → Sistema → Message Bus e tente de novo."
 msgstr "das Enlightenment-Modul „msgbus“ ist ausgeschaltet. Schalten Sie es unter Einstellungen → Module → System → Message Bus ein und versuchen Sie es erneut."
+
+msgid "o painel fica solto da borda quando não há janela maximizada"
+msgstr "die Leiste löst sich vom Rand, wenn kein Fenster maximiert ist"
 
 msgid "opções"
 msgstr "Optionen"
@@ -3306,6 +3603,12 @@ msgstr "SDDM-Standard"
 
 msgid "padrão do sistema"
 msgstr "Systemstandard"
+
+msgid "painel"
+msgstr "Leiste"
+
+msgid "painel e dock"
+msgstr "Leiste und Dock"
 
 msgid "paleta"
 msgstr "Palette"
@@ -3539,6 +3842,9 @@ msgstr "— keines (Diashow) —"
 msgid "— o GNOME não informou (rodando fora do GNOME?) —"
 msgstr "— von GNOME nicht gemeldet (außerhalb von GNOME?) —"
 
+msgid "— o atual —"
+msgstr "— das aktuelle —"
+
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "„Erweiterungen einzeln messen“: bei jeder Anmeldung ist nur eine Erweiterung an. Ab- und wieder anmelden und erneut klicken, bis die Tabelle erscheint; am Ende kommen Ihre Erweiterungen von selbst zurück."
 
@@ -3565,6 +3871,9 @@ msgstr "ℹ️ Anmeldebildschirm: Hintergrundbild auswählen (oder die Option au
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR-Standard"
+
+msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
+msgstr "↩️ VoidBR-Standardwerte geladen. Mit ✅ Anwenden werden config.toml und noctalia.toml auf die von VoidBR zurückgesetzt (die aktuellen bleiben in *.bak-voidbr)."
 
 msgid "↩️ Valores padrão do VoidBR carregados. Clique em ✅ Aplicar."
 msgstr "↩️ VoidBR-Standardwerte geladen. Auf ✅ Anwenden klicken."
@@ -3595,6 +3904,9 @@ msgstr "⏳ Aktuelle Dateien werden in %s gesichert…"
 
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR-Konfiguration wird wiederhergestellt…"
+
+msgid "☀️ Breeze claro"
+msgstr "☀️ Breeze Hell"
 
 msgid "☀️ Claro"
 msgstr "☀️ Hell"
@@ -3785,6 +4097,12 @@ msgstr "🌐 Sprache anwenden"
 msgid "🌐 Idioma e região"
 msgstr "🌐 Sprache und Region"
 
+msgid "🌗 Breeze crepúsculo"
+msgstr "🌗 Breeze Dämmerung"
+
+msgid "🌙 Breeze escuro"
+msgstr "🌙 Breeze Dunkel"
+
 msgid "🌙 Escuro"
 msgstr "🌙 Dunkel"
 
@@ -3826,6 +4144,12 @@ msgstr "📂 Auswählen …"
 
 msgid "📄 Abrir log da sessão"
 msgstr "📄 Sitzungsprotokoll öffnen"
+
+msgid "📊 Painel"
+msgstr "📊 Leiste"
+
+msgid "📊 Painel e dock"
+msgstr "📊 Leiste und Dock"
 
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Standardprofil wird kopiert…"
@@ -3875,11 +4199,17 @@ msgstr "🔵 Blau"
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 Standard (Mac-Blau)"
 
+msgid "🔵 Padrão COSMIC"
+msgstr "🔵 COSMIC-Standard"
+
 msgid "🔵 Padrão Enlightenment"
 msgstr "🔵 Enlightenment-Standard"
 
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME-Standard"
+
+msgid "🔵 Padrão Plasma"
+msgstr "🔵 Plasma-Standard"
 
 msgid "🔵 Padrão River"
 msgstr "🔵 River-Standard"
@@ -3887,11 +4217,23 @@ msgstr "🔵 River-Standard"
 msgid "🔵 Padrão Sway"
 msgstr "🔵 Sway-Standard"
 
+msgid "🔵 Padrão Umbriel"
+msgstr "🔵 Umbriel-Standard"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 labwc-Standard"
 
+msgid "🔵 Valores padrão do COSMIC carregados. Clique em ✅ Aplicar."
+msgstr "🔵 COSMIC-Standardwerte geladen. Auf ✅ Anwenden klicken."
+
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 GNOME-Standardwerte geladen. Auf ✅ Anwenden klicken."
+
+msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Plasma-Standardwerte geladen. Auf ✅ Anwenden klicken."
+
+msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Umbriel-Standardwerte geladen. Auf ✅ Anwenden klicken."
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Zeitzone anwenden"
@@ -3919,6 +4261,9 @@ msgstr "🛠️ VoidBR GNOME Tweaks"
 
 msgid "🟠 Laranja"
 msgstr "🟠 Orange"
+
+msgid "🟠 Laranja (VoidBR)"
+msgstr "🟠 Orange (VoidBR)"
 
 msgid "🟡 Amarelo"
 msgstr "🟡 Gelb"
@@ -3955,6 +4300,9 @@ msgstr "🧭 Klassisches Aussehen geladen (GNOME-Leiste oben + Dash to Dock). Au
 
 msgid "🧱 Barra"
 msgstr "🧱 Leiste"
+
+msgid "🧱 Layout"
+msgstr "🧱 Layout"
 
 msgid "🩵 Azul"
 msgstr "🩵 Blau"
