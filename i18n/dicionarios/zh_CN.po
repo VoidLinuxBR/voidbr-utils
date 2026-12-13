@@ -58,6 +58,9 @@ msgstr "%s — 未安装"
 msgid "(nenhum tema encontrado)"
 msgstr "（未找到主题）"
 
+msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
+msgstr "-- 由 VoidBR Hyprland Tweaks 生成。请勿编辑：请使用该应用。"
+
 msgid "0 desliga o desfoque."
 msgstr "0 关闭模糊。"
 
@@ -136,11 +139,20 @@ msgstr "在窗口中打开主题，不会退出会话。关闭窗口即可返回
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "打开应用程序（fuzzel）"
 
+msgid "Abrir gerenciador de arquivos"
+msgstr "打开文件管理器"
+
 msgid "Abrir lançador de aplicativos"
 msgstr "打开应用启动器"
 
 msgid "Abrir na área de trabalho"
 msgstr "启动时显示桌面"
+
+msgid "Abrir o Brave"
+msgstr "打开 Brave"
+
+msgid "Abrir o Firefox"
+msgstr "打开 Firefox"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "打开 VoidBR Sway Tweaks"
@@ -214,6 +226,9 @@ msgstr ""
 "窗口、岛式栏、外观、\n"
 "壁纸、键盘和工作区。"
 
+msgid "Ajustes do VoidBR Hyprland (Tweaks)"
+msgstr "VoidBR Hyprland 调整（Tweaks）"
+
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
 "aparência, painel e dock,\n"
@@ -231,6 +246,15 @@ msgstr ""
 "VoidBR 的 COSMIC 调整：\n"
 "系统语言、键盘\n"
 "和时区。"
+
+msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"aparência, touchpad,\n"
+"idioma e tela de login."
+msgstr ""
+"VoidBR 的 Hyprland 调整：\n"
+"外观、触摸板、\n"
+"语言和登录界面。"
 
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
@@ -307,6 +331,9 @@ msgstr "切换列的主宽度"
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "切换列的主宽度（反向）"
 
+msgid "Alternar direção da divisão (dwindle)"
+msgstr "切换分割方向（dwindle）"
+
 msgid "Alternar entre as abas"
 msgstr "在标签页之间切换"
 
@@ -328,11 +355,17 @@ msgstr "切换焦点模式"
 msgid "Alternar modo flutuante"
 msgstr "切换浮动模式"
 
+msgid "Alternar modo pseudo (dwindle)"
+msgstr "切换伪平铺模式（dwindle）"
+
 msgid "Alternar o foco entre janelas flutuantes"
 msgstr "在浮动窗口之间切换焦点"
 
 msgid "Alternar para a janela anterior"
 msgstr "切换到上一个窗口"
+
+msgid "Alternar para a área de trabalho 1..10"
+msgstr "切换到工作区 1..10"
 
 msgid "Alternar para a área de trabalho de 1 a 9"
 msgstr "切换到工作区 1 到 9"
@@ -384,6 +417,9 @@ msgstr "外观、面板和程序坞、窗口、语言和地区"
 
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "外观、面板、窗口、语言和登录界面"
+
+msgid "Aparência, touchpad, idioma e tela de login"
+msgstr "外观、触摸板、语言和登录界面"
 
 msgid "Aparência…"
 msgstr "外观…"
@@ -457,6 +493,9 @@ msgstr "River 快捷键"
 msgid "Atalhos do Umbriel"
 msgstr "Umbriel 快捷键"
 
+msgid "Atalhos do VoidBR Hyprland"
+msgstr "VoidBR Hyprland 快捷键"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River 快捷键"
 
@@ -496,6 +535,9 @@ msgstr "开启或关闭快捷键抑制"
 msgid "Ativar/Desativar mudo"
 msgstr "静音/取消静音"
 
+msgid "Ativar/Desativar mudo do microfone"
+msgstr "麦克风静音/取消静音"
+
 msgid "Atraso para repetir a tecla"
 msgstr "按键重复延迟"
 
@@ -526,11 +568,23 @@ msgstr "放大字体（Ctrl +）"
 msgid "Aumentar a área principal"
 msgstr "扩大主区域"
 
+msgid "Aumentar altura"
+msgstr "增加高度"
+
 msgid "Aumentar brilho"
 msgstr "增加亮度"
 
+msgid "Aumentar brilho em 5%"
+msgstr "亮度增加 5%"
+
+msgid "Aumentar largura"
+msgstr "增加宽度"
+
 msgid "Aumentar volume"
 msgstr "增大音量"
+
+msgid "Aumentar volume em 5%"
+msgstr "音量增加 5%"
 
 msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
 msgstr "自动：有 3D 加速时（真机或带 virgl 的虚拟机）使用 picom，没有时使用 xfwm4。"
@@ -693,6 +747,9 @@ msgstr "按钮"
 
 msgid "Botões da janela"
 msgstr "窗口按钮"
+
+msgid "Branco (padrão do Hyprland)"
+msgstr "白色（Hyprland 默认）"
 
 msgid "Brilho da tela"
 msgstr "屏幕亮度"
@@ -895,6 +952,9 @@ msgstr "设置"
 msgid "Controle de música"
 msgstr "音乐控制"
 
+msgid "Cor da borda"
+msgstr "边框颜色"
+
 msgid "Cor da janela em foco"
 msgstr "当前窗口颜色"
 
@@ -955,6 +1015,9 @@ msgstr "未连接"
 msgid "Desenvolvimento"
 msgstr "开发"
 
+msgid "Desfoque"
+msgstr "模糊"
+
 msgid "Desfoque (blur)"
 msgstr "模糊（blur）"
 
@@ -994,11 +1057,23 @@ msgstr "缩小字体（Ctrl -）"
 msgid "Diminuir a área principal"
 msgstr "缩小主区域"
 
+msgid "Diminuir altura"
+msgstr "减小高度"
+
 msgid "Diminuir brilho"
 msgstr "降低亮度"
 
+msgid "Diminuir brilho em 5%"
+msgstr "亮度降低 5%"
+
+msgid "Diminuir largura"
+msgstr "减小宽度"
+
 msgid "Diminuir volume"
 msgstr "减小音量"
+
+msgid "Diminuir volume em 5%"
+msgstr "音量降低 5%"
 
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "动态（适应内容）"
@@ -1112,6 +1187,9 @@ msgstr "注销"
 msgid "Encerrar sessão"
 msgstr "注销"
 
+msgid "Encerrar sessão do Hyprland"
+msgstr "退出 Hyprland 会话"
+
 msgid "Encerrar sessão do Sway"
 msgstr "结束 Sway 会话"
 
@@ -1180,6 +1258,9 @@ msgstr "办公"
 
 msgid "Espaço"
 msgstr "空格"
+
+msgid "Espaço até a borda da tela"
+msgstr "到屏幕边缘的间距"
 
 msgid "Espaço até as bordas"
 msgstr "到边缘的间距"
@@ -1264,6 +1345,9 @@ msgstr "运行..."
 
 msgid "Exibir scratchpad"
 msgstr "显示暂存区"
+
+msgid "Exibir/Ocultar área de trabalho especial 'magic'"
+msgstr "显示/隐藏特殊工作区 'magic'"
 
 msgid "Expressivo"
 msgstr "富有表现力"
@@ -1588,6 +1672,9 @@ msgstr "间隔"
 msgid "Invisível (só os ícones)"
 msgstr "隐形（仅图标）"
 
+msgid "Ir para a próxima área de trabalho existente"
+msgstr "转到下一个已有工作区"
+
 msgid "Ir para a tag (área de trabalho)"
 msgstr "转到标签（工作区）"
 
@@ -1599,6 +1686,9 @@ msgstr "前往工作区"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "前往工作区 %s（空）"
+
+msgid "Ir para a área de trabalho existente anterior"
+msgstr "转到上一个已有工作区"
 
 msgid "Janela anterior"
 msgstr "上一个窗口"
@@ -1786,6 +1876,9 @@ msgstr "最大化 / 还原窗口"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "将窗口最大化到边缘"
+
+msgid "Maximizar/Restaurar janela"
+msgstr "最大化/还原窗口"
 
 msgid "Memória"
 msgstr "内存"
@@ -2054,8 +2147,14 @@ msgstr "窗口左移"
 msgid "Mover janela para a área de trabalho"
 msgstr "将窗口移到工作区"
 
+msgid "Mover janela para a área de trabalho 1..10"
+msgstr "将窗口移到工作区 1..10"
+
 msgid "Mover janela para a área de trabalho de 1 a 9"
 msgstr "将窗口移到工作区 1 到 9"
+
+msgid "Mover janela para a área de trabalho especial 'magic'"
+msgstr "将窗口移到特殊工作区 'magic'"
 
 msgid "Mover janela para a área temporária"
 msgstr "将窗口移到暂存区"
@@ -2240,6 +2339,9 @@ msgstr "rc.xml 将恢复为 labwc 原版：labwc 自己的快捷键、主题和�
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway 拒绝了该配置，未做任何更改：\n"
 
+msgid "O teclado vem do sistema: troque na aba 🌐 Idioma e região."
+msgstr "键盘由系统设置：请在 🌐 语言和地区 标签页中更改。"
+
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "主题 %s 不存在。可用主题：%s"
 
@@ -2369,6 +2471,9 @@ msgstr "配置文件已恢复：%s（下次登录时生效）"
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "允许分数缩放（125%、150%…）"
 
+msgid "Pesquisar aplicativos"
+msgstr "搜索应用程序"
+
 msgid "Pesquisar atalho de teclado..."
 msgstr "搜索键盘快捷键..."
 
@@ -2466,6 +2571,9 @@ msgid "Rede (NetworkManager)"
 msgstr "网络（NetworkManager）"
 
 msgid "Redimensionamento"
+msgstr "调整大小"
+
+msgid "Redimensionar"
 msgstr "调整大小"
 
 msgid "Redimensionar a janela (arrastar)"
@@ -2704,6 +2812,9 @@ msgstr "与窗口间距叠加。"
 
 msgid "Sombra embaixo das janelas flutuantes."
 msgstr "浮动窗口下方的阴影。"
+
+msgid "Sombra nas janelas"
+msgstr "窗口阴影"
 
 msgid "Sombras"
 msgstr "阴影"
@@ -3004,6 +3115,9 @@ msgstr ""
 "用法：voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+msgstr "用法：voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
@@ -3112,6 +3226,9 @@ msgstr "概览"
 msgid "VoidBR"
 msgstr "VoidBR"
 
+msgid "VoidBR (degradê ciano e verde)"
+msgstr "VoidBR（青色和绿色渐变）"
+
 msgid "VoidBR (padrão)"
 msgstr "VoidBR（默认）"
 
@@ -3199,6 +3316,9 @@ msgstr "包含时钟、托盘和菜单的栏"
 msgid "a barra some quando uma janela encosta nela"
 msgstr "有窗口碰到时栏会隐藏"
 
+msgid "a borda da janela em foco"
+msgstr "焦点窗口的边框"
+
 msgid "a mesma de Configurações › Aparência"
 msgstr "与 设置 › 外观 相同"
 
@@ -3237,6 +3357,9 @@ msgstr "新窗口并排排列，不会重叠"
 
 msgid "atalho no dock"
 msgstr "程序坞快捷方式"
+
+msgid "atrás de janelas transparentes, da barra e dos menus"
+msgstr "透明窗口、栏和菜单的背后"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "通过 PackageKit 提示更新"
@@ -3306,6 +3429,9 @@ msgstr "栏长度"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR 的 config.toml 和 noctalia.toml（副本在 *.bak-voidbr）"
+
+msgid "cor da borda"
+msgstr "边框颜色"
 
 msgid "cor de destaque"
 msgstr "强调色"
@@ -3402,6 +3528,9 @@ msgstr "隐藏栏"
 
 msgid "esconder o dock"
 msgstr "隐藏程序坞"
+
+msgid "espaço até a borda da tela"
+msgstr "到屏幕边缘的间距"
 
 msgid "espaço entre janelas"
 msgstr "窗口间距"
@@ -3574,6 +3703,9 @@ msgstr "GNOME 没有响应（DisplayConfig）"
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma 没有响应（plasmashell）"
 
+msgid "o conteúdo acompanha o dedo, como no celular"
+msgstr "内容随手指移动，像手机一样"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "与 Android 相同，柔和色调"
 
@@ -3655,6 +3787,9 @@ msgstr "两行时钟，登录时不显示概览"
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "重新排列网格：先按上面的顺序放类别，其他应用按字母顺序排在后面"
 
+msgid "rolagem natural"
+msgstr "自然滚动"
+
 msgid "segue as cores reais do wallpaper"
 msgstr "沿用壁纸的真实颜色"
 
@@ -3685,6 +3820,9 @@ msgstr "会话开始："
 
 msgid "sino da central (Super+N)"
 msgstr "通知中心铃铛（Super+N）"
+
+msgid "sombra"
+msgstr "阴影"
 
 msgid "somente tons de cinza"
 msgstr "仅灰度"
@@ -3731,11 +3869,17 @@ msgstr "终端、设置、监视器"
 msgid "toda a tela"
 msgstr "全屏"
 
+msgid "toque para clicar"
+msgstr "轻触点击"
+
 msgid "total: %.1f s"
 msgstr "总计：%.1f 秒"
 
 msgid "touchpad"
 msgstr "触摸板"
+
+msgid "um toque leve no touchpad vale como clique"
+msgstr "轻触触摸板即视为点击"
 
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "用法：%s {on|off|toggle|status|reset|start}"
@@ -3772,6 +3916,9 @@ msgstr "左侧（Mac 风格）"
 
 msgid "Área %d de %d"
 msgstr "工作区 %d / %d"
+
+msgid "Área de Trabalho Especial"
+msgstr "特殊工作区"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "上一个 / 下一个工作区"
@@ -3886,6 +4033,9 @@ msgstr "⌨️ 键盘和触摸板"
 
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ 键盘、鼠标和快捷键"
+
+msgid "⌨️ Touchpad"
+msgstr "⌨️ 触摸板"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 诊断"
@@ -4208,6 +4358,9 @@ msgstr "🔵 Enlightenment 默认"
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME 默认"
 
+msgid "🔵 Padrão Hyprland"
+msgstr "🔵 Hyprland 默认"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Plasma 默认"
 
@@ -4228,6 +4381,9 @@ msgstr "🔵 已载入 COSMIC 默认值。请点击 ✅ 应用。"
 
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 已载入 GNOME 默认值。请点击 ✅ 应用。"
+
+msgid "🔵 Valores padrão do Hyprland carregados. Clique em ✅ Aplicar."
+msgstr "🔵 已载入 Hyprland 默认值。请点击 ✅ 应用。"
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 已载入 Plasma 默认值。请点击 ✅ 应用。"

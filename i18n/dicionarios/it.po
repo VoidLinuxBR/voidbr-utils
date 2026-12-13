@@ -58,6 +58,9 @@ msgstr "%s — non installata"
 msgid "(nenhum tema encontrado)"
 msgstr "(nessun tema trovato)"
 
+msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
+msgstr "-- Generato da VoidBR Hyprland Tweaks. Non modificare: usa l'app."
+
 msgid "0 desliga o desfoque."
 msgstr "0 disattiva la sfocatura."
 
@@ -136,11 +139,20 @@ msgstr "Apre il tema in una finestra, senza uscire dalla sessione. Chiudi la fin
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "Apri le applicazioni (fuzzel)"
 
+msgid "Abrir gerenciador de arquivos"
+msgstr "Apri il gestore di file"
+
 msgid "Abrir lançador de aplicativos"
 msgstr "Apri il lanciatore di applicazioni"
 
 msgid "Abrir na área de trabalho"
 msgstr "Apri sul desktop"
+
+msgid "Abrir o Brave"
+msgstr "Apri Brave"
+
+msgid "Abrir o Firefox"
+msgstr "Apri Firefox"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Apri VoidBR Sway Tweaks"
@@ -214,6 +226,9 @@ msgstr ""
 "finestre, barra a isola, aspetto,\n"
 "sfondo, tastiera e aree di lavoro."
 
+msgid "Ajustes do VoidBR Hyprland (Tweaks)"
+msgstr "Regolazioni di VoidBR Hyprland (Tweaks)"
+
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
 "aparência, painel e dock,\n"
@@ -231,6 +246,15 @@ msgstr ""
 "Regolazioni di VoidBR per COSMIC:\n"
 "lingua, tastiera e fuso orario\n"
 "del sistema."
+
+msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"aparência, touchpad,\n"
+"idioma e tela de login."
+msgstr ""
+"Regolazioni di VoidBR per Hyprland:\n"
+"aspetto, touchpad,\n"
+"lingua e schermata di accesso."
 
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
@@ -307,6 +331,9 @@ msgstr "Alterna la larghezza principale della colonna"
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "Alterna la larghezza principale della colonna (inverso)"
 
+msgid "Alternar direção da divisão (dwindle)"
+msgstr "Cambia direzione della divisione (dwindle)"
+
 msgid "Alternar entre as abas"
 msgstr "Passa da una scheda all'altra"
 
@@ -328,11 +355,17 @@ msgstr "Cambia la modalità focus"
 msgid "Alternar modo flutuante"
 msgstr "Attiva/disattiva modalità flottante"
 
+msgid "Alternar modo pseudo (dwindle)"
+msgstr "Attiva/disattiva modalità pseudo (dwindle)"
+
 msgid "Alternar o foco entre janelas flutuantes"
 msgstr "Alterna il focus tra le finestre fluttuanti"
 
 msgid "Alternar para a janela anterior"
 msgstr "Passa alla finestra precedente"
+
+msgid "Alternar para a área de trabalho 1..10"
+msgstr "Passa all'area di lavoro 1..10"
 
 msgid "Alternar para a área de trabalho de 1 a 9"
 msgstr "Passa all'area di lavoro da 1 a 9"
@@ -384,6 +417,9 @@ msgstr "Aspetto, pannello e dock, finestre, lingua e regione"
 
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "Aspetto, pannello, finestre, lingua e schermata di accesso"
+
+msgid "Aparência, touchpad, idioma e tela de login"
+msgstr "Aspetto, touchpad, lingua e schermata di accesso"
 
 msgid "Aparência…"
 msgstr "Aspetto…"
@@ -457,6 +493,9 @@ msgstr "Scorciatoie di River"
 msgid "Atalhos do Umbriel"
 msgstr "Scorciatoie di Umbriel"
 
+msgid "Atalhos do VoidBR Hyprland"
+msgstr "Scorciatoie di VoidBR Hyprland"
+
 msgid "Atalhos do VoidBR River"
 msgstr "Scorciatoie di VoidBR River"
 
@@ -496,6 +535,9 @@ msgstr "Attiva o disattiva l'inibizione delle scorciatoie"
 msgid "Ativar/Desativar mudo"
 msgstr "Attiva/disattiva muto"
 
+msgid "Ativar/Desativar mudo do microfone"
+msgstr "Disattiva/Riattiva microfono"
+
 msgid "Atraso para repetir a tecla"
 msgstr "Ritardo di ripetizione dei tasti"
 
@@ -526,11 +568,23 @@ msgstr "Ingrandisci il carattere (Ctrl +)"
 msgid "Aumentar a área principal"
 msgstr "Ingrandisci l'area principale"
 
+msgid "Aumentar altura"
+msgstr "Aumenta altezza"
+
 msgid "Aumentar brilho"
 msgstr "Aumenta la luminosità"
 
+msgid "Aumentar brilho em 5%"
+msgstr "Aumenta la luminosità del 5%"
+
+msgid "Aumentar largura"
+msgstr "Aumenta larghezza"
+
 msgid "Aumentar volume"
 msgstr "Alza il volume"
+
+msgid "Aumentar volume em 5%"
+msgstr "Alza il volume del 5%"
 
 msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
 msgstr "Automatico: usa picom quando c'è accelerazione 3D (macchina reale o VM con virgl) e xfwm4 quando non c'è."
@@ -693,6 +747,9 @@ msgstr "Pulsanti"
 
 msgid "Botões da janela"
 msgstr "Pulsanti della finestra"
+
+msgid "Branco (padrão do Hyprland)"
+msgstr "Bianco (predefinito di Hyprland)"
 
 msgid "Brilho da tela"
 msgstr "Luminosità dello schermo"
@@ -895,6 +952,9 @@ msgstr "Impostazioni"
 msgid "Controle de música"
 msgstr "Controllo della musica"
 
+msgid "Cor da borda"
+msgstr "Colore del bordo"
+
 msgid "Cor da janela em foco"
 msgstr "Colore della finestra attiva"
 
@@ -955,6 +1015,9 @@ msgstr "Disconnessa"
 msgid "Desenvolvimento"
 msgstr "Sviluppo"
 
+msgid "Desfoque"
+msgstr "Sfocatura"
+
 msgid "Desfoque (blur)"
 msgstr "Sfocatura (blur)"
 
@@ -994,11 +1057,23 @@ msgstr "Riduci il carattere (Ctrl -)"
 msgid "Diminuir a área principal"
 msgstr "Riduci l'area principale"
 
+msgid "Diminuir altura"
+msgstr "Riduci altezza"
+
 msgid "Diminuir brilho"
 msgstr "Diminuisci la luminosità"
 
+msgid "Diminuir brilho em 5%"
+msgstr "Riduci la luminosità del 5%"
+
+msgid "Diminuir largura"
+msgstr "Riduci larghezza"
+
 msgid "Diminuir volume"
 msgstr "Abbassa il volume"
+
+msgid "Diminuir volume em 5%"
+msgstr "Abbassa il volume del 5%"
 
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "Dinamico (in base al contenuto)"
@@ -1112,6 +1187,9 @@ msgstr "Esci dalla sessione"
 msgid "Encerrar sessão"
 msgstr "Esci dalla sessione"
 
+msgid "Encerrar sessão do Hyprland"
+msgstr "Termina la sessione di Hyprland"
+
 msgid "Encerrar sessão do Sway"
 msgstr "Termina la sessione di Sway"
 
@@ -1180,6 +1258,9 @@ msgstr "Ufficio"
 
 msgid "Espaço"
 msgstr "Spazio"
+
+msgid "Espaço até a borda da tela"
+msgstr "Spazio fino al bordo dello schermo"
 
 msgid "Espaço até as bordas"
 msgstr "Spazio fino ai bordi"
@@ -1264,6 +1345,9 @@ msgstr "Esegui..."
 
 msgid "Exibir scratchpad"
 msgstr "Mostra lo scratchpad"
+
+msgid "Exibir/Ocultar área de trabalho especial 'magic'"
+msgstr "Mostra/Nascondi l'area di lavoro speciale 'magic'"
 
 msgid "Expressivo"
 msgstr "Espressivo"
@@ -1588,6 +1672,9 @@ msgstr "Intervallo"
 msgid "Invisível (só os ícones)"
 msgstr "Invisibile (solo le icone)"
 
+msgid "Ir para a próxima área de trabalho existente"
+msgstr "Vai all'area di lavoro esistente successiva"
+
 msgid "Ir para a tag (área de trabalho)"
 msgstr "Vai al tag (area di lavoro)"
 
@@ -1599,6 +1686,9 @@ msgstr "Vai all'area di lavoro"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "Vai all'area di lavoro %s (vuota)"
+
+msgid "Ir para a área de trabalho existente anterior"
+msgstr "Vai all'area di lavoro esistente precedente"
 
 msgid "Janela anterior"
 msgstr "Finestra precedente"
@@ -1786,6 +1876,9 @@ msgstr "Massimizza / ripristina la finestra"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "Massimizza la finestra fino ai bordi"
+
+msgid "Maximizar/Restaurar janela"
+msgstr "Massimizza/Ripristina finestra"
 
 msgid "Memória"
 msgstr "Memoria"
@@ -2054,8 +2147,14 @@ msgstr "Sposta la finestra a sinistra"
 msgid "Mover janela para a área de trabalho"
 msgstr "Sposta la finestra nell'area di lavoro"
 
+msgid "Mover janela para a área de trabalho 1..10"
+msgstr "Sposta la finestra nell'area di lavoro 1..10"
+
 msgid "Mover janela para a área de trabalho de 1 a 9"
 msgstr "Sposta la finestra nell'area di lavoro da 1 a 9"
+
+msgid "Mover janela para a área de trabalho especial 'magic'"
+msgstr "Sposta la finestra nell'area di lavoro speciale 'magic'"
 
 msgid "Mover janela para a área temporária"
 msgstr "Sposta la finestra nell'area temporanea"
@@ -2240,6 +2339,9 @@ msgstr "Il rc.xml torna a quello originale di labwc: scorciatoie, tema e menu di
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway ha rifiutato la configurazione e non è stato cambiato nulla:\n"
 
+msgid "O teclado vem do sistema: troque na aba 🌐 Idioma e região."
+msgstr "La tastiera viene dal sistema: cambiala nella scheda 🌐 Lingua e regione."
+
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "Il tema %s non esiste. Temi disponibili: %s"
 
@@ -2369,6 +2471,9 @@ msgstr "Profilo ripristinato: %s (vale dal prossimo accesso)"
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "Consenti scale frazionarie (125%, 150%…)"
 
+msgid "Pesquisar aplicativos"
+msgstr "Cerca applicazioni"
+
 msgid "Pesquisar atalho de teclado..."
 msgstr "Cerca scorciatoia da tastiera..."
 
@@ -2467,6 +2572,9 @@ msgstr "Rete (NetworkManager)"
 
 msgid "Redimensionamento"
 msgstr "Ridimensionamento"
+
+msgid "Redimensionar"
+msgstr "Ridimensiona"
 
 msgid "Redimensionar a janela (arrastar)"
 msgstr "Ridimensiona la finestra (trascina)"
@@ -2704,6 +2812,9 @@ msgstr "Si somma allo spazio tra le finestre."
 
 msgid "Sombra embaixo das janelas flutuantes."
 msgstr "Ombra sotto le finestre fluttuanti."
+
+msgid "Sombra nas janelas"
+msgstr "Ombra delle finestre"
 
 msgid "Sombras"
 msgstr "Ombre"
@@ -3004,6 +3115,9 @@ msgstr ""
 "Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+msgstr "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
@@ -3112,6 +3226,9 @@ msgstr "Panoramica"
 msgid "VoidBR"
 msgstr "VoidBR"
 
+msgid "VoidBR (degradê ciano e verde)"
+msgstr "VoidBR (sfumatura ciano e verde)"
+
 msgid "VoidBR (padrão)"
 msgstr "VoidBR (predefinito)"
 
@@ -3199,6 +3316,9 @@ msgstr "la barra con orologio, area di notifica e menu"
 msgid "a barra some quando uma janela encosta nela"
 msgstr "la barra si nasconde quando una finestra la tocca"
 
+msgid "a borda da janela em foco"
+msgstr "il bordo della finestra in primo piano"
+
 msgid "a mesma de Configurações › Aparência"
 msgstr "la stessa di Impostazioni › Aspetto"
 
@@ -3237,6 +3357,9 @@ msgstr "le nuove finestre si affiancano, senza sovrapporsi"
 
 msgid "atalho no dock"
 msgstr "collegamento nel dock"
+
+msgid "atrás de janelas transparentes, da barra e dos menus"
+msgstr "dietro finestre trasparenti, la barra e i menu"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "avviso di aggiornamenti tramite PackageKit"
@@ -3306,6 +3429,9 @@ msgstr "lunghezza della barra"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "config.toml e noctalia.toml di VoidBR (copia in *.bak-voidbr)"
+
+msgid "cor da borda"
+msgstr "colore del bordo"
 
 msgid "cor de destaque"
 msgstr "colore di risalto"
@@ -3402,6 +3528,9 @@ msgstr "nascondi la barra"
 
 msgid "esconder o dock"
 msgstr "nascondi il dock"
+
+msgid "espaço até a borda da tela"
+msgstr "spazio fino al bordo dello schermo"
 
 msgid "espaço entre janelas"
 msgstr "spazio tra le finestre"
@@ -3574,6 +3703,9 @@ msgstr "GNOME non ha risposto (DisplayConfig)"
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma non ha risposto (plasmashell)"
 
+msgid "o conteúdo acompanha o dedo, como no celular"
+msgstr "il contenuto segue il dito, come sul telefono"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "come Android, toni tenui"
 
@@ -3655,6 +3787,9 @@ msgstr "orologio su 2 righe e accesso senza Panoramica"
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "riorganizza la griglia: prima le categorie, nell'ordine sopra, poi le altre app in ordine alfabetico"
 
+msgid "rolagem natural"
+msgstr "scorrimento naturale"
+
 msgid "segue as cores reais do wallpaper"
 msgstr "segue i colori reali dello sfondo"
 
@@ -3685,6 +3820,9 @@ msgstr "sessione avviata:"
 
 msgid "sino da central (Super+N)"
 msgstr "campanella del centro (Super+N)"
+
+msgid "sombra"
+msgstr "ombra"
 
 msgid "somente tons de cinza"
 msgstr "solo toni di grigio"
@@ -3731,11 +3869,17 @@ msgstr "terminale, impostazioni, monitor"
 msgid "toda a tela"
 msgstr "intero schermo"
 
+msgid "toque para clicar"
+msgstr "tocco per clic"
+
 msgid "total: %.1f s"
 msgstr "totale: %.1f s"
 
 msgid "touchpad"
 msgstr "touchpad"
+
+msgid "um toque leve no touchpad vale como clique"
+msgstr "un tocco leggero sul touchpad vale come clic"
 
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "uso: %s {on|off|toggle|status|reset|start}"
@@ -3772,6 +3916,9 @@ msgstr "A sinistra (stile Mac)"
 
 msgid "Área %d de %d"
 msgstr "Area %d di %d"
+
+msgid "Área de Trabalho Especial"
+msgstr "Area di lavoro speciale"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "Area di lavoro precedente / successiva"
@@ -3886,6 +4033,9 @@ msgstr "⌨️ Tastiera e touchpad"
 
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ Tastiera, mouse e scorciatoie"
+
+msgid "⌨️ Touchpad"
+msgstr "⌨️ Touchpad"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ Diagnostica"
@@ -4208,6 +4358,9 @@ msgstr "🔵 Predefinito di Enlightenment"
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 Predefinito di GNOME"
 
+msgid "🔵 Padrão Hyprland"
+msgstr "🔵 Predefinito di Hyprland"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Predefinito di Plasma"
 
@@ -4228,6 +4381,9 @@ msgstr "🔵 Valori predefiniti di COSMIC caricati. Fai clic su ✅ Applica."
 
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Valori predefiniti di GNOME caricati. Fai clic su ✅ Applica."
+
+msgid "🔵 Valores padrão do Hyprland carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Valori predefiniti di Hyprland caricati. Fai clic su ✅ Applica."
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Valori predefiniti di Plasma caricati. Fai clic su ✅ Applica."

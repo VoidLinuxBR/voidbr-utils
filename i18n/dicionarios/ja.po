@@ -58,6 +58,9 @@ msgstr "%s — 未インストール"
 msgid "(nenhum tema encontrado)"
 msgstr "（テーマが見つかりません）"
 
+msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
+msgstr "-- VoidBR Hyprland Tweaks が生成。編集せずアプリを使ってください。"
+
 msgid "0 desliga o desfoque."
 msgstr "0 でぼかしをオフにします。"
 
@@ -136,11 +139,20 @@ msgstr "セッションを終了せずにテーマをウィンドウで開きま
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "アプリケーションを開く（fuzzel）"
 
+msgid "Abrir gerenciador de arquivos"
+msgstr "ファイルマネージャーを開く"
+
 msgid "Abrir lançador de aplicativos"
 msgstr "アプリケーションランチャーを開く"
 
 msgid "Abrir na área de trabalho"
 msgstr "デスクトップで開始"
+
+msgid "Abrir o Brave"
+msgstr "Brave を開く"
+
+msgid "Abrir o Firefox"
+msgstr "Firefox を開く"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks を開く"
@@ -214,6 +226,9 @@ msgstr ""
 "ウィンドウ・アイランドバー・外観・\n"
 "壁紙・キーボード・ワークスペース。"
 
+msgid "Ajustes do VoidBR Hyprland (Tweaks)"
+msgstr "VoidBR Hyprland の調整（Tweaks）"
+
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
 "aparência, painel e dock,\n"
@@ -231,6 +246,15 @@ msgstr ""
 "COSMIC 向けの VoidBR の調整:\n"
 "システムの言語・キーボード・\n"
 "タイムゾーン。"
+
+msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"aparência, touchpad,\n"
+"idioma e tela de login."
+msgstr ""
+"Hyprland 向けの VoidBR の調整:\n"
+"外観、タッチパッド、\n"
+"言語とログイン画面。"
 
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
@@ -307,6 +331,9 @@ msgstr "列の基本幅を切り替え"
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "列の基本幅を切り替え（逆順）"
 
+msgid "Alternar direção da divisão (dwindle)"
+msgstr "分割方向の切り替え（dwindle）"
+
 msgid "Alternar entre as abas"
 msgstr "タブを切り替え"
 
@@ -328,11 +355,17 @@ msgstr "フォーカスモードを切り替え"
 msgid "Alternar modo flutuante"
 msgstr "フローティング表示の切り替え"
 
+msgid "Alternar modo pseudo (dwindle)"
+msgstr "疑似モードの切り替え（dwindle）"
+
 msgid "Alternar o foco entre janelas flutuantes"
 msgstr "フローティングウィンドウ間でフォーカスを切り替え"
 
 msgid "Alternar para a janela anterior"
 msgstr "前のウィンドウに切り替え"
+
+msgid "Alternar para a área de trabalho 1..10"
+msgstr "ワークスペース 1..10 に切り替え"
 
 msgid "Alternar para a área de trabalho de 1 a 9"
 msgstr "ワークスペース 1〜9 へ切り替え"
@@ -384,6 +417,9 @@ msgstr "外観、パネルとドック、ウィンドウ、言語と地域"
 
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "外観、パネル、ウィンドウ、言語、ログイン画面"
+
+msgid "Aparência, touchpad, idioma e tela de login"
+msgstr "外観、タッチパッド、言語、ログイン画面"
 
 msgid "Aparência…"
 msgstr "外観…"
@@ -457,6 +493,9 @@ msgstr "River のショートカット"
 msgid "Atalhos do Umbriel"
 msgstr "Umbriel のショートカット"
 
+msgid "Atalhos do VoidBR Hyprland"
+msgstr "VoidBR Hyprland のショートカット"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River のショートカット"
 
@@ -496,6 +535,9 @@ msgstr "ショートカット無効化のオン / オフ"
 msgid "Ativar/Desativar mudo"
 msgstr "ミュートの切り替え"
 
+msgid "Ativar/Desativar mudo do microfone"
+msgstr "マイクのミュート切り替え"
+
 msgid "Atraso para repetir a tecla"
 msgstr "キーリピートまでの時間"
 
@@ -526,11 +568,23 @@ msgstr "文字を大きく (Ctrl +)"
 msgid "Aumentar a área principal"
 msgstr "メイン領域を広げる"
 
+msgid "Aumentar altura"
+msgstr "高さを伸ばす"
+
 msgid "Aumentar brilho"
 msgstr "明るさを上げる"
 
+msgid "Aumentar brilho em 5%"
+msgstr "明るさを 5% 上げる"
+
+msgid "Aumentar largura"
+msgstr "幅を広げる"
+
 msgid "Aumentar volume"
 msgstr "音量を上げる"
+
+msgid "Aumentar volume em 5%"
+msgstr "音量を 5% 上げる"
 
 msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
 msgstr "自動: 3D アクセラレーションがあるとき（実機または virgl 付き VM）は picom、ないときは xfwm4 を使います。"
@@ -693,6 +747,9 @@ msgstr "ボタン"
 
 msgid "Botões da janela"
 msgstr "ウィンドウのボタン"
+
+msgid "Branco (padrão do Hyprland)"
+msgstr "白（Hyprland の既定）"
 
 msgid "Brilho da tela"
 msgstr "画面の明るさ"
@@ -895,6 +952,9 @@ msgstr "設定"
 msgid "Controle de música"
 msgstr "音楽コントロール"
 
+msgid "Cor da borda"
+msgstr "枠の色"
+
 msgid "Cor da janela em foco"
 msgstr "フォーカス中のウィンドウの色"
 
@@ -955,6 +1015,9 @@ msgstr "未接続"
 msgid "Desenvolvimento"
 msgstr "開発"
 
+msgid "Desfoque"
+msgstr "ぼかし"
+
 msgid "Desfoque (blur)"
 msgstr "ぼかし（blur）"
 
@@ -994,11 +1057,23 @@ msgstr "文字を小さく (Ctrl -)"
 msgid "Diminuir a área principal"
 msgstr "メイン領域を狭める"
 
+msgid "Diminuir altura"
+msgstr "高さを縮める"
+
 msgid "Diminuir brilho"
 msgstr "明るさを下げる"
 
+msgid "Diminuir brilho em 5%"
+msgstr "明るさを 5% 下げる"
+
+msgid "Diminuir largura"
+msgstr "幅を狭める"
+
 msgid "Diminuir volume"
 msgstr "音量を下げる"
+
+msgid "Diminuir volume em 5%"
+msgstr "音量を 5% 下げる"
 
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "可変（内容に合わせる）"
@@ -1112,6 +1187,9 @@ msgstr "ログアウト"
 msgid "Encerrar sessão"
 msgstr "ログアウト"
 
+msgid "Encerrar sessão do Hyprland"
+msgstr "Hyprland セッションを終了"
+
 msgid "Encerrar sessão do Sway"
 msgstr "Sway のセッションを終了"
 
@@ -1180,6 +1258,9 @@ msgstr "オフィス"
 
 msgid "Espaço"
 msgstr "Space"
+
+msgid "Espaço até a borda da tela"
+msgstr "画面端までの間隔"
 
 msgid "Espaço até as bordas"
 msgstr "端までの隙間"
@@ -1264,6 +1345,9 @@ msgstr "実行..."
 
 msgid "Exibir scratchpad"
 msgstr "スクラッチパッドを表示"
+
+msgid "Exibir/Ocultar área de trabalho especial 'magic'"
+msgstr "特殊ワークスペース 'magic' の表示/非表示"
 
 msgid "Expressivo"
 msgstr "表現豊か"
@@ -1588,6 +1672,9 @@ msgstr "間隔"
 msgid "Invisível (só os ícones)"
 msgstr "非表示（アイコンのみ）"
 
+msgid "Ir para a próxima área de trabalho existente"
+msgstr "次の既存ワークスペースへ"
+
 msgid "Ir para a tag (área de trabalho)"
 msgstr "タグ（ワークスペース）へ移動"
 
@@ -1599,6 +1686,9 @@ msgstr "ワークスペースへ移動"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "ワークスペース %s へ移動（空）"
+
+msgid "Ir para a área de trabalho existente anterior"
+msgstr "前の既存ワークスペースへ"
 
 msgid "Janela anterior"
 msgstr "前のウィンドウ"
@@ -1786,6 +1876,9 @@ msgstr "ウィンドウの最大化 / 元に戻す"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "ウィンドウを端まで最大化"
+
+msgid "Maximizar/Restaurar janela"
+msgstr "ウィンドウの最大化/復元"
 
 msgid "Memória"
 msgstr "メモリー"
@@ -2054,8 +2147,14 @@ msgstr "ウィンドウを左へ"
 msgid "Mover janela para a área de trabalho"
 msgstr "ウィンドウをワークスペースへ移動"
 
+msgid "Mover janela para a área de trabalho 1..10"
+msgstr "ウィンドウをワークスペース 1..10 へ移動"
+
 msgid "Mover janela para a área de trabalho de 1 a 9"
 msgstr "ウィンドウをワークスペース 1〜9 へ移動"
+
+msgid "Mover janela para a área de trabalho especial 'magic'"
+msgstr "ウィンドウを特殊ワークスペース 'magic' へ移動"
 
 msgid "Mover janela para a área temporária"
 msgstr "ウィンドウをスクラッチパッドへ移動"
@@ -2240,6 +2339,9 @@ msgstr "rc.xml が labwc 本来のもの（labwc 自身のショートカット�
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway が設定を受け付けなかったため、何も変更していません:\n"
 
+msgid "O teclado vem do sistema: troque na aba 🌐 Idioma e região."
+msgstr "キーボードはシステムの設定です。🌐 言語と地域 タブで変更してください。"
+
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "テーマ %s は存在しません。利用可能なテーマ: %s"
 
@@ -2369,6 +2471,9 @@ msgstr "プロファイルを戻しました: %s（次回ログイン時に反�
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "小数倍率を許可（125%、150%…）"
 
+msgid "Pesquisar aplicativos"
+msgstr "アプリケーションを検索"
+
 msgid "Pesquisar atalho de teclado..."
 msgstr "キーボードショートカットを検索..."
 
@@ -2466,6 +2571,9 @@ msgid "Rede (NetworkManager)"
 msgstr "ネットワーク (NetworkManager)"
 
 msgid "Redimensionamento"
+msgstr "サイズ変更"
+
+msgid "Redimensionar"
 msgstr "サイズ変更"
 
 msgid "Redimensionar a janela (arrastar)"
@@ -2704,6 +2812,9 @@ msgstr "ウィンドウ間の隙間に加算されます。"
 
 msgid "Sombra embaixo das janelas flutuantes."
 msgstr "フローティングウィンドウの下の影。"
+
+msgid "Sombra nas janelas"
+msgstr "ウィンドウの影"
 
 msgid "Sombras"
 msgstr "影"
@@ -3004,6 +3115,9 @@ msgstr ""
 "使い方: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+msgstr "使い方: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
@@ -3112,6 +3226,9 @@ msgstr "オーバービュー"
 msgid "VoidBR"
 msgstr "VoidBR"
 
+msgid "VoidBR (degradê ciano e verde)"
+msgstr "VoidBR（シアンとグリーンのグラデーション）"
+
 msgid "VoidBR (padrão)"
 msgstr "VoidBR（既定）"
 
@@ -3199,6 +3316,9 @@ msgstr "時計・トレイ・メニューのあるバー"
 msgid "a barra some quando uma janela encosta nela"
 msgstr "ウィンドウが触れるとバーが隠れます"
 
+msgid "a borda da janela em foco"
+msgstr "フォーカス中のウィンドウの枠"
+
 msgid "a mesma de Configurações › Aparência"
 msgstr "設定 › 外観 と同じ"
 
@@ -3237,6 +3357,9 @@ msgstr "新しいウィンドウは重ならずに並んで配置されます"
 
 msgid "atalho no dock"
 msgstr "ドックのショートカット"
+
+msgid "atrás de janelas transparentes, da barra e dos menus"
+msgstr "透明なウィンドウ・バー・メニューの背後"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "PackageKit によるアップデートの通知"
@@ -3306,6 +3429,9 @@ msgstr "バーの長さ"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR の config.toml と noctalia.toml（コピーは *.bak-voidbr）"
+
+msgid "cor da borda"
+msgstr "枠の色"
 
 msgid "cor de destaque"
 msgstr "アクセントカラー"
@@ -3402,6 +3528,9 @@ msgstr "バーを隠す"
 
 msgid "esconder o dock"
 msgstr "ドックを隠す"
+
+msgid "espaço até a borda da tela"
+msgstr "画面端までの間隔"
 
 msgid "espaço entre janelas"
 msgstr "ウィンドウの間隔"
@@ -3574,6 +3703,9 @@ msgstr "GNOME が応答しませんでした（DisplayConfig）"
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma が応答しませんでした（plasmashell）"
 
+msgid "o conteúdo acompanha o dedo, como no celular"
+msgstr "スマートフォンのように内容が指の動きに従う"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android と同じ、やわらかい色調"
 
@@ -3655,6 +3787,9 @@ msgstr "2 行の時計と、アクティビティ画面なしのログイン"
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "グリッドを並べ替えます。先に上の順でカテゴリー、その後にほかのアプリを五十音（アルファベット）順で"
 
+msgid "rolagem natural"
+msgstr "ナチュラルスクロール"
+
 msgid "segue as cores reais do wallpaper"
 msgstr "壁紙の実際の色に合わせる"
 
@@ -3685,6 +3820,9 @@ msgstr "セッション開始:"
 
 msgid "sino da central (Super+N)"
 msgstr "通知センターのベル（Super+N）"
+
+msgid "sombra"
+msgstr "影"
 
 msgid "somente tons de cinza"
 msgstr "グレースケールのみ"
@@ -3731,11 +3869,17 @@ msgstr "端末、設定、モニター"
 msgid "toda a tela"
 msgstr "画面全体"
 
+msgid "toque para clicar"
+msgstr "タップでクリック"
+
 msgid "total: %.1f s"
 msgstr "合計: %.1f 秒"
 
 msgid "touchpad"
 msgstr "タッチパッド"
+
+msgid "um toque leve no touchpad vale como clique"
+msgstr "タッチパッドを軽くたたくとクリックになる"
 
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "使い方: %s {on|off|toggle|status|reset|start}"
@@ -3772,6 +3916,9 @@ msgstr "左側（Mac 風）"
 
 msgid "Área %d de %d"
 msgstr "ワークスペース %d / %d"
+
+msgid "Área de Trabalho Especial"
+msgstr "特殊ワークスペース"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "前 / 次のワークスペース"
@@ -3886,6 +4033,9 @@ msgstr "⌨️ キーボードとタッチパッド"
 
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ キーボード・マウス・ショートカット"
+
+msgid "⌨️ Touchpad"
+msgstr "⌨️ タッチパッド"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 診断"
@@ -4208,6 +4358,9 @@ msgstr "🔵 Enlightenment の既定"
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME の既定"
 
+msgid "🔵 Padrão Hyprland"
+msgstr "🔵 Hyprland の既定"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Plasma の既定"
 
@@ -4228,6 +4381,9 @@ msgstr "🔵 COSMIC の既定値を読み込みました。✅ 適用 をクリ�
 
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 GNOME の既定値を読み込みました。✅ 適用 をクリックしてください。"
+
+msgid "🔵 Valores padrão do Hyprland carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Hyprland の既定値を読み込みました。✅ 適用 をクリックしてください。"
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Plasma の既定値を読み込みました。✅ 適用 をクリックしてください。"

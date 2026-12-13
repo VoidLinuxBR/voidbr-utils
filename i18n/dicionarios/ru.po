@@ -58,6 +58,9 @@ msgstr "%s — не установлено"
 msgid "(nenhum tema encontrado)"
 msgstr "(темы не найдены)"
 
+msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
+msgstr "-- Создано VoidBR Hyprland Tweaks. Не редактируйте: используйте приложение."
+
 msgid "0 desliga o desfoque."
 msgstr "0 отключает размытие."
 
@@ -136,11 +139,20 @@ msgstr "Открывает тему в окне, не выходя из сеан
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "Открыть приложения (fuzzel)"
 
+msgid "Abrir gerenciador de arquivos"
+msgstr "Открыть файловый менеджер"
+
 msgid "Abrir lançador de aplicativos"
 msgstr "Открыть запуск приложений"
 
 msgid "Abrir na área de trabalho"
 msgstr "Открывать рабочий стол"
+
+msgid "Abrir o Brave"
+msgstr "Открыть Brave"
+
+msgid "Abrir o Firefox"
+msgstr "Открыть Firefox"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "Открыть VoidBR Sway Tweaks"
@@ -214,6 +226,9 @@ msgstr ""
 "окна, панель-остров, внешний вид,\n"
 "обои, клавиатура и рабочие столы."
 
+msgid "Ajustes do VoidBR Hyprland (Tweaks)"
+msgstr "Настройки VoidBR Hyprland (Tweaks)"
+
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
 "aparência, painel e dock,\n"
@@ -231,6 +246,15 @@ msgstr ""
 "Настройки VoidBR для COSMIC:\n"
 "язык, клавиатура и часовой пояс\n"
 "системы."
+
+msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"aparência, touchpad,\n"
+"idioma e tela de login."
+msgstr ""
+"Настройки VoidBR для Hyprland:\n"
+"внешний вид, тачпад,\n"
+"язык и экран входа."
 
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
@@ -307,6 +331,9 @@ msgstr "Переключить основную ширину столбца"
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "Переключить основную ширину столбца (в обратном порядке)"
 
+msgid "Alternar direção da divisão (dwindle)"
+msgstr "Сменить направление разделения (dwindle)"
+
 msgid "Alternar entre as abas"
 msgstr "Переключение между вкладками"
 
@@ -328,11 +355,17 @@ msgstr "Переключить режим фокуса"
 msgid "Alternar modo flutuante"
 msgstr "Переключить плавающий режим"
 
+msgid "Alternar modo pseudo (dwindle)"
+msgstr "Переключить псевдорежим (dwindle)"
+
 msgid "Alternar o foco entre janelas flutuantes"
 msgstr "Переключать фокус между плавающими окнами"
 
 msgid "Alternar para a janela anterior"
 msgstr "Переключиться на предыдущее окно"
+
+msgid "Alternar para a área de trabalho 1..10"
+msgstr "Перейти на рабочий стол 1..10"
 
 msgid "Alternar para a área de trabalho de 1 a 9"
 msgstr "Перейти на рабочий стол 1–9"
@@ -384,6 +417,9 @@ msgstr "Внешний вид, панель и док, окна, язык и р�
 
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "Внешний вид, панель, окна, язык и экран входа"
+
+msgid "Aparência, touchpad, idioma e tela de login"
+msgstr "Внешний вид, тачпад, язык и экран входа"
 
 msgid "Aparência…"
 msgstr "Внешний вид…"
@@ -457,6 +493,9 @@ msgstr "Горячие клавиши River"
 msgid "Atalhos do Umbriel"
 msgstr "Горячие клавиши Umbriel"
 
+msgid "Atalhos do VoidBR Hyprland"
+msgstr "Сочетания клавиш VoidBR Hyprland"
+
 msgid "Atalhos do VoidBR River"
 msgstr "Горячие клавиши VoidBR River"
 
@@ -496,6 +535,9 @@ msgstr "Включить или отключить блокировку горя
 msgid "Ativar/Desativar mudo"
 msgstr "Выключить/включить звук"
 
+msgid "Ativar/Desativar mudo do microfone"
+msgstr "Выключить/включить микрофон"
+
 msgid "Atraso para repetir a tecla"
 msgstr "Задержка повтора клавиш"
 
@@ -526,11 +568,23 @@ msgstr "Увеличить шрифт (Ctrl +)"
 msgid "Aumentar a área principal"
 msgstr "Увеличить основную область"
 
+msgid "Aumentar altura"
+msgstr "Увеличить высоту"
+
 msgid "Aumentar brilho"
 msgstr "Ярче"
 
+msgid "Aumentar brilho em 5%"
+msgstr "Увеличить яркость на 5%"
+
+msgid "Aumentar largura"
+msgstr "Увеличить ширину"
+
 msgid "Aumentar volume"
 msgstr "Громче"
+
+msgid "Aumentar volume em 5%"
+msgstr "Увеличить громкость на 5%"
 
 msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
 msgstr "Автоматически: picom при наличии 3D-ускорения (реальная машина или ВМ с virgl), иначе xfwm4."
@@ -693,6 +747,9 @@ msgstr "Кнопки"
 
 msgid "Botões da janela"
 msgstr "Кнопки окна"
+
+msgid "Branco (padrão do Hyprland)"
+msgstr "Белый (стандарт Hyprland)"
 
 msgid "Brilho da tela"
 msgstr "Яркость экрана"
@@ -895,6 +952,9 @@ msgstr "Настройки"
 msgid "Controle de música"
 msgstr "Управление музыкой"
 
+msgid "Cor da borda"
+msgstr "Цвет рамки"
+
 msgid "Cor da janela em foco"
 msgstr "Цвет активного окна"
 
@@ -955,6 +1015,9 @@ msgstr "Отключена"
 msgid "Desenvolvimento"
 msgstr "Разработка"
 
+msgid "Desfoque"
+msgstr "Размытие"
+
 msgid "Desfoque (blur)"
 msgstr "Размытие (blur)"
 
@@ -994,11 +1057,23 @@ msgstr "Уменьшить шрифт (Ctrl -)"
 msgid "Diminuir a área principal"
 msgstr "Уменьшить основную область"
 
+msgid "Diminuir altura"
+msgstr "Уменьшить высоту"
+
 msgid "Diminuir brilho"
 msgstr "Темнее"
 
+msgid "Diminuir brilho em 5%"
+msgstr "Уменьшить яркость на 5%"
+
+msgid "Diminuir largura"
+msgstr "Уменьшить ширину"
+
 msgid "Diminuir volume"
 msgstr "Тише"
+
+msgid "Diminuir volume em 5%"
+msgstr "Уменьшить громкость на 5%"
 
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "Динамический (по содержимому)"
@@ -1112,6 +1187,9 @@ msgstr "Выйти из сеанса"
 msgid "Encerrar sessão"
 msgstr "Выйти из сеанса"
 
+msgid "Encerrar sessão do Hyprland"
+msgstr "Завершить сеанс Hyprland"
+
 msgid "Encerrar sessão do Sway"
 msgstr "Завершить сеанс Sway"
 
@@ -1180,6 +1258,9 @@ msgstr "Офис"
 
 msgid "Espaço"
 msgstr "Пробел"
+
+msgid "Espaço até a borda da tela"
+msgstr "Отступ до края экрана"
 
 msgid "Espaço até as bordas"
 msgstr "Отступ до краёв"
@@ -1264,6 +1345,9 @@ msgstr "Выполнить..."
 
 msgid "Exibir scratchpad"
 msgstr "Показать скретчпад"
+
+msgid "Exibir/Ocultar área de trabalho especial 'magic'"
+msgstr "Показать/скрыть особый рабочий стол 'magic'"
 
 msgid "Expressivo"
 msgstr "Выразительная"
@@ -1588,6 +1672,9 @@ msgstr "Интервал"
 msgid "Invisível (só os ícones)"
 msgstr "Невидимая (только значки)"
 
+msgid "Ir para a próxima área de trabalho existente"
+msgstr "Перейти на следующий существующий рабочий стол"
+
 msgid "Ir para a tag (área de trabalho)"
 msgstr "Перейти к тегу (рабочему столу)"
 
@@ -1599,6 +1686,9 @@ msgstr "Перейти на рабочий стол"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "Перейти на рабочий стол %s (пустой)"
+
+msgid "Ir para a área de trabalho existente anterior"
+msgstr "Перейти на предыдущий существующий рабочий стол"
 
 msgid "Janela anterior"
 msgstr "Предыдущее окно"
@@ -1786,6 +1876,9 @@ msgstr "Развернуть / восстановить окно"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "Развернуть окно до краёв"
+
+msgid "Maximizar/Restaurar janela"
+msgstr "Развернуть/восстановить окно"
 
 msgid "Memória"
 msgstr "Память"
@@ -2054,8 +2147,14 @@ msgstr "Окно влево"
 msgid "Mover janela para a área de trabalho"
 msgstr "Переместить окно на рабочий стол"
 
+msgid "Mover janela para a área de trabalho 1..10"
+msgstr "Переместить окно на рабочий стол 1..10"
+
 msgid "Mover janela para a área de trabalho de 1 a 9"
 msgstr "Переместить окно на рабочий стол 1–9"
+
+msgid "Mover janela para a área de trabalho especial 'magic'"
+msgstr "Переместить окно на особый рабочий стол 'magic'"
 
 msgid "Mover janela para a área temporária"
 msgstr "Переместить окно во временную область"
@@ -2240,6 +2339,9 @@ msgstr "rc.xml вернётся к исходному labwc: горячие кл
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway отклонил настройки, ничего не изменено:\n"
 
+msgid "O teclado vem do sistema: troque na aba 🌐 Idioma e região."
+msgstr "Раскладка берётся из системы: измените её на вкладке 🌐 Язык и регион."
+
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "Тема %s не существует. Доступные темы: %s"
 
@@ -2369,6 +2471,9 @@ msgstr "Профиль восстановлен: %s (вступит в силу 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "Разрешить дробное масштабирование (125%, 150%…)"
 
+msgid "Pesquisar aplicativos"
+msgstr "Поиск приложений"
+
 msgid "Pesquisar atalho de teclado..."
 msgstr "Поиск сочетания клавиш..."
 
@@ -2466,6 +2571,9 @@ msgid "Rede (NetworkManager)"
 msgstr "Сеть (NetworkManager)"
 
 msgid "Redimensionamento"
+msgstr "Изменение размера"
+
+msgid "Redimensionar"
 msgstr "Изменение размера"
 
 msgid "Redimensionar a janela (arrastar)"
@@ -2704,6 +2812,9 @@ msgstr "Прибавляется к отступу между окнами."
 
 msgid "Sombra embaixo das janelas flutuantes."
 msgstr "Тень под плавающими окнами."
+
+msgid "Sombra nas janelas"
+msgstr "Тень у окон"
 
 msgid "Sombras"
 msgstr "Тени"
@@ -3004,6 +3115,9 @@ msgstr ""
 "Использование: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+msgstr "Использование: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
@@ -3112,6 +3226,9 @@ msgstr "Обзор"
 msgid "VoidBR"
 msgstr "VoidBR"
 
+msgid "VoidBR (degradê ciano e verde)"
+msgstr "VoidBR (градиент голубой и зелёный)"
+
 msgid "VoidBR (padrão)"
 msgstr "VoidBR (по умолчанию)"
 
@@ -3199,6 +3316,9 @@ msgstr "панель с часами, треем и меню"
 msgid "a barra some quando uma janela encosta nela"
 msgstr "панель скрывается, когда к ней прижимается окно"
 
+msgid "a borda da janela em foco"
+msgstr "рамка активного окна"
+
 msgid "a mesma de Configurações › Aparência"
 msgstr "та же, что в Настройки › Внешний вид"
 
@@ -3237,6 +3357,9 @@ msgstr "новые окна встают рядом, не перекрываяс
 
 msgid "atalho no dock"
 msgstr "ярлык в доке"
+
+msgid "atrás de janelas transparentes, da barra e dos menus"
+msgstr "за прозрачными окнами, панелью и меню"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "уведомления об обновлениях через PackageKit"
@@ -3306,6 +3429,9 @@ msgstr "длина панели"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "config.toml и noctalia.toml от VoidBR (копия в *.bak-voidbr)"
+
+msgid "cor da borda"
+msgstr "цвет рамки"
 
 msgid "cor de destaque"
 msgstr "цвет акцента"
@@ -3402,6 +3528,9 @@ msgstr "скрытие панели"
 
 msgid "esconder o dock"
 msgstr "скрытие дока"
+
+msgid "espaço até a borda da tela"
+msgstr "отступ до края экрана"
 
 msgid "espaço entre janelas"
 msgstr "отступ между окнами"
@@ -3574,6 +3703,9 @@ msgstr "GNOME не ответил (DisplayConfig)"
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma не ответил (plasmashell)"
 
+msgid "o conteúdo acompanha o dedo, como no celular"
+msgstr "содержимое следует за пальцем, как на телефоне"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "как в Android, мягкие тона"
 
@@ -3655,6 +3787,9 @@ msgstr "часы в 2 строки и вход без Обзора"
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "перестраивает сетку: сначала категории в порядке выше, затем остальные приложения по алфавиту"
 
+msgid "rolagem natural"
+msgstr "естественная прокрутка"
+
 msgid "segue as cores reais do wallpaper"
 msgstr "повторяет настоящие цвета обоев"
 
@@ -3685,6 +3820,9 @@ msgstr "сеанс начат:"
 
 msgid "sino da central (Super+N)"
 msgstr "колокольчик центра (Super+N)"
+
+msgid "sombra"
+msgstr "тень"
 
 msgid "somente tons de cinza"
 msgstr "только оттенки серого"
@@ -3731,11 +3869,17 @@ msgstr "терминал, настройки, монитор"
 msgid "toda a tela"
 msgstr "весь экран"
 
+msgid "toque para clicar"
+msgstr "нажатие касанием"
+
 msgid "total: %.1f s"
 msgstr "всего: %.1f с"
 
 msgid "touchpad"
 msgstr "тачпад"
+
+msgid "um toque leve no touchpad vale como clique"
+msgstr "лёгкое касание тачпада считается щелчком"
 
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "использование: %s {on|off|toggle|status|reset|start}"
@@ -3772,6 +3916,9 @@ msgstr "Слева (как в Mac)"
 
 msgid "Área %d de %d"
 msgstr "Рабочий стол %d из %d"
+
+msgid "Área de Trabalho Especial"
+msgstr "Особый рабочий стол"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "Предыдущий / следующий рабочий стол"
@@ -3886,6 +4033,9 @@ msgstr "⌨️ Клавиатура и тачпад"
 
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ Клавиатура, мышь и горячие клавиши"
+
+msgid "⌨️ Touchpad"
+msgstr "⌨️ Тачпад"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ Диагностика"
@@ -4208,6 +4358,9 @@ msgstr "🔵 Стандарт Enlightenment"
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 Стандарт GNOME"
 
+msgid "🔵 Padrão Hyprland"
+msgstr "🔵 Стандарт Hyprland"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Стандарт Plasma"
 
@@ -4228,6 +4381,9 @@ msgstr "🔵 Значения COSMIC по умолчанию загружены.
 
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Значения GNOME по умолчанию загружены. Нажмите ✅ Применить."
+
+msgid "🔵 Valores padrão do Hyprland carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Значения Hyprland по умолчанию загружены. Нажмите ✅ Применить."
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Значения Plasma по умолчанию загружены. Нажмите ✅ Применить."

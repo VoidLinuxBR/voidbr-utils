@@ -58,6 +58,9 @@ msgstr "%s — 설치되지 않음"
 msgid "(nenhum tema encontrado)"
 msgstr "(테마를 찾지 못함)"
 
+msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
+msgstr "-- VoidBR Hyprland Tweaks가 생성함. 편집하지 말고 앱을 사용하세요."
+
 msgid "0 desliga o desfoque."
 msgstr "0이면 흐림 효과를 끕니다."
 
@@ -136,11 +139,20 @@ msgstr "세션을 벗어나지 않고 창에서 테마를 엽니다. 돌아가�
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "애플리케이션 열기 (fuzzel)"
 
+msgid "Abrir gerenciador de arquivos"
+msgstr "파일 관리자 열기"
+
 msgid "Abrir lançador de aplicativos"
 msgstr "앱 실행기 열기"
 
 msgid "Abrir na área de trabalho"
 msgstr "바탕 화면으로 시작"
+
+msgid "Abrir o Brave"
+msgstr "Brave 열기"
+
+msgid "Abrir o Firefox"
+msgstr "Firefox 열기"
 
 msgid "Abrir o VoidBR Sway Tweaks"
 msgstr "VoidBR Sway Tweaks 열기"
@@ -214,6 +226,9 @@ msgstr ""
 "창, 섬 모양 바, 모양,\n"
 "배경 화면, 키보드, 작업 공간."
 
+msgid "Ajustes do VoidBR Hyprland (Tweaks)"
+msgstr "VoidBR Hyprland 조정 (Tweaks)"
+
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
 "aparência, painel e dock,\n"
@@ -231,6 +246,15 @@ msgstr ""
 "COSMIC용 VoidBR 조정:\n"
 "시스템 언어, 키보드,\n"
 "시간대."
+
+msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"aparência, touchpad,\n"
+"idioma e tela de login."
+msgstr ""
+"Hyprland용 VoidBR 조정:\n"
+"모양, 터치패드,\n"
+"언어 및 로그인 화면."
 
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
@@ -307,6 +331,9 @@ msgstr "열의 기본 너비 전환"
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "열의 기본 너비 전환 (역방향)"
 
+msgid "Alternar direção da divisão (dwindle)"
+msgstr "분할 방향 전환 (dwindle)"
+
 msgid "Alternar entre as abas"
 msgstr "탭 간 전환"
 
@@ -328,11 +355,17 @@ msgstr "포커스 모드 전환"
 msgid "Alternar modo flutuante"
 msgstr "플로팅 모드 전환"
 
+msgid "Alternar modo pseudo (dwindle)"
+msgstr "의사 모드 전환 (dwindle)"
+
 msgid "Alternar o foco entre janelas flutuantes"
 msgstr "떠 있는 창 사이에서 포커스 전환"
 
 msgid "Alternar para a janela anterior"
 msgstr "이전 창으로 전환"
+
+msgid "Alternar para a área de trabalho 1..10"
+msgstr "작업 공간 1..10으로 전환"
 
 msgid "Alternar para a área de trabalho de 1 a 9"
 msgstr "작업 공간 1~9로 전환"
@@ -384,6 +417,9 @@ msgstr "모양, 패널과 독, 창, 언어 및 지역"
 
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "모양, 패널, 창, 언어, 로그인 화면"
+
+msgid "Aparência, touchpad, idioma e tela de login"
+msgstr "모양, 터치패드, 언어, 로그인 화면"
 
 msgid "Aparência…"
 msgstr "모양…"
@@ -457,6 +493,9 @@ msgstr "River 단축키"
 msgid "Atalhos do Umbriel"
 msgstr "Umbriel 단축키"
 
+msgid "Atalhos do VoidBR Hyprland"
+msgstr "VoidBR Hyprland 단축키"
+
 msgid "Atalhos do VoidBR River"
 msgstr "VoidBR River 단축키"
 
@@ -496,6 +535,9 @@ msgstr "단축키 억제 켜기 / 끄기"
 msgid "Ativar/Desativar mudo"
 msgstr "음소거 켜기/끄기"
 
+msgid "Ativar/Desativar mudo do microfone"
+msgstr "마이크 음소거/해제"
+
 msgid "Atraso para repetir a tecla"
 msgstr "키 반복 지연"
 
@@ -526,11 +568,23 @@ msgstr "글꼴 크게 (Ctrl +)"
 msgid "Aumentar a área principal"
 msgstr "주 영역 넓히기"
 
+msgid "Aumentar altura"
+msgstr "높이 늘리기"
+
 msgid "Aumentar brilho"
 msgstr "밝기 높이기"
 
+msgid "Aumentar brilho em 5%"
+msgstr "밝기 5% 올리기"
+
+msgid "Aumentar largura"
+msgstr "너비 늘리기"
+
 msgid "Aumentar volume"
 msgstr "볼륨 높이기"
+
+msgid "Aumentar volume em 5%"
+msgstr "음량 5% 올리기"
 
 msgid "Automático: usa o picom quando há aceleração 3D (máquina real ou VM com virgl) e o xfwm4 quando não há."
 msgstr "자동: 3D 가속이 있으면(실제 컴퓨터 또는 virgl이 있는 VM) picom을, 없으면 xfwm4를 사용합니다."
@@ -693,6 +747,9 @@ msgstr "단추"
 
 msgid "Botões da janela"
 msgstr "창 버튼"
+
+msgid "Branco (padrão do Hyprland)"
+msgstr "흰색 (Hyprland 기본값)"
 
 msgid "Brilho da tela"
 msgstr "화면 밝기"
@@ -895,6 +952,9 @@ msgstr "설정"
 msgid "Controle de música"
 msgstr "음악 제어"
 
+msgid "Cor da borda"
+msgstr "테두리 색"
+
 msgid "Cor da janela em foco"
 msgstr "포커스된 창 색상"
 
@@ -955,6 +1015,9 @@ msgstr "연결 끊김"
 msgid "Desenvolvimento"
 msgstr "개발"
 
+msgid "Desfoque"
+msgstr "흐림"
+
 msgid "Desfoque (blur)"
 msgstr "흐림 (blur)"
 
@@ -994,11 +1057,23 @@ msgstr "글꼴 작게 (Ctrl -)"
 msgid "Diminuir a área principal"
 msgstr "주 영역 좁히기"
 
+msgid "Diminuir altura"
+msgstr "높이 줄이기"
+
 msgid "Diminuir brilho"
 msgstr "밝기 낮추기"
 
+msgid "Diminuir brilho em 5%"
+msgstr "밝기 5% 낮추기"
+
+msgid "Diminuir largura"
+msgstr "너비 줄이기"
+
 msgid "Diminuir volume"
 msgstr "볼륨 낮추기"
+
+msgid "Diminuir volume em 5%"
+msgstr "음량 5% 낮추기"
 
 msgid "Dinâmico (do tamanho do conteúdo)"
 msgstr "동적 (내용에 맞춤)"
@@ -1112,6 +1187,9 @@ msgstr "로그아웃"
 msgid "Encerrar sessão"
 msgstr "로그아웃"
 
+msgid "Encerrar sessão do Hyprland"
+msgstr "Hyprland 세션 종료"
+
 msgid "Encerrar sessão do Sway"
 msgstr "Sway 세션 종료"
 
@@ -1180,6 +1258,9 @@ msgstr "오피스"
 
 msgid "Espaço"
 msgstr "Space"
+
+msgid "Espaço até a borda da tela"
+msgstr "화면 가장자리까지의 간격"
 
 msgid "Espaço até as bordas"
 msgstr "가장자리까지 간격"
@@ -1264,6 +1345,9 @@ msgstr "실행..."
 
 msgid "Exibir scratchpad"
 msgstr "스크래치패드 보기"
+
+msgid "Exibir/Ocultar área de trabalho especial 'magic'"
+msgstr "특수 작업 공간 'magic' 보이기/숨기기"
 
 msgid "Expressivo"
 msgstr "표현적"
@@ -1588,6 +1672,9 @@ msgstr "간격"
 msgid "Invisível (só os ícones)"
 msgstr "보이지 않음 (아이콘만)"
 
+msgid "Ir para a próxima área de trabalho existente"
+msgstr "다음 기존 작업 공간으로 이동"
+
 msgid "Ir para a tag (área de trabalho)"
 msgstr "태그(작업 공간)로 이동"
 
@@ -1599,6 +1686,9 @@ msgstr "작업 공간으로 이동"
 
 msgid "Ir para a área de trabalho %s (vazia)"
 msgstr "작업 공간 %s(으)로 이동 (비어 있음)"
+
+msgid "Ir para a área de trabalho existente anterior"
+msgstr "이전 기존 작업 공간으로 이동"
 
 msgid "Janela anterior"
 msgstr "이전 창"
@@ -1786,6 +1876,9 @@ msgstr "창 최대화 / 복원"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "창을 가장자리까지 최대화"
+
+msgid "Maximizar/Restaurar janela"
+msgstr "창 최대화/복원"
 
 msgid "Memória"
 msgstr "메모리"
@@ -2054,8 +2147,14 @@ msgstr "창을 왼쪽으로"
 msgid "Mover janela para a área de trabalho"
 msgstr "창을 작업 공간으로 이동"
 
+msgid "Mover janela para a área de trabalho 1..10"
+msgstr "창을 작업 공간 1..10으로 이동"
+
 msgid "Mover janela para a área de trabalho de 1 a 9"
 msgstr "창을 작업 공간 1~9로 이동"
+
+msgid "Mover janela para a área de trabalho especial 'magic'"
+msgstr "창을 특수 작업 공간 'magic'으로 이동"
 
 msgid "Mover janela para a área temporária"
 msgstr "창을 임시 영역으로 이동"
@@ -2240,6 +2339,9 @@ msgstr "rc.xml이 labwc 원래 상태로 돌아갑니다: labwc 자체의 단축
 msgid "O sway recusou a configuração e nada foi mudado:\n"
 msgstr "Sway가 설정을 거부해 아무것도 바뀌지 않았습니다:\n"
 
+msgid "O teclado vem do sistema: troque na aba 🌐 Idioma e região."
+msgstr "키보드는 시스템 설정을 따릅니다. 🌐 언어 및 지역 탭에서 바꾸세요."
+
 msgid "O tema %s não existe. Temas disponíveis: %s"
 msgstr "테마 %s이(가) 없습니다. 사용 가능한 테마: %s"
 
@@ -2369,6 +2471,9 @@ msgstr "프로필을 되돌렸습니다: %s (다음 로그인 때 적용)"
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "분수 배율 허용 (125%, 150%…)"
 
+msgid "Pesquisar aplicativos"
+msgstr "응용 프로그램 검색"
+
 msgid "Pesquisar atalho de teclado..."
 msgstr "키보드 단축키 검색..."
 
@@ -2467,6 +2572,9 @@ msgstr "네트워크 (NetworkManager)"
 
 msgid "Redimensionamento"
 msgstr "크기 조절"
+
+msgid "Redimensionar"
+msgstr "크기 조정"
 
 msgid "Redimensionar a janela (arrastar)"
 msgstr "창 크기 조절 (끌기)"
@@ -2704,6 +2812,9 @@ msgstr "창 사이 간격에 더해집니다."
 
 msgid "Sombra embaixo das janelas flutuantes."
 msgstr "떠 있는 창 아래의 그림자."
+
+msgid "Sombra nas janelas"
+msgstr "창 그림자"
 
 msgid "Sombras"
 msgstr "그림자"
@@ -3004,6 +3115,9 @@ msgstr ""
 "사용법: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+msgstr "사용법: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
@@ -3112,6 +3226,9 @@ msgstr "개요"
 msgid "VoidBR"
 msgstr "VoidBR"
 
+msgid "VoidBR (degradê ciano e verde)"
+msgstr "VoidBR (청록과 초록 그라데이션)"
+
 msgid "VoidBR (padrão)"
 msgstr "VoidBR (기본값)"
 
@@ -3199,6 +3316,9 @@ msgstr "시계, 트레이, 메뉴가 있는 바"
 msgid "a barra some quando uma janela encosta nela"
 msgstr "창이 닿으면 바가 숨겨집니다"
 
+msgid "a borda da janela em foco"
+msgstr "포커스된 창의 테두리"
+
 msgid "a mesma de Configurações › Aparência"
 msgstr "설정 › 모양과 같음"
 
@@ -3237,6 +3357,9 @@ msgstr "새 창이 겹치지 않고 나란히 놓입니다"
 
 msgid "atalho no dock"
 msgstr "독 바로 가기"
+
+msgid "atrás de janelas transparentes, da barra e dos menus"
+msgstr "투명한 창, 바, 메뉴 뒤"
 
 msgid "aviso de atualizações pelo PackageKit"
 msgstr "PackageKit를 통한 업데이트 알림"
@@ -3306,6 +3429,9 @@ msgstr "바 길이"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR config.toml과 noctalia.toml (사본은 *.bak-voidbr)"
+
+msgid "cor da borda"
+msgstr "테두리 색"
 
 msgid "cor de destaque"
 msgstr "강조 색"
@@ -3402,6 +3528,9 @@ msgstr "바 숨기기"
 
 msgid "esconder o dock"
 msgstr "독 숨기기"
+
+msgid "espaço até a borda da tela"
+msgstr "화면 가장자리까지의 간격"
 
 msgid "espaço entre janelas"
 msgstr "창 사이 간격"
@@ -3574,6 +3703,9 @@ msgstr "GNOME이 응답하지 않았습니다 (DisplayConfig)"
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma가 응답하지 않았습니다 (plasmashell)"
 
+msgid "o conteúdo acompanha o dedo, como no celular"
+msgstr "휴대폰처럼 내용이 손가락을 따라 움직임"
+
 msgid "o mesmo do Android, tons suaves"
 msgstr "Android와 동일, 부드러운 색조"
 
@@ -3655,6 +3787,9 @@ msgstr "2줄 시계와 현재 활동 없이 로그인"
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "그리드를 다시 정렬합니다: 위 순서대로 카테고리를 먼저, 그다음 나머지 앱을 알파벳 순으로"
 
+msgid "rolagem natural"
+msgstr "자연스러운 스크롤"
+
 msgid "segue as cores reais do wallpaper"
 msgstr "배경 화면의 실제 색을 따름"
 
@@ -3685,6 +3820,9 @@ msgstr "세션 시작:"
 
 msgid "sino da central (Super+N)"
 msgstr "알림 센터 종 (Super+N)"
+
+msgid "sombra"
+msgstr "그림자"
 
 msgid "somente tons de cinza"
 msgstr "회색조만"
@@ -3731,11 +3869,17 @@ msgstr "터미널, 설정, 모니터"
 msgid "toda a tela"
 msgstr "전체 화면"
 
+msgid "toque para clicar"
+msgstr "탭하여 클릭"
+
 msgid "total: %.1f s"
 msgstr "합계: %.1f초"
 
 msgid "touchpad"
 msgstr "터치패드"
+
+msgid "um toque leve no touchpad vale como clique"
+msgstr "터치패드를 가볍게 두드리면 클릭으로 처리"
 
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "사용법: %s {on|off|toggle|status|reset|start}"
@@ -3772,6 +3916,9 @@ msgstr "왼쪽 (Mac 스타일)"
 
 msgid "Área %d de %d"
 msgstr "작업 공간 %d / %d"
+
+msgid "Área de Trabalho Especial"
+msgstr "특수 작업 공간"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "이전 / 다음 작업 공간"
@@ -3886,6 +4033,9 @@ msgstr "⌨️ 키보드와 터치패드"
 
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ 키보드, 마우스, 단축키"
+
+msgid "⌨️ Touchpad"
+msgstr "⌨️ 터치패드"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 진단"
@@ -4208,6 +4358,9 @@ msgstr "🔵 Enlightenment 기본값"
 msgid "🔵 Padrão GNOME"
 msgstr "🔵 GNOME 기본값"
 
+msgid "🔵 Padrão Hyprland"
+msgstr "🔵 Hyprland 기본값"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Plasma 기본값"
 
@@ -4228,6 +4381,9 @@ msgstr "🔵 COSMIC 기본값을 불러왔습니다. ✅ 적용을 누르세요.
 
 msgid "🔵 Valores padrão do GNOME carregados. Clique em ✅ Aplicar."
 msgstr "🔵 GNOME 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
+msgid "🔵 Valores padrão do Hyprland carregados. Clique em ✅ Aplicar."
+msgstr "🔵 Hyprland 기본값을 불러왔습니다. ✅ 적용을 누르세요."
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Plasma 기본값을 불러왔습니다. ✅ 적용을 누르세요."
