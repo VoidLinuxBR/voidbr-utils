@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-session-keyboard\n"
-"POT-Creation-Date: 2026-12-11 16:55-0400\n"
-"PO-Revision-Date: 2026-12-11 16:55-0400\n"
+"POT-Creation-Date: 2026-12-13 07:55-0400\n"
+"PO-Revision-Date: 2026-12-13 07:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: fr\n"
@@ -59,65 +59,73 @@ msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)
 msgstr "Génère ~/.config/umbriel/voidbr-keyboard.toml (Umbriel recharge tout seul)"
 
 #: usr/local/bin/voidbr-session-keyboard:117
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "Enregistre le clavier de COSMIC (seulement quand /etc/rc.conf change)"
+
+#: usr/local/bin/voidbr-session-keyboard:118
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "Affiche le clavier lu dans /etc/rc.conf"
 
-#: usr/local/bin/voidbr-session-keyboard:118
+#: usr/local/bin/voidbr-session-keyboard:119
 msgid "Não mostra mensagens"
 msgstr "N'affiche aucun message"
 
-#: usr/local/bin/voidbr-session-keyboard:119
+#: usr/local/bin/voidbr-session-keyboard:120
 msgid "Mostra a versão"
 msgstr "Affiche la version"
 
-#: usr/local/bin/voidbr-session-keyboard:120
+#: usr/local/bin/voidbr-session-keyboard:121
 msgid "Mostra esta ajuda"
 msgstr "Affiche cette aide"
 
-#: usr/local/bin/voidbr-session-keyboard:122
+#: usr/local/bin/voidbr-session-keyboard:123
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "Pour changer le clavier du système, utilisez : sudo voidbr-keyboard <KEYMAP>"
 
-#: usr/local/bin/voidbr-session-keyboard:123
+#: usr/local/bin/voidbr-session-keyboard:124
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "Des questions ? Écrivez dans le groupe : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:182
+#: usr/local/bin/voidbr-session-keyboard:183
 msgid "Teclado do sway: %s"
 msgstr "Clavier de sway : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:213
+#: usr/local/bin/voidbr-session-keyboard:214
 msgid "Teclado do labwc: %s"
 msgstr "Clavier de labwc : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:225
+#: usr/local/bin/voidbr-session-keyboard:226
 msgid "Teclado do river: %s"
 msgstr "Clavier de river : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:236
+#: usr/local/bin/voidbr-session-keyboard:237
 msgid "Teclado do X11: %s"
 msgstr "Clavier de X11 : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:260
+#: usr/local/bin/voidbr-session-keyboard:261
 msgid "Teclado do GNOME: %s"
 msgstr "Clavier de GNOME : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:283
+#: usr/local/bin/voidbr-session-keyboard:284
 msgid "Teclado do Umbriel: %s"
 msgstr "Clavier d'Umbriel : %s"
 
-#: usr/local/bin/voidbr-session-keyboard:310
+#: usr/local/bin/voidbr-session-keyboard:313
+msgid "Teclado do COSMIC: %s"
+msgstr "Clavier de COSMIC : %s"
+
+#: usr/local/bin/voidbr-session-keyboard:339
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "Pas de XKB_LAYOUT dans /etc/rc.conf : la session utilise son clavier par défaut"
 
-#: usr/local/bin/voidbr-session-keyboard:324
+#: usr/local/bin/voidbr-session-keyboard:353
 msgid "Opção inválida: %s (veja --help)"
 msgstr "Option invalide : %s (voir --help)"
 
-#: usr/local/bin/voidbr-session-keyboard:338
+#: usr/local/bin/voidbr-session-keyboard:368
 msgid "Informe a sessão (veja --help)"
 msgstr "Indiquez la session (voir --help)"
 
-#: usr/local/bin/voidbr-session-keyboard:339
+#: usr/local/bin/voidbr-session-keyboard:369
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "Session inconnue : %s (voir --help)"

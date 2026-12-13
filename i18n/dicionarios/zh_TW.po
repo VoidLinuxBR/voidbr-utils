@@ -206,6 +206,15 @@ msgstr ""
 "桌布、鍵盤和工作區。"
 
 msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"VoidBR 的 COSMIC 調整：\n"
+"系統語言、鍵盤\n"
+"和時區。"
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1286,6 +1295,9 @@ msgstr "將 XKB_DEFAULT_ 行寫入 labwc 的 environment，有變更時重新載
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "將時區寫入 /etc/rc.conf 與 /etc/localtime（需要 root）。例如：America/Porto_Velho、porto_velho"
+
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "寫入 COSMIC 的鍵盤（僅在 /etc/rc.conf 變更時）"
 
 msgid "Gravar a tela inteira"
 msgstr "錄製全螢幕"
@@ -2555,6 +2567,9 @@ msgstr "更新頻率"
 msgid "Teclado"
 msgstr "鍵盤"
 
+msgid "Teclado do COSMIC: %s"
+msgstr "COSMIC 鍵盤：%s"
+
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME 鍵盤：%s"
 
@@ -2759,6 +2774,9 @@ msgstr "用法："
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "用法：%s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
+msgstr "用法：voidbr-cosmic-tweaks [--aba regiao]"
 
 msgid ""
 "Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"

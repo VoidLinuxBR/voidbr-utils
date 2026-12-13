@@ -206,6 +206,15 @@ msgstr ""
 "壁紙・キーボード・ワークスペース。"
 
 msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"COSMIC 向けの VoidBR の調整:\n"
+"システムの言語・キーボード・\n"
+"タイムゾーン。"
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1286,6 +1295,9 @@ msgstr "labwc の environment に XKB_DEFAULT_ 行を書き込み、変わって
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "タイムゾーンを /etc/rc.conf と /etc/localtime に保存（root が必要）。例: America/Porto_Velho, porto_velho"
+
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "COSMIC のキーボードを書き込みます（/etc/rc.conf が変わったときだけ）"
 
 msgid "Gravar a tela inteira"
 msgstr "画面全体を録画"
@@ -2555,6 +2567,9 @@ msgstr "リフレッシュレート"
 msgid "Teclado"
 msgstr "キーボード"
 
+msgid "Teclado do COSMIC: %s"
+msgstr "COSMIC のキーボード: %s"
+
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME のキーボード: %s"
 
@@ -2759,6 +2774,9 @@ msgstr "使い方:"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "使い方: %s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
+msgstr "使い方: voidbr-cosmic-tweaks [--aba regiao]"
 
 msgid ""
 "Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"

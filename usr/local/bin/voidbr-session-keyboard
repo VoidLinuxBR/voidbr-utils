@@ -9,8 +9,8 @@
 #  login e todas as sessões leem dele. Chamado no início de cada sessão.
 #  Void Linux / VoidBR focused
 #  Created: qui 10 dez 2026 23:59:20 -04
-#  Altered: sex 11 dez 2026 16:59:23 -04
-#  Updated: sex 11 dez 2026 16:59:23 -04
+#  Altered: dom 13 dez 2026 08:05:00 -04
+#  Updated: dom 13 dez 2026 08:05:00 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
@@ -52,7 +52,7 @@ type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 
 #system
 declare APP="${0##*/}"
-declare _VERSION_="0.01.01-20261211"
+declare _VERSION_="0.01.02-20261213"
 declare APPDESC
 APPDESC="$(gettext "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf")"
 declare TELEGRAM_URL="https://t.me/voidlinux_br"
@@ -114,6 +114,7 @@ sh_usage() {
 		  ${green}x11${reset}             $(gettext "Aplica com setxkbmap")
 		  ${green}xfce${reset}            $(gettext "Wayland: environment do labwc do XFCE; X11: setxkbmap")
 		  ${green}umbriel${reset}         $(gettext "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)")
+		  ${green}cosmic${reset}          $(gettext "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)")
 		  ${green}-s, --show${reset}      $(gettext "Mostra o teclado lido do /etc/rc.conf")
 		  ${green}-q, --quiet${reset}     $(gettext "Não mostra mensagens")
 		  ${green}-V, --version${reset}   $(gettext "Mostra a versão")
@@ -285,6 +286,34 @@ options = \"$XKB_OPTIONS\""
 	return 0
 }
 
+# COSMIC: o cosmic-comp vigia ~/.config/cosmic/com.system76.CosmicComp/v1/xkb_config
+# (formato RON) e aplica sozinho quando ele muda. Como o GNOME, só grava quando o
+# /etc/rc.conf muda, para não desfazer o que o usuário escolher na página Teclado
+# das Configurações do COSMIC. Mantém o atraso e a velocidade de repetição dele.
+sh_cosmic() {
+	sh_ler_rcconf || return 0
+	local marca="$XDG_CONFIG_HOME/voidbr/keyboard-cosmic" atual
+	local file="$XDG_CONFIG_HOME/cosmic/com.system76.CosmicComp/v1/xkb_config"
+	local atraso=600 velocidade=25 opcoes=None valor
+	atual="$XKB_LAYOUT|$XKB_VARIANT|$XKB_MODEL|$XKB_OPTIONS"
+	[[ -f "$marca" && "$(cat "$marca")" == "$atual" ]] && return 0
+	if [[ -f "$file" ]]; then
+		valor=$(sed -n 's/.*repeat_delay: *\([0-9]\+\).*/\1/p' "$file")
+		[[ -n "$valor" ]] && atraso="$valor"
+		valor=$(sed -n 's/.*repeat_rate: *\([0-9]\+\).*/\1/p' "$file")
+		[[ -n "$valor" ]] && velocidade="$valor"
+	fi
+	[[ -n "$XKB_OPTIONS" ]] && opcoes="Some(\"$XKB_OPTIONS\")"
+	mkdir -p "${file%/*}" "${marca%/*}" || return 0
+	# grava num temporário e troca de uma vez: o COSMIC não lê o arquivo pela metade
+	printf '(\n    rules: "",\n    model: "%s",\n    layout: "%s",\n    variant: "%s",\n    options: %s,\n    repeat_delay: %s,\n    repeat_rate: %s,\n)\n' \
+		"${XKB_MODEL:-pc105}" "$XKB_LAYOUT" "$XKB_VARIANT" "$opcoes" "$atraso" "$velocidade" >"$file.voidbr" &&
+		mv -f "$file.voidbr" "$file" &&
+		printf '%s\n' "$atual" >"$marca" &&
+		log_ok "$(printf "$(gettext "Teclado do COSMIC: %s")" "$(sh_resumo)")"
+	return 0
+}
+
 sh_xfce() {
 	if [[ "$XDG_SESSION_TYPE" == "wayland" || -n "$WAYLAND_DISPLAY" ]]; then
 		# o "lock" impede o startxfce4 de refazer o environment a partir do /etc/vconsole.conf
@@ -335,6 +364,7 @@ main() {
 	x11) sh_x11 ;;
 	xfce) sh_xfce ;;
 	umbriel) sh_umbriel ;;
+	cosmic) sh_cosmic ;;
 	'') die "$(gettext "Informe a sessão (veja --help)")" ;;
 	*) die "$(printf "$(gettext "Sessão desconhecida: %s (veja --help)")" "$sessao")" ;;
 	esac

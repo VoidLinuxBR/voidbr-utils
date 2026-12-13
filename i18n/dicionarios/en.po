@@ -206,6 +206,15 @@ msgstr ""
 "wallpaper, keyboard and workspaces."
 
 msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
+"idioma, teclado e fuso horário\n"
+"do sistema."
+msgstr ""
+"VoidBR tweaks for COSMIC:\n"
+"system language, keyboard\n"
+"and time zone."
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1286,6 +1295,9 @@ msgstr "Writes the XKB_DEFAULT_ lines to the labwc environment file and reloads 
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "Write the time zone to /etc/rc.conf and /etc/localtime (requires root). E.g. America/Porto_Velho, porto_velho"
+
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "Writes the COSMIC keyboard (only when /etc/rc.conf changes)"
 
 msgid "Gravar a tela inteira"
 msgstr "Record the entire screen"
@@ -2555,6 +2567,9 @@ msgstr "Refresh rate"
 msgid "Teclado"
 msgstr "Keyboard"
 
+msgid "Teclado do COSMIC: %s"
+msgstr "COSMIC keyboard: %s"
+
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME keyboard: %s"
 
@@ -2759,6 +2774,9 @@ msgstr "Usage:"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Usage: %s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba regiao]"
+msgstr "Usage: voidbr-cosmic-tweaks [--aba regiao]"
 
 msgid ""
 "Uso: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"

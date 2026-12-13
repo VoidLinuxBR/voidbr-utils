@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-session-keyboard\n"
-"POT-Creation-Date: 2026-12-11 16:55-0400\n"
-"PO-Revision-Date: 2026-12-11 16:55-0400\n"
+"POT-Creation-Date: 2026-12-13 07:55-0400\n"
+"PO-Revision-Date: 2026-12-13 07:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ja\n"
@@ -59,65 +59,73 @@ msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)
 msgstr "~/.config/umbriel/voidbr-keyboard.toml を生成（Umbriel が自動で再読み込み）"
 
 #: usr/local/bin/voidbr-session-keyboard:117
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "COSMIC のキーボードを書き込みます（/etc/rc.conf が変わったときだけ）"
+
+#: usr/local/bin/voidbr-session-keyboard:118
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "/etc/rc.conf から読んだキーボードを表示します"
 
-#: usr/local/bin/voidbr-session-keyboard:118
+#: usr/local/bin/voidbr-session-keyboard:119
 msgid "Não mostra mensagens"
 msgstr "メッセージを表示しない"
 
-#: usr/local/bin/voidbr-session-keyboard:119
+#: usr/local/bin/voidbr-session-keyboard:120
 msgid "Mostra a versão"
 msgstr "バージョンを表示"
 
-#: usr/local/bin/voidbr-session-keyboard:120
+#: usr/local/bin/voidbr-session-keyboard:121
 msgid "Mostra esta ajuda"
 msgstr "このヘルプを表示"
 
-#: usr/local/bin/voidbr-session-keyboard:122
+#: usr/local/bin/voidbr-session-keyboard:123
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "システムのキーボードを変えるには: sudo voidbr-keyboard <KEYMAP>"
 
-#: usr/local/bin/voidbr-session-keyboard:123
+#: usr/local/bin/voidbr-session-keyboard:124
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "質問はグループへ: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:182
+#: usr/local/bin/voidbr-session-keyboard:183
 msgid "Teclado do sway: %s"
 msgstr "sway のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:213
+#: usr/local/bin/voidbr-session-keyboard:214
 msgid "Teclado do labwc: %s"
 msgstr "labwc のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:225
+#: usr/local/bin/voidbr-session-keyboard:226
 msgid "Teclado do river: %s"
 msgstr "river のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:236
+#: usr/local/bin/voidbr-session-keyboard:237
 msgid "Teclado do X11: %s"
 msgstr "X11 のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:260
+#: usr/local/bin/voidbr-session-keyboard:261
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:283
+#: usr/local/bin/voidbr-session-keyboard:284
 msgid "Teclado do Umbriel: %s"
 msgstr "Umbriel のキーボード: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:310
+#: usr/local/bin/voidbr-session-keyboard:313
+msgid "Teclado do COSMIC: %s"
+msgstr "COSMIC のキーボード: %s"
+
+#: usr/local/bin/voidbr-session-keyboard:339
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf に XKB_LAYOUT がありません: セッションは既定のキーボードを使います"
 
-#: usr/local/bin/voidbr-session-keyboard:324
+#: usr/local/bin/voidbr-session-keyboard:353
 msgid "Opção inválida: %s (veja --help)"
 msgstr "無効なオプション: %s（--help を参照）"
 
-#: usr/local/bin/voidbr-session-keyboard:338
+#: usr/local/bin/voidbr-session-keyboard:368
 msgid "Informe a sessão (veja --help)"
 msgstr "セッションを指定してください（--help を参照）"
 
-#: usr/local/bin/voidbr-session-keyboard:339
+#: usr/local/bin/voidbr-session-keyboard:369
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "不明なセッション: %s（--help を参照）"

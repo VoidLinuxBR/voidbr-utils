@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-session-keyboard\n"
-"POT-Creation-Date: 2026-12-11 16:55-0400\n"
-"PO-Revision-Date: 2026-12-11 16:55-0400\n"
+"POT-Creation-Date: 2026-12-13 07:55-0400\n"
+"PO-Revision-Date: 2026-12-13 07:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -59,65 +59,73 @@ msgid "Gera ~/.config/umbriel/voidbr-keyboard.toml (o Umbriel recarrega sozinho)
 msgstr "~/.config/umbriel/voidbr-keyboard.toml 생성 (Umbriel이 자동으로 다시 읽음)"
 
 #: usr/local/bin/voidbr-session-keyboard:117
+msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
+msgstr "COSMIC 키보드를 기록합니다 (/etc/rc.conf가 바뀔 때만)"
+
+#: usr/local/bin/voidbr-session-keyboard:118
 msgid "Mostra o teclado lido do /etc/rc.conf"
 msgstr "/etc/rc.conf에서 읽은 키보드를 보여 줍니다"
 
-#: usr/local/bin/voidbr-session-keyboard:118
+#: usr/local/bin/voidbr-session-keyboard:119
 msgid "Não mostra mensagens"
 msgstr "메시지를 표시하지 않음"
 
-#: usr/local/bin/voidbr-session-keyboard:119
+#: usr/local/bin/voidbr-session-keyboard:120
 msgid "Mostra a versão"
 msgstr "버전 표시"
 
-#: usr/local/bin/voidbr-session-keyboard:120
+#: usr/local/bin/voidbr-session-keyboard:121
 msgid "Mostra esta ajuda"
 msgstr "이 도움말 표시"
 
-#: usr/local/bin/voidbr-session-keyboard:122
+#: usr/local/bin/voidbr-session-keyboard:123
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "시스템 키보드를 바꾸려면: sudo voidbr-keyboard <KEYMAP>"
 
-#: usr/local/bin/voidbr-session-keyboard:123
+#: usr/local/bin/voidbr-session-keyboard:124
 msgid "Dúvidas? Poste no grupo: %s"
 msgstr "질문은 그룹에 올려 주세요: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:182
+#: usr/local/bin/voidbr-session-keyboard:183
 msgid "Teclado do sway: %s"
 msgstr "sway 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:213
+#: usr/local/bin/voidbr-session-keyboard:214
 msgid "Teclado do labwc: %s"
 msgstr "labwc 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:225
+#: usr/local/bin/voidbr-session-keyboard:226
 msgid "Teclado do river: %s"
 msgstr "river 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:236
+#: usr/local/bin/voidbr-session-keyboard:237
 msgid "Teclado do X11: %s"
 msgstr "X11 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:260
+#: usr/local/bin/voidbr-session-keyboard:261
 msgid "Teclado do GNOME: %s"
 msgstr "GNOME 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:283
+#: usr/local/bin/voidbr-session-keyboard:284
 msgid "Teclado do Umbriel: %s"
 msgstr "Umbriel 키보드: %s"
 
-#: usr/local/bin/voidbr-session-keyboard:310
+#: usr/local/bin/voidbr-session-keyboard:313
+msgid "Teclado do COSMIC: %s"
+msgstr "COSMIC 키보드: %s"
+
+#: usr/local/bin/voidbr-session-keyboard:339
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf에 XKB_LAYOUT이 없습니다: 세션은 기본 키보드를 씁니다"
 
-#: usr/local/bin/voidbr-session-keyboard:324
+#: usr/local/bin/voidbr-session-keyboard:353
 msgid "Opção inválida: %s (veja --help)"
 msgstr "잘못된 옵션: %s (--help 참고)"
 
-#: usr/local/bin/voidbr-session-keyboard:338
+#: usr/local/bin/voidbr-session-keyboard:368
 msgid "Informe a sessão (veja --help)"
 msgstr "세션을 지정하세요 (--help 참고)"
 
-#: usr/local/bin/voidbr-session-keyboard:339
+#: usr/local/bin/voidbr-session-keyboard:369
 msgid "Sessão desconhecida: %s (veja --help)"
 msgstr "알 수 없는 세션: %s (--help 참고)"
