@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-modo\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ja\n"
@@ -14,78 +14,142 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-modo:62
+#: usr/local/bin/voidbr-modo:69
 msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
 msgstr "ユーザーの設定モード: VoidBR、環境の既定、または独自"
 
-#: usr/local/bin/voidbr-modo:81
+#: usr/local/bin/voidbr-modo:92
 msgid "Uso:"
 msgstr "使い方:"
 
-#: usr/local/bin/voidbr-modo:83
+#: usr/local/bin/voidbr-modo:94
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "現在のモードを表示 (voidbr、padrao、usuario)"
 
-#: usr/local/bin/voidbr-modo:85
+#: usr/local/bin/voidbr-modo:96
 msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
 msgstr "VoidBR の既定を適用 (/etc/skel をコピー、バックアップあり)"
 
-#: usr/local/bin/voidbr-modo:87
+#: usr/local/bin/voidbr-modo:98
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "環境の既定を設定 (Tweaks が環境の値を適用)"
 
-#: usr/local/bin/voidbr-modo:89
+#: usr/local/bin/voidbr-modo:100
 msgid "configuração própria; com --restaurar, volta a configuração guardada"
 msgstr "独自の設定。--restaurar で保存した設定に戻す"
 
-#: usr/local/bin/voidbr-modo:91
+#: usr/local/bin/voidbr-modo:102
 msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
 msgstr "モードだけを切り替える (usuario を離れるときに設定を保存)。/etc/skel はコピーしない"
 
-#: usr/local/bin/voidbr-modo:93
+#: usr/local/bin/voidbr-modo:104
 msgid "mostra a data da configuração guardada (sai com erro se não houver)"
 msgstr "保存した設定の日付を表示 (ない場合はエラーで終了)"
 
-#: usr/local/bin/voidbr-modo:94
+#: usr/local/bin/voidbr-modo:109
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "設定のプロファイル (~/.config、ブラウザーとキャッシュを除く)。読み込むと usuario モードになります"
+
+#: usr/local/bin/voidbr-modo:113
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "VoidBR の既定がファイルを置き換えたときのバックアップ (~/.voidbr-skel-backup-*)"
+
+#: usr/local/bin/voidbr-modo:114
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair: デスクトップに上書きさせずに、すぐにセッションを終了します"
+
+#: usr/local/bin/voidbr-modo:115
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "usuario モードを離れると、現在の設定は ~/.config/voidbr/usuario/ に保存されます。"
 
-#: usr/local/bin/voidbr-modo:95
+#: usr/local/bin/voidbr-modo:116
 msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
 msgstr "usuario と padrao モードでは、パッケージの更新でホームフォルダーは変更されません。"
 
-#: usr/local/bin/voidbr-modo:140
+#: usr/local/bin/voidbr-modo:161
 msgid "Configuração guardada em %s"
 msgstr "設定を %s に保存しました"
 
-#: usr/local/bin/voidbr-modo:146
+#: usr/local/bin/voidbr-modo:167
 msgid "não há configuração guardada"
 msgstr "保存した設定はありません"
 
-#: usr/local/bin/voidbr-modo:159
+#: usr/local/bin/voidbr-modo:180
 msgid "Configuração de %s restaurada"
 msgstr "%s の設定を復元しました"
 
-#: usr/local/bin/voidbr-modo:160
+#: usr/local/bin/voidbr-modo:181
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR の既定ファイルを %s に移動しました"
 
-#: usr/local/bin/voidbr-modo:178
-msgid "%s não encontrado"
-msgstr "%s が見つかりません"
+#: usr/local/bin/voidbr-modo:221
+msgid "nome inválido: %s"
+msgstr "無効な名前: %s"
 
-#: usr/local/bin/voidbr-modo:191
+#: usr/local/bin/voidbr-modo:246
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "プロファイル %s はすでにあります (--substituir を使ってください)"
+
+#: usr/local/bin/voidbr-modo:254
+msgid "não foi possível salvar o perfil %s"
+msgstr "プロファイル %s を保存できませんでした"
+
+#: usr/local/bin/voidbr-modo:260
+msgid "Perfil %s salvo"
+msgstr "プロファイル %s を保存しました"
+
+#: usr/local/bin/voidbr-modo:268 usr/local/bin/voidbr-modo:392
+msgid "o perfil %s não existe"
+msgstr "プロファイル %s はありません"
+
+#: usr/local/bin/voidbr-modo:287
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "プロファイル %s を読み込みました (前の設定はプロファイル %s にあります)"
+
+#: usr/local/bin/voidbr-modo:288 usr/local/bin/voidbr-modo:346 usr/local/bin/voidbr-modo:438
 msgid "Modo de configuração: %s"
 msgstr "設定モード: %s"
 
-#: usr/local/bin/voidbr-modo:214 usr/local/bin/voidbr-modo:217
+#: usr/local/bin/voidbr-modo:330 usr/local/bin/voidbr-modo:397
+msgid "o backup %s não existe"
+msgstr "バックアップ %s はありません"
+
+#: usr/local/bin/voidbr-modo:344
+msgid "Backup %s restaurado"
+msgstr "バックアップ %s を戻しました"
+
+#: usr/local/bin/voidbr-modo:345
+msgid "Os arquivos substituídos estão em %s"
+msgstr "置き換えられたファイルは %s にあります"
+
+#: usr/local/bin/voidbr-modo:356
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
+
+#: usr/local/bin/voidbr-modo:374 usr/local/bin/voidbr-modo:403 usr/local/bin/voidbr-modo:471 usr/local/bin/voidbr-modo:474
 msgid "opção inválida: %s"
 msgstr "無効なオプション: %s"
 
-#: usr/local/bin/voidbr-modo:221
+#: usr/local/bin/voidbr-modo:383
+msgid "falta o NOME"
+msgstr "NAME がありません"
+
+#: usr/local/bin/voidbr-modo:393
+msgid "Perfil %s apagado"
+msgstr "プロファイル %s を削除しました"
+
+#: usr/local/bin/voidbr-modo:398
+msgid "Backup %s apagado"
+msgstr "バックアップ %s を削除しました"
+
+#: usr/local/bin/voidbr-modo:425
+msgid "%s não encontrado"
+msgstr "%s が見つかりません"
+
+#: usr/local/bin/voidbr-modo:450 usr/local/bin/voidbr-modo:478
 msgid "execute como usuário normal, não como root"
 msgstr "root ではなく一般ユーザーで実行してください"
 
-#: usr/local/bin/voidbr-modo:234
+#: usr/local/bin/voidbr-modo:491
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar は usuario モードでのみ有効です"

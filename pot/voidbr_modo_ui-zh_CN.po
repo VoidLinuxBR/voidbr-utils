@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr_modo_ui\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: zh_CN\n"
@@ -14,53 +14,53 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:122 usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#: usr/lib/voidbr/voidbr_modo_ui.py:123
 #, python-format
 msgid "Padrão %s"
 msgstr "%s 默认"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "Usuário"
 msgstr "用户"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
 #, python-format
 msgid "Modo de configuração: %s"
 msgstr "配置模式：%s"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:126
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
 msgid "👤 Usuário"
 msgstr "👤 用户"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:128
+#: usr/lib/voidbr/voidbr_modo_ui.py:157
 msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
 msgstr "使用您自己的配置：软件包更新不再改动您的主文件夹"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:140
+#: usr/lib/voidbr/voidbr_modo_ui.py:169
 msgid "não foi possível trocar o modo"
 msgstr "无法切换模式"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:142
+#: usr/lib/voidbr/voidbr_modo_ui.py:171
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 用户模式：您的配置已恢复。注销并重新登录即可看到原来的样子。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:145
+#: usr/lib/voidbr/voidbr_modo_ui.py:174
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 用户模式：软件包更新不再改动您的主文件夹。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:150
+#: usr/lib/voidbr/voidbr_modo_ui.py:179
 msgid "👤 Você já está no modo Usuário."
 msgstr "👤 您已处于用户模式。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:155
+#: usr/lib/voidbr/voidbr_modo_ui.py:184
 msgid "Voltar para o modo Usuário?"
 msgstr "返回用户模式？"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#: usr/lib/voidbr/voidbr_modo_ui.py:185
 #, python-format
 msgid ""
 "Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
@@ -73,23 +73,23 @@ msgstr ""
 "恢复：换回那份配置（当前的会放入备份）。\n"
 "保持现状：保留当前配置，从现在起它就是您的配置。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:189 usr/lib/voidbr/voidbr_modo_ui.py:197 usr/lib/voidbr/voidbr_modo_ui.py:374
 msgid "Cancelar"
 msgstr "取消"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Manter como está"
 msgstr "保持现状"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Restaurar"
 msgstr "恢复"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:164
+#: usr/lib/voidbr/voidbr_modo_ui.py:193
 msgid "Usar o modo Usuário?"
 msgstr "使用用户模式？"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#: usr/lib/voidbr/voidbr_modo_ui.py:194
 #, python-format
 msgid ""
 "A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
@@ -100,6 +100,163 @@ msgstr ""
 "\n"
 "以后想恢复默认，请使用 ↩️ VoidBR 默认 或 🔵 %s 默认。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:197
 msgid "Usar modo Usuário"
 msgstr "使用用户模式"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:233
+msgid "Perfis e backups"
+msgstr "配置文件和备份"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:249
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "配置文件是你的配置副本（~/.config，不含浏览器和缓存）。加载配置文件会切换到用户模式。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:256
+msgid "Nome do novo perfil"
+msgstr "新配置文件的名称"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:258
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 保存当前配置"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:265 usr/lib/voidbr/voidbr_modo_ui.py:287
+msgid "🗑️ Apagar"
+msgstr "🗑️ 删除"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:269
+msgid "📂 Carregar"
+msgstr "📂 加载"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:274 usr/lib/voidbr/voidbr_modo_ui.py:451
+msgid "🗂️ Perfis"
+msgstr "🗂️ 配置文件"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:280
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR 默认设置替换掉的文件副本（在更新时或用默认按钮时产生）。恢复后会切换到用户模式。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:291
+msgid "↩️ Restaurar"
+msgstr "↩️ 恢复"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:296
+msgid "🗄️ Backups"
+msgstr "🗄️ 备份"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:338
+msgid "Nenhum perfil salvo."
+msgstr "没有已保存的配置文件。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:339
+msgid "Nenhum backup."
+msgstr "没有备份。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:345
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 请从列表中选择一项。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:354
+msgid "⏳ Aguarde…"
+msgstr "⏳ 请稍候…"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:367
+msgid "não foi possível concluir"
+msgstr "无法完成"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:390
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ 请输入配置文件名称（不含 /，也不要以点开头）。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:397
+#, python-format
+msgid "✅ Perfil %s salvo."
+msgstr "✅ 配置文件 %s 已保存。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:399
+#, python-format
+msgid "Substituir o perfil %s?"
+msgstr "替换配置文件 %s？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:400
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "之前以此名称保存的配置文件会被当前配置替换。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:401
+msgid "Substituir"
+msgstr "替换"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:416
+#, python-format
+msgid "Carregar o perfil %s?"
+msgstr "加载配置文件 %s？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:417
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"请先关闭你的程序：为了不让桌面环境覆盖写入，会话会立即结束，不保存。之后重新登录即可。\n"
+"\n"
+"当前配置会保存在 automatico-<日期> 配置文件中，并切换到用户模式。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:421
+msgid "Carregar e sair"
+msgstr "加载并注销"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:423
+#, python-format
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 配置文件 %s 已加载。请现在注销（不保存），然后重新登录。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:430
+#, python-format
+msgid "Restaurar o backup %s?"
+msgstr "恢复备份 %s？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:431
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"请先关闭你的程序：为了不让桌面环境覆盖写入，会话会立即结束，不保存。之后重新登录即可。\n"
+"\n"
+"将被替换的当前文件会放到另一个备份中，并切换到用户模式。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:434
+msgid "Restaurar e sair"
+msgstr "恢复并注销"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:436
+#, python-format
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 备份 %s 已恢复。请现在注销（不保存），然后重新登录。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o perfil %s?"
+msgstr "删除配置文件 %s？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o backup %s?"
+msgstr "删除备份 %s？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Não tem como desfazer."
+msgstr "此操作无法撤销。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Apagar"
+msgstr "删除"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:445
+#, python-format
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s 已删除。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:453
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "保存和加载你的配置文件，并恢复备份"

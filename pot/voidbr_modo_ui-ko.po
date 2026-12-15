@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr_modo_ui\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -14,53 +14,53 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:122 usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#: usr/lib/voidbr/voidbr_modo_ui.py:123
 #, python-format
 msgid "Padrão %s"
 msgstr "%s 기본값"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "Usuário"
 msgstr "사용자"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
 #, python-format
 msgid "Modo de configuração: %s"
 msgstr "설정 모드: %s"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:126
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
 msgid "👤 Usuário"
 msgstr "👤 사용자"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:128
+#: usr/lib/voidbr/voidbr_modo_ui.py:157
 msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
 msgstr "직접 설정 사용: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:140
+#: usr/lib/voidbr/voidbr_modo_ui.py:169
 msgid "não foi possível trocar o modo"
 msgstr "모드를 바꿀 수 없습니다"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:142
+#: usr/lib/voidbr/voidbr_modo_ui.py:171
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 사용자 모드: 설정을 복원했습니다. 로그아웃 후 다시 로그인하면 모두 예전처럼 보입니다."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:145
+#: usr/lib/voidbr/voidbr_modo_ui.py:174
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 사용자 모드: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:150
+#: usr/lib/voidbr/voidbr_modo_ui.py:179
 msgid "👤 Você já está no modo Usuário."
 msgstr "👤 이미 사용자 모드입니다."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:155
+#: usr/lib/voidbr/voidbr_modo_ui.py:184
 msgid "Voltar para o modo Usuário?"
 msgstr "사용자 모드로 돌아갈까요?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#: usr/lib/voidbr/voidbr_modo_ui.py:185
 #, python-format
 msgid ""
 "Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
@@ -73,23 +73,23 @@ msgstr ""
 "복원: 그 설정으로 되돌립니다(지금 설정은 백업으로 이동).\n"
 "그대로 두기: 지금 설정을 유지하며, 이제부터 그것이 당신의 설정입니다."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:189 usr/lib/voidbr/voidbr_modo_ui.py:197 usr/lib/voidbr/voidbr_modo_ui.py:374
 msgid "Cancelar"
 msgstr "취소"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Manter como está"
 msgstr "그대로 두기"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Restaurar"
 msgstr "되돌리기"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:164
+#: usr/lib/voidbr/voidbr_modo_ui.py:193
 msgid "Usar o modo Usuário?"
 msgstr "사용자 모드를 사용할까요?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#: usr/lib/voidbr/voidbr_modo_ui.py:194
 #, python-format
 msgid ""
 "A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
@@ -100,6 +100,163 @@ msgstr ""
 "\n"
 "나중에 기본값으로 돌아가려면 ↩️ VoidBR 기본값 또는 🔵 %s 기본값을 사용하세요."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:197
 msgid "Usar modo Usuário"
 msgstr "사용자 모드 사용"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:233
+msgid "Perfis e backups"
+msgstr "프로필과 백업"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:249
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "프로필은 설정의 사본입니다(~/.config, 브라우저와 캐시 제외). 프로필을 불러오면 사용자 모드로 바뀝니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:256
+msgid "Nome do novo perfil"
+msgstr "새 프로필 이름"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:258
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 현재 설정 저장"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:265 usr/lib/voidbr/voidbr_modo_ui.py:287
+msgid "🗑️ Apagar"
+msgstr "🗑️ 삭제"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:269
+msgid "📂 Carregar"
+msgstr "📂 불러오기"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:274 usr/lib/voidbr/voidbr_modo_ui.py:451
+msgid "🗂️ Perfis"
+msgstr "🗂️ 프로필"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:280
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR 기본값이 바꾼 파일의 사본입니다(업데이트 때나 기본값 버튼으로). 되돌리면 사용자 모드로 바뀝니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:291
+msgid "↩️ Restaurar"
+msgstr "↩️ 되돌리기"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:296
+msgid "🗄️ Backups"
+msgstr "🗄️ 백업"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:338
+msgid "Nenhum perfil salvo."
+msgstr "저장한 프로필이 없습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:339
+msgid "Nenhum backup."
+msgstr "백업이 없습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:345
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 목록에서 항목을 고르세요."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:354
+msgid "⏳ Aguarde…"
+msgstr "⏳ 잠시 기다리세요…"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:367
+msgid "não foi possível concluir"
+msgstr "마치지 못했습니다"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:390
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ 프로필 이름을 입력하세요(/ 없이, 점으로 시작하지 않게)."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:397
+#, python-format
+msgid "✅ Perfil %s salvo."
+msgstr "✅ 프로필 %s을(를) 저장했습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:399
+#, python-format
+msgid "Substituir o perfil %s?"
+msgstr "프로필 %s을(를) 바꿀까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:400
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "이 이름으로 전에 저장한 프로필은 현재 설정으로 바뀝니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:401
+msgid "Substituir"
+msgstr "바꾸기"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:416
+#, python-format
+msgid "Carregar o perfil %s?"
+msgstr "프로필 %s을(를) 불러올까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:417
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"먼저 프로그램을 닫으세요: 데스크톱이 덮어쓰지 않도록 저장하지 않고 세션을 바로 종료합니다. 그런 다음 다시 로그인하면 됩니다.\n"
+"\n"
+"현재 설정은 automatico-<날짜> 프로필에 보관되고, 사용자 모드로 바뀝니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:421
+msgid "Carregar e sair"
+msgstr "불러오고 로그아웃"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:423
+#, python-format
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 프로필 %s을(를) 불러왔습니다. 지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:430
+#, python-format
+msgid "Restaurar o backup %s?"
+msgstr "백업 %s을(를) 되돌릴까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:431
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"먼저 프로그램을 닫으세요: 데스크톱이 덮어쓰지 않도록 저장하지 않고 세션을 바로 종료합니다. 그런 다음 다시 로그인하면 됩니다.\n"
+"\n"
+"바뀌는 현재 파일은 다른 백업으로 옮겨지고, 사용자 모드로 바뀝니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:434
+msgid "Restaurar e sair"
+msgstr "되돌리고 로그아웃"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:436
+#, python-format
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 백업 %s을(를) 되돌렸습니다. 지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o perfil %s?"
+msgstr "프로필 %s을(를) 삭제할까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o backup %s?"
+msgstr "백업 %s을(를) 삭제할까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Não tem como desfazer."
+msgstr "되돌릴 수 없습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Apagar"
+msgstr "삭제"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:445
+#, python-format
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s을(를) 삭제했습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:453
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "설정 프로필을 저장하고 불러오며 백업을 되돌립니다"

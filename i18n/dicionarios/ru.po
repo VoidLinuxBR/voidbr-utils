@@ -67,6 +67,9 @@ msgstr "-- Создано VoidBR Hyprland Tweaks. Не редактируйте:
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar работает только с режимом usuario"
 
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair: сразу завершает сеанс, не давая окружению перезаписать настройки"
+
 msgid "0 desliga o desfoque."
 msgstr "0 отключает размытие."
 
@@ -421,8 +424,17 @@ msgstr "При выходе из режима usuario текущие настр�
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "При смене все рабочие столы переходят на новую раскладку. Развёртывание окна (или Ctrl+Shift+Пробел) складывает весь стол в стопку; Ctrl+Shift+← возвращает окна рядом."
 
+msgid "Apagar"
+msgstr "Удалить"
+
 msgid "Apagar a tela depois de"
 msgstr "Выключать экран через"
+
+msgid "Apagar o backup %s?"
+msgstr "Удалить резервную копию %s?"
+
+msgid "Apagar o perfil %s?"
+msgstr "Удалить профиль %s?"
 
 msgid "Aparência"
 msgstr "Внешний вид"
@@ -615,6 +627,12 @@ msgstr "Короткое уведомление посреди экрана с �
 
 msgid "Azul Tokyo Night"
 msgstr "Синий Tokyo Night"
+
+msgid "Backup %s apagado"
+msgstr "Резервная копия %s удалена"
+
+msgid "Backup %s restaurado"
+msgstr "Резервная копия %s восстановлена"
 
 msgid "Balanceada Vertical"
 msgstr "Равномерно по вертикали"
@@ -865,6 +883,9 @@ msgstr "Загрузка модулей ядра..."
 msgid "Carregar"
 msgstr "Загрузить"
 
+msgid "Carregar e sair"
+msgstr "Загрузить и выйти"
+
 msgid "Carregar o padrão do COSMIC?"
 msgstr "Загрузить стандарт COSMIC?"
 
@@ -873,6 +894,9 @@ msgstr "Загрузить стандарт GNOME?"
 
 msgid "Carregar o padrão do Plasma?"
 msgstr "Загрузить стандарт Plasma?"
+
+msgid "Carregar o perfil %s?"
+msgstr "Загрузить профиль %s?"
 
 msgid "Categorias"
 msgstr "Категории"
@@ -1008,6 +1032,9 @@ msgstr "Цвета из обоев (Esc — отмена)"
 
 msgid "Cursor"
 msgstr "Курсор"
+
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "Копии файлов, которые заменил стандарт VoidBR (при обновлениях или кнопками стандартных настроек). Восстановление включает режим «Пользователь»."
 
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock не установлен"
@@ -1420,6 +1447,24 @@ msgstr "Закрыть активное окно"
 
 msgid "Fechar janela em foco"
 msgstr "Закрыть активное окно"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"Сначала закройте программы: чтобы окружение не перезаписало настройки, сеанс завершается сразу, без сохранения. Потом просто войдите снова.\n"
+"\n"
+"Текущие настройки сохраняются в профиль automatico-<дата>, и включается режим «Пользователь»."
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"Сначала закройте программы: чтобы окружение не перезаписало настройки, сеанс завершается сразу, без сохранения. Потом просто войдите снова.\n"
+"\n"
+"Текущие файлы, которые будут заменены, попадут в другую резервную копию, и включится режим «Пользователь»."
 
 msgid "Ferramentas (clique para abrir)"
 msgstr "Инструменты (нажмите, чтобы открыть)"
@@ -2272,8 +2317,14 @@ msgstr "Браузер (Firefox)"
 msgid "Nenhum atalho encontrado em %s"
 msgstr "В %s не найдено горячих клавиш"
 
+msgid "Nenhum backup."
+msgstr "Резервных копий нет."
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "Ни один из известных модулей не найден."
+
+msgid "Nenhum perfil salvo."
+msgstr "Сохранённых профилей нет."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "Нет доступных вкладок: установите voidbr-utils и voidbr-sddm-themes."
@@ -2292,6 +2343,9 @@ msgstr "В конец стопки"
 
 msgid "No topo (vira a janela principal)"
 msgstr "Наверх (становится основным окном)"
+
+msgid "Nome do novo perfil"
+msgstr "Имя нового профиля"
 
 msgid "Nomes"
 msgstr "Имена"
@@ -2338,6 +2392,9 @@ msgstr "Не беспокоить"
 msgid "Não perturbe: ATIVADO"
 msgstr "Не беспокоить: ВКЛЮЧЕНО"
 
+msgid "Não tem como desfazer."
+msgstr "Это нельзя отменить."
+
 msgid "Não troca o teclado e não pergunta"
 msgstr "Не менять раскладку и не спрашивать"
 
@@ -2380,6 +2437,9 @@ msgstr "Меню VoidBR, теги, часы и кнопка выключения
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "Меню приложений, рабочие столы и кнопка питания всегда остаются на панели."
 
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "Профиль, сохранённый раньше под этим именем, заменяется текущими настройками."
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "Весь профиль возвращается к стандарту (панель, модули, сочетания клавиш, тема, цвета и обои). Текущий профиль сохраняется, его можно выбрать снова в Настройки → Профили. Enlightenment перезапустится; окна останутся открытыми."
 
@@ -2418,6 +2478,9 @@ msgstr "Порядок"
 
 msgid "Organizar apps por categoria"
 msgstr "Упорядочить приложения по категориям"
+
+msgid "Os arquivos substituídos estão em %s"
+msgstr "Заменённые файлы находятся в %s"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "Значки растут вместе с ним; 8 px — отступ до края."
@@ -2509,8 +2572,17 @@ msgstr "Пустые папки не показываются. Чтобы пер
 msgid "Pequeno"
 msgstr "Маленький"
 
+msgid "Perfil %s apagado"
+msgstr "Профиль %s удалён"
+
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "Профиль %s загружен (предыдущие настройки остались в профиле %s)"
+
 msgid "Perfil %s gravado em %s"
 msgstr "Профиль %s записан в %s"
+
+msgid "Perfil %s salvo"
+msgstr "Профиль %s сохранён"
 
 msgid "Perfil de energia"
 msgstr "Профиль питания"
@@ -2520,6 +2592,9 @@ msgstr "Профиль восстановлен: %s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "Профиль восстановлен: %s (вступит в силу при следующем входе)"
+
+msgid "Perfis e backups"
+msgstr "Профили и резервные копии"
 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "Разрешить дробное масштабирование (125%, 150%…)"
@@ -2668,11 +2743,17 @@ msgstr "Разрешение, Гц и масштаб — сохраняются 
 msgid "Restaurar"
 msgstr "Восстановить"
 
+msgid "Restaurar e sair"
+msgstr "Восстановить и выйти"
+
 msgid "Restaurar janela da área temporária"
 msgstr "Вернуть окно из временной области"
 
 msgid "Restaurar janela minimizada"
 msgstr "Восстановить свёрнутое окно"
+
+msgid "Restaurar o backup %s?"
+msgstr "Восстановить резервную копию %s?"
 
 msgid "Restaurar o padrão %s?"
 msgstr "Восстановить стандарт %s?"
@@ -2713,6 +2794,9 @@ msgstr "Фиолетовый"
 msgid "Rápidas"
 msgstr "Быстрые"
 
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "Выйдите из сеанса сейчас (без сохранения) и войдите снова."
+
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Выйдите из сеанса и войдите снова (или перезагрузитесь), чтобы включить новый язык."
 
@@ -2751,6 +2835,9 @@ msgstr "Переход между окнами"
 
 msgid "Salva em %s e copiada"
 msgstr "Сохранён в %s и скопирован"
+
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "Сохранять и загружать профили настроек и восстанавливать резервные копии"
 
 msgid "Scratchpad"
 msgstr "Скретчпад"
@@ -2871,6 +2958,12 @@ msgstr "Тень у окон"
 
 msgid "Sombras"
 msgstr "Тени"
+
+msgid "Substituir"
+msgstr "Заменить"
+
+msgid "Substituir o perfil %s?"
+msgstr "Заменить профиль %s?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 — перейти на стол; Super+Shift+1…0 — перенести туда окно. Горячие клавиши следуют за именами."
@@ -3139,6 +3232,9 @@ msgstr "Сменить пользователя"
 
 msgid "Título da janela"
 msgstr "Заголовок окна"
+
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "Профиль — это копия ваших настроек (~/.config, без браузеров и кэша). Загрузка профиля включает режим «Пользователь»."
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Использовать систему в каталоге DIR (например, устанавливаемую)"
@@ -3435,6 +3531,9 @@ msgstr "уведомления об обновлениях через PackageKit
 msgid "aviso de microfone ou tela em uso"
 msgstr "значок использования микрофона или экрана"
 
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "резервные копии, сделанные, когда стандарт VoidBR заменял файлы (~/.voidbr-skel-backup-*)"
+
 msgid "barra"
 msgstr "панель"
 
@@ -3630,6 +3729,9 @@ msgstr "не удалось вызвать pkexec: %s"
 msgid "falha ao converter %s: %s"
 msgstr "не удалось преобразовать %s: %s"
 
+msgid "falta o NOME"
+msgstr "не указано ИМЯ"
+
 msgid "favoritos do VoidBR na barra"
 msgstr "избранное VoidBR на панели"
 
@@ -3774,8 +3876,17 @@ msgstr "без расширений"
 msgid "nome da janela em foco no meio da barra"
 msgstr "имя активного окна в середине панели"
 
+msgid "nome inválido: %s"
+msgstr "недопустимое имя: %s"
+
 msgid "não definido"
 msgstr "не задано"
+
+msgid "não foi possível concluir"
+msgstr "не удалось завершить"
+
+msgid "não foi possível salvar o perfil %s"
+msgstr "не удалось сохранить профиль %s"
 
 msgid "não foi possível trocar o modo"
 msgstr "не удалось сменить режим"
@@ -3791,6 +3902,9 @@ msgstr "GNOME не ответил (DisplayConfig)"
 
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma не ответил (plasmashell)"
+
+msgid "o backup %s não existe"
+msgstr "резервной копии %s нет"
 
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "содержимое следует за пальцем, как на телефоне"
@@ -3809,6 +3923,12 @@ msgstr "модуль Enlightenment «msgbus» выключен. Включите
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "панель отходит от края, когда нет развёрнутых окон"
+
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "профиль %s уже есть (используйте --substituir)"
+
+msgid "o perfil %s não existe"
+msgstr "профиля %s нет"
 
 msgid "opção inválida: %s"
 msgstr "недопустимый параметр: %s"
@@ -3845,6 +3965,9 @@ msgstr "обои сохранены"
 
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "профиль «%s» не найден в %s"
+
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "профили настроек (~/.config, без браузеров и кэша); загрузка включает режим usuario"
 
 msgid "player na barra (MPRIS)"
 msgstr "проигрыватель на панели (MPRIS)"
@@ -4093,8 +4216,14 @@ msgstr "«Измерить расширения по одному»: при ка
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Настройки Enlightenment: щёлкните по рабочему столу → Настройки → Панель настроек."
 
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ Выберите элемент из списка."
+
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ Сначала выберите тему."
+
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ Введите имя профиля (без / и не с точки в начале)."
 
 msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
 msgstr "ℹ️ init открыт в редакторе. Новые горячие клавиши начнут действовать при следующем входе."
@@ -4113,6 +4242,9 @@ msgstr "ℹ️ Экран входа: выберите изображение д
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ Стандарт VoidBR"
+
+msgid "↩️ Restaurar"
+msgstr "↩️ Восстановить"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
 msgstr "↩️ Значения VoidBR по умолчанию загружены. При нажатии ✅ Применить config.toml и noctalia.toml вернутся к варианту VoidBR (текущие сохранятся в *.bak-voidbr)."
@@ -4134,6 +4266,9 @@ msgstr "⌨️ Тачпад"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ Диагностика"
+
+msgid "⏳ Aguarde…"
+msgstr "⏳ Подождите…"
 
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ Применяется: %s…"
@@ -4267,6 +4402,9 @@ msgstr "✅ Профиль «%s» восстановлен. Enlightenment пер
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Профиль «%s» восстановлен; вступит в силу при следующем входе."
 
+msgid "✅ Perfil %s salvo."
+msgstr "✅ Профиль %s сохранён."
+
 msgid "✅ Teclado alterado"
 msgstr "✅ Клавиатура изменена"
 
@@ -4363,11 +4501,17 @@ msgstr "👁️ Проверка %s: закройте окно проверки,
 msgid "👁️ Testar"
 msgstr "👁️ Проверить"
 
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Резервная копия %s восстановлена. Выйдите из сеанса сейчас (без сохранения) и войдите снова."
+
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 Режим «Пользователь»: ваши настройки восстановлены. Выйдите и войдите снова, чтобы всё стало как было."
 
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 Режим «Пользователь»: обновления пакетов больше не трогают вашу папку."
+
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Профиль %s загружен. Выйдите из сеанса сейчас (без сохранения) и войдите снова."
 
 msgid "👤 Usuário"
 msgstr "👤 Пользователь"
@@ -4381,6 +4525,9 @@ msgstr "💧 Прозрачность"
 msgid "💾 Salvar"
 msgstr "💾 Сохранить"
 
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 Сохранить текущие настройки"
+
 msgid "📁 Categorias"
 msgstr "📁 Категории"
 
@@ -4389,6 +4536,9 @@ msgstr "📂 Открыть папку настроек Sway"
 
 msgid "📂 Abrir a pasta de configuração do labwc"
 msgstr "📂 Открыть папку настроек labwc"
+
+msgid "📂 Carregar"
+msgstr "📂 Загрузить"
 
 msgid "📂 Escolher imagem…"
 msgstr "📂 Выбрать изображение…"
@@ -4516,8 +4666,20 @@ msgstr "🖼️ Обои"
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ Открыть резервные копии приложения"
 
+msgid "🗂️ Perfis"
+msgstr "🗂️ Профили"
+
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Рабочие столы"
+
+msgid "🗄️ Backups"
+msgstr "🗄️ Резервные копии"
+
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s удалено."
+
+msgid "🗑️ Apagar"
+msgstr "🗑️ Удалить"
 
 msgid "🛠️ VoidBR GNOME Tweaks"
 msgstr "🛠️ VoidBR GNOME Tweaks"

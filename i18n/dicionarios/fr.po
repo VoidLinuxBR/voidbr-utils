@@ -67,6 +67,9 @@ msgstr "-- Généré par VoidBR Hyprland Tweaks. Ne pas modifier : utilisez l'ap
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar ne fonctionne qu'avec le mode usuario"
 
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair : ferme la session tout de suite, sans laisser l'environnement réécrire par-dessus"
+
 msgid "0 desliga o desfoque."
 msgstr "0 désactive le flou."
 
@@ -421,8 +424,17 @@ msgstr "En quittant le mode usuario, la configuration actuelle est sauvegardée 
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "Au changement, tous les espaces de travail adoptent la nouvelle disposition. Maximiser une fenêtre (ou Ctrl+Shift+Espace) empile tout l'espace ; Ctrl+Shift+← revient côte à côte."
 
+msgid "Apagar"
+msgstr "Supprimer"
+
 msgid "Apagar a tela depois de"
 msgstr "Éteindre l'écran après"
+
+msgid "Apagar o backup %s?"
+msgstr "Supprimer la sauvegarde %s ?"
+
+msgid "Apagar o perfil %s?"
+msgstr "Supprimer le profil %s ?"
 
 msgid "Aparência"
 msgstr "Apparence"
@@ -615,6 +627,12 @@ msgstr "Bref message au milieu de l'écran avec l'espace actuel."
 
 msgid "Azul Tokyo Night"
 msgstr "Bleu Tokyo Night"
+
+msgid "Backup %s apagado"
+msgstr "Sauvegarde %s supprimée"
+
+msgid "Backup %s restaurado"
+msgstr "Sauvegarde %s restaurée"
 
 msgid "Balanceada Vertical"
 msgstr "Équilibrée verticale"
@@ -865,6 +883,9 @@ msgstr "Chargement des modules du noyau..."
 msgid "Carregar"
 msgstr "Charger"
 
+msgid "Carregar e sair"
+msgstr "Charger et quitter"
+
 msgid "Carregar o padrão do COSMIC?"
 msgstr "Charger les réglages par défaut de COSMIC ?"
 
@@ -873,6 +894,9 @@ msgstr "Charger les réglages par défaut de GNOME ?"
 
 msgid "Carregar o padrão do Plasma?"
 msgstr "Charger les réglages par défaut de Plasma ?"
+
+msgid "Carregar o perfil %s?"
+msgstr "Charger le profil %s ?"
 
 msgid "Categorias"
 msgstr "Catégories"
@@ -1008,6 +1032,9 @@ msgstr "Couleurs tirées du fond d'écran (Échap pour annuler)"
 
 msgid "Cursor"
 msgstr "Curseur"
+
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "Copies des fichiers que le réglage par défaut de VoidBR a remplacés (lors des mises à jour ou avec les boutons par défaut). Restaurer passe au mode Utilisateur."
 
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock n'est pas installé"
@@ -1420,6 +1447,24 @@ msgstr "Fermer la fenêtre active"
 
 msgid "Fechar janela em foco"
 msgstr "Fermer la fenêtre active"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"Fermez d'abord vos programmes : pour que l'environnement ne réécrive pas par-dessus, la session est fermée tout de suite, sans enregistrer. Ensuite, reconnectez-vous.\n"
+"\n"
+"La configuration actuelle est gardée dans un profil automatico-<date>, et vous passez au mode Utilisateur."
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"Fermez d'abord vos programmes : pour que l'environnement ne réécrive pas par-dessus, la session est fermée tout de suite, sans enregistrer. Ensuite, reconnectez-vous.\n"
+"\n"
+"Les fichiers actuels qui seront remplacés vont dans une autre sauvegarde, et vous passez au mode Utilisateur."
 
 msgid "Ferramentas (clique para abrir)"
 msgstr "Outils (cliquez pour ouvrir)"
@@ -2272,8 +2317,14 @@ msgstr "Navigateur (Firefox)"
 msgid "Nenhum atalho encontrado em %s"
 msgstr "Aucun raccourci trouvé dans %s"
 
+msgid "Nenhum backup."
+msgstr "Aucune sauvegarde."
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "Aucun des modules connus n'a été trouvé."
+
+msgid "Nenhum perfil salvo."
+msgstr "Aucun profil enregistré."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "Aucun onglet disponible : installez voidbr-utils et voidbr-sddm-themes."
@@ -2292,6 +2343,9 @@ msgstr "En bas de la pile"
 
 msgid "No topo (vira a janela principal)"
 msgstr "En haut (devient la fenêtre principale)"
+
+msgid "Nome do novo perfil"
+msgstr "Nom du nouveau profil"
 
 msgid "Nomes"
 msgstr "Noms"
@@ -2338,6 +2392,9 @@ msgstr "Ne pas déranger"
 msgid "Não perturbe: ATIVADO"
 msgstr "Ne pas déranger : ACTIVÉ"
 
+msgid "Não tem como desfazer."
+msgstr "Impossible d'annuler."
+
 msgid "Não troca o teclado e não pergunta"
 msgstr "Ne change pas le clavier et ne demande rien"
 
@@ -2380,6 +2437,9 @@ msgstr "Le menu VoidBR, les étiquettes, l'horloge et le bouton d'extinction res
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "Le menu des applications, les espaces de travail et le bouton d'alimentation restent toujours dans la barre."
 
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "Le profil enregistré auparavant sous ce nom est remplacé par la configuration actuelle."
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "Tout le profil revient aux réglages par défaut (barre, modules, raccourcis, thème, couleurs et fond d'écran). Le profil actuel est conservé et peut être choisi à nouveau dans Paramètres → Profils. Enlightenment redémarre ; les fenêtres restent ouvertes."
 
@@ -2418,6 +2478,9 @@ msgstr "Ordre"
 
 msgid "Organizar apps por categoria"
 msgstr "Classer les applications par catégorie"
+
+msgid "Os arquivos substituídos estão em %s"
+msgstr "Les fichiers remplacés sont dans %s"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "Les icônes grandissent avec lui ; 8 px correspondent à l'espace jusqu'au bord."
@@ -2509,8 +2572,17 @@ msgstr "Les dossiers vides ne s'affichent pas. Pour renommer un dossier ou y ajo
 msgid "Pequeno"
 msgstr "Petit"
 
+msgid "Perfil %s apagado"
+msgstr "Profil %s supprimé"
+
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "Profil %s chargé (le précédent est resté dans le profil %s)"
+
 msgid "Perfil %s gravado em %s"
 msgstr "Profil %s enregistré dans %s"
+
+msgid "Perfil %s salvo"
+msgstr "Profil %s enregistré"
 
 msgid "Perfil de energia"
 msgstr "Profil d'énergie"
@@ -2520,6 +2592,9 @@ msgstr "Profil restauré : %s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "Profil restauré : %s (s'applique à la prochaine connexion)"
+
+msgid "Perfis e backups"
+msgstr "Profils et sauvegardes"
 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "Autoriser la mise à l'échelle fractionnaire (125 %, 150 %…)"
@@ -2668,11 +2743,17 @@ msgstr "Résolution, Hz et échelle — enregistrés dans %s"
 msgid "Restaurar"
 msgstr "Restaurer"
 
+msgid "Restaurar e sair"
+msgstr "Restaurer et quitter"
+
 msgid "Restaurar janela da área temporária"
 msgstr "Restaurer la fenêtre de la zone temporaire"
 
 msgid "Restaurar janela minimizada"
 msgstr "Restaurer une fenêtre réduite"
+
+msgid "Restaurar o backup %s?"
+msgstr "Restaurer la sauvegarde %s ?"
 
 msgid "Restaurar o padrão %s?"
 msgstr "Restaurer les réglages par défaut de %s ?"
@@ -2713,6 +2794,9 @@ msgstr "Violet"
 msgid "Rápidas"
 msgstr "Rapides"
 
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "Quittez la session maintenant (sans enregistrer) et reconnectez-vous."
+
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "Déconnectez-vous puis reconnectez-vous (ou redémarrez) pour utiliser la nouvelle langue."
 
@@ -2751,6 +2835,9 @@ msgstr "Passer d'une fenêtre à l'autre"
 
 msgid "Salva em %s e copiada"
 msgstr "Enregistrée dans %s et copiée"
+
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "Enregistrer et charger des profils de votre configuration et restaurer des sauvegardes"
 
 msgid "Scratchpad"
 msgstr "Scratchpad"
@@ -2871,6 +2958,12 @@ msgstr "Ombre des fenêtres"
 
 msgid "Sombras"
 msgstr "Ombres"
+
+msgid "Substituir"
+msgstr "Remplacer"
+
+msgid "Substituir o perfil %s?"
+msgstr "Remplacer le profil %s ?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 va à l'espace ; Super+Maj+1…0 y emmène la fenêtre. Les raccourcis suivent les noms."
@@ -3139,6 +3232,9 @@ msgstr "Changer d'utilisateur"
 
 msgid "Título da janela"
 msgstr "Titre de la fenêtre"
+
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "Un profil est une copie de votre configuration (~/.config, sans navigateurs ni caches). Charger un profil passe au mode Utilisateur."
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Utilise le système situé dans DIR (ex. : système en cours d'installation)"
@@ -3435,6 +3531,9 @@ msgstr "notification des mises à jour via PackageKit"
 msgid "aviso de microfone ou tela em uso"
 msgstr "indicateur de micro ou d'écran utilisé"
 
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "sauvegardes faites quand le réglage par défaut de VoidBR a remplacé des fichiers (~/.voidbr-skel-backup-*)"
+
 msgid "barra"
 msgstr "barre"
 
@@ -3630,6 +3729,9 @@ msgstr "échec de l'appel à pkexec : %s"
 msgid "falha ao converter %s: %s"
 msgstr "échec de la conversion de %s : %s"
 
+msgid "falta o NOME"
+msgstr "il manque le NOM"
+
 msgid "favoritos do VoidBR na barra"
 msgstr "favoris de VoidBR dans la barre"
 
@@ -3774,8 +3876,17 @@ msgstr "aucune extension"
 msgid "nome da janela em foco no meio da barra"
 msgstr "nom de la fenêtre active au milieu de la barre"
 
+msgid "nome inválido: %s"
+msgstr "nom invalide : %s"
+
 msgid "não definido"
 msgstr "non défini"
+
+msgid "não foi possível concluir"
+msgstr "impossible de terminer"
+
+msgid "não foi possível salvar o perfil %s"
+msgstr "impossible d'enregistrer le profil %s"
 
 msgid "não foi possível trocar o modo"
 msgstr "impossible de changer de mode"
@@ -3791,6 +3902,9 @@ msgstr "GNOME n'a pas répondu (DisplayConfig)"
 
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma n'a pas répondu (plasmashell)"
+
+msgid "o backup %s não existe"
+msgstr "la sauvegarde %s n'existe pas"
 
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "le contenu suit le doigt, comme sur un téléphone"
@@ -3809,6 +3923,12 @@ msgstr "le module « msgbus » d'Enlightenment est désactivé. Activez-le dans 
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "le panneau se détache du bord quand aucune fenêtre n'est agrandie"
+
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "le profil %s existe déjà (utilisez --substituir)"
+
+msgid "o perfil %s não existe"
+msgstr "le profil %s n'existe pas"
 
 msgid "opção inválida: %s"
 msgstr "option invalide : %s"
@@ -3845,6 +3965,9 @@ msgstr "fond d'écran enregistré"
 
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "profil « %s » introuvable dans %s"
+
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "profils de votre configuration (~/.config, sans navigateurs ni caches) ; charger passe au mode usuario"
 
 msgid "player na barra (MPRIS)"
 msgstr "lecteur dans la barre (MPRIS)"
@@ -4093,8 +4216,14 @@ msgstr "« Mesurer les extensions une par une » : à chaque connexion, une seul
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Paramètres d'Enlightenment : cliquez sur le bureau → Paramètres → Panneau de configuration."
 
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ Choisissez un élément de la liste."
+
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ Choisissez d'abord un thème."
+
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ Saisissez un nom pour le profil (sans / et sans commencer par un point)."
 
 msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
 msgstr "ℹ️ Init ouvert dans l'éditeur. Les nouveaux raccourcis sont pris en compte à la prochaine connexion."
@@ -4113,6 +4242,9 @@ msgstr "ℹ️ Écran de connexion : choisissez l'image d'arrière-plan (ou dés
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ Par défaut de VoidBR"
+
+msgid "↩️ Restaurar"
+msgstr "↩️ Restaurer"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
 msgstr "↩️ Valeurs par défaut de VoidBR chargées. En cliquant sur ✅ Appliquer, config.toml et noctalia.toml reviennent à ceux de VoidBR (les actuels sont gardés dans *.bak-voidbr)."
@@ -4134,6 +4266,9 @@ msgstr "⌨️ Pavé tactile"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ Diagnostic"
+
+msgid "⏳ Aguarde…"
+msgstr "⏳ Patientez…"
 
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ Application : %s…"
@@ -4267,6 +4402,9 @@ msgstr "✅ Profil « %s » restauré. Enlightenment redémarre."
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ Profil « %s » restauré ; il s'appliquera à la prochaine connexion."
 
+msgid "✅ Perfil %s salvo."
+msgstr "✅ Profil %s enregistré."
+
 msgid "✅ Teclado alterado"
 msgstr "✅ Clavier modifié"
 
@@ -4363,11 +4501,17 @@ msgstr "👁️ Test de %s : fermez la fenêtre de test pour revenir."
 msgid "👁️ Testar"
 msgstr "👁️ Tester"
 
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Sauvegarde %s restaurée. Quittez la session maintenant (sans enregistrer) et reconnectez-vous."
+
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 Mode Utilisateur : votre configuration a été restaurée. Déconnectez-vous puis reconnectez-vous pour tout retrouver."
 
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 Mode Utilisateur : les mises à jour des paquets ne touchent plus à votre dossier."
+
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Profil %s chargé. Quittez la session maintenant (sans enregistrer) et reconnectez-vous."
 
 msgid "👤 Usuário"
 msgstr "👤 Utilisateur"
@@ -4381,6 +4525,9 @@ msgstr "💧 Transparence"
 msgid "💾 Salvar"
 msgstr "💾 Enregistrer"
 
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 Enregistrer la configuration actuelle"
+
 msgid "📁 Categorias"
 msgstr "📁 Catégories"
 
@@ -4389,6 +4536,9 @@ msgstr "📂 Ouvrir le dossier de configuration de Sway"
 
 msgid "📂 Abrir a pasta de configuração do labwc"
 msgstr "📂 Ouvrir le dossier de configuration de labwc"
+
+msgid "📂 Carregar"
+msgstr "📂 Charger"
 
 msgid "📂 Escolher imagem…"
 msgstr "📂 Choisir une image…"
@@ -4516,8 +4666,20 @@ msgstr "🖼️ Fond d'écran"
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ Ouvrir les sauvegardes de l'application"
 
+msgid "🗂️ Perfis"
+msgstr "🗂️ Profils"
+
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ Espaces de travail"
+
+msgid "🗄️ Backups"
+msgstr "🗄️ Sauvegardes"
+
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s supprimé."
+
+msgid "🗑️ Apagar"
+msgstr "🗑️ Supprimer"
 
 msgid "🛠️ VoidBR GNOME Tweaks"
 msgstr "🛠️ VoidBR GNOME Tweaks"

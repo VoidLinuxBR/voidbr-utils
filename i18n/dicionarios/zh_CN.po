@@ -67,6 +67,9 @@ msgstr "-- 由 VoidBR Hyprland Tweaks 生成。请勿编辑：请使用该应用
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar 仅适用于 usuario 模式"
 
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair：立即结束会话，不让桌面环境覆盖写入"
+
 msgid "0 desliga o desfoque."
 msgstr "0 关闭模糊。"
 
@@ -421,8 +424,17 @@ msgstr "离开 usuario 模式时，当前配置会保存到 ~/.config/voidbr/usu
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "更改后，所有工作区都使用新布局。最大化窗口（或 Ctrl+Shift+空格）会堆叠整个工作区；Ctrl+Shift+← 恢复并排。"
 
+msgid "Apagar"
+msgstr "删除"
+
 msgid "Apagar a tela depois de"
 msgstr "关闭屏幕的等待时间"
+
+msgid "Apagar o backup %s?"
+msgstr "删除备份 %s？"
+
+msgid "Apagar o perfil %s?"
+msgstr "删除配置文件 %s？"
 
 msgid "Aparência"
 msgstr "外观"
@@ -615,6 +627,12 @@ msgstr "在屏幕中央短暂显示当前工作区。"
 
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 蓝"
+
+msgid "Backup %s apagado"
+msgstr "备份 %s 已删除"
+
+msgid "Backup %s restaurado"
+msgstr "备份 %s 已恢复"
 
 msgid "Balanceada Vertical"
 msgstr "纵向均匀分布"
@@ -865,6 +883,9 @@ msgstr "正在加载内核模块..."
 msgid "Carregar"
 msgstr "载入"
 
+msgid "Carregar e sair"
+msgstr "加载并注销"
+
 msgid "Carregar o padrão do COSMIC?"
 msgstr "载入 COSMIC 默认设置？"
 
@@ -873,6 +894,9 @@ msgstr "载入 GNOME 默认设置？"
 
 msgid "Carregar o padrão do Plasma?"
 msgstr "载入 Plasma 默认设置？"
+
+msgid "Carregar o perfil %s?"
+msgstr "加载配置文件 %s？"
 
 msgid "Categorias"
 msgstr "类别"
@@ -1008,6 +1032,9 @@ msgstr "从壁纸提取的颜色（Esc 取消）"
 
 msgid "Cursor"
 msgstr "光标"
+
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR 默认设置替换掉的文件副本（在更新时或用默认按钮时产生）。恢复后会切换到用户模式。"
 
 msgid "Dash to Dock não está instalado"
 msgstr "未安装 Dash to Dock"
@@ -1420,6 +1447,24 @@ msgstr "关闭活动窗口"
 
 msgid "Fechar janela em foco"
 msgstr "关闭当前窗口"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"请先关闭你的程序：为了不让桌面环境覆盖写入，会话会立即结束，不保存。之后重新登录即可。\n"
+"\n"
+"当前配置会保存在 automatico-<日期> 配置文件中，并切换到用户模式。"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"请先关闭你的程序：为了不让桌面环境覆盖写入，会话会立即结束，不保存。之后重新登录即可。\n"
+"\n"
+"将被替换的当前文件会放到另一个备份中，并切换到用户模式。"
 
 msgid "Ferramentas (clique para abrir)"
 msgstr "工具（点击展开）"
@@ -2272,8 +2317,14 @@ msgstr "浏览器（Firefox）"
 msgid "Nenhum atalho encontrado em %s"
 msgstr "在 %s 中未找到快捷键"
 
+msgid "Nenhum backup."
+msgstr "没有备份。"
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "未找到任何已知模块。"
+
+msgid "Nenhum perfil salvo."
+msgstr "没有已保存的配置文件。"
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "没有可用的标签页：请安装 voidbr-utils 和 voidbr-sddm-themes。"
@@ -2292,6 +2343,9 @@ msgstr "堆栈底部"
 
 msgid "No topo (vira a janela principal)"
 msgstr "顶部（成为主窗口）"
+
+msgid "Nome do novo perfil"
+msgstr "新配置文件的名称"
 
 msgid "Nomes"
 msgstr "名称"
@@ -2338,6 +2392,9 @@ msgstr "免打扰"
 msgid "Não perturbe: ATIVADO"
 msgstr "免打扰：已开启"
 
+msgid "Não tem como desfazer."
+msgstr "此操作无法撤销。"
+
 msgid "Não troca o teclado e não pergunta"
 msgstr "不更改键盘，也不询问"
 
@@ -2380,6 +2437,9 @@ msgstr "VoidBR 菜单、标签、时钟和电源按钮始终保留。"
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "应用菜单、工作区和电源按钮始终留在栏上。"
 
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "之前以此名称保存的配置文件会被当前配置替换。"
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "整个配置文件恢复为默认（栏、模块、快捷键、主题、颜色和壁纸）。当前配置文件会被保留，可在 设置 → 配置文件 中再次选择。Enlightenment 将重启，窗口保持打开。"
 
@@ -2418,6 +2478,9 @@ msgstr "顺序"
 
 msgid "Organizar apps por categoria"
 msgstr "按类别整理应用"
+
+msgid "Os arquivos substituídos estão em %s"
+msgstr "被替换的文件在 %s"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "图标随之放大；距边缘的间隙为 8 px。"
@@ -2509,8 +2572,17 @@ msgstr "空文件夹不会显示。要重命名文件夹或把应用移入/移�
 msgid "Pequeno"
 msgstr "小"
 
+msgid "Perfil %s apagado"
+msgstr "配置文件 %s 已删除"
+
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "配置文件 %s 已加载（之前的配置保存在配置文件 %s 中）"
+
 msgid "Perfil %s gravado em %s"
 msgstr "配置文件 %s 已保存到 %s"
+
+msgid "Perfil %s salvo"
+msgstr "配置文件 %s 已保存"
 
 msgid "Perfil de energia"
 msgstr "电源配置"
@@ -2520,6 +2592,9 @@ msgstr "配置文件已恢复：%s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "配置文件已恢复：%s（下次登录时生效）"
+
+msgid "Perfis e backups"
+msgstr "配置文件和备份"
 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "允许分数缩放（125%、150%…）"
@@ -2668,11 +2743,17 @@ msgstr "分辨率、Hz 和缩放 — 保存在 %s"
 msgid "Restaurar"
 msgstr "恢复"
 
+msgid "Restaurar e sair"
+msgstr "恢复并注销"
+
 msgid "Restaurar janela da área temporária"
 msgstr "从暂存区恢复窗口"
 
 msgid "Restaurar janela minimizada"
 msgstr "还原最小化的窗口"
+
+msgid "Restaurar o backup %s?"
+msgstr "恢复备份 %s？"
 
 msgid "Restaurar o padrão %s?"
 msgstr "恢复 %s 默认设置？"
@@ -2713,6 +2794,9 @@ msgstr "紫色"
 msgid "Rápidas"
 msgstr "快"
 
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "请现在注销（不保存），然后重新登录。"
+
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "注销后重新登录（或重启）即可使用新语言。"
 
@@ -2751,6 +2835,9 @@ msgstr "在窗口间跳转"
 
 msgid "Salva em %s e copiada"
 msgstr "已保存到 %s 并复制"
+
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "保存和加载你的配置文件，并恢复备份"
 
 msgid "Scratchpad"
 msgstr "暂存区"
@@ -2871,6 +2958,12 @@ msgstr "窗口阴影"
 
 msgid "Sombras"
 msgstr "阴影"
+
+msgid "Substituir"
+msgstr "替换"
+
+msgid "Substituir o perfil %s?"
+msgstr "替换配置文件 %s？"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 切换到工作区；Super+Shift+1…0 带着窗口一起移动。快捷键随名称更新。"
@@ -3139,6 +3232,9 @@ msgstr "切换用户"
 
 msgid "Título da janela"
 msgstr "窗口标题"
+
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "配置文件是你的配置副本（~/.config，不含浏览器和缓存）。加载配置文件会切换到用户模式。"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系统（例如正在安装的系统）"
@@ -3435,6 +3531,9 @@ msgstr "通过 PackageKit 提示更新"
 msgid "aviso de microfone ou tela em uso"
 msgstr "麦克风或屏幕使用提示"
 
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "VoidBR 默认设置替换文件时做的备份（~/.voidbr-skel-backup-*）"
+
 msgid "barra"
 msgstr "栏"
 
@@ -3630,6 +3729,9 @@ msgstr "调用 pkexec 失败：%s"
 msgid "falha ao converter %s: %s"
 msgstr "转换 %s 失败：%s"
 
+msgid "falta o NOME"
+msgstr "缺少 NAME"
+
 msgid "favoritos do VoidBR na barra"
 msgstr "栏中的 VoidBR 收藏"
 
@@ -3774,8 +3876,17 @@ msgstr "无扩展"
 msgid "nome da janela em foco no meio da barra"
 msgstr "在栏中间显示当前窗口名称"
 
+msgid "nome inválido: %s"
+msgstr "无效的名称：%s"
+
 msgid "não definido"
 msgstr "未设置"
+
+msgid "não foi possível concluir"
+msgstr "无法完成"
+
+msgid "não foi possível salvar o perfil %s"
+msgstr "无法保存配置文件 %s"
 
 msgid "não foi possível trocar o modo"
 msgstr "无法切换模式"
@@ -3791,6 +3902,9 @@ msgstr "GNOME 没有响应（DisplayConfig）"
 
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma 没有响应（plasmashell）"
+
+msgid "o backup %s não existe"
+msgstr "备份 %s 不存在"
 
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "内容随手指移动，像手机一样"
@@ -3809,6 +3923,12 @@ msgstr "Enlightenment 的“msgbus”模块已关闭。请在 设置 → 模块 
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "没有最大化窗口时，面板会离开屏幕边缘"
+
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "配置文件 %s 已存在（请用 --substituir）"
+
+msgid "o perfil %s não existe"
+msgstr "配置文件 %s 不存在"
 
 msgid "opção inválida: %s"
 msgstr "无效的选项：%s"
@@ -3845,6 +3965,9 @@ msgstr "壁纸已保存"
 
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "在 %s 中未找到配置文件“%s”"
+
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "你的配置文件（~/.config，不含浏览器和缓存）；加载后切换到 usuario 模式"
 
 msgid "player na barra (MPRIS)"
 msgstr "栏上的播放器（MPRIS）"
@@ -4093,8 +4216,14 @@ msgstr "“逐个测量扩展”：每次登录只启用一个扩展。请注销
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 设置：点击桌面 → 设置 → 设置面板。"
 
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 请从列表中选择一项。"
+
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ 请先选择一个主题。"
+
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ 请输入配置文件名称（不含 /，也不要以点开头）。"
 
 msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
 msgstr "ℹ️ 已在编辑器中打开 init。新快捷键下次登录时生效。"
@@ -4113,6 +4242,9 @@ msgstr "ℹ️ 登录界面：请选择背景图片（或关闭此选项）。"
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 默认"
+
+msgid "↩️ Restaurar"
+msgstr "↩️ 恢复"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
 msgstr "↩️ 已载入 VoidBR 默认值。点击 ✅ 应用后，config.toml 和 noctalia.toml 会恢复为 VoidBR 的版本（当前文件保存在 *.bak-voidbr）。"
@@ -4134,6 +4266,9 @@ msgstr "⌨️ 触摸板"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 诊断"
+
+msgid "⏳ Aguarde…"
+msgstr "⏳ 请稍候…"
 
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 正在应用：%s…"
@@ -4267,6 +4402,9 @@ msgstr "✅ 已恢复配置文件“%s”。Enlightenment 正在重启。"
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 已恢复配置文件“%s”；将在下次登录时生效。"
 
+msgid "✅ Perfil %s salvo."
+msgstr "✅ 配置文件 %s 已保存。"
+
 msgid "✅ Teclado alterado"
 msgstr "✅ 键盘已更改"
 
@@ -4363,11 +4501,17 @@ msgstr "👁️ 正在测试 %s：关闭测试窗口即可返回。"
 msgid "👁️ Testar"
 msgstr "👁️ 测试"
 
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 备份 %s 已恢复。请现在注销（不保存），然后重新登录。"
+
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 用户模式：您的配置已恢复。注销并重新登录即可看到原来的样子。"
 
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 用户模式：软件包更新不再改动您的主文件夹。"
+
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 配置文件 %s 已加载。请现在注销（不保存），然后重新登录。"
 
 msgid "👤 Usuário"
 msgstr "👤 用户"
@@ -4381,6 +4525,9 @@ msgstr "💧 透明度"
 msgid "💾 Salvar"
 msgstr "💾 保存"
 
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 保存当前配置"
+
 msgid "📁 Categorias"
 msgstr "📁 类别"
 
@@ -4389,6 +4536,9 @@ msgstr "📂 打开 Sway 配置文件夹"
 
 msgid "📂 Abrir a pasta de configuração do labwc"
 msgstr "📂 打开 labwc 配置文件夹"
+
+msgid "📂 Carregar"
+msgstr "📂 加载"
 
 msgid "📂 Escolher imagem…"
 msgstr "📂 选择图片…"
@@ -4516,8 +4666,20 @@ msgstr "🖼️ 壁纸"
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ 打开应用的备份"
 
+msgid "🗂️ Perfis"
+msgstr "🗂️ 配置文件"
+
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 工作区"
+
+msgid "🗄️ Backups"
+msgstr "🗄️ 备份"
+
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s 已删除。"
+
+msgid "🗑️ Apagar"
+msgstr "🗑️ 删除"
 
 msgid "🛠️ VoidBR GNOME Tweaks"
 msgstr "🛠️ VoidBR GNOME Tweaks"

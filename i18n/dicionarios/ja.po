@@ -67,6 +67,9 @@ msgstr "-- VoidBR Hyprland Tweaks が生成。編集せずアプリを使って�
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar は usuario モードでのみ有効です"
 
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair: デスクトップに上書きさせずに、すぐにセッションを終了します"
+
 msgid "0 desliga o desfoque."
 msgstr "0 でぼかしをオフにします。"
 
@@ -421,8 +424,17 @@ msgstr "usuario モードを離れると、現在の設定は ~/.config/voidbr/u
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "変更すると、すべてのワークスペースが新しい配置になります。ウィンドウを最大化（または Ctrl+Shift+Space）するとワークスペース全体が重なり、Ctrl+Shift+← で横並びに戻ります。"
 
+msgid "Apagar"
+msgstr "削除"
+
 msgid "Apagar a tela depois de"
 msgstr "画面をオフにするまでの時間"
+
+msgid "Apagar o backup %s?"
+msgstr "バックアップ %s を削除しますか?"
+
+msgid "Apagar o perfil %s?"
+msgstr "プロファイル %s を削除しますか?"
 
 msgid "Aparência"
 msgstr "外観"
@@ -615,6 +627,12 @@ msgstr "画面の中央に現在のワークスペースを短く表示します
 
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night ブルー"
+
+msgid "Backup %s apagado"
+msgstr "バックアップ %s を削除しました"
+
+msgid "Backup %s restaurado"
+msgstr "バックアップ %s を戻しました"
 
 msgid "Balanceada Vertical"
 msgstr "縦の均等配置"
@@ -865,6 +883,9 @@ msgstr "カーネルモジュールを読み込んでいます..."
 msgid "Carregar"
 msgstr "読み込む"
 
+msgid "Carregar e sair"
+msgstr "読み込んでログアウト"
+
 msgid "Carregar o padrão do COSMIC?"
 msgstr "COSMIC の既定を読み込みますか？"
 
@@ -873,6 +894,9 @@ msgstr "GNOME の既定を読み込みますか？"
 
 msgid "Carregar o padrão do Plasma?"
 msgstr "Plasma の既定を読み込みますか？"
+
+msgid "Carregar o perfil %s?"
+msgstr "プロファイル %s を読み込みますか?"
 
 msgid "Categorias"
 msgstr "カテゴリー"
@@ -1008,6 +1032,9 @@ msgstr "壁紙から取った色（Esc でキャンセル）"
 
 msgid "Cursor"
 msgstr "カーソル"
+
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR の既定が置き換えたファイルのコピーです (更新時や既定ボタンで作成)。戻すとユーザーモードになります。"
 
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock がインストールされていません"
@@ -1420,6 +1447,24 @@ msgstr "アクティブなウィンドウを閉じる"
 
 msgid "Fechar janela em foco"
 msgstr "フォーカス中のウィンドウを閉じる"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"先にプログラムを閉じてください: デスクトップに上書きさせないため、セッションは保存せずにすぐ終了します。その後もう一度ログインしてください。\n"
+"\n"
+"今の設定は automatico-<日付> プロファイルに保存され、ユーザーモードになります。"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"先にプログラムを閉じてください: デスクトップに上書きさせないため、セッションは保存せずにすぐ終了します。その後もう一度ログインしてください。\n"
+"\n"
+"置き換えられる今のファイルは別のバックアップに移り、ユーザーモードになります。"
 
 msgid "Ferramentas (clique para abrir)"
 msgstr "ツール（クリックで開く）"
@@ -2272,8 +2317,14 @@ msgstr "ブラウザー（Firefox）"
 msgid "Nenhum atalho encontrado em %s"
 msgstr "%s にショートカットが見つかりません"
 
+msgid "Nenhum backup."
+msgstr "バックアップはありません。"
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "既知のモジュールが見つかりませんでした。"
+
+msgid "Nenhum perfil salvo."
+msgstr "保存したプロファイルはありません。"
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "使用できるタブがありません: voidbr-utils と voidbr-sddm-themes をインストールしてください。"
@@ -2292,6 +2343,9 @@ msgstr "スタックの最後"
 
 msgid "No topo (vira a janela principal)"
 msgstr "先頭（メインウィンドウになる）"
+
+msgid "Nome do novo perfil"
+msgstr "新しいプロファイルの名前"
 
 msgid "Nomes"
 msgstr "名前"
@@ -2338,6 +2392,9 @@ msgstr "おやすみモード"
 msgid "Não perturbe: ATIVADO"
 msgstr "おやすみモード: オン"
 
+msgid "Não tem como desfazer."
+msgstr "元に戻せません。"
+
 msgid "Não troca o teclado e não pergunta"
 msgstr "キーボードは変更せず、確認もしない"
 
@@ -2380,6 +2437,9 @@ msgstr "VoidBR メニュー・タグ・時計・電源ボタンは常に表示�
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "アプリケーションメニュー・ワークスペース・電源ボタンは常にバーに表示されます。"
 
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "この名前で以前に保存したプロファイルは、今の設定に置き換えられます。"
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "プロファイル全体を既定に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
 
@@ -2418,6 +2478,9 @@ msgstr "並び順"
 
 msgid "Organizar apps por categoria"
 msgstr "アプリをカテゴリー別に整理"
+
+msgid "Os arquivos substituídos estão em %s"
+msgstr "置き換えられたファイルは %s にあります"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "アイコンも一緒に大きくなります。端までの余白は 8 px です。"
@@ -2509,8 +2572,17 @@ msgstr "空のフォルダーは表示されません。フォルダーの名前
 msgid "Pequeno"
 msgstr "小"
 
+msgid "Perfil %s apagado"
+msgstr "プロファイル %s を削除しました"
+
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "プロファイル %s を読み込みました (前の設定はプロファイル %s にあります)"
+
 msgid "Perfil %s gravado em %s"
 msgstr "プロファイル %s を %s に保存しました"
+
+msgid "Perfil %s salvo"
+msgstr "プロファイル %s を保存しました"
 
 msgid "Perfil de energia"
 msgstr "電源プロファイル"
@@ -2520,6 +2592,9 @@ msgstr "プロファイルを戻しました: %s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "プロファイルを戻しました: %s（次回ログイン時に反映）"
+
+msgid "Perfis e backups"
+msgstr "プロファイルとバックアップ"
 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "小数倍率を許可（125%、150%…）"
@@ -2668,11 +2743,17 @@ msgstr "解像度・Hz・倍率 — %s に保存"
 msgid "Restaurar"
 msgstr "戻す"
 
+msgid "Restaurar e sair"
+msgstr "戻してログアウト"
+
 msgid "Restaurar janela da área temporária"
 msgstr "スクラッチパッドからウィンドウを戻す"
 
 msgid "Restaurar janela minimizada"
 msgstr "最小化したウィンドウを元に戻す"
+
+msgid "Restaurar o backup %s?"
+msgstr "バックアップ %s を戻しますか?"
 
 msgid "Restaurar o padrão %s?"
 msgstr "%s の既定に戻しますか?"
@@ -2713,6 +2794,9 @@ msgstr "紫"
 msgid "Rápidas"
 msgstr "速い"
 
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
+
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "新しい言語を使うには、ログアウトして再ログイン（または再起動）してください。"
 
@@ -2751,6 +2835,9 @@ msgstr "ウィンドウ間を移動"
 
 msgid "Salva em %s e copiada"
 msgstr "%s に保存してコピーしました"
+
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "設定のプロファイルを保存・読み込みし、バックアップを戻します"
 
 msgid "Scratchpad"
 msgstr "スクラッチパッド"
@@ -2871,6 +2958,12 @@ msgstr "ウィンドウの影"
 
 msgid "Sombras"
 msgstr "影"
+
+msgid "Substituir"
+msgstr "置き換える"
+
+msgid "Substituir o perfil %s?"
+msgstr "プロファイル %s を置き換えますか?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 でワークスペースへ移動、Super+Shift+1…0 でウィンドウごと移動します。ショートカットは名前に合わせて変わります。"
@@ -3139,6 +3232,9 @@ msgstr "ユーザーの切り替え"
 
 msgid "Título da janela"
 msgstr "ウィンドウのタイトル"
+
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "プロファイルは設定のコピーです (~/.config、ブラウザーとキャッシュを除く)。プロファイルを読み込むとユーザーモードになります。"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 内のシステムを使う（例: インストール中のシステム）"
@@ -3435,6 +3531,9 @@ msgstr "PackageKit によるアップデートの通知"
 msgid "aviso de microfone ou tela em uso"
 msgstr "マイクや画面の使用中表示"
 
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "VoidBR の既定がファイルを置き換えたときのバックアップ (~/.voidbr-skel-backup-*)"
+
 msgid "barra"
 msgstr "バー"
 
@@ -3630,6 +3729,9 @@ msgstr "pkexec を呼び出せませんでした: %s"
 msgid "falha ao converter %s: %s"
 msgstr "%s の変換に失敗しました: %s"
 
+msgid "falta o NOME"
+msgstr "NAME がありません"
+
 msgid "favoritos do VoidBR na barra"
 msgstr "バーの VoidBR のお気に入り"
 
@@ -3774,8 +3876,17 @@ msgstr "拡張機能なし"
 msgid "nome da janela em foco no meio da barra"
 msgstr "フォーカス中のウィンドウ名をバーの中央に"
 
+msgid "nome inválido: %s"
+msgstr "無効な名前: %s"
+
 msgid "não definido"
 msgstr "未設定"
+
+msgid "não foi possível concluir"
+msgstr "完了できませんでした"
+
+msgid "não foi possível salvar o perfil %s"
+msgstr "プロファイル %s を保存できませんでした"
 
 msgid "não foi possível trocar o modo"
 msgstr "モードを切り替えられませんでした"
@@ -3791,6 +3902,9 @@ msgstr "GNOME が応答しませんでした（DisplayConfig）"
 
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma が応答しませんでした（plasmashell）"
+
+msgid "o backup %s não existe"
+msgstr "バックアップ %s はありません"
 
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "スマートフォンのように内容が指の動きに従う"
@@ -3809,6 +3923,12 @@ msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 →
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "最大化されたウィンドウがないとき、パネルは端から離れます"
+
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "プロファイル %s はすでにあります (--substituir を使ってください)"
+
+msgid "o perfil %s não existe"
+msgstr "プロファイル %s はありません"
 
 msgid "opção inválida: %s"
 msgstr "無効なオプション: %s"
@@ -3845,6 +3965,9 @@ msgstr "壁紙を保存しました"
 
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "プロファイル「%s」が %s に見つかりません"
+
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "設定のプロファイル (~/.config、ブラウザーとキャッシュを除く)。読み込むと usuario モードになります"
 
 msgid "player na barra (MPRIS)"
 msgstr "バーにプレーヤー (MPRIS)"
@@ -4093,8 +4216,14 @@ msgstr "「拡張機能を 1 つずつ計測」: ログインのたびに拡張�
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment の設定: デスクトップをクリック → 設定 → 設定パネル。"
 
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 一覧から項目を選んでください。"
+
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ 先にテーマを選んでください。"
+
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ プロファイルの名前を入力してください (/ を含めず、ドットで始めない)。"
 
 msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
 msgstr "ℹ️ init をエディターで開きました。新しいショートカットは次回のログインから有効です。"
@@ -4113,6 +4242,9 @@ msgstr "ℹ️ ログイン画面: 背景の画像を選ぶか、オプション
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR の既定"
+
+msgid "↩️ Restaurar"
+msgstr "↩️ 戻す"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
 msgstr "↩️ VoidBR の既定値を読み込みました。✅ 適用 をクリックすると config.toml と noctalia.toml が VoidBR のものに戻ります（今のものは *.bak-voidbr に残ります）。"
@@ -4134,6 +4266,9 @@ msgstr "⌨️ タッチパッド"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 診断"
+
+msgid "⏳ Aguarde…"
+msgstr "⏳ お待ちください…"
 
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 適用中: %s…"
@@ -4267,6 +4402,9 @@ msgstr "✅ プロファイル「%s」を戻しました。Enlightenment を再�
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ プロファイル「%s」を戻しました。次回ログイン時に反映されます。"
 
+msgid "✅ Perfil %s salvo."
+msgstr "✅ プロファイル %s を保存しました。"
+
 msgid "✅ Teclado alterado"
 msgstr "✅ キーボードを変更しました"
 
@@ -4363,11 +4501,17 @@ msgstr "👁️ %s をテスト中: 戻るにはテストのウィンドウを�
 msgid "👁️ Testar"
 msgstr "👁️ テスト"
 
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 バックアップ %s を戻しました。今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
+
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 ユーザーモード: 設定を復元しました。元どおりにするには、ログアウトして再ログインしてください。"
 
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 ユーザーモード: パッケージの更新でホームフォルダーは変更されなくなりました。"
+
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 プロファイル %s を読み込みました。今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
 
 msgid "👤 Usuário"
 msgstr "👤 ユーザー"
@@ -4381,6 +4525,9 @@ msgstr "💧 透明度"
 msgid "💾 Salvar"
 msgstr "💾 保存"
 
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 今の設定を保存"
+
 msgid "📁 Categorias"
 msgstr "📁 カテゴリー"
 
@@ -4389,6 +4536,9 @@ msgstr "📂 Sway の設定フォルダーを開く"
 
 msgid "📂 Abrir a pasta de configuração do labwc"
 msgstr "📂 labwc の設定フォルダーを開く"
+
+msgid "📂 Carregar"
+msgstr "📂 読み込む"
 
 msgid "📂 Escolher imagem…"
 msgstr "📂 画像を選択…"
@@ -4516,8 +4666,20 @@ msgstr "🖼️ 壁紙"
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ アプリのバックアップを開く"
 
+msgid "🗂️ Perfis"
+msgstr "🗂️ プロファイル"
+
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ ワークスペース"
+
+msgid "🗄️ Backups"
+msgstr "🗄️ バックアップ"
+
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s を削除しました。"
+
+msgid "🗑️ Apagar"
+msgstr "🗑️ 削除"
 
 msgid "🛠️ VoidBR GNOME Tweaks"
 msgstr "🛠️ VoidBR GNOME Tweaks"

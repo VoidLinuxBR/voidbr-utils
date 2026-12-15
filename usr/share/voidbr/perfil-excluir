@@ -1,0 +1,53 @@
+# voidbr-modo perfil: o que fica FORA dos perfis do usuário (~/.config)
+#
+# /nome   pasta ou arquivo direto em ~/.config (aceita * e ?); ao carregar um
+#         perfil, fica como está (não é apagada nem substituída)
+# nome    qualquer pasta ou arquivo com esse nome, em qualquer nível (caches)
+#
+# O usuário pode acrescentar os dele em ~/.config/voidbr/perfil-excluir.
+# A pasta ~/.config/voidbr (os próprios perfis e o modo) fica sempre de fora.
+
+# navegadores: senhas, favoritos, histórico
+/chromium
+/google-chrome*
+/BraveSoftware
+/vivaldi*
+/opera*
+/microsoft-edge*
+/mozilla
+/thunderbird
+/epiphany
+/falkon
+/qutebrowser
+
+# programas Electron: login, sessão e cache próprios
+/Code
+/Code - OSS
+/VSCodium
+/Cursor
+/discord*
+/vesktop
+/Slack
+/Signal
+/Element
+/obsidian
+/spotify
+/teams-for-linux
+/Microsoft
+/Electron
+/Ferdium
+
+# caches dentro das outras pastas
+Cache
+cache
+GPUCache
+Code Cache
+CachedData
+ShaderCache
+GrShaderCache
+DawnCache
+Crashpad
+Service Worker
+SingletonLock
+SingletonSocket
+SingletonCookie

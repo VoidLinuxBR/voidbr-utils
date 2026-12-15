@@ -67,6 +67,9 @@ msgstr "-- VoidBR Hyprland Tweaks가 생성함. 편집하지 말고 앱을 사�
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar는 usuario 모드에서만 사용할 수 있습니다"
 
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair: 데스크톱이 덮어쓰지 못하게 세션을 바로 종료합니다"
+
 msgid "0 desliga o desfoque."
 msgstr "0이면 흐림 효과를 끕니다."
 
@@ -421,8 +424,17 @@ msgstr "usuario 모드를 벗어나면 현재 설정이 ~/.config/voidbr/usuario
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "바꾸면 모든 작업 공간이 새 배치를 사용합니다. 창을 최대화하면(또는 Ctrl+Shift+Space) 작업 공간 전체가 쌓이고, Ctrl+Shift+←로 나란히 보기로 돌아갑니다."
 
+msgid "Apagar"
+msgstr "삭제"
+
 msgid "Apagar a tela depois de"
 msgstr "화면 끄기 대기 시간"
+
+msgid "Apagar o backup %s?"
+msgstr "백업 %s을(를) 삭제할까요?"
+
+msgid "Apagar o perfil %s?"
+msgstr "프로필 %s을(를) 삭제할까요?"
 
 msgid "Aparência"
 msgstr "모양"
@@ -615,6 +627,12 @@ msgstr "화면 가운데에 현재 작업 공간을 잠깐 보여 줍니다."
 
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 파랑"
+
+msgid "Backup %s apagado"
+msgstr "백업 %s을(를) 삭제했습니다"
+
+msgid "Backup %s restaurado"
+msgstr "백업 %s을(를) 되돌렸습니다"
 
 msgid "Balanceada Vertical"
 msgstr "세로 균등 배치"
@@ -865,6 +883,9 @@ msgstr "커널 모듈을 불러오는 중..."
 msgid "Carregar"
 msgstr "불러오기"
 
+msgid "Carregar e sair"
+msgstr "불러오고 로그아웃"
+
 msgid "Carregar o padrão do COSMIC?"
 msgstr "COSMIC 기본값을 불러올까요?"
 
@@ -873,6 +894,9 @@ msgstr "GNOME 기본값을 불러올까요?"
 
 msgid "Carregar o padrão do Plasma?"
 msgstr "Plasma 기본값을 불러올까요?"
+
+msgid "Carregar o perfil %s?"
+msgstr "프로필 %s을(를) 불러올까요?"
 
 msgid "Categorias"
 msgstr "카테고리"
@@ -1008,6 +1032,9 @@ msgstr "배경 화면에서 가져온 색 (Esc: 취소)"
 
 msgid "Cursor"
 msgstr "커서"
+
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR 기본값이 바꾼 파일의 사본입니다(업데이트 때나 기본값 버튼으로). 되돌리면 사용자 모드로 바뀝니다."
 
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock이 설치되어 있지 않습니다"
@@ -1420,6 +1447,24 @@ msgstr "활성 창 닫기"
 
 msgid "Fechar janela em foco"
 msgstr "포커스된 창 닫기"
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"먼저 프로그램을 닫으세요: 데스크톱이 덮어쓰지 않도록 저장하지 않고 세션을 바로 종료합니다. 그런 다음 다시 로그인하면 됩니다.\n"
+"\n"
+"현재 설정은 automatico-<날짜> 프로필에 보관되고, 사용자 모드로 바뀝니다."
+
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"먼저 프로그램을 닫으세요: 데스크톱이 덮어쓰지 않도록 저장하지 않고 세션을 바로 종료합니다. 그런 다음 다시 로그인하면 됩니다.\n"
+"\n"
+"바뀌는 현재 파일은 다른 백업으로 옮겨지고, 사용자 모드로 바뀝니다."
 
 msgid "Ferramentas (clique para abrir)"
 msgstr "도구 (클릭하여 열기)"
@@ -2272,8 +2317,14 @@ msgstr "브라우저 (Firefox)"
 msgid "Nenhum atalho encontrado em %s"
 msgstr "%s에서 단축키를 찾지 못했습니다"
 
+msgid "Nenhum backup."
+msgstr "백업이 없습니다."
+
 msgid "Nenhum dos módulos conhecidos foi encontrado."
 msgstr "알려진 모듈을 하나도 찾지 못했습니다."
+
+msgid "Nenhum perfil salvo."
+msgstr "저장한 프로필이 없습니다."
 
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "사용할 수 있는 탭이 없습니다: voidbr-utils와 voidbr-sddm-themes를 설치하세요."
@@ -2292,6 +2343,9 @@ msgstr "스택 맨 아래"
 
 msgid "No topo (vira a janela principal)"
 msgstr "맨 위 (주 창이 됨)"
+
+msgid "Nome do novo perfil"
+msgstr "새 프로필 이름"
 
 msgid "Nomes"
 msgstr "이름"
@@ -2338,6 +2392,9 @@ msgstr "방해 금지"
 msgid "Não perturbe: ATIVADO"
 msgstr "방해 금지: 켜짐"
 
+msgid "Não tem como desfazer."
+msgstr "되돌릴 수 없습니다."
+
 msgid "Não troca o teclado e não pergunta"
 msgstr "키보드를 바꾸지 않고 묻지도 않음"
 
@@ -2380,6 +2437,9 @@ msgstr "VoidBR 메뉴, 태그, 시계, 전원 버튼은 항상 남습니다."
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "앱 메뉴, 작업 공간, 전원 버튼은 항상 바에 있습니다."
 
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "이 이름으로 전에 저장한 프로필은 현재 설정으로 바뀝니다."
+
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "프로필 전체가 기본값으로 돌아갑니다 (바, 모듈, 단축키, 테마, 색, 배경 화면). 현재 프로필은 보관되며 설정 → 프로필에서 다시 고를 수 있습니다. Enlightenment가 다시 시작되며 창은 열린 채로 유지됩니다."
 
@@ -2418,6 +2478,9 @@ msgstr "순서"
 
 msgid "Organizar apps por categoria"
 msgstr "앱을 카테고리별로 정리"
+
+msgid "Os arquivos substituídos estão em %s"
+msgstr "바뀐 파일은 %s에 있습니다"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "아이콘도 함께 커집니다. 가장자리까지 간격은 8 px입니다."
@@ -2509,8 +2572,17 @@ msgstr "빈 폴더는 보이지 않습니다. 폴더 이름을 바꾸거나 앱�
 msgid "Pequeno"
 msgstr "작게"
 
+msgid "Perfil %s apagado"
+msgstr "프로필 %s을(를) 삭제했습니다"
+
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "프로필 %s을(를) 불러왔습니다(이전 설정은 프로필 %s에 있습니다)"
+
 msgid "Perfil %s gravado em %s"
 msgstr "프로필 %s을(를) %s에 저장했습니다"
+
+msgid "Perfil %s salvo"
+msgstr "프로필 %s을(를) 저장했습니다"
 
 msgid "Perfil de energia"
 msgstr "전원 프로필"
@@ -2520,6 +2592,9 @@ msgstr "프로필을 되돌렸습니다: %s"
 
 msgid "Perfil restaurado: %s (vale no próximo login)"
 msgstr "프로필을 되돌렸습니다: %s (다음 로그인 때 적용)"
+
+msgid "Perfis e backups"
+msgstr "프로필과 백업"
 
 msgid "Permitir escalas quebradas (125%, 150%…)"
 msgstr "분수 배율 허용 (125%, 150%…)"
@@ -2668,11 +2743,17 @@ msgstr "해상도, Hz, 배율 — %s에 저장"
 msgid "Restaurar"
 msgstr "되돌리기"
 
+msgid "Restaurar e sair"
+msgstr "되돌리고 로그아웃"
+
 msgid "Restaurar janela da área temporária"
 msgstr "임시 영역에서 창 복원"
 
 msgid "Restaurar janela minimizada"
 msgstr "최소화된 창 복원"
+
+msgid "Restaurar o backup %s?"
+msgstr "백업 %s을(를) 되돌릴까요?"
 
 msgid "Restaurar o padrão %s?"
 msgstr "%s 기본값으로 되돌릴까요?"
@@ -2713,6 +2794,9 @@ msgstr "보라"
 msgid "Rápidas"
 msgstr "빠르게"
 
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
+
 msgid "Saia e entre de novo na sessão (ou reinicie) para usar o novo idioma."
 msgstr "새 언어를 쓰려면 로그아웃 후 다시 로그인하세요 (또는 다시 시작)."
 
@@ -2751,6 +2835,9 @@ msgstr "창 사이 이동"
 
 msgid "Salva em %s e copiada"
 msgstr "%s에 저장하고 복사했습니다"
+
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "설정 프로필을 저장하고 불러오며 백업을 되돌립니다"
 
 msgid "Scratchpad"
 msgstr "스크래치패드"
@@ -2871,6 +2958,12 @@ msgstr "창 그림자"
 
 msgid "Sombras"
 msgstr "그림자"
+
+msgid "Substituir"
+msgstr "바꾸기"
+
+msgid "Substituir o perfil %s?"
+msgstr "프로필 %s을(를) 바꿀까요?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0은 작업 공간으로 이동하고, Super+Shift+1…0은 창을 함께 옮깁니다. 단축키는 이름을 따라갑니다."
@@ -3139,6 +3232,9 @@ msgstr "사용자 전환"
 
 msgid "Título da janela"
 msgstr "창 제목"
+
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "프로필은 설정의 사본입니다(~/.config, 브라우저와 캐시 제외). 프로필을 불러오면 사용자 모드로 바뀝니다."
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 안의 시스템 사용 (예: 설치 중인 시스템)"
@@ -3435,6 +3531,9 @@ msgstr "PackageKit를 통한 업데이트 알림"
 msgid "aviso de microfone ou tela em uso"
 msgstr "마이크나 화면 사용 중 표시"
 
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "VoidBR 기본값이 파일을 바꿀 때 만든 백업(~/.voidbr-skel-backup-*)"
+
 msgid "barra"
 msgstr "바"
 
@@ -3630,6 +3729,9 @@ msgstr "pkexec 호출 실패: %s"
 msgid "falha ao converter %s: %s"
 msgstr "%s 변환 실패: %s"
 
+msgid "falta o NOME"
+msgstr "NAME이 없습니다"
+
 msgid "favoritos do VoidBR na barra"
 msgstr "바의 VoidBR 즐겨찾기"
 
@@ -3774,8 +3876,17 @@ msgstr "확장 없음"
 msgid "nome da janela em foco no meio da barra"
 msgstr "포커스된 창 이름을 바 가운데에"
 
+msgid "nome inválido: %s"
+msgstr "잘못된 이름: %s"
+
 msgid "não definido"
 msgstr "설정 안 됨"
+
+msgid "não foi possível concluir"
+msgstr "마치지 못했습니다"
+
+msgid "não foi possível salvar o perfil %s"
+msgstr "프로필 %s을(를) 저장하지 못했습니다"
 
 msgid "não foi possível trocar o modo"
 msgstr "모드를 바꿀 수 없습니다"
@@ -3791,6 +3902,9 @@ msgstr "GNOME이 응답하지 않았습니다 (DisplayConfig)"
 
 msgid "o Plasma não respondeu (plasmashell)"
 msgstr "Plasma가 응답하지 않았습니다 (plasmashell)"
+
+msgid "o backup %s não existe"
+msgstr "백업 %s이(가) 없습니다"
 
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "휴대폰처럼 내용이 손가락을 따라 움직임"
@@ -3809,6 +3923,12 @@ msgstr "Enlightenment의 \"msgbus\" 모듈이 꺼져 있습니다. 설정 → �
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "최대화된 창이 없으면 패널이 가장자리에서 떨어집니다"
+
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "프로필 %s이(가) 이미 있습니다(--substituir 사용)"
+
+msgid "o perfil %s não existe"
+msgstr "프로필 %s이(가) 없습니다"
 
 msgid "opção inválida: %s"
 msgstr "잘못된 옵션: %s"
@@ -3845,6 +3965,9 @@ msgstr "배경 화면 저장됨"
 
 msgid "perfil \"%s\" não encontrado em %s"
 msgstr "프로필 \"%s\"을(를) %s에서 찾을 수 없습니다"
+
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "설정 프로필(~/.config, 브라우저와 캐시 제외). 불러오면 usuario 모드로 바뀝니다"
 
 msgid "player na barra (MPRIS)"
 msgstr "바에 플레이어 표시 (MPRIS)"
@@ -4093,8 +4216,14 @@ msgstr "“확장을 하나씩 측정”: 로그인할 때마다 확장 하나�
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 설정: 바탕 화면 클릭 → 설정 → 설정 패널."
 
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 목록에서 항목을 고르세요."
+
 msgid "ℹ️ Escolha um tema primeiro."
 msgstr "ℹ️ 먼저 테마를 고르세요."
+
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ 프로필 이름을 입력하세요(/ 없이, 점으로 시작하지 않게)."
 
 msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
 msgstr "ℹ️ init을 편집기에서 열었습니다. 새 단축키는 다음 로그인부터 적용됩니다."
@@ -4113,6 +4242,9 @@ msgstr "ℹ️ 로그인 화면: 배경 이미지를 고르거나 옵션을 끄�
 
 msgid "↩️ Padrão VoidBR"
 msgstr "↩️ VoidBR 기본값"
+
+msgid "↩️ Restaurar"
+msgstr "↩️ 되돌리기"
 
 msgid "↩️ Valores padrão do VoidBR carregados. Ao clicar em ✅ Aplicar, o config.toml e o noctalia.toml voltam aos do VoidBR (os atuais ficam em *.bak-voidbr)."
 msgstr "↩️ VoidBR 기본값을 불러왔습니다. ✅ 적용을 누르면 config.toml과 noctalia.toml이 VoidBR 것으로 돌아갑니다 (지금 것은 *.bak-voidbr에 남습니다)."
@@ -4134,6 +4266,9 @@ msgstr "⌨️ 터치패드"
 
 msgid "⏱️ Diagnóstico"
 msgstr "⏱️ 진단"
+
+msgid "⏳ Aguarde…"
+msgstr "⏳ 잠시 기다리세요…"
 
 msgid "⏳ Aplicando: %s…"
 msgstr "⏳ 적용 중: %s…"
@@ -4267,6 +4402,9 @@ msgstr "✅ 프로필 \"%s\"을(를) 되돌렸습니다. Enlightenment를 다시
 msgid "✅ Perfil \"%s\" restaurado; vale no próximo login."
 msgstr "✅ 프로필 \"%s\"을(를) 되돌렸습니다. 다음 로그인 때 적용됩니다."
 
+msgid "✅ Perfil %s salvo."
+msgstr "✅ 프로필 %s을(를) 저장했습니다."
+
 msgid "✅ Teclado alterado"
 msgstr "✅ 키보드를 변경했습니다"
 
@@ -4363,11 +4501,17 @@ msgstr "👁️ %s 테스트 중: 돌아가려면 테스트 창을 닫으세요.
 msgid "👁️ Testar"
 msgstr "👁️ 테스트"
 
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 백업 %s을(를) 되돌렸습니다. 지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
+
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 사용자 모드: 설정을 복원했습니다. 로그아웃 후 다시 로그인하면 모두 예전처럼 보입니다."
 
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 사용자 모드: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다."
+
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 프로필 %s을(를) 불러왔습니다. 지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
 
 msgid "👤 Usuário"
 msgstr "👤 사용자"
@@ -4381,6 +4525,9 @@ msgstr "💧 투명도"
 msgid "💾 Salvar"
 msgstr "💾 저장"
 
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 현재 설정 저장"
+
 msgid "📁 Categorias"
 msgstr "📁 카테고리"
 
@@ -4389,6 +4536,9 @@ msgstr "📂 Sway 설정 폴더 열기"
 
 msgid "📂 Abrir a pasta de configuração do labwc"
 msgstr "📂 labwc 설정 폴더 열기"
+
+msgid "📂 Carregar"
+msgstr "📂 불러오기"
 
 msgid "📂 Escolher imagem…"
 msgstr "📂 이미지 선택…"
@@ -4516,8 +4666,20 @@ msgstr "🖼️ 배경 화면"
 msgid "🗂️ Abrir os backups do app"
 msgstr "🗂️ 앱 백업 열기"
 
+msgid "🗂️ Perfis"
+msgstr "🗂️ 프로필"
+
 msgid "🗂️ Áreas de trabalho"
 msgstr "🗂️ 작업 공간"
+
+msgid "🗄️ Backups"
+msgstr "🗄️ 백업"
+
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s을(를) 삭제했습니다."
+
+msgid "🗑️ Apagar"
+msgstr "🗑️ 삭제"
 
 msgid "🛠️ VoidBR GNOME Tweaks"
 msgstr "🛠️ VoidBR GNOME Tweaks"

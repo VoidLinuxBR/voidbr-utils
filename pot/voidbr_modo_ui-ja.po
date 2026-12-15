@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr_modo_ui\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ja\n"
@@ -14,53 +14,53 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:122 usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#: usr/lib/voidbr/voidbr_modo_ui.py:123
 #, python-format
 msgid "Padrão %s"
 msgstr "%s の既定"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "Usuário"
 msgstr "ユーザー"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
 #, python-format
 msgid "Modo de configuração: %s"
 msgstr "設定モード: %s"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:126
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
 msgid "👤 Usuário"
 msgstr "👤 ユーザー"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:128
+#: usr/lib/voidbr/voidbr_modo_ui.py:157
 msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
 msgstr "独自の設定を使う: パッケージの更新でホームフォルダーは変更されなくなります"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:140
+#: usr/lib/voidbr/voidbr_modo_ui.py:169
 msgid "não foi possível trocar o modo"
 msgstr "モードを切り替えられませんでした"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:142
+#: usr/lib/voidbr/voidbr_modo_ui.py:171
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 ユーザーモード: 設定を復元しました。元どおりにするには、ログアウトして再ログインしてください。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:145
+#: usr/lib/voidbr/voidbr_modo_ui.py:174
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 ユーザーモード: パッケージの更新でホームフォルダーは変更されなくなりました。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:150
+#: usr/lib/voidbr/voidbr_modo_ui.py:179
 msgid "👤 Você já está no modo Usuário."
 msgstr "👤 すでにユーザーモードです。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:155
+#: usr/lib/voidbr/voidbr_modo_ui.py:184
 msgid "Voltar para o modo Usuário?"
 msgstr "ユーザーモードに戻しますか?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#: usr/lib/voidbr/voidbr_modo_ui.py:185
 #, python-format
 msgid ""
 "Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
@@ -73,23 +73,23 @@ msgstr ""
 "復元: その設定に戻します (今の設定はバックアップへ)。\n"
 "このままにする: 今の設定を残し、以後はそれがあなたの設定になります。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:189 usr/lib/voidbr/voidbr_modo_ui.py:197 usr/lib/voidbr/voidbr_modo_ui.py:374
 msgid "Cancelar"
 msgstr "キャンセル"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Manter como está"
 msgstr "このままにする"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Restaurar"
 msgstr "戻す"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:164
+#: usr/lib/voidbr/voidbr_modo_ui.py:193
 msgid "Usar o modo Usuário?"
 msgstr "ユーザーモードを使いますか?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#: usr/lib/voidbr/voidbr_modo_ui.py:194
 #, python-format
 msgid ""
 "A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
@@ -100,6 +100,163 @@ msgstr ""
 "\n"
 "後で既定に戻すには、↩️ VoidBR の既定 または 🔵 %s の既定 を使ってください。"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:197
 msgid "Usar modo Usuário"
 msgstr "ユーザーモードを使う"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:233
+msgid "Perfis e backups"
+msgstr "プロファイルとバックアップ"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:249
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "プロファイルは設定のコピーです (~/.config、ブラウザーとキャッシュを除く)。プロファイルを読み込むとユーザーモードになります。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:256
+msgid "Nome do novo perfil"
+msgstr "新しいプロファイルの名前"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:258
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 今の設定を保存"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:265 usr/lib/voidbr/voidbr_modo_ui.py:287
+msgid "🗑️ Apagar"
+msgstr "🗑️ 削除"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:269
+msgid "📂 Carregar"
+msgstr "📂 読み込む"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:274 usr/lib/voidbr/voidbr_modo_ui.py:451
+msgid "🗂️ Perfis"
+msgstr "🗂️ プロファイル"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:280
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "VoidBR の既定が置き換えたファイルのコピーです (更新時や既定ボタンで作成)。戻すとユーザーモードになります。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:291
+msgid "↩️ Restaurar"
+msgstr "↩️ 戻す"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:296
+msgid "🗄️ Backups"
+msgstr "🗄️ バックアップ"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:338
+msgid "Nenhum perfil salvo."
+msgstr "保存したプロファイルはありません。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:339
+msgid "Nenhum backup."
+msgstr "バックアップはありません。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:345
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ 一覧から項目を選んでください。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:354
+msgid "⏳ Aguarde…"
+msgstr "⏳ お待ちください…"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:367
+msgid "não foi possível concluir"
+msgstr "完了できませんでした"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:390
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ プロファイルの名前を入力してください (/ を含めず、ドットで始めない)。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:397
+#, python-format
+msgid "✅ Perfil %s salvo."
+msgstr "✅ プロファイル %s を保存しました。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:399
+#, python-format
+msgid "Substituir o perfil %s?"
+msgstr "プロファイル %s を置き換えますか?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:400
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "この名前で以前に保存したプロファイルは、今の設定に置き換えられます。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:401
+msgid "Substituir"
+msgstr "置き換える"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:416
+#, python-format
+msgid "Carregar o perfil %s?"
+msgstr "プロファイル %s を読み込みますか?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:417
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"先にプログラムを閉じてください: デスクトップに上書きさせないため、セッションは保存せずにすぐ終了します。その後もう一度ログインしてください。\n"
+"\n"
+"今の設定は automatico-<日付> プロファイルに保存され、ユーザーモードになります。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:421
+msgid "Carregar e sair"
+msgstr "読み込んでログアウト"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:423
+#, python-format
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 プロファイル %s を読み込みました。今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:430
+#, python-format
+msgid "Restaurar o backup %s?"
+msgstr "バックアップ %s を戻しますか?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:431
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"先にプログラムを閉じてください: デスクトップに上書きさせないため、セッションは保存せずにすぐ終了します。その後もう一度ログインしてください。\n"
+"\n"
+"置き換えられる今のファイルは別のバックアップに移り、ユーザーモードになります。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:434
+msgid "Restaurar e sair"
+msgstr "戻してログアウト"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:436
+#, python-format
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 バックアップ %s を戻しました。今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o perfil %s?"
+msgstr "プロファイル %s を削除しますか?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o backup %s?"
+msgstr "バックアップ %s を削除しますか?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Não tem como desfazer."
+msgstr "元に戻せません。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Apagar"
+msgstr "削除"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:445
+#, python-format
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s を削除しました。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:453
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "設定のプロファイルを保存・読み込みし、バックアップを戻します"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr_modo_ui\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: es\n"
@@ -14,53 +14,53 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:122 usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "VoidBR"
 msgstr "VoidBR"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#: usr/lib/voidbr/voidbr_modo_ui.py:123
 #, python-format
 msgid "Padrão %s"
 msgstr "Predeterminado de %s"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:95
+#: usr/lib/voidbr/voidbr_modo_ui.py:124
 msgid "Usuário"
 msgstr "Usuario"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
 #, python-format
 msgid "Modo de configuração: %s"
 msgstr "Modo de configuración: %s"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:126
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
 msgid "👤 Usuário"
 msgstr "👤 Usuario"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:128
+#: usr/lib/voidbr/voidbr_modo_ui.py:157
 msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
 msgstr "Usar tu propia configuración: las actualizaciones de paquetes ya no tocan tu carpeta"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:140
+#: usr/lib/voidbr/voidbr_modo_ui.py:169
 msgid "não foi possível trocar o modo"
 msgstr "no se pudo cambiar el modo"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:142
+#: usr/lib/voidbr/voidbr_modo_ui.py:171
 msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
 msgstr "👤 Modo Usuario: tu configuración fue restaurada. Cierra la sesión y vuelve a entrar para ver todo como estaba."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:145
+#: usr/lib/voidbr/voidbr_modo_ui.py:174
 msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
 msgstr "👤 Modo Usuario: las actualizaciones de paquetes ya no tocan tu carpeta."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:150
+#: usr/lib/voidbr/voidbr_modo_ui.py:179
 msgid "👤 Você já está no modo Usuário."
 msgstr "👤 Ya estás en el modo Usuario."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:155
+#: usr/lib/voidbr/voidbr_modo_ui.py:184
 msgid "Voltar para o modo Usuário?"
 msgstr "¿Volver al modo Usuario?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#: usr/lib/voidbr/voidbr_modo_ui.py:185
 #, python-format
 msgid ""
 "Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
@@ -73,23 +73,23 @@ msgstr ""
 "Restaurar: vuelve esa configuración (lo que hay ahora va a una copia de seguridad).\n"
 "Mantener como está: queda la configuración actual, y desde ahora es tuya."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:189 usr/lib/voidbr/voidbr_modo_ui.py:197 usr/lib/voidbr/voidbr_modo_ui.py:374
 msgid "Cancelar"
 msgstr "Cancelar"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Manter como está"
 msgstr "Mantener como está"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:160
+#: usr/lib/voidbr/voidbr_modo_ui.py:189
 msgid "Restaurar"
 msgstr "Restaurar"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:164
+#: usr/lib/voidbr/voidbr_modo_ui.py:193
 msgid "Usar o modo Usuário?"
 msgstr "¿Usar el modo Usuario?"
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#: usr/lib/voidbr/voidbr_modo_ui.py:194
 #, python-format
 msgid ""
 "A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
@@ -100,6 +100,163 @@ msgstr ""
 "\n"
 "Para volver al predeterminado después, usa ↩️ Predeterminado de VoidBR o 🔵 Predeterminado de %s."
 
-#: usr/lib/voidbr/voidbr_modo_ui.py:168
+#: usr/lib/voidbr/voidbr_modo_ui.py:197
 msgid "Usar modo Usuário"
 msgstr "Usar modo Usuario"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:233
+msgid "Perfis e backups"
+msgstr "Perfiles y copias de seguridad"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:249
+msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
+msgstr "Un perfil es una copia de tu configuración (~/.config, sin navegadores ni cachés). Cargar un perfil pasa al modo Usuario."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:256
+msgid "Nome do novo perfil"
+msgstr "Nombre del nuevo perfil"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:258
+msgid "💾 Salvar a configuração atual"
+msgstr "💾 Guardar la configuración actual"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:265 usr/lib/voidbr/voidbr_modo_ui.py:287
+msgid "🗑️ Apagar"
+msgstr "🗑️ Borrar"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:269
+msgid "📂 Carregar"
+msgstr "📂 Cargar"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:274 usr/lib/voidbr/voidbr_modo_ui.py:451
+msgid "🗂️ Perfis"
+msgstr "🗂️ Perfiles"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:280
+msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
+msgstr "Copias de los archivos que el predeterminado de VoidBR sustituyó (en las actualizaciones o con los botones de predeterminado). Restaurar pasa al modo Usuario."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:291
+msgid "↩️ Restaurar"
+msgstr "↩️ Restaurar"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:296
+msgid "🗄️ Backups"
+msgstr "🗄️ Copias de seguridad"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:338
+msgid "Nenhum perfil salvo."
+msgstr "Ningún perfil guardado."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:339
+msgid "Nenhum backup."
+msgstr "Ninguna copia de seguridad."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:345
+msgid "ℹ️ Escolha um item da lista."
+msgstr "ℹ️ Elige un elemento de la lista."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:354
+msgid "⏳ Aguarde…"
+msgstr "⏳ Espera…"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:367
+msgid "não foi possível concluir"
+msgstr "no se pudo terminar"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:390
+msgid "ℹ️ Escreva um nome para o perfil (sem / e sem começar com ponto)."
+msgstr "ℹ️ Escribe un nombre para el perfil (sin / y sin empezar con punto)."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:397
+#, python-format
+msgid "✅ Perfil %s salvo."
+msgstr "✅ Perfil %s guardado."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:399
+#, python-format
+msgid "Substituir o perfil %s?"
+msgstr "¿Sustituir el perfil %s?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:400
+msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
+msgstr "El perfil guardado antes con ese nombre se sustituye por la configuración actual."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:401
+msgid "Substituir"
+msgstr "Sustituir"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:416
+#, python-format
+msgid "Carregar o perfil %s?"
+msgstr "¿Cargar el perfil %s?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:417
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"A configuração atual fica guardada num perfil automatico-<data>, e você passa para o modo Usuário."
+msgstr ""
+"Cierra tus programas antes: para que el entorno no escriba encima, la sesión se cierra al instante, sin guardar. Después solo tienes que entrar de nuevo.\n"
+"\n"
+"La configuración actual queda guardada en un perfil automatico-<fecha>, y pasas al modo Usuario."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:421
+msgid "Carregar e sair"
+msgstr "Cargar y salir"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:423
+#, python-format
+msgid "👤 Perfil %s carregado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Perfil %s cargado. Sal de la sesión ahora (sin guardar) y entra de nuevo."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:430
+#, python-format
+msgid "Restaurar o backup %s?"
+msgstr "¿Restaurar la copia de seguridad %s?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:431
+msgid ""
+"Feche os seus programas antes: para o ambiente não gravar por cima, a sessão é encerrada na hora, sem salvar. Depois é só entrar de novo.\n"
+"\n"
+"Os arquivos atuais que forem substituídos vão para outro backup, e você passa para o modo Usuário."
+msgstr ""
+"Cierra tus programas antes: para que el entorno no escriba encima, la sesión se cierra al instante, sin guardar. Después solo tienes que entrar de nuevo.\n"
+"\n"
+"Los archivos actuales que se sustituyan van a otra copia de seguridad, y pasas al modo Usuario."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:434
+msgid "Restaurar e sair"
+msgstr "Restaurar y salir"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:436
+#, python-format
+msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "👤 Copia de seguridad %s restaurada. Sal de la sesión ahora (sin guardar) y entra de nuevo."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o perfil %s?"
+msgstr "¿Borrar el perfil %s?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:442
+#, python-format
+msgid "Apagar o backup %s?"
+msgstr "¿Borrar la copia de seguridad %s?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Não tem como desfazer."
+msgstr "No se puede deshacer."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:443
+msgid "Apagar"
+msgstr "Borrar"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:445
+#, python-format
+msgid "🗑️ %s apagado."
+msgstr "🗑️ %s borrado."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:453
+msgid "Salvar e carregar perfis da sua configuração e restaurar backups"
+msgstr "Guardar y cargar perfiles de tu configuración y restaurar copias de seguridad"

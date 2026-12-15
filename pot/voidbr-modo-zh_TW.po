@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-modo\n"
-"POT-Creation-Date: 2026-12-15 11:55-0400\n"
-"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"POT-Creation-Date: 2026-12-15 12:49-0400\n"
+"PO-Revision-Date: 2026-12-15 12:49-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: zh_TW\n"
@@ -14,78 +14,142 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-modo:62
+#: usr/local/bin/voidbr-modo:69
 msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
 msgstr "使用者設定模式：VoidBR、桌面環境預設或自訂"
 
-#: usr/local/bin/voidbr-modo:81
+#: usr/local/bin/voidbr-modo:92
 msgid "Uso:"
 msgstr "用法："
 
-#: usr/local/bin/voidbr-modo:83
+#: usr/local/bin/voidbr-modo:94
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "顯示目前模式（voidbr、padrao 或 usuario）"
 
-#: usr/local/bin/voidbr-modo:85
+#: usr/local/bin/voidbr-modo:96
 msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
 msgstr "套用 VoidBR 預設（複製 /etc/skel，含備份）"
 
-#: usr/local/bin/voidbr-modo:87
+#: usr/local/bin/voidbr-modo:98
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "標記為桌面環境預設（由 Tweaks 套用環境的預設值）"
 
-#: usr/local/bin/voidbr-modo:89
+#: usr/local/bin/voidbr-modo:100
 msgid "configuração própria; com --restaurar, volta a configuração guardada"
 msgstr "自訂設定；加上 --restaurar 時還原已儲存的設定"
 
-#: usr/local/bin/voidbr-modo:91
+#: usr/local/bin/voidbr-modo:102
 msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
 msgstr "僅切換模式（離開 usuario 時儲存您的設定），不複製 /etc/skel"
 
-#: usr/local/bin/voidbr-modo:93
+#: usr/local/bin/voidbr-modo:104
 msgid "mostra a data da configuração guardada (sai com erro se não houver)"
 msgstr "顯示已儲存設定的日期（沒有時以錯誤結束）"
 
-#: usr/local/bin/voidbr-modo:94
+#: usr/local/bin/voidbr-modo:109
+msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
+msgstr "你的設定檔（~/.config，不含瀏覽器和快取）；載入後切換到 usuario 模式"
+
+#: usr/local/bin/voidbr-modo:113
+msgid "backups feitos quando o padrão VoidBR substituiu arquivos (~/.voidbr-skel-backup-*)"
+msgstr "VoidBR 預設替換檔案時做的備份（~/.voidbr-skel-backup-*）"
+
+#: usr/local/bin/voidbr-modo:114
+msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
+msgstr "--sair：立即結束工作階段，不讓桌面環境覆寫"
+
+#: usr/local/bin/voidbr-modo:115
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "離開 usuario 模式時，目前的設定會儲存到 ~/.config/voidbr/usuario/。"
 
-#: usr/local/bin/voidbr-modo:95
+#: usr/local/bin/voidbr-modo:116
 msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
 msgstr "在 usuario 和 padrao 模式下，套件更新不會更動您的家目錄。"
 
-#: usr/local/bin/voidbr-modo:140
+#: usr/local/bin/voidbr-modo:161
 msgid "Configuração guardada em %s"
 msgstr "設定已儲存到 %s"
 
-#: usr/local/bin/voidbr-modo:146
+#: usr/local/bin/voidbr-modo:167
 msgid "não há configuração guardada"
 msgstr "沒有已儲存的設定"
 
-#: usr/local/bin/voidbr-modo:159
+#: usr/local/bin/voidbr-modo:180
 msgid "Configuração de %s restaurada"
 msgstr "已還原 %s 的設定"
 
-#: usr/local/bin/voidbr-modo:160
+#: usr/local/bin/voidbr-modo:181
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR 預設檔案已移到 %s"
 
-#: usr/local/bin/voidbr-modo:178
-msgid "%s não encontrado"
-msgstr "找不到 %s"
+#: usr/local/bin/voidbr-modo:221
+msgid "nome inválido: %s"
+msgstr "無效的名稱：%s"
 
-#: usr/local/bin/voidbr-modo:191
+#: usr/local/bin/voidbr-modo:246
+msgid "o perfil %s já existe (use --substituir)"
+msgstr "設定檔 %s 已存在（請用 --substituir）"
+
+#: usr/local/bin/voidbr-modo:254
+msgid "não foi possível salvar o perfil %s"
+msgstr "無法儲存設定檔 %s"
+
+#: usr/local/bin/voidbr-modo:260
+msgid "Perfil %s salvo"
+msgstr "設定檔 %s 已儲存"
+
+#: usr/local/bin/voidbr-modo:268 usr/local/bin/voidbr-modo:392
+msgid "o perfil %s não existe"
+msgstr "設定檔 %s 不存在"
+
+#: usr/local/bin/voidbr-modo:287
+msgid "Perfil %s carregado (o anterior ficou no perfil %s)"
+msgstr "設定檔 %s 已載入（之前的設定保存在設定檔 %s 中）"
+
+#: usr/local/bin/voidbr-modo:288 usr/local/bin/voidbr-modo:346 usr/local/bin/voidbr-modo:438
 msgid "Modo de configuração: %s"
 msgstr "設定模式：%s"
 
-#: usr/local/bin/voidbr-modo:214 usr/local/bin/voidbr-modo:217
+#: usr/local/bin/voidbr-modo:330 usr/local/bin/voidbr-modo:397
+msgid "o backup %s não existe"
+msgstr "備份 %s 不存在"
+
+#: usr/local/bin/voidbr-modo:344
+msgid "Backup %s restaurado"
+msgstr "備份 %s 已還原"
+
+#: usr/local/bin/voidbr-modo:345
+msgid "Os arquivos substituídos estão em %s"
+msgstr "被替換的檔案在 %s"
+
+#: usr/local/bin/voidbr-modo:356
+msgid "Saia da sessão agora (sem salvar) e entre de novo."
+msgstr "請現在登出（不儲存），然後重新登入。"
+
+#: usr/local/bin/voidbr-modo:374 usr/local/bin/voidbr-modo:403 usr/local/bin/voidbr-modo:471 usr/local/bin/voidbr-modo:474
 msgid "opção inválida: %s"
 msgstr "無效的選項：%s"
 
-#: usr/local/bin/voidbr-modo:221
+#: usr/local/bin/voidbr-modo:383
+msgid "falta o NOME"
+msgstr "缺少 NAME"
+
+#: usr/local/bin/voidbr-modo:393
+msgid "Perfil %s apagado"
+msgstr "設定檔 %s 已刪除"
+
+#: usr/local/bin/voidbr-modo:398
+msgid "Backup %s apagado"
+msgstr "備份 %s 已刪除"
+
+#: usr/local/bin/voidbr-modo:425
+msgid "%s não encontrado"
+msgstr "找不到 %s"
+
+#: usr/local/bin/voidbr-modo:450 usr/local/bin/voidbr-modo:478
 msgid "execute como usuário normal, não como root"
 msgstr "請以一般使用者身分執行，不要用 root"
 
-#: usr/local/bin/voidbr-modo:234
+#: usr/local/bin/voidbr-modo:491
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar 僅適用於 usuario 模式"
