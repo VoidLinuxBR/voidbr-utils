@@ -1935,6 +1935,9 @@ msgstr "Fenster auf Tag 1 bis 9 verschieben"
 msgid "Mandar a janela para a área de trabalho"
 msgstr "Fenster auf Arbeitsfläche verschieben"
 
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, Leiste, Design und Tastenkürzel kehren zum VoidBR-Standard zurück (die Dateien aus /etc/skel), und der Konfigurationsmodus wird wieder VoidBR. Die aktuellen Dateien werden in ~/.voidbr-skel-backup-<Datum> aufbewahrt."
+
 msgid "Manter as configurações"
 msgstr "Einstellungen beibehalten"
 
@@ -3399,6 +3402,9 @@ msgstr "VoidBR: Status und Kontrollzentrum"
 msgid "VoidBR: título da janela"
 msgstr "VoidBR: Fenstertitel"
 
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "Setzt die Konfiguration von Mango, Leiste und Design auf den VoidBR-Standard zurück (mit Sicherung)."
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "Zurück zum ursprünglichen Enlightenment: Leiste, Design und Farben von E selbst, ohne VoidBR."
 
@@ -3884,6 +3890,9 @@ msgstr "nicht festgelegt"
 
 msgid "não foi possível concluir"
 msgstr "konnte nicht abgeschlossen werden"
+
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "VoidBR-Standard konnte nicht wiederhergestellt werden"
 
 msgid "não foi possível salvar o perfil %s"
 msgstr "Profil %s konnte nicht gespeichert werden"
@@ -4395,6 +4404,9 @@ msgstr "✅ %s-Standard wiederhergestellt. Sicherung in %s."
 
 msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
 msgstr "✅ %s-Standard wiederhergestellt; gilt ab der nächsten Anmeldung. Sicherung in %s."
+
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ VoidBR-Standard wiederhergestellt. Ab- und wieder anmelden, um alles zu sehen."
 
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ Profil „%s“ wiederhergestellt. Enlightenment wird neu gestartet."

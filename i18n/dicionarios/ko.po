@@ -1935,6 +1935,9 @@ msgstr "창을 태그 1~9로 보내기"
 msgid "Mandar a janela para a área de trabalho"
 msgstr "창을 작업 공간으로 보내기"
 
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, 바, 테마, 단축키가 VoidBR 기본값(/etc/skel의 파일)으로 돌아가고, 설정 모드도 VoidBR로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
 msgid "Manter as configurações"
 msgstr "설정 유지"
 
@@ -3399,6 +3402,9 @@ msgstr "VoidBR: 상태 및 제어 센터"
 msgid "VoidBR: título da janela"
 msgstr "VoidBR: 창 제목"
 
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "Mango, 바, 테마 설정을 VoidBR 기본값으로 되돌립니다(백업 포함)."
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "원래 Enlightenment로 돌아갑니다. E 자체의 바, 테마, 색을 쓰고 VoidBR 요소는 없습니다."
 
@@ -3884,6 +3890,9 @@ msgstr "설정 안 됨"
 
 msgid "não foi possível concluir"
 msgstr "마치지 못했습니다"
+
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "VoidBR 기본값으로 되돌리지 못했습니다"
 
 msgid "não foi possível salvar o perfil %s"
 msgstr "프로필 %s을(를) 저장하지 못했습니다"
@@ -4395,6 +4404,9 @@ msgstr "✅ %s 기본값으로 되돌렸습니다. 백업: %s."
 
 msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
 msgstr "✅ %s 기본값으로 되돌렸습니다. 다음 로그인부터 적용됩니다. 백업: %s."
+
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ VoidBR 기본값으로 되돌렸습니다. 모두 보려면 로그아웃한 다음 다시 로그인하세요."
 
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ 프로필 \"%s\"을(를) 되돌렸습니다. Enlightenment를 다시 시작하는 중입니다."

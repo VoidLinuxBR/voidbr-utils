@@ -1935,6 +1935,9 @@ msgstr "将窗口发送到标签 1 到 9"
 msgid "Mandar a janela para a área de trabalho"
 msgstr "将窗口发送到工作区"
 
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango、栏、主题和快捷键恢复为 VoidBR 默认（/etc/skel 中的文件），配置模式也恢复为 VoidBR。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
+
 msgid "Manter as configurações"
 msgstr "保留设置"
 
@@ -3399,6 +3402,9 @@ msgstr "VoidBR：状态和控制中心"
 msgid "VoidBR: título da janela"
 msgstr "VoidBR：窗口标题"
 
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "将 Mango、栏和主题的配置恢复为 VoidBR 默认（会备份）。"
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "恢复为原始 Enlightenment：使用 E 自带的栏、主题和颜色，不含任何 VoidBR 内容。"
 
@@ -3884,6 +3890,9 @@ msgstr "未设置"
 
 msgid "não foi possível concluir"
 msgstr "无法完成"
+
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "无法恢复 VoidBR 默认"
 
 msgid "não foi possível salvar o perfil %s"
 msgstr "无法保存配置文件 %s"
@@ -4395,6 +4404,9 @@ msgstr "✅ 已恢复 %s 默认。备份在 %s。"
 
 msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
 msgstr "✅ 已恢复 %s 默认；下次登录时生效。备份在 %s。"
+
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ 已恢复 VoidBR 默认。请注销并重新登录以查看全部效果。"
 
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ 已恢复配置文件“%s”。Enlightenment 正在重启。"

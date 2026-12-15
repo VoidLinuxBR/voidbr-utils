@@ -1935,6 +1935,9 @@ msgstr "Enviar la ventana a la etiqueta 1 a 9"
 msgid "Mandar a janela para a área de trabalho"
 msgstr "Enviar la ventana al área de trabajo"
 
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, la barra, el tema y los atajos vuelven al predeterminado de VoidBR (los archivos de /etc/skel), y el modo de configuración vuelve a ser VoidBR. Los archivos actuales se guardan en ~/.voidbr-skel-backup-<fecha>."
+
 msgid "Manter as configurações"
 msgstr "Mantener la configuración"
 
@@ -3399,6 +3402,9 @@ msgstr "VoidBR: estado y centro de control"
 msgid "VoidBR: título da janela"
 msgstr "VoidBR: título de la ventana"
 
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "Devuelve la configuración de Mango, la barra y el tema al predeterminado de VoidBR (con copia de seguridad)."
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "Vuelve al Enlightenment original: barra, tema y colores del propio E, sin nada de VoidBR."
 
@@ -3884,6 +3890,9 @@ msgstr "sin definir"
 
 msgid "não foi possível concluir"
 msgstr "no se pudo terminar"
+
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "no se pudo restaurar el predeterminado de VoidBR"
 
 msgid "não foi possível salvar o perfil %s"
 msgstr "no se pudo guardar el perfil %s"
@@ -4395,6 +4404,9 @@ msgstr "✅ Predeterminado de %s restaurado. Copia en %s."
 
 msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
 msgstr "✅ Predeterminado de %s restaurado; se aplica en el próximo inicio de sesión. Copia en %s."
+
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ Predeterminado de VoidBR restaurado. Sal de la sesión y entra de nuevo para verlo todo."
 
 msgid "✅ Perfil \"%s\" restaurado. O Enlightenment está reiniciando."
 msgstr "✅ Perfil \"%s\" restaurado. Enlightenment se está reiniciando."
