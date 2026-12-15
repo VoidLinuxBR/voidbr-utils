@@ -121,6 +121,15 @@ msgstr "The bar, the wallpaper and the login screen are in Noctalia's Settings."
 msgid "A configuração atual fica guardada em %s."
 msgstr "The current configuration is saved in %s."
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"The current configuration becomes yours: package updates no longer touch your home folder.\n"
+"\n"
+"To go back to the default later, use ↩️ VoidBR default or 🔵 %s default."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "The window under the mouse gets the keyboard, without clicking."
 
@@ -1593,6 +1602,17 @@ msgstr "Current time:"
 msgid "Hora atual: %s"
 msgstr "Current time: %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"There is a configuration of yours saved on %s, from when you left User mode.\n"
+"\n"
+"Restore: brings that configuration back (what is there now goes to a backup).\n"
+"Keep as it is: the current configuration stays, and from now on it is yours."
+
 msgid "IDIOMA"
 msgstr "LANGUAGE"
 
@@ -1872,6 +1892,9 @@ msgstr "Send the window to workspace"
 
 msgid "Manter as configurações"
 msgstr "Keep settings"
+
+msgid "Manter como está"
+msgstr "Keep as it is"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "Other glibc languages also work (full list in /etc/default/libc-locales)
 
 msgid "Padrão"
 msgstr "Default"
+
+msgid "Padrão %s"
+msgstr "%s default"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s default restored. Backup in %s"
@@ -3117,6 +3143,15 @@ msgstr "Window title"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Use the system inside DIR (e.g. a system being installed)"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "Use your own configuration: package updates no longer touch your home folder"
+
+msgid "Usar modo Usuário"
+msgstr "Use User mode"
+
+msgid "Usar o modo Usuário?"
+msgstr "Use User mode?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "Also use on the lock screen"
 
@@ -3300,6 +3335,9 @@ msgstr "Restoring the labwc default…"
 
 msgid "Voltar ao River original?"
 msgstr "Go back to the original River?"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "Back to User mode?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "Revert to previous settings"
@@ -3739,6 +3777,9 @@ msgstr "name of the focused window in the middle of the bar"
 msgid "não definido"
 msgstr "not set"
 
+msgid "não foi possível trocar o modo"
+msgstr "could not change the mode"
+
 msgid "não há configuração guardada"
 msgstr "there is no saved configuration"
 
@@ -3886,6 +3927,9 @@ msgstr "only shows on laptops"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "only if you use connman instead of NetworkManager"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "only changes the mode (saves your configuration when leaving usuario), without copying /etc/skel"
 
 msgid "tamanho da barra"
 msgstr "bar size"
@@ -4318,6 +4362,18 @@ msgstr "👁️ Testing %s: close the test window to go back."
 
 msgid "👁️ Testar"
 msgstr "👁️ Test"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 User mode: your configuration was restored. Log out and back in to see everything as it was."
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 User mode: package updates no longer touch your home folder."
+
+msgid "👤 Usuário"
+msgstr "👤 User"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 You are already in User mode."
 
 msgid "💧 Transparência"
 msgstr "💧 Transparency"

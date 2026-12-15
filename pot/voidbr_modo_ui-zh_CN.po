@@ -1,0 +1,105 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_modo_ui package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_modo_ui\n"
+"POT-Creation-Date: 2026-12-15 11:55-0400\n"
+"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#, python-format
+msgid "Padrão %s"
+msgstr "%s 默认"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:95
+msgid "Usuário"
+msgstr "用户"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#, python-format
+msgid "Modo de configuração: %s"
+msgstr "配置模式：%s"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:126
+msgid "👤 Usuário"
+msgstr "👤 用户"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "使用您自己的配置：软件包更新不再改动您的主文件夹"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:140
+msgid "não foi possível trocar o modo"
+msgstr "无法切换模式"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:142
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 用户模式：您的配置已恢复。注销并重新登录即可看到原来的样子。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:145
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 用户模式：软件包更新不再改动您的主文件夹。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:150
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 您已处于用户模式。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
+msgid "Voltar para o modo Usuário?"
+msgstr "返回用户模式？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#, python-format
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"有一份您在 %s 离开用户模式时保存的配置。\n"
+"\n"
+"恢复：换回那份配置（当前的会放入备份）。\n"
+"保持现状：保留当前配置，从现在起它就是您的配置。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+msgid "Cancelar"
+msgstr "取消"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160
+msgid "Manter como está"
+msgstr "保持现状"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160
+msgid "Restaurar"
+msgstr "恢复"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:164
+msgid "Usar o modo Usuário?"
+msgstr "使用用户模式？"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#, python-format
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"当前配置将成为您的配置：软件包更新不再改动您的主文件夹。\n"
+"\n"
+"以后想恢复默认，请使用 ↩️ VoidBR 默认 或 🔵 %s 默认。"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:168
+msgid "Usar modo Usuário"
+msgstr "使用用户模式"

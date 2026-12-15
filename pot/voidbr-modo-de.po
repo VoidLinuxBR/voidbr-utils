@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-modo\n"
-"POT-Creation-Date: 2026-12-15 10:42-0400\n"
-"PO-Revision-Date: 2026-12-15 10:42-0400\n"
+"POT-Creation-Date: 2026-12-15 11:55-0400\n"
+"PO-Revision-Date: 2026-12-15 11:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: de\n"
@@ -14,74 +14,78 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/voidbr-modo:59
+#: usr/local/bin/voidbr-modo:62
 msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
 msgstr "Konfigurationsmodus des Benutzers: VoidBR, Standard der Umgebung oder eigene"
 
-#: usr/local/bin/voidbr-modo:78
+#: usr/local/bin/voidbr-modo:81
 msgid "Uso:"
 msgstr "Aufruf:"
 
-#: usr/local/bin/voidbr-modo:80
+#: usr/local/bin/voidbr-modo:83
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "zeigt den aktuellen Modus (voidbr, padrao oder usuario)"
 
-#: usr/local/bin/voidbr-modo:82
+#: usr/local/bin/voidbr-modo:85
 msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
 msgstr "wendet den VoidBR-Standard an (Kopie von /etc/skel, mit Sicherung)"
 
-#: usr/local/bin/voidbr-modo:84
+#: usr/local/bin/voidbr-modo:87
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "markiert den Standard der Umgebung (Tweaks wendet die Werte der Umgebung an)"
 
-#: usr/local/bin/voidbr-modo:86
+#: usr/local/bin/voidbr-modo:89
 msgid "configuração própria; com --restaurar, volta a configuração guardada"
 msgstr "eigene Konfiguration; mit --restaurar wird die gespeicherte Konfiguration zurückgeholt"
 
-#: usr/local/bin/voidbr-modo:88
+#: usr/local/bin/voidbr-modo:91
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "wechselt nur den Modus (speichert Ihre Konfiguration beim Verlassen von usuario), ohne /etc/skel zu kopieren"
+
+#: usr/local/bin/voidbr-modo:93
 msgid "mostra a data da configuração guardada (sai com erro se não houver)"
 msgstr "zeigt das Datum der gespeicherten Konfiguration (beendet mit Fehler, wenn keine vorhanden ist)"
 
-#: usr/local/bin/voidbr-modo:89
+#: usr/local/bin/voidbr-modo:94
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "Beim Verlassen des Modus usuario wird die aktuelle Konfiguration in ~/.config/voidbr/usuario/ gespeichert."
 
-#: usr/local/bin/voidbr-modo:90
+#: usr/local/bin/voidbr-modo:95
 msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
 msgstr "In den Modi usuario und padrao verändern Paketaktualisierungen Ihren Ordner nicht."
 
-#: usr/local/bin/voidbr-modo:135
+#: usr/local/bin/voidbr-modo:140
 msgid "Configuração guardada em %s"
 msgstr "Konfiguration gespeichert in %s"
 
-#: usr/local/bin/voidbr-modo:141
+#: usr/local/bin/voidbr-modo:146
 msgid "não há configuração guardada"
 msgstr "keine gespeicherte Konfiguration vorhanden"
 
-#: usr/local/bin/voidbr-modo:154
+#: usr/local/bin/voidbr-modo:159
 msgid "Configuração de %s restaurada"
 msgstr "Konfiguration vom %s wiederhergestellt"
 
-#: usr/local/bin/voidbr-modo:155
+#: usr/local/bin/voidbr-modo:160
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR-Standarddateien nach %s verschoben"
 
-#: usr/local/bin/voidbr-modo:171
+#: usr/local/bin/voidbr-modo:178
 msgid "%s não encontrado"
 msgstr "%s nicht gefunden"
 
-#: usr/local/bin/voidbr-modo:183
+#: usr/local/bin/voidbr-modo:191
 msgid "Modo de configuração: %s"
 msgstr "Konfigurationsmodus: %s"
 
-#: usr/local/bin/voidbr-modo:199
+#: usr/local/bin/voidbr-modo:214 usr/local/bin/voidbr-modo:217
 msgid "opção inválida: %s"
 msgstr "ungültige Option: %s"
 
-#: usr/local/bin/voidbr-modo:203
+#: usr/local/bin/voidbr-modo:221
 msgid "execute como usuário normal, não como root"
 msgstr "als normaler Benutzer ausführen, nicht als root"
 
-#: usr/local/bin/voidbr-modo:215
+#: usr/local/bin/voidbr-modo:234
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar gilt nur mit dem Modus usuario"

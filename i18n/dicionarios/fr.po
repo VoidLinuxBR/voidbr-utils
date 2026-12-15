@@ -121,6 +121,15 @@ msgstr "La barre, le fond d'écran et l'écran de connexion sont dans les param�
 msgid "A configuração atual fica guardada em %s."
 msgstr "La configuration actuelle est sauvegardée dans %s."
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"La configuration actuelle devient la vôtre : les mises à jour des paquets ne touchent plus à votre dossier.\n"
+"\n"
+"Pour revenir au réglage par défaut plus tard, utilisez ↩️ Par défaut de VoidBR ou 🔵 Par défaut de %s."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "La fenêtre sous la souris reçoit le clavier, sans cliquer."
 
@@ -1593,6 +1602,17 @@ msgstr "Heure actuelle :"
 msgid "Hora atual: %s"
 msgstr "Heure actuelle : %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"Une configuration à vous a été sauvegardée le %s, quand vous avez quitté le mode Utilisateur.\n"
+"\n"
+"Restaurer : rétablit cette configuration (l'actuelle part dans une sauvegarde).\n"
+"Garder tel quel : la configuration actuelle reste, et désormais elle est à vous."
+
 msgid "IDIOMA"
 msgstr "LANGUE"
 
@@ -1872,6 +1892,9 @@ msgstr "Envoyer la fenêtre vers l'espace de travail"
 
 msgid "Manter as configurações"
 msgstr "Conserver les paramètres"
+
+msgid "Manter como está"
+msgstr "Garder tel quel"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "Les autres langues de glibc fonctionnent aussi (liste complète dans /et
 
 msgid "Padrão"
 msgstr "Par défaut"
+
+msgid "Padrão %s"
+msgstr "Par défaut de %s"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "Réglage par défaut de %s restauré. Sauvegarde dans %s"
@@ -3117,6 +3143,15 @@ msgstr "Titre de la fenêtre"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Utilise le système situé dans DIR (ex. : système en cours d'installation)"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "Utiliser votre propre configuration : les mises à jour des paquets ne touchent plus à votre dossier"
+
+msgid "Usar modo Usuário"
+msgstr "Utiliser le mode Utilisateur"
+
+msgid "Usar o modo Usuário?"
+msgstr "Utiliser le mode Utilisateur ?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "Utiliser aussi sur l'écran de verrouillage"
 
@@ -3300,6 +3335,9 @@ msgstr "Retour au réglage par défaut de labwc…"
 
 msgid "Voltar ao River original?"
 msgstr "Revenir au River d'origine ?"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "Revenir au mode Utilisateur ?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "Revenir aux paramètres précédents"
@@ -3739,6 +3777,9 @@ msgstr "nom de la fenêtre active au milieu de la barre"
 msgid "não definido"
 msgstr "non défini"
 
+msgid "não foi possível trocar o modo"
+msgstr "impossible de changer de mode"
+
 msgid "não há configuração guardada"
 msgstr "aucune configuration sauvegardée"
 
@@ -3886,6 +3927,9 @@ msgstr "n'apparaît que sur les portables"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "seulement si vous utilisez connman au lieu de NetworkManager"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "change seulement le mode (sauvegarde votre configuration en quittant usuario), sans copier /etc/skel"
 
 msgid "tamanho da barra"
 msgstr "taille de la barre"
@@ -4318,6 +4362,18 @@ msgstr "👁️ Test de %s : fermez la fenêtre de test pour revenir."
 
 msgid "👁️ Testar"
 msgstr "👁️ Tester"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 Mode Utilisateur : votre configuration a été restaurée. Déconnectez-vous puis reconnectez-vous pour tout retrouver."
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 Mode Utilisateur : les mises à jour des paquets ne touchent plus à votre dossier."
+
+msgid "👤 Usuário"
+msgstr "👤 Utilisateur"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 Vous êtes déjà en mode Utilisateur."
 
 msgid "💧 Transparência"
 msgstr "💧 Transparence"

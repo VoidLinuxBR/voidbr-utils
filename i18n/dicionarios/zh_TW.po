@@ -121,6 +121,15 @@ msgstr "列、桌布和登入畫面在 Noctalia 的設定中。"
 msgid "A configuração atual fica guardada em %s."
 msgstr "目前設定會保存在 %s。"
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"目前的設定將成為您的設定：套件更新不再更動您的家目錄。\n"
+"\n"
+"之後想回到預設，請使用 ↩️ VoidBR 預設 或 🔵 %s 預設。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "無需點擊，滑鼠下方的視窗就會接收鍵盤輸入。"
 
@@ -1593,6 +1602,17 @@ msgstr "目前時間："
 msgid "Hora atual: %s"
 msgstr "目前時間：%s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"有一份您在 %s 離開使用者模式時儲存的設定。\n"
+"\n"
+"還原：換回那份設定（目前的會放入備份）。\n"
+"保持現狀：保留目前設定，從現在起它就是您的設定。"
+
 msgid "IDIOMA"
 msgstr "語言"
 
@@ -1872,6 +1892,9 @@ msgstr "將視窗傳送到工作區"
 
 msgid "Manter as configurações"
 msgstr "保留設定"
+
+msgid "Manter como está"
+msgstr "保持現狀"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "glibc 的其他語言也可以使用（完整清單見 /etc/default/libc
 
 msgid "Padrão"
 msgstr "預設"
+
+msgid "Padrão %s"
+msgstr "%s 預設"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "已還原 %s 預設。備份在 %s"
@@ -3117,6 +3143,15 @@ msgstr "視窗標題"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系統（例如正在安裝的系統）"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "使用您自己的設定：套件更新不再更動您的家目錄"
+
+msgid "Usar modo Usuário"
+msgstr "使用使用者模式"
+
+msgid "Usar o modo Usuário?"
+msgstr "使用使用者模式？"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "也用於鎖定畫面"
 
@@ -3300,6 +3335,9 @@ msgstr "正在還原 labwc 預設…"
 
 msgid "Voltar ao River original?"
 msgstr "還原原版 River？"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "返回使用者模式？"
 
 msgid "Voltar às configurações anteriores"
 msgstr "還原先前的設定"
@@ -3739,6 +3777,9 @@ msgstr "在列中間顯示目前視窗名稱"
 msgid "não definido"
 msgstr "未設定"
 
+msgid "não foi possível trocar o modo"
+msgstr "無法切換模式"
+
 msgid "não há configuração guardada"
 msgstr "沒有已儲存的設定"
 
@@ -3886,6 +3927,9 @@ msgstr "僅在筆電上顯示"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "僅適用於使用 connman 而非 NetworkManager 的情況"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "僅切換模式（離開 usuario 時儲存您的設定），不複製 /etc/skel"
 
 msgid "tamanho da barra"
 msgstr "列大小"
@@ -4318,6 +4362,18 @@ msgstr "👁️ 正在測試 %s：關閉測試視窗即可返回。"
 
 msgid "👁️ Testar"
 msgstr "👁️ 測試"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 使用者模式：您的設定已還原。登出再登入即可看到原本的樣子。"
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 使用者模式：套件更新不再更動您的家目錄。"
+
+msgid "👤 Usuário"
+msgstr "👤 使用者"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 您已在使用者模式。"
 
 msgid "💧 Transparência"
 msgstr "💧 透明度"

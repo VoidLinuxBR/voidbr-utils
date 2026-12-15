@@ -9,10 +9,13 @@
 #  pasta do usuário). Ao sair do modo usuario, guarda a configuração dele em
 #  ~/.config/voidbr/usuario/ (só a última), para poder voltar depois.
 #  Usado pelos voidbr-*-tweaks; os voidbr-*-config leem ~/.config/voidbr/modo.
+#  --marcar MODO: só troca a marca (guardando a config do usuário, se sair do
+#  modo usuario), sem copiar o /etc/skel; é o que os Tweaks usam antes de
+#  aplicar os valores deles.
 #  Void Linux / VoidBR focused
 #  Created: ter 15 dez 2026 10:39:41 -04
-#  Altered: ter 15 dez 2026 11:26:20 -04
-#  Updated: ter 15 dez 2026 11:26:20 -04
+#  Altered: ter 15 dez 2026 11:59:30 -04
+#  Updated: ter 15 dez 2026 11:59:30 -04
 #
 #  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
@@ -54,7 +57,7 @@ type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 
 #system
 declare APP="${0##*/}"
-declare _VERSION_="0.01.00-20261215"
+declare _VERSION_="0.01.01-20261215"
 declare APPDESC
 APPDESC="$(gettext "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio")"
 
@@ -84,6 +87,8 @@ uso() {
 	printf '      %s\n' "$(gettext "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)")"
 	printf '  %s usuario [--restaurar]\n' "$APP"
 	printf '      %s\n' "$(gettext "configuração própria; com --restaurar, volta a configuração guardada")"
+	printf '  %s --marcar voidbr|padrao|usuario\n' "$APP"
+	printf '      %s\n' "$(gettext "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel")"
 	printf '  %s --guardada\n' "$APP"
 	printf '      %s\n' "$(gettext "mostra a data da configuração guardada (sai com erro se não houver)")"
 	printf '\n%s\n' "$(gettext "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/.")"
@@ -159,7 +164,7 @@ restaurar() {
 # trocar de modo
 #=============================================================================
 trocar() {
-	local novo="$1" atual restaurar_cfg="$2"
+	local novo="$1" atual restaurar_cfg="$2" so_marcar="${3:-0}"
 	atual="$(modo_atual)"
 	# sair do modo usuario: guarda a configuração dele antes de qualquer padrão
 	if [[ "$atual" == usuario && "$novo" != usuario ]]; then
@@ -167,11 +172,14 @@ trocar() {
 	fi
 	case "$novo" in
 	voidbr)
-		if [[ ! -x "$VOIDBR_COPY_SKEL" ]]; then
-			erro "$(printf "$(gettext "%s não encontrado")" "$VOIDBR_COPY_SKEL")"
-			return 1
+		# --marcar: só a marca; quem aplica os valores é o Tweaks, não a cópia do skel
+		if ((!so_marcar)); then
+			if [[ ! -x "$VOIDBR_COPY_SKEL" ]]; then
+				erro "$(printf "$(gettext "%s não encontrado")" "$VOIDBR_COPY_SKEL")"
+				return 1
+			fi
+			"$VOIDBR_COPY_SKEL" --force --quiet || return 1
 		fi
-		"$VOIDBR_COPY_SKEL" --force --quiet || return 1
 		;;
 	usuario)
 		if ((restaurar_cfg)); then
@@ -187,15 +195,25 @@ trocar() {
 # main
 #=============================================================================
 main() {
-	local acao="" a
+	local acao="" a marcar=""
 	local -i rest=0
-	for a in "$@"; do
+	while (($#)); do
+		a="$1"
+		shift
 		case "$a" in
 		-h | --help) uso; return 0 ;;
 		-V | --version) printf '%s %s\n' "$APP" "$_VERSION_"; return 0 ;;
 		-q | --quiet) QUIET=1 ;;
 		--restaurar) rest=1 ;;
 		--guardada | voidbr | padrao | usuario) acao="$a" ;;
+		--marcar)
+			marcar="${1:-}"
+			shift || true
+			case "$marcar" in
+			voidbr | padrao | usuario) acao=--marcar ;;
+			*) erro "$(printf "$(gettext "opção inválida: %s")" "--marcar $marcar")"; uso >&2; return 2 ;;
+			esac
+			;;
 		*) erro "$(printf "$(gettext "opção inválida: %s")" "$a")"; uso >&2; return 2 ;;
 		esac
 	done
@@ -210,6 +228,7 @@ main() {
 		cat "$GUARDADA/data"
 		;;
 	usuario) trocar usuario "$rest" ;;
+	--marcar) trocar "$marcar" 0 1 ;;
 	*)
 		if ((rest)); then
 			erro "$(gettext "--restaurar só vale com o modo usuario")"

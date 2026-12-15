@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-modo\n"
-"POT-Creation-Date: 2026-12-15 10:42-0400\n"
-"PO-Revision-Date: 2026-12-15 10:42-0400\n"
+"POT-Creation-Date: 2026-12-15 11:55-0400\n"
+"PO-Revision-Date: 2026-12-15 11:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -14,74 +14,78 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-modo:59
+#: usr/local/bin/voidbr-modo:62
 msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
 msgstr "사용자 설정 모드: VoidBR, 환경 기본값 또는 직접 설정"
 
-#: usr/local/bin/voidbr-modo:78
+#: usr/local/bin/voidbr-modo:81
 msgid "Uso:"
 msgstr "사용법:"
 
-#: usr/local/bin/voidbr-modo:80
+#: usr/local/bin/voidbr-modo:83
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "현재 모드 표시 (voidbr, padrao 또는 usuario)"
 
-#: usr/local/bin/voidbr-modo:82
+#: usr/local/bin/voidbr-modo:85
 msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
 msgstr "VoidBR 기본값 적용 (/etc/skel 복사, 백업 포함)"
 
-#: usr/local/bin/voidbr-modo:84
+#: usr/local/bin/voidbr-modo:87
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "환경 기본값으로 표시 (Tweaks가 환경 값을 적용)"
 
-#: usr/local/bin/voidbr-modo:86
+#: usr/local/bin/voidbr-modo:89
 msgid "configuração própria; com --restaurar, volta a configuração guardada"
 msgstr "직접 설정; --restaurar를 쓰면 저장한 설정으로 되돌림"
 
-#: usr/local/bin/voidbr-modo:88
+#: usr/local/bin/voidbr-modo:91
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "모드만 바꿈 (usuario를 벗어날 때 설정 저장), /etc/skel은 복사하지 않음"
+
+#: usr/local/bin/voidbr-modo:93
 msgid "mostra a data da configuração guardada (sai com erro se não houver)"
 msgstr "저장한 설정의 날짜 표시 (없으면 오류로 종료)"
 
-#: usr/local/bin/voidbr-modo:89
+#: usr/local/bin/voidbr-modo:94
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "usuario 모드를 벗어나면 현재 설정이 ~/.config/voidbr/usuario/에 저장됩니다."
 
-#: usr/local/bin/voidbr-modo:90
+#: usr/local/bin/voidbr-modo:95
 msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
 msgstr "usuario 및 padrao 모드에서는 패키지 업데이트가 홈 폴더를 건드리지 않습니다."
 
-#: usr/local/bin/voidbr-modo:135
+#: usr/local/bin/voidbr-modo:140
 msgid "Configuração guardada em %s"
 msgstr "설정을 %s에 저장했습니다"
 
-#: usr/local/bin/voidbr-modo:141
+#: usr/local/bin/voidbr-modo:146
 msgid "não há configuração guardada"
 msgstr "저장한 설정이 없습니다"
 
-#: usr/local/bin/voidbr-modo:154
+#: usr/local/bin/voidbr-modo:159
 msgid "Configuração de %s restaurada"
 msgstr "%s의 설정을 복원했습니다"
 
-#: usr/local/bin/voidbr-modo:155
+#: usr/local/bin/voidbr-modo:160
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR 기본 파일을 %s(으)로 옮겼습니다"
 
-#: usr/local/bin/voidbr-modo:171
+#: usr/local/bin/voidbr-modo:178
 msgid "%s não encontrado"
 msgstr "%s을(를) 찾을 수 없습니다"
 
-#: usr/local/bin/voidbr-modo:183
+#: usr/local/bin/voidbr-modo:191
 msgid "Modo de configuração: %s"
 msgstr "설정 모드: %s"
 
-#: usr/local/bin/voidbr-modo:199
+#: usr/local/bin/voidbr-modo:214 usr/local/bin/voidbr-modo:217
 msgid "opção inválida: %s"
 msgstr "잘못된 옵션: %s"
 
-#: usr/local/bin/voidbr-modo:203
+#: usr/local/bin/voidbr-modo:221
 msgid "execute como usuário normal, não como root"
 msgstr "root가 아닌 일반 사용자로 실행하세요"
 
-#: usr/local/bin/voidbr-modo:215
+#: usr/local/bin/voidbr-modo:234
 msgid "--restaurar só vale com o modo usuario"
 msgstr "--restaurar는 usuario 모드에서만 사용할 수 있습니다"

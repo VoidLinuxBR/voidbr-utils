@@ -121,6 +121,15 @@ msgstr "La barra, el fondo de pantalla y la pantalla de inicio de sesión están
 msgid "A configuração atual fica guardada em %s."
 msgstr "La configuración actual se guarda en %s."
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"La configuración actual pasa a ser tuya: las actualizaciones de paquetes ya no tocan tu carpeta.\n"
+"\n"
+"Para volver al predeterminado después, usa ↩️ Predeterminado de VoidBR o 🔵 Predeterminado de %s."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "La ventana bajo el ratón recibe el teclado, sin hacer clic."
 
@@ -1593,6 +1602,17 @@ msgstr "Hora actual:"
 msgid "Hora atual: %s"
 msgstr "Hora actual: %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"Hay una configuración tuya guardada el %s, de cuando saliste del modo Usuario.\n"
+"\n"
+"Restaurar: vuelve esa configuración (lo que hay ahora va a una copia de seguridad).\n"
+"Mantener como está: queda la configuración actual, y desde ahora es tuya."
+
 msgid "IDIOMA"
 msgstr "IDIOMA"
 
@@ -1872,6 +1892,9 @@ msgstr "Enviar la ventana al área de trabajo"
 
 msgid "Manter as configurações"
 msgstr "Mantener la configuración"
+
+msgid "Manter como está"
+msgstr "Mantener como está"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "Otros idiomas de glibc también funcionan (lista completa en /etc/defaul
 
 msgid "Padrão"
 msgstr "Predeterminado"
+
+msgid "Padrão %s"
+msgstr "Predeterminado de %s"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "Predeterminado de %s restaurado. Copia en %s"
@@ -3117,6 +3143,15 @@ msgstr "Título de la ventana"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Usa el sistema dentro de DIR (p. ej., un sistema en instalación)"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "Usar tu propia configuración: las actualizaciones de paquetes ya no tocan tu carpeta"
+
+msgid "Usar modo Usuário"
+msgstr "Usar modo Usuario"
+
+msgid "Usar o modo Usuário?"
+msgstr "¿Usar el modo Usuario?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "Usar también en la pantalla de bloqueo"
 
@@ -3300,6 +3335,9 @@ msgstr "Volviendo al predeterminado de labwc…"
 
 msgid "Voltar ao River original?"
 msgstr "¿Volver al River original?"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "¿Volver al modo Usuario?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "Volver a la configuración anterior"
@@ -3739,6 +3777,9 @@ msgstr "nombre de la ventana enfocada en el centro de la barra"
 msgid "não definido"
 msgstr "sin definir"
 
+msgid "não foi possível trocar o modo"
+msgstr "no se pudo cambiar el modo"
+
 msgid "não há configuração guardada"
 msgstr "no hay configuración guardada"
 
@@ -3886,6 +3927,9 @@ msgstr "solo aparece en portátiles"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "solo si usa connman en lugar de NetworkManager"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "solo cambia el modo (guarda tu configuración al salir de usuario), sin copiar /etc/skel"
 
 msgid "tamanho da barra"
 msgstr "tamaño de la barra"
@@ -4318,6 +4362,18 @@ msgstr "👁️ Probando %s: cierra la ventana de prueba para volver."
 
 msgid "👁️ Testar"
 msgstr "👁️ Probar"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 Modo Usuario: tu configuración fue restaurada. Cierra la sesión y vuelve a entrar para ver todo como estaba."
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 Modo Usuario: las actualizaciones de paquetes ya no tocan tu carpeta."
+
+msgid "👤 Usuário"
+msgstr "👤 Usuario"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 Ya estás en el modo Usuario."
 
 msgid "💧 Transparência"
 msgstr "💧 Transparencia"

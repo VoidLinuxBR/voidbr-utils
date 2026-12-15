@@ -121,6 +121,15 @@ msgstr "バー・壁紙・ログイン画面は Noctalia の設定にありま�
 msgid "A configuração atual fica guardada em %s."
 msgstr "現在の設定は %s に保存されます。"
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"今の設定があなたの設定になります: パッケージの更新でホームフォルダーは変更されなくなります。\n"
+"\n"
+"後で既定に戻すには、↩️ VoidBR の既定 または 🔵 %s の既定 を使ってください。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "クリックしなくても、マウスの下のウィンドウにキー入力が入ります。"
 
@@ -1593,6 +1602,17 @@ msgstr "現在時刻:"
 msgid "Hora atual: %s"
 msgstr "現在時刻: %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"ユーザーモードを離れたときに保存したあなたの設定があります (%s)。\n"
+"\n"
+"復元: その設定に戻します (今の設定はバックアップへ)。\n"
+"このままにする: 今の設定を残し、以後はそれがあなたの設定になります。"
+
 msgid "IDIOMA"
 msgstr "言語"
 
@@ -1872,6 +1892,9 @@ msgstr "ウィンドウをワークスペースへ送る"
 
 msgid "Manter as configurações"
 msgstr "設定を保持"
+
+msgid "Manter como está"
+msgstr "このままにする"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "glibc のほかの言語も使えます（全一覧は /etc/default/libc
 
 msgid "Padrão"
 msgstr "既定"
+
+msgid "Padrão %s"
+msgstr "%s の既定"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s の既定に戻しました。バックアップは %s にあります"
@@ -3117,6 +3143,15 @@ msgstr "ウィンドウのタイトル"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 内のシステムを使う（例: インストール中のシステム）"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "独自の設定を使う: パッケージの更新でホームフォルダーは変更されなくなります"
+
+msgid "Usar modo Usuário"
+msgstr "ユーザーモードを使う"
+
+msgid "Usar o modo Usuário?"
+msgstr "ユーザーモードを使いますか?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "ロック画面にも使う"
 
@@ -3300,6 +3335,9 @@ msgstr "labwc の既定に戻しています…"
 
 msgid "Voltar ao River original?"
 msgstr "元の River に戻しますか？"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "ユーザーモードに戻しますか?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "以前の設定に戻す"
@@ -3739,6 +3777,9 @@ msgstr "フォーカス中のウィンドウ名をバーの中央に"
 msgid "não definido"
 msgstr "未設定"
 
+msgid "não foi possível trocar o modo"
+msgstr "モードを切り替えられませんでした"
+
 msgid "não há configuração guardada"
 msgstr "保存した設定はありません"
 
@@ -3886,6 +3927,9 @@ msgstr "ノートパソコンでのみ表示"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "NetworkManager の代わりに connman を使う場合のみ"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "モードだけを切り替える (usuario を離れるときに設定を保存)。/etc/skel はコピーしない"
 
 msgid "tamanho da barra"
 msgstr "バーのサイズ"
@@ -4318,6 +4362,18 @@ msgstr "👁️ %s をテスト中: 戻るにはテストのウィンドウを�
 
 msgid "👁️ Testar"
 msgstr "👁️ テスト"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 ユーザーモード: 設定を復元しました。元どおりにするには、ログアウトして再ログインしてください。"
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 ユーザーモード: パッケージの更新でホームフォルダーは変更されなくなりました。"
+
+msgid "👤 Usuário"
+msgstr "👤 ユーザー"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 すでにユーザーモードです。"
 
 msgid "💧 Transparência"
 msgstr "💧 透明度"

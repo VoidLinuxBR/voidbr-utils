@@ -1,0 +1,105 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_modo_ui package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_modo_ui\n"
+"POT-Creation-Date: 2026-12-15 11:55-0400\n"
+"PO-Revision-Date: 2026-12-15 11:55-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:93 usr/lib/voidbr/voidbr_modo_ui.py:95
+msgid "VoidBR"
+msgstr "VoidBR"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:94
+#, python-format
+msgid "Padrão %s"
+msgstr "%s 기본값"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:95
+msgid "Usuário"
+msgstr "사용자"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:99
+#, python-format
+msgid "Modo de configuração: %s"
+msgstr "설정 모드: %s"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:126
+msgid "👤 Usuário"
+msgstr "👤 사용자"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:128
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "직접 설정 사용: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:140
+msgid "não foi possível trocar o modo"
+msgstr "모드를 바꿀 수 없습니다"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:142
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 사용자 모드: 설정을 복원했습니다. 로그아웃 후 다시 로그인하면 모두 예전처럼 보입니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:145
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 사용자 모드: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:150
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 이미 사용자 모드입니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:155
+msgid "Voltar para o modo Usuário?"
+msgstr "사용자 모드로 돌아갈까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:156
+#, python-format
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"사용자 모드를 벗어날 때 저장한 설정이 있습니다(%s).\n"
+"\n"
+"복원: 그 설정으로 되돌립니다(지금 설정은 백업으로 이동).\n"
+"그대로 두기: 지금 설정을 유지하며, 이제부터 그것이 당신의 설정입니다."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160 usr/lib/voidbr/voidbr_modo_ui.py:168
+msgid "Cancelar"
+msgstr "취소"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160
+msgid "Manter como está"
+msgstr "그대로 두기"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:160
+msgid "Restaurar"
+msgstr "되돌리기"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:164
+msgid "Usar o modo Usuário?"
+msgstr "사용자 모드를 사용할까요?"
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:165
+#, python-format
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"지금 설정이 당신의 설정이 됩니다: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다.\n"
+"\n"
+"나중에 기본값으로 돌아가려면 ↩️ VoidBR 기본값 또는 🔵 %s 기본값을 사용하세요."
+
+#: usr/lib/voidbr/voidbr_modo_ui.py:168
+msgid "Usar modo Usuário"
+msgstr "사용자 모드 사용"

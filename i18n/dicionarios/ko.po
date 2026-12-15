@@ -121,6 +121,15 @@ msgstr "바, 배경 화면, 로그인 화면은 Noctalia 설정에 있습니다.
 msgid "A configuração atual fica guardada em %s."
 msgstr "현재 설정은 %s에 보관됩니다."
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"지금 설정이 당신의 설정이 됩니다: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다.\n"
+"\n"
+"나중에 기본값으로 돌아가려면 ↩️ VoidBR 기본값 또는 🔵 %s 기본값을 사용하세요."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "클릭하지 않아도 마우스 아래 창이 키보드 입력을 받습니다."
 
@@ -1593,6 +1602,17 @@ msgstr "현재 시각:"
 msgid "Hora atual: %s"
 msgstr "현재 시각: %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"사용자 모드를 벗어날 때 저장한 설정이 있습니다(%s).\n"
+"\n"
+"복원: 그 설정으로 되돌립니다(지금 설정은 백업으로 이동).\n"
+"그대로 두기: 지금 설정을 유지하며, 이제부터 그것이 당신의 설정입니다."
+
 msgid "IDIOMA"
 msgstr "언어"
 
@@ -1872,6 +1892,9 @@ msgstr "창을 작업 공간으로 보내기"
 
 msgid "Manter as configurações"
 msgstr "설정 유지"
+
+msgid "Manter como está"
+msgstr "그대로 두기"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "glibc의 다른 언어도 사용할 수 있습니다 (전체 목록: /et
 
 msgid "Padrão"
 msgstr "기본값"
+
+msgid "Padrão %s"
+msgstr "%s 기본값"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s 기본값으로 되돌렸습니다. 백업: %s"
@@ -3117,6 +3143,15 @@ msgstr "창 제목"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 안의 시스템 사용 (예: 설치 중인 시스템)"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "직접 설정 사용: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다"
+
+msgid "Usar modo Usuário"
+msgstr "사용자 모드 사용"
+
+msgid "Usar o modo Usuário?"
+msgstr "사용자 모드를 사용할까요?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "잠금 화면에도 사용"
 
@@ -3300,6 +3335,9 @@ msgstr "labwc 기본값으로 되돌리는 중…"
 
 msgid "Voltar ao River original?"
 msgstr "원래 River로 돌아갈까요?"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "사용자 모드로 돌아갈까요?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "이전 설정으로 되돌리기"
@@ -3739,6 +3777,9 @@ msgstr "포커스된 창 이름을 바 가운데에"
 msgid "não definido"
 msgstr "설정 안 됨"
 
+msgid "não foi possível trocar o modo"
+msgstr "모드를 바꿀 수 없습니다"
+
 msgid "não há configuração guardada"
 msgstr "저장한 설정이 없습니다"
 
@@ -3886,6 +3927,9 @@ msgstr "노트북에서만 표시"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "NetworkManager 대신 connman을 쓰는 경우만"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "모드만 바꿈 (usuario를 벗어날 때 설정 저장), /etc/skel은 복사하지 않음"
 
 msgid "tamanho da barra"
 msgstr "바 크기"
@@ -4318,6 +4362,18 @@ msgstr "👁️ %s 테스트 중: 돌아가려면 테스트 창을 닫으세요.
 
 msgid "👁️ Testar"
 msgstr "👁️ 테스트"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 사용자 모드: 설정을 복원했습니다. 로그아웃 후 다시 로그인하면 모두 예전처럼 보입니다."
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 사용자 모드: 패키지 업데이트가 더 이상 홈 폴더를 건드리지 않습니다."
+
+msgid "👤 Usuário"
+msgstr "👤 사용자"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 이미 사용자 모드입니다."
 
 msgid "💧 Transparência"
 msgstr "💧 투명도"

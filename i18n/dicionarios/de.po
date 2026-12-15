@@ -121,6 +121,15 @@ msgstr "Leiste, Hintergrundbild und Anmeldebildschirm sind in den Noctalia-Einst
 msgid "A configuração atual fica guardada em %s."
 msgstr "Die aktuelle Konfiguration wird in %s gesichert."
 
+msgid ""
+"A configuração atual passa a ser sua: as atualizações dos pacotes não mexem mais na sua pasta.\n"
+"\n"
+"Para voltar ao padrão depois, use ↩️ Padrão VoidBR ou 🔵 Padrão %s."
+msgstr ""
+"Die aktuelle Konfiguration wird zu Ihrer: Paketaktualisierungen verändern Ihren Ordner nicht mehr.\n"
+"\n"
+"Um später zum Standard zurückzukehren, verwenden Sie ↩️ VoidBR-Standard oder 🔵 %s-Standard."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Das Fenster unter der Maus bekommt die Tastatur, ohne Klick."
 
@@ -1593,6 +1602,17 @@ msgstr "Aktuelle Uhrzeit:"
 msgid "Hora atual: %s"
 msgstr "Aktuelle Uhrzeit: %s"
 
+msgid ""
+"Há uma configuração sua guardada em %s, de quando você saiu do modo Usuário.\n"
+"\n"
+"Restaurar: volta essa configuração (o que está agora vai para um backup).\n"
+"Manter como está: fica a configuração atual, e daqui em diante ela é sua."
+msgstr ""
+"Es gibt eine gespeicherte Konfiguration von Ihnen vom %s, aus der Zeit, als Sie den Benutzermodus verlassen haben.\n"
+"\n"
+"Wiederherstellen: holt diese Konfiguration zurück (die aktuelle kommt in eine Sicherung).\n"
+"So lassen: die aktuelle Konfiguration bleibt und gehört ab jetzt Ihnen."
+
 msgid "IDIOMA"
 msgstr "SPRACHE"
 
@@ -1872,6 +1892,9 @@ msgstr "Fenster auf Arbeitsfläche verschieben"
 
 msgid "Manter as configurações"
 msgstr "Einstellungen beibehalten"
+
+msgid "Manter como está"
+msgstr "So lassen"
 
 msgid ""
 "Manter estas configurações?\n"
@@ -2407,6 +2430,9 @@ msgstr "Andere glibc-Sprachen funktionieren auch (vollständige Liste in /etc/de
 
 msgid "Padrão"
 msgstr "Standard"
+
+msgid "Padrão %s"
+msgstr "%s-Standard"
 
 msgid "Padrão %s restaurado. Backup em %s"
 msgstr "%s-Standard wiederhergestellt. Sicherung in %s"
@@ -3117,6 +3143,15 @@ msgstr "Fenstertitel"
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Das System in DIR verwenden (z. B. ein System, das gerade installiert wird)"
 
+msgid "Usar a sua própria configuração: as atualizações dos pacotes não mexem mais na sua pasta"
+msgstr "Eigene Konfiguration verwenden: Paketaktualisierungen verändern Ihren Ordner nicht mehr"
+
+msgid "Usar modo Usuário"
+msgstr "Benutzermodus verwenden"
+
+msgid "Usar o modo Usuário?"
+msgstr "Benutzermodus verwenden?"
+
 msgid "Usar também na tela de bloqueio"
 msgstr "Auch auf dem Sperrbildschirm verwenden"
 
@@ -3300,6 +3335,9 @@ msgstr "labwc-Standard wird wiederhergestellt…"
 
 msgid "Voltar ao River original?"
 msgstr "Zum Original-River zurückkehren?"
+
+msgid "Voltar para o modo Usuário?"
+msgstr "Zurück zum Benutzermodus?"
 
 msgid "Voltar às configurações anteriores"
 msgstr "Vorherige Einstellungen wiederherstellen"
@@ -3739,6 +3777,9 @@ msgstr "Name des aktiven Fensters in der Mitte der Leiste"
 msgid "não definido"
 msgstr "nicht festgelegt"
 
+msgid "não foi possível trocar o modo"
+msgstr "Modus konnte nicht gewechselt werden"
+
 msgid "não há configuração guardada"
 msgstr "keine gespeicherte Konfiguration vorhanden"
 
@@ -3886,6 +3927,9 @@ msgstr "erscheint nur auf Laptops"
 
 msgid "só para quem usa o connman em vez do NetworkManager"
 msgstr "nur wenn Sie connman statt NetworkManager verwenden"
+
+msgid "só troca o modo (guarda a sua configuração ao sair do usuario), sem copiar o /etc/skel"
+msgstr "wechselt nur den Modus (speichert Ihre Konfiguration beim Verlassen von usuario), ohne /etc/skel zu kopieren"
 
 msgid "tamanho da barra"
 msgstr "Leistengröße"
@@ -4318,6 +4362,18 @@ msgstr "👁️ %s wird getestet: zum Zurückkehren das Testfenster schließen."
 
 msgid "👁️ Testar"
 msgstr "👁️ Testen"
+
+msgid "👤 Modo Usuário: a sua configuração foi restaurada. Saia e entre na sessão para ver tudo como era."
+msgstr "👤 Benutzermodus: Ihre Konfiguration wurde wiederhergestellt. Ab- und wieder anmelden, um alles wie vorher zu sehen."
+
+msgid "👤 Modo Usuário: as atualizações dos pacotes não mexem mais na sua pasta."
+msgstr "👤 Benutzermodus: Paketaktualisierungen verändern Ihren Ordner nicht mehr."
+
+msgid "👤 Usuário"
+msgstr "👤 Benutzer"
+
+msgid "👤 Você já está no modo Usuário."
+msgstr "👤 Sie sind bereits im Benutzermodus."
 
 msgid "💧 Transparência"
 msgstr "💧 Transparenz"
