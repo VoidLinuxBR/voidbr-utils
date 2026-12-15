@@ -46,6 +46,9 @@ msgstr "%s（当前）"
 msgid "%s (copiada para a área de transferência)"
 msgstr "%s（已复制到剪贴板）"
 
+msgid "%s não encontrado"
+msgstr "未找到 %s"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "未找到 %s（river 软件包）。"
 
@@ -60,6 +63,9 @@ msgstr "（未找到主题）"
 
 msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
 msgstr "-- 由 VoidBR Hyprland Tweaks 生成。请勿编辑：请使用该应用。"
+
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar 仅适用于 usuario 模式"
 
 msgid "0 desliga o desfoque."
 msgstr "0 关闭模糊。"
@@ -400,6 +406,9 @@ msgstr "动画"
 msgid "Ao passar o mouse por cima"
 msgstr "鼠标悬停时"
 
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "离开 usuario 模式时，当前配置会保存到 ~/.config/voidbr/usuario/。"
+
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "更改后，所有工作区都使用新布局。最大化窗口（或 Ctrl+Shift+空格）会堆叠整个工作区；Ctrl+Shift+← 恢复并排。"
 
@@ -468,6 +477,9 @@ msgstr "文件"
 
 msgid "Arquivos (Thunar)"
 msgstr "文件（Thunar）"
+
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "VoidBR 默认文件已移到 %s"
 
 msgid "Arrumação (rivertile)"
 msgstr "布局（rivertile）"
@@ -945,6 +957,12 @@ msgstr "正在设置本地网络..."
 
 msgid "Configurando teclado..."
 msgstr "正在设置键盘..."
+
+msgid "Configuração de %s restaurada"
+msgstr "已恢复 %s 的配置"
+
+msgid "Configuração guardada em %s"
+msgstr "配置已保存到 %s"
 
 msgid "Configurações"
 msgstr "设置"
@@ -1958,6 +1976,12 @@ msgstr "模式"
 msgid "Modo avião"
 msgstr "飞行模式"
 
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "用户配置模式：VoidBR、桌面环境默认或自定义"
+
+msgid "Modo de configuração: %s"
+msgstr "配置模式：%s"
+
 msgid "Modo de janelas %s"
 msgstr "窗口布局 %s"
 
@@ -2254,6 +2278,9 @@ msgstr "正常"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "已打开的应用中，光标在下次登录时更改。"
+
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "在 usuario 和 padrao 模式下，软件包更新不会改动您的主文件夹。"
 
 msgid "Notificações"
 msgstr "通知"
@@ -3349,6 +3376,9 @@ msgstr "动画"
 msgid "aparência"
 msgstr "外观"
 
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "应用 VoidBR 默认（复制 /etc/skel，带备份）"
+
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "应用、扩展、托盘和时钟分开显示（VoidBR-Tokyonight 主题）"
 
@@ -3429,6 +3459,9 @@ msgstr "栏长度"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR 的 config.toml 和 noctalia.toml（副本在 *.bak-voidbr）"
+
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "自定义配置；加 --restaurar 时恢复已保存的配置"
 
 msgid "cor da borda"
 msgstr "边框颜色"
@@ -3544,6 +3577,9 @@ msgstr "栏样式"
 msgid "estilo global"
 msgstr "全局主题"
 
+msgid "execute como usuário normal, não como root"
+msgstr "请以普通用户身份运行，不要用 root"
+
 msgid "extensões"
 msgstr "扩展"
 
@@ -3637,6 +3673,9 @@ msgstr "快捷键列表（Super+F1）"
 msgid "lugar do indicador na barra"
 msgstr "指示器在栏中的位置"
 
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "标记为桌面环境默认（由 Tweaks 应用环境的默认值）"
+
 msgid "matugen falhou:"
 msgstr "matugen 运行失败："
 
@@ -3663,6 +3702,12 @@ msgstr "窗口平铺"
 
 msgid "mosaico do Forge"
 msgstr "Forge 平铺"
+
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "显示已保存配置的日期（没有时以错误退出）"
+
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "显示当前模式（voidbr、padrao 或 usuario）"
 
 msgid "mudo"
 msgstr "静音"
@@ -3694,6 +3739,9 @@ msgstr "在栏中间显示当前窗口名称"
 msgid "não definido"
 msgstr "未设置"
 
+msgid "não há configuração guardada"
+msgstr "没有已保存的配置"
+
 msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
 msgstr "登录后不显示概览（下次登录时生效）"
 
@@ -3720,6 +3768,9 @@ msgstr "Enlightenment 的“msgbus”模块已关闭。请在 设置 → 模块 
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "没有最大化窗口时，面板会离开屏幕边缘"
+
+msgid "opção inválida: %s"
+msgstr "无效的选项：%s"
 
 msgid "opções"
 msgstr "选项"

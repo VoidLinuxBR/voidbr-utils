@@ -46,6 +46,9 @@ msgstr "%s（現在）"
 msgid "%s (copiada para a área de transferência)"
 msgstr "%s（クリップボードにコピーしました）"
 
+msgid "%s não encontrado"
+msgstr "%s が見つかりません"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s が見つかりません（river パッケージ）。"
 
@@ -60,6 +63,9 @@ msgstr "（テーマが見つかりません）"
 
 msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
 msgstr "-- VoidBR Hyprland Tweaks が生成。編集せずアプリを使ってください。"
+
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar は usuario モードでのみ有効です"
 
 msgid "0 desliga o desfoque."
 msgstr "0 でぼかしをオフにします。"
@@ -400,6 +406,9 @@ msgstr "アニメーション"
 msgid "Ao passar o mouse por cima"
 msgstr "マウスを重ねたとき"
 
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "usuario モードを離れると、現在の設定は ~/.config/voidbr/usuario/ に保存されます。"
+
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "変更すると、すべてのワークスペースが新しい配置になります。ウィンドウを最大化（または Ctrl+Shift+Space）するとワークスペース全体が重なり、Ctrl+Shift+← で横並びに戻ります。"
 
@@ -468,6 +477,9 @@ msgstr "ファイル"
 
 msgid "Arquivos (Thunar)"
 msgstr "ファイル（Thunar）"
+
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "VoidBR の既定ファイルを %s に移動しました"
 
 msgid "Arrumação (rivertile)"
 msgstr "配置（rivertile）"
@@ -945,6 +957,12 @@ msgstr "ローカルネットワークを設定しています..."
 
 msgid "Configurando teclado..."
 msgstr "キーボードを設定しています..."
+
+msgid "Configuração de %s restaurada"
+msgstr "%s の設定を復元しました"
+
+msgid "Configuração guardada em %s"
+msgstr "設定を %s に保存しました"
 
 msgid "Configurações"
 msgstr "設定"
@@ -1958,6 +1976,12 @@ msgstr "モード"
 msgid "Modo avião"
 msgstr "機内モード"
 
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "ユーザーの設定モード: VoidBR、環境の既定、または独自"
+
+msgid "Modo de configuração: %s"
+msgstr "設定モード: %s"
+
 msgid "Modo de janelas %s"
 msgstr "ウィンドウ配置 %s"
 
@@ -2254,6 +2278,9 @@ msgstr "普通"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "すでに開いているアプリでは、次回のログインでカーソルが変わります。"
+
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "usuario と padrao モードでは、パッケージの更新でホームフォルダーは変更されません。"
 
 msgid "Notificações"
 msgstr "通知"
@@ -3349,6 +3376,9 @@ msgstr "アニメーション"
 msgid "aparência"
 msgstr "外観"
 
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "VoidBR の既定を適用 (/etc/skel をコピー、バックアップあり)"
+
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "アプリ・拡張機能・トレイ・時計を分けて表示（テーマ VoidBR-Tokyonight）"
 
@@ -3429,6 +3459,9 @@ msgstr "バーの長さ"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR の config.toml と noctalia.toml（コピーは *.bak-voidbr）"
+
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "独自の設定。--restaurar で保存した設定に戻す"
 
 msgid "cor da borda"
 msgstr "枠の色"
@@ -3544,6 +3577,9 @@ msgstr "バーのスタイル"
 msgid "estilo global"
 msgstr "グローバルテーマ"
 
+msgid "execute como usuário normal, não como root"
+msgstr "root ではなく一般ユーザーで実行してください"
+
 msgid "extensões"
 msgstr "拡張機能"
 
@@ -3637,6 +3673,9 @@ msgstr "ショートカットの一覧（Super+F1）"
 msgid "lugar do indicador na barra"
 msgstr "バー上の表示の位置"
 
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "環境の既定を設定 (Tweaks が環境の値を適用)"
+
 msgid "matugen falhou:"
 msgstr "matugen が失敗しました:"
 
@@ -3663,6 +3702,12 @@ msgstr "ウィンドウのタイル表示"
 
 msgid "mosaico do Forge"
 msgstr "Forge のタイル表示"
+
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "保存した設定の日付を表示 (ない場合はエラーで終了)"
+
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "現在のモードを表示 (voidbr、padrao、usuario)"
 
 msgid "mudo"
 msgstr "ミュート"
@@ -3694,6 +3739,9 @@ msgstr "フォーカス中のウィンドウ名をバーの中央に"
 msgid "não definido"
 msgstr "未設定"
 
+msgid "não há configuração guardada"
+msgstr "保存した設定はありません"
+
 msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
 msgstr "ログイン後にアクティビティ画面を表示しません（次回のログインから有効）"
 
@@ -3720,6 +3768,9 @@ msgstr "Enlightenment の「msgbus」モジュールがオフです。設定 →
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "最大化されたウィンドウがないとき、パネルは端から離れます"
+
+msgid "opção inválida: %s"
+msgstr "無効なオプション: %s"
 
 msgid "opções"
 msgstr "オプション"

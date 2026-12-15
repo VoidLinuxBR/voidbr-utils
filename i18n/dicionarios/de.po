@@ -46,6 +46,9 @@ msgstr "%s (aktuell)"
 msgid "%s (copiada para a área de transferência)"
 msgstr "%s (in die Zwischenablage kopiert)"
 
+msgid "%s não encontrado"
+msgstr "%s nicht gefunden"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s nicht gefunden (Paket river)."
 
@@ -60,6 +63,9 @@ msgstr "(kein Design gefunden)"
 
 msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
 msgstr "-- Erzeugt von VoidBR Hyprland Tweaks. Nicht bearbeiten: die App benutzen."
+
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar gilt nur mit dem Modus usuario"
 
 msgid "0 desliga o desfoque."
 msgstr "0 schaltet die Unschärfe aus."
@@ -400,6 +406,9 @@ msgstr "Animationen"
 msgid "Ao passar o mouse por cima"
 msgstr "Beim Überfahren mit der Maus"
 
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "Beim Verlassen des Modus usuario wird die aktuelle Konfiguration in ~/.config/voidbr/usuario/ gespeichert."
+
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "Beim Wechsel verwenden alle Arbeitsflächen die neue Anordnung. Ein Fenster maximieren (oder Ctrl+Shift+Leertaste) stapelt die ganze Fläche; Ctrl+Shift+← kehrt zu nebeneinander zurück."
 
@@ -468,6 +477,9 @@ msgstr "Dateien"
 
 msgid "Arquivos (Thunar)"
 msgstr "Dateien (Thunar)"
+
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "VoidBR-Standarddateien nach %s verschoben"
 
 msgid "Arrumação (rivertile)"
 msgstr "Anordnung (rivertile)"
@@ -945,6 +957,12 @@ msgstr "Lokales Netzwerk wird eingerichtet..."
 
 msgid "Configurando teclado..."
 msgstr "Tastatur wird eingerichtet..."
+
+msgid "Configuração de %s restaurada"
+msgstr "Konfiguration vom %s wiederhergestellt"
+
+msgid "Configuração guardada em %s"
+msgstr "Konfiguration gespeichert in %s"
 
 msgid "Configurações"
 msgstr "Einstellungen"
@@ -1958,6 +1976,12 @@ msgstr "Modus"
 msgid "Modo avião"
 msgstr "Flugmodus"
 
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "Konfigurationsmodus des Benutzers: VoidBR, Standard der Umgebung oder eigene"
+
+msgid "Modo de configuração: %s"
+msgstr "Konfigurationsmodus: %s"
+
 msgid "Modo de janelas %s"
 msgstr "Fensteranordnung %s"
 
@@ -2254,6 +2278,9 @@ msgstr "Normal"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "In bereits geöffneten Apps ändert sich der Mauszeiger bei der nächsten Anmeldung."
+
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "In den Modi usuario und padrao verändern Paketaktualisierungen Ihren Ordner nicht."
 
 msgid "Notificações"
 msgstr "Benachrichtigungen"
@@ -3349,6 +3376,9 @@ msgstr "Animationen"
 msgid "aparência"
 msgstr "Erscheinungsbild"
 
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "wendet den VoidBR-Standard an (Kopie von /etc/skel, mit Sicherung)"
+
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "Apps, Erweiterungen, Infobereich und Uhr getrennt (Design VoidBR-Tokyonight)"
 
@@ -3429,6 +3459,9 @@ msgstr "Leistenlänge"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "config.toml und noctalia.toml von VoidBR (Kopie in *.bak-voidbr)"
+
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "eigene Konfiguration; mit --restaurar wird die gespeicherte Konfiguration zurückgeholt"
 
 msgid "cor da borda"
 msgstr "Rahmenfarbe"
@@ -3544,6 +3577,9 @@ msgstr "Leistenstil"
 msgid "estilo global"
 msgstr "globales Design"
 
+msgid "execute como usuário normal, não como root"
+msgstr "als normaler Benutzer ausführen, nicht als root"
+
 msgid "extensões"
 msgstr "Erweiterungen"
 
@@ -3637,6 +3673,9 @@ msgstr "Liste der Tastenkürzel (Super+F1)"
 msgid "lugar do indicador na barra"
 msgstr "Position der Anzeige in der Leiste"
 
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "markiert den Standard der Umgebung (Tweaks wendet die Werte der Umgebung an)"
+
 msgid "matugen falhou:"
 msgstr "matugen ist fehlgeschlagen:"
 
@@ -3663,6 +3702,12 @@ msgstr "Fensterkacheln"
 
 msgid "mosaico do Forge"
 msgstr "Forge-Kacheln"
+
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "zeigt das Datum der gespeicherten Konfiguration (beendet mit Fehler, wenn keine vorhanden ist)"
+
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "zeigt den aktuellen Modus (voidbr, padrao oder usuario)"
 
 msgid "mudo"
 msgstr "stumm"
@@ -3694,6 +3739,9 @@ msgstr "Name des aktiven Fensters in der Mitte der Leiste"
 msgid "não definido"
 msgstr "nicht festgelegt"
 
+msgid "não há configuração guardada"
+msgstr "keine gespeicherte Konfiguration vorhanden"
+
 msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
 msgstr "zeigt nach der Anmeldung nicht die Übersicht (gilt ab der nächsten Anmeldung)"
 
@@ -3720,6 +3768,9 @@ msgstr "das Enlightenment-Modul „msgbus“ ist ausgeschaltet. Schalten Sie es 
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "die Leiste löst sich vom Rand, wenn kein Fenster maximiert ist"
+
+msgid "opção inválida: %s"
+msgstr "ungültige Option: %s"
 
 msgid "opções"
 msgstr "Optionen"

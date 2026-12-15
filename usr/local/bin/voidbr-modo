@@ -1,0 +1,223 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-modo
+#  Modo de configuração do usuário no VoidBR: voidbr (padrão VoidBR, os
+#  pacotes oferecem as configurações novas nas atualizações), padrao (padrão
+#  do ambiente) ou usuario (configuração própria: os pacotes não mexem na
+#  pasta do usuário). Ao sair do modo usuario, guarda a configuração dele em
+#  ~/.config/voidbr/usuario/ (só a última), para poder voltar depois.
+#  Usado pelos voidbr-*-tweaks; os voidbr-*-config leem ~/.config/voidbr/modo.
+#  Void Linux / VoidBR focused
+#  Created: ter 15 dez 2026 10:39:41 -04
+#  Altered: ter 15 dez 2026 11:26:20 -04
+#  Updated: ter 15 dez 2026 11:26:20 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-modo
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+#system
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261215"
+declare APPDESC
+APPDESC="$(gettext "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio")"
+
+# caminhos (podem ser sobrescritos por variável de ambiente para testes)
+: "${VOIDBR_SKEL:=/etc/skel}"
+: "${VOIDBR_COPY_SKEL:=/usr/local/bin/voidbr-copy-skel-inc}"
+
+declare PASTA="$HOME/.config/voidbr"
+declare ARQ_MODO="$PASTA/modo"
+declare GUARDADA="$PASTA/usuario"
+declare -i QUIET=0
+
+#=============================================================================
+# mensagens
+#=============================================================================
+msg() { ((QUIET)) || printf '%s\n' "$*"; }
+erro() { printf '%s: %s\n' "$APP" "$*" >&2; }
+
+uso() {
+	printf '%s %s - %s\n\n' "$APP" "$_VERSION_" "$APPDESC"
+	printf '%s\n' "$(gettext "Uso:")"
+	printf '  %s\n' "$APP"
+	printf '      %s\n' "$(gettext "mostra o modo atual (voidbr, padrao ou usuario)")"
+	printf '  %s voidbr\n' "$APP"
+	printf '      %s\n' "$(gettext "aplica o padrão VoidBR (cópia do /etc/skel, com backup)")"
+	printf '  %s padrao\n' "$APP"
+	printf '      %s\n' "$(gettext "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)")"
+	printf '  %s usuario [--restaurar]\n' "$APP"
+	printf '      %s\n' "$(gettext "configuração própria; com --restaurar, volta a configuração guardada")"
+	printf '  %s --guardada\n' "$APP"
+	printf '      %s\n' "$(gettext "mostra a data da configuração guardada (sai com erro se não houver)")"
+	printf '\n%s\n' "$(gettext "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/.")"
+	printf '%s\n' "$(gettext "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta.")"
+}
+
+#=============================================================================
+# modo atual
+#=============================================================================
+modo_atual() {
+	local m=""
+	[[ -r "$ARQ_MODO" ]] && read -r m <"$ARQ_MODO"
+	case "$m" in
+	usuario | padrao | voidbr) printf '%s' "$m" ;;
+	*) printf 'voidbr' ;; # sem marca: como sempre foi
+	esac
+}
+
+gravar_modo() {
+	mkdir -p "$PASTA"
+	printf '%s\n' "$1" >"$ARQ_MODO.novo" && mv -f "$ARQ_MODO.novo" "$ARQ_MODO"
+}
+
+#=============================================================================
+# guardar / restaurar a configuração do usuário
+#=============================================================================
+# Guarda os arquivos (e links) do HOME que têm o mesmo caminho de algum do
+# /etc/skel, e anota os que ainda não existiam: ao restaurar, esses saem
+# (vão para um backup, não são apagados). Só a última: substitui a anterior.
+guardar() {
+	local tmp rel src
+	tmp="$PASTA/.usuario.novo"
+	rm -rf "$tmp"
+	mkdir -p "$tmp/arquivos"
+	: >"$tmp/ausentes"
+	while IFS= read -r -d '' src; do
+		rel="${src#"$VOIDBR_SKEL"/}"
+		case "$rel" in .config/voidbr | .config/voidbr/*) continue ;; esac
+		if [[ -f "$HOME/$rel" || -L "$HOME/$rel" ]]; then
+			mkdir -p "$tmp/arquivos/$(dirname "$rel")"
+			cp -a "$HOME/$rel" "$tmp/arquivos/$rel"
+		elif [[ ! -e "$HOME/$rel" ]]; then
+			printf '%s\n' "$rel" >>"$tmp/ausentes"
+		fi
+	done < <(find "$VOIDBR_SKEL" -mindepth 1 \( -type f -o -type l \) -print0)
+	date '+%Y-%m-%d %H:%M:%S' >"$tmp/data"
+	rm -rf "$GUARDADA"
+	mv "$tmp" "$GUARDADA"
+	msg "$(printf "$(gettext "Configuração guardada em %s")" "$GUARDADA")"
+}
+
+restaurar() {
+	local rel backup=""
+	if [[ ! -d "$GUARDADA/arquivos" ]]; then
+		erro "$(gettext "não há configuração guardada")"
+		return 1
+	fi
+	cp -a "$GUARDADA/arquivos/." "$HOME/"
+	# o que não existia quando a configuração foi guardada veio depois (do
+	# padrão VoidBR): sai do caminho, mas fica num backup
+	while IFS= read -r rel; do
+		[[ -n "$rel" ]] || continue
+		[[ -e "$HOME/$rel" || -L "$HOME/$rel" ]] || continue
+		[[ -n "$backup" ]] || backup="$HOME/.voidbr-skel-backup-$(date +%Y%m%d-%H%M%S)-restaurar"
+		mkdir -p "$backup/$(dirname "$rel")"
+		mv -f "$HOME/$rel" "$backup/$rel"
+	done <"$GUARDADA/ausentes"
+	msg "$(printf "$(gettext "Configuração de %s restaurada")" "$(cat "$GUARDADA/data")")"
+	[[ -z "$backup" ]] || msg "$(printf "$(gettext "Arquivos do padrão VoidBR movidos para %s")" "$backup")"
+}
+
+#=============================================================================
+# trocar de modo
+#=============================================================================
+trocar() {
+	local novo="$1" atual restaurar_cfg="$2"
+	atual="$(modo_atual)"
+	# sair do modo usuario: guarda a configuração dele antes de qualquer padrão
+	if [[ "$atual" == usuario && "$novo" != usuario ]]; then
+		guardar || return 1
+	fi
+	case "$novo" in
+	voidbr)
+		if [[ ! -x "$VOIDBR_COPY_SKEL" ]]; then
+			erro "$(printf "$(gettext "%s não encontrado")" "$VOIDBR_COPY_SKEL")"
+			return 1
+		fi
+		"$VOIDBR_COPY_SKEL" --force --quiet || return 1
+		;;
+	usuario)
+		if ((restaurar_cfg)); then
+			restaurar || return 1
+		fi
+		;;
+	esac
+	gravar_modo "$novo"
+	msg "$(printf "$(gettext "Modo de configuração: %s")" "$novo")"
+}
+
+#=============================================================================
+# main
+#=============================================================================
+main() {
+	local acao="" a
+	local -i rest=0
+	for a in "$@"; do
+		case "$a" in
+		-h | --help) uso; return 0 ;;
+		-V | --version) printf '%s %s\n' "$APP" "$_VERSION_"; return 0 ;;
+		-q | --quiet) QUIET=1 ;;
+		--restaurar) rest=1 ;;
+		--guardada | voidbr | padrao | usuario) acao="$a" ;;
+		*) erro "$(printf "$(gettext "opção inválida: %s")" "$a")"; uso >&2; return 2 ;;
+		esac
+	done
+	if ((EUID == 0)); then
+		erro "$(gettext "execute como usuário normal, não como root")"
+		return 1
+	fi
+	case "$acao" in
+	"") modo_atual; echo ;;
+	--guardada)
+		[[ -r "$GUARDADA/data" ]] || return 1
+		cat "$GUARDADA/data"
+		;;
+	usuario) trocar usuario "$rest" ;;
+	*)
+		if ((rest)); then
+			erro "$(gettext "--restaurar só vale com o modo usuario")"
+			return 2
+		fi
+		trocar "$acao" 0
+		;;
+	esac
+}
+
+main "$@"

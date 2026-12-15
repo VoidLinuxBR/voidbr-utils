@@ -1,0 +1,87 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-modo package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-modo\n"
+"POT-Creation-Date: 2026-12-15 10:42-0400\n"
+"PO-Revision-Date: 2026-12-15 10:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-modo:59
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "使用者設定模式：VoidBR、桌面環境預設或自訂"
+
+#: usr/local/bin/voidbr-modo:78
+msgid "Uso:"
+msgstr "用法："
+
+#: usr/local/bin/voidbr-modo:80
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "顯示目前模式（voidbr、padrao 或 usuario）"
+
+#: usr/local/bin/voidbr-modo:82
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "套用 VoidBR 預設（複製 /etc/skel，含備份）"
+
+#: usr/local/bin/voidbr-modo:84
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "標記為桌面環境預設（由 Tweaks 套用環境的預設值）"
+
+#: usr/local/bin/voidbr-modo:86
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "自訂設定；加上 --restaurar 時還原已儲存的設定"
+
+#: usr/local/bin/voidbr-modo:88
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "顯示已儲存設定的日期（沒有時以錯誤結束）"
+
+#: usr/local/bin/voidbr-modo:89
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "離開 usuario 模式時，目前的設定會儲存到 ~/.config/voidbr/usuario/。"
+
+#: usr/local/bin/voidbr-modo:90
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "在 usuario 和 padrao 模式下，套件更新不會更動您的家目錄。"
+
+#: usr/local/bin/voidbr-modo:135
+msgid "Configuração guardada em %s"
+msgstr "設定已儲存到 %s"
+
+#: usr/local/bin/voidbr-modo:141
+msgid "não há configuração guardada"
+msgstr "沒有已儲存的設定"
+
+#: usr/local/bin/voidbr-modo:154
+msgid "Configuração de %s restaurada"
+msgstr "已還原 %s 的設定"
+
+#: usr/local/bin/voidbr-modo:155
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "VoidBR 預設檔案已移到 %s"
+
+#: usr/local/bin/voidbr-modo:171
+msgid "%s não encontrado"
+msgstr "找不到 %s"
+
+#: usr/local/bin/voidbr-modo:183
+msgid "Modo de configuração: %s"
+msgstr "設定模式：%s"
+
+#: usr/local/bin/voidbr-modo:199
+msgid "opção inválida: %s"
+msgstr "無效的選項：%s"
+
+#: usr/local/bin/voidbr-modo:203
+msgid "execute como usuário normal, não como root"
+msgstr "請以一般使用者身分執行，不要用 root"
+
+#: usr/local/bin/voidbr-modo:215
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar 僅適用於 usuario 模式"

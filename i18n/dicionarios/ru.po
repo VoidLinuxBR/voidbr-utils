@@ -46,6 +46,9 @@ msgstr "%s (текущий)"
 msgid "%s (copiada para a área de transferência)"
 msgstr "%s (скопирована в буфер обмена)"
 
+msgid "%s não encontrado"
+msgstr "%s не найден"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s не найден (пакет river)."
 
@@ -60,6 +63,9 @@ msgstr "(темы не найдены)"
 
 msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
 msgstr "-- Создано VoidBR Hyprland Tweaks. Не редактируйте: используйте приложение."
+
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar работает только с режимом usuario"
 
 msgid "0 desliga o desfoque."
 msgstr "0 отключает размытие."
@@ -400,6 +406,9 @@ msgstr "Анимация"
 msgid "Ao passar o mouse por cima"
 msgstr "При наведении мыши"
 
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "При выходе из режима usuario текущие настройки сохраняются в ~/.config/voidbr/usuario/."
+
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "При смене все рабочие столы переходят на новую раскладку. Развёртывание окна (или Ctrl+Shift+Пробел) складывает весь стол в стопку; Ctrl+Shift+← возвращает окна рядом."
 
@@ -468,6 +477,9 @@ msgstr "Файлы"
 
 msgid "Arquivos (Thunar)"
 msgstr "Файлы (Thunar)"
+
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "Файлы стандарта VoidBR перемещены в %s"
 
 msgid "Arrumação (rivertile)"
 msgstr "Раскладка окон (rivertile)"
@@ -945,6 +957,12 @@ msgstr "Настройка локальной сети..."
 
 msgid "Configurando teclado..."
 msgstr "Настройка клавиатуры..."
+
+msgid "Configuração de %s restaurada"
+msgstr "Настройки от %s восстановлены"
+
+msgid "Configuração guardada em %s"
+msgstr "Настройки сохранены в %s"
 
 msgid "Configurações"
 msgstr "Настройки"
@@ -1958,6 +1976,12 @@ msgstr "Режим"
 msgid "Modo avião"
 msgstr "Режим полёта"
 
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "Режим настроек пользователя: VoidBR, стандарт окружения или свои"
+
+msgid "Modo de configuração: %s"
+msgstr "Режим настроек: %s"
+
 msgid "Modo de janelas %s"
 msgstr "Расположение окон %s"
 
@@ -2254,6 +2278,9 @@ msgstr "Обычные"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "В уже открытых приложениях курсор сменится при следующем входе."
+
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "В режимах usuario и padrao обновления пакетов не трогают вашу папку."
 
 msgid "Notificações"
 msgstr "Уведомления"
@@ -3349,6 +3376,9 @@ msgstr "анимация"
 msgid "aparência"
 msgstr "внешний вид"
 
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "применяет стандарт VoidBR (копия /etc/skel, с резервной копией)"
+
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "приложения, расширения, трей и часы отдельно (тема VoidBR-Tokyonight)"
 
@@ -3429,6 +3459,9 @@ msgstr "длина панели"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "config.toml и noctalia.toml от VoidBR (копия в *.bak-voidbr)"
+
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "свои настройки; с --restaurar возвращает сохранённые настройки"
 
 msgid "cor da borda"
 msgstr "цвет рамки"
@@ -3544,6 +3577,9 @@ msgstr "стиль панели"
 msgid "estilo global"
 msgstr "глобальная тема"
 
+msgid "execute como usuário normal, não como root"
+msgstr "запускайте от обычного пользователя, не от root"
+
 msgid "extensões"
 msgstr "расширения"
 
@@ -3637,6 +3673,9 @@ msgstr "список горячих клавиш (Super+F1)"
 msgid "lugar do indicador na barra"
 msgstr "место индикатора на панели"
 
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "отмечает стандарт окружения (Tweaks применяет значения окружения)"
+
 msgid "matugen falhou:"
 msgstr "Ошибка matugen:"
 
@@ -3663,6 +3702,12 @@ msgstr "мозаика окон"
 
 msgid "mosaico do Forge"
 msgstr "мозаика Forge"
+
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "показывает дату сохранённых настроек (завершается с ошибкой, если их нет)"
+
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "показывает текущий режим (voidbr, padrao или usuario)"
 
 msgid "mudo"
 msgstr "без звука"
@@ -3694,6 +3739,9 @@ msgstr "имя активного окна в середине панели"
 msgid "não definido"
 msgstr "не задано"
 
+msgid "não há configuração guardada"
+msgstr "сохранённых настроек нет"
+
 msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
 msgstr "не показывать Обзор после входа (начнёт действовать при следующем входе)"
 
@@ -3720,6 +3768,9 @@ msgstr "модуль Enlightenment «msgbus» выключен. Включите
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "панель отходит от края, когда нет развёрнутых окон"
+
+msgid "opção inválida: %s"
+msgstr "недопустимый параметр: %s"
 
 msgid "opções"
 msgstr "параметры"

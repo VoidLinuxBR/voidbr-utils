@@ -46,6 +46,9 @@ msgstr "%s (현재)"
 msgid "%s (copiada para a área de transferência)"
 msgstr "%s (클립보드에 복사됨)"
 
+msgid "%s não encontrado"
+msgstr "%s을(를) 찾을 수 없습니다"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s을(를) 찾을 수 없습니다 (river 패키지)."
 
@@ -60,6 +63,9 @@ msgstr "(테마를 찾지 못함)"
 
 msgid "-- Gerado pelo VoidBR Hyprland Tweaks. Não edite: use o app."
 msgstr "-- VoidBR Hyprland Tweaks가 생성함. 편집하지 말고 앱을 사용하세요."
+
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar는 usuario 모드에서만 사용할 수 있습니다"
 
 msgid "0 desliga o desfoque."
 msgstr "0이면 흐림 효과를 끕니다."
@@ -400,6 +406,9 @@ msgstr "애니메이션"
 msgid "Ao passar o mouse por cima"
 msgstr "마우스를 올렸을 때"
 
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "usuario 모드를 벗어나면 현재 설정이 ~/.config/voidbr/usuario/에 저장됩니다."
+
 msgid "Ao trocar, todas as áreas de trabalho passam a usar o novo layout. Maximizar uma janela (ou Ctrl+Shift+Espaço) empilha a área toda; Ctrl+Shift+← volta ao lado a lado."
 msgstr "바꾸면 모든 작업 공간이 새 배치를 사용합니다. 창을 최대화하면(또는 Ctrl+Shift+Space) 작업 공간 전체가 쌓이고, Ctrl+Shift+←로 나란히 보기로 돌아갑니다."
 
@@ -468,6 +477,9 @@ msgstr "파일"
 
 msgid "Arquivos (Thunar)"
 msgstr "파일 (Thunar)"
+
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "VoidBR 기본 파일을 %s(으)로 옮겼습니다"
 
 msgid "Arrumação (rivertile)"
 msgstr "배치 (rivertile)"
@@ -945,6 +957,12 @@ msgstr "로컬 네트워크를 설정하는 중..."
 
 msgid "Configurando teclado..."
 msgstr "키보드를 설정하는 중..."
+
+msgid "Configuração de %s restaurada"
+msgstr "%s의 설정을 복원했습니다"
+
+msgid "Configuração guardada em %s"
+msgstr "설정을 %s에 저장했습니다"
 
 msgid "Configurações"
 msgstr "설정"
@@ -1958,6 +1976,12 @@ msgstr "모드"
 msgid "Modo avião"
 msgstr "비행기 모드"
 
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "사용자 설정 모드: VoidBR, 환경 기본값 또는 직접 설정"
+
+msgid "Modo de configuração: %s"
+msgstr "설정 모드: %s"
+
 msgid "Modo de janelas %s"
 msgstr "창 배치 %s"
 
@@ -2254,6 +2278,9 @@ msgstr "보통"
 
 msgid "Nos apps já abertos o cursor muda no próximo login."
 msgstr "이미 열린 앱에서는 다음 로그인 때 커서가 바뀝니다."
+
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "usuario 및 padrao 모드에서는 패키지 업데이트가 홈 폴더를 건드리지 않습니다."
 
 msgid "Notificações"
 msgstr "알림"
@@ -3349,6 +3376,9 @@ msgstr "애니메이션"
 msgid "aparência"
 msgstr "모양"
 
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "VoidBR 기본값 적용 (/etc/skel 복사, 백업 포함)"
+
 msgid "apps, extensões, bandeja e relógio separados (tema VoidBR-Tokyonight)"
 msgstr "앱, 확장, 트레이, 시계를 따로 표시 (VoidBR-Tokyonight 테마)"
 
@@ -3429,6 +3459,9 @@ msgstr "바 길이"
 
 msgid "config.toml e noctalia.toml do VoidBR (cópia em *.bak-voidbr)"
 msgstr "VoidBR config.toml과 noctalia.toml (사본은 *.bak-voidbr)"
+
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "직접 설정; --restaurar를 쓰면 저장한 설정으로 되돌림"
 
 msgid "cor da borda"
 msgstr "테두리 색"
@@ -3544,6 +3577,9 @@ msgstr "바 스타일"
 msgid "estilo global"
 msgstr "전역 테마"
 
+msgid "execute como usuário normal, não como root"
+msgstr "root가 아닌 일반 사용자로 실행하세요"
+
 msgid "extensões"
 msgstr "확장"
 
@@ -3637,6 +3673,9 @@ msgstr "단축키 목록 (Super+F1)"
 msgid "lugar do indicador na barra"
 msgstr "바에서 표시기 위치"
 
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "환경 기본값으로 표시 (Tweaks가 환경 값을 적용)"
+
 msgid "matugen falhou:"
 msgstr "matugen 실패:"
 
@@ -3663,6 +3702,12 @@ msgstr "창 타일"
 
 msgid "mosaico do Forge"
 msgstr "Forge 타일"
+
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "저장한 설정의 날짜 표시 (없으면 오류로 종료)"
+
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "현재 모드 표시 (voidbr, padrao 또는 usuario)"
 
 msgid "mudo"
 msgstr "음소거"
@@ -3694,6 +3739,9 @@ msgstr "포커스된 창 이름을 바 가운데에"
 msgid "não definido"
 msgstr "설정 안 됨"
 
+msgid "não há configuração guardada"
+msgstr "저장한 설정이 없습니다"
+
 msgid "não mostra a Visão Geral depois do login (vale no próximo login)"
 msgstr "로그인 후 현재 활동을 보여 주지 않음 (다음 로그인부터 적용)"
 
@@ -3720,6 +3768,9 @@ msgstr "Enlightenment의 \"msgbus\" 모듈이 꺼져 있습니다. 설정 → �
 
 msgid "o painel fica solto da borda quando não há janela maximizada"
 msgstr "최대화된 창이 없으면 패널이 가장자리에서 떨어집니다"
+
+msgid "opção inválida: %s"
+msgstr "잘못된 옵션: %s"
 
 msgid "opções"
 msgstr "옵션"

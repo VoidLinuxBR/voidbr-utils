@@ -1,0 +1,87 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-modo package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-modo\n"
+"POT-Creation-Date: 2026-12-15 10:42-0400\n"
+"PO-Revision-Date: 2026-12-15 10:42-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: usr/local/bin/voidbr-modo:59
+msgid "Modo de configuração do usuário: VoidBR, padrão do ambiente ou próprio"
+msgstr "Режим настроек пользователя: VoidBR, стандарт окружения или свои"
+
+#: usr/local/bin/voidbr-modo:78
+msgid "Uso:"
+msgstr "Использование:"
+
+#: usr/local/bin/voidbr-modo:80
+msgid "mostra o modo atual (voidbr, padrao ou usuario)"
+msgstr "показывает текущий режим (voidbr, padrao или usuario)"
+
+#: usr/local/bin/voidbr-modo:82
+msgid "aplica o padrão VoidBR (cópia do /etc/skel, com backup)"
+msgstr "применяет стандарт VoidBR (копия /etc/skel, с резервной копией)"
+
+#: usr/local/bin/voidbr-modo:84
+msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
+msgstr "отмечает стандарт окружения (Tweaks применяет значения окружения)"
+
+#: usr/local/bin/voidbr-modo:86
+msgid "configuração própria; com --restaurar, volta a configuração guardada"
+msgstr "свои настройки; с --restaurar возвращает сохранённые настройки"
+
+#: usr/local/bin/voidbr-modo:88
+msgid "mostra a data da configuração guardada (sai com erro se não houver)"
+msgstr "показывает дату сохранённых настроек (завершается с ошибкой, если их нет)"
+
+#: usr/local/bin/voidbr-modo:89
+msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
+msgstr "При выходе из режима usuario текущие настройки сохраняются в ~/.config/voidbr/usuario/."
+
+#: usr/local/bin/voidbr-modo:90
+msgid "Nos modos usuario e padrao, as atualizações dos pacotes não mexem na sua pasta."
+msgstr "В режимах usuario и padrao обновления пакетов не трогают вашу папку."
+
+#: usr/local/bin/voidbr-modo:135
+msgid "Configuração guardada em %s"
+msgstr "Настройки сохранены в %s"
+
+#: usr/local/bin/voidbr-modo:141
+msgid "não há configuração guardada"
+msgstr "сохранённых настроек нет"
+
+#: usr/local/bin/voidbr-modo:154
+msgid "Configuração de %s restaurada"
+msgstr "Настройки от %s восстановлены"
+
+#: usr/local/bin/voidbr-modo:155
+msgid "Arquivos do padrão VoidBR movidos para %s"
+msgstr "Файлы стандарта VoidBR перемещены в %s"
+
+#: usr/local/bin/voidbr-modo:171
+msgid "%s não encontrado"
+msgstr "%s не найден"
+
+#: usr/local/bin/voidbr-modo:183
+msgid "Modo de configuração: %s"
+msgstr "Режим настроек: %s"
+
+#: usr/local/bin/voidbr-modo:199
+msgid "opção inválida: %s"
+msgstr "недопустимый параметр: %s"
+
+#: usr/local/bin/voidbr-modo:203
+msgid "execute como usuário normal, não como root"
+msgstr "запускайте от обычного пользователя, не от root"
+
+#: usr/local/bin/voidbr-modo:215
+msgid "--restaurar só vale com o modo usuario"
+msgstr "--restaurar работает только с режимом usuario"
