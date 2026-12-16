@@ -343,6 +343,17 @@ msgstr ""
 "언어 및 로그인 화면."
 
 msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Hyprland의 VoidBR 설정:\n"
+"창, 섬 모양 바, 모양,\n"
+"배경 화면, 키보드, 작업 공간,\n"
+"언어 및 로그인 화면."
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1014,6 +1025,12 @@ msgstr "스크린샷 및 화면 녹화"
 msgid "Carga do sistema"
 msgstr "시스템 부하"
 
+msgid "Carrega o visual VoidBR completo: janelas, barra em ilha, tema e papel de parede. Depois clique em ✅ Aplicar."
+msgstr "VoidBR 모양 전체를 불러옵니다: 창, 섬 모양 바, 테마, 배경 화면. 그다음 ✅ 적용을 누르세요."
+
+msgid "Carrega os valores de fábrica do Hyprland (janelas, teclado e touchpad). Barra, tema e papel de parede ficam como estão. Depois clique em ✅ Aplicar."
+msgstr "Hyprland 기본값(창, 키보드, 터치패드)을 불러옵니다. 바, 테마, 배경 화면은 그대로입니다. 그다음 ✅ 적용을 누르세요."
+
 msgid "Carregando módulos do kernel..."
 msgstr "커널 모듈을 불러오는 중..."
 
@@ -1100,6 +1117,9 @@ msgstr "이미지 크기가 맞지 않을 때 화면을 채우는 방식입니�
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "새 작업 공간에서 창이 배치되는 방식입니다. Super+Q(탭), Super+S(쌓기), Super+E로 바로 바뀝니다."
+
+msgid "Como mostrar"
+msgstr "표시 방법"
 
 msgid "Compacta"
 msgstr "좁게"
@@ -1792,6 +1812,9 @@ msgstr "X11 마우스와 터치패드 설정을 모든 사용자에게 저장합
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "COSMIC 키보드를 기록합니다 (/etc/rc.conf가 바뀔 때만)"
+
+msgid "Gravando e recarregando o Hyprland…"
+msgstr "Hyprland를 저장하고 다시 불러오는 중…"
 
 msgid "Gravar a tela inteira"
 msgstr "전체 화면 녹화"
@@ -2685,6 +2708,9 @@ msgstr "번호와 이름 (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s이(가) VoidBR 없이 출고 설정으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
+msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
+msgstr "Hyprland가 설정을 거부하여 아무것도 바꾸지 않았습니다:\n"
+
 msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
 msgstr "LXDE는 테마, 아이콘, 커서, 글꼴을 다음 로그인 때 적용합니다 (로그아웃 후 다시 로그인)."
 
@@ -3123,6 +3149,9 @@ msgstr "휴대폰처럼 반대 방향 스크롤."
 msgid "Rolagem natural"
 msgstr "자연스러운 스크롤"
 
+msgid "Rolagem natural no mouse"
+msgstr "마우스 자연스러운 스크롤"
+
 msgid "Rolar sobre as abas"
 msgstr "탭 위에서 스크롤"
 
@@ -3314,6 +3343,9 @@ msgstr "프로필 %s을(를) 바꿀까요?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0은 작업 공간으로 이동하고, Super+Shift+1…0은 창을 함께 옮깁니다. 단축키는 이름을 따라갑니다."
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Super+rolagem do mouse passa de uma para outra."
+msgstr "Super+1…0은 작업 공간으로 이동하고, Super+Shift+1…0은 창을 함께 옮깁니다. Super+마우스 휠로 차례로 넘어갑니다."
 
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 창을 함께 옮깁니다."
@@ -3562,6 +3594,9 @@ msgstr "패널을 Mac 배치로 바꿉니다: 위쪽에 얇은 바, 아래 가�
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "묻지 않고 키보드도 해당 언어의 기본값으로 변경"
 
+msgid "Trocar a cada"
+msgstr "바꾸는 간격"
+
 msgid "Trocar a posição da janela"
 msgstr "창 위치 바꾸기"
 
@@ -3592,6 +3627,9 @@ msgstr "자동으로 바꾸기 (1분마다)"
 msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
 msgstr "자동으로 바꾸기 (Cinnamon 슬라이드 쇼)"
 
+msgid "Trocar sozinho (imagens de uma pasta)"
+msgstr "자동으로 바꾸기(폴더의 이미지)"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "키보드도 %s에서 %s(언어 기본값)(으)로 바꿀까요? [y/N]"
 
@@ -3606,6 +3644,12 @@ msgstr "창 제목"
 
 msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
 msgstr "프로필은 설정의 사본입니다(~/.config, 브라우저와 캐시 제외). 프로필을 불러오면 사용자 모드로 바뀝니다."
+
+msgid "Uma imagem da pasta, sorteada, troca sozinha de tempos em tempos."
+msgstr "폴더에서 무작위로 고른 이미지가 때때로 자동으로 바뀝니다."
+
+msgid "Uma imagem fixa"
+msgstr "고정 이미지"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 안의 시스템 사용 (예: 설치 중인 시스템)"
@@ -3653,6 +3697,9 @@ msgstr ""
 
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "사용법: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
+msgid "Uso: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
+msgstr "사용법: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -5182,6 +5229,9 @@ msgstr "📋 기본 프로필을 복사하는 중…"
 
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 bspwmrc 편집"
+
+msgid "📝 Editar o config do Hyprland"
+msgstr "📝 Hyprland config 편집"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Mango config 편집"

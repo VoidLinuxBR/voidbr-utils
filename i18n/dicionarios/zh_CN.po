@@ -343,6 +343,17 @@ msgstr ""
 "语言和登录界面。"
 
 msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Hyprland 的 VoidBR 设置：\n"
+"窗口、岛式栏、外观、\n"
+"壁纸、键盘、工作区、\n"
+"语言和登录界面。"
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1014,6 +1025,12 @@ msgstr "截图和录屏"
 msgid "Carga do sistema"
 msgstr "系统负载"
 
+msgid "Carrega o visual VoidBR completo: janelas, barra em ilha, tema e papel de parede. Depois clique em ✅ Aplicar."
+msgstr "载入完整的 VoidBR 外观：窗口、岛式栏、主题和壁纸。然后点击 ✅ 应用。"
+
+msgid "Carrega os valores de fábrica do Hyprland (janelas, teclado e touchpad). Barra, tema e papel de parede ficam como estão. Depois clique em ✅ Aplicar."
+msgstr "载入 Hyprland 的出厂值（窗口、键盘和触摸板）。栏、主题和壁纸保持不变。然后点击 ✅ 应用。"
+
 msgid "Carregando módulos do kernel..."
 msgstr "正在加载内核模块..."
 
@@ -1100,6 +1117,9 @@ msgstr "图片尺寸与屏幕不符时的填充方式。"
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新工作区中窗口的排列方式。Super+Q（标签）、Super+S（堆叠）和 Super+E 可立即切换。"
+
+msgid "Como mostrar"
+msgstr "显示方式"
 
 msgid "Compacta"
 msgstr "紧凑"
@@ -1792,6 +1812,9 @@ msgstr "为所有用户保存 X11 的鼠标和触摸板设置。"
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "写入 COSMIC 的键盘（仅在 /etc/rc.conf 改变时）"
+
+msgid "Gravando e recarregando o Hyprland…"
+msgstr "正在保存并重新加载 Hyprland…"
 
 msgid "Gravar a tela inteira"
 msgstr "录制全屏"
@@ -2685,6 +2708,9 @@ msgstr "编号和名称（1:Web）"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s 恢复为出厂配置，不含任何 VoidBR 内容。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
 
+msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
+msgstr "Hyprland 拒绝了配置，未做任何更改：\n"
+
 msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
 msgstr "LXDE 会在下次登录时应用主题、图标、光标和字体（请注销后重新登录）。"
 
@@ -3123,6 +3149,9 @@ msgstr "反向滚动，像手机一样。"
 msgid "Rolagem natural"
 msgstr "自然滚动"
 
+msgid "Rolagem natural no mouse"
+msgstr "鼠标自然滚动"
+
 msgid "Rolar sobre as abas"
 msgstr "在标签页上滚动"
 
@@ -3314,6 +3343,9 @@ msgstr "替换配置文件 %s？"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 切换到工作区；Super+Shift+1…0 带着窗口一起移动。快捷键随名称更新。"
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Super+rolagem do mouse passa de uma para outra."
+msgstr "Super+1…0 切换到工作区；Super+Shift+1…0 带着窗口一起移动。Super+鼠标滚轮依次切换。"
 
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "Super+1…9 切换到工作区；Super+Shift+1…9 带着窗口一起移动。"
@@ -3562,6 +3594,9 @@ msgstr "用 Mac 布局替换面板：顶部细栏和底部居中的程序坞，�
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "同时将键盘改为该语言的默认布局，不再询问"
 
+msgid "Trocar a cada"
+msgstr "切换间隔"
+
 msgid "Trocar a posição da janela"
 msgstr "交换窗口位置"
 
@@ -3592,6 +3627,9 @@ msgstr "自动更换（每 1 分钟）"
 msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
 msgstr "自动更换（Cinnamon 幻灯片）"
 
+msgid "Trocar sozinho (imagens de uma pasta)"
+msgstr "自动切换（文件夹中的图片）"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "同时将键盘从 %s 改为 %s（该语言的默认布局）吗？[y/N]"
 
@@ -3606,6 +3644,12 @@ msgstr "窗口标题"
 
 msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
 msgstr "配置文件是你的配置副本（~/.config，不含浏览器和缓存）。加载配置文件会切换到用户模式。"
+
+msgid "Uma imagem da pasta, sorteada, troca sozinha de tempos em tempos."
+msgstr "从文件夹中随机选取的图片会不时自动更换。"
+
+msgid "Uma imagem fixa"
+msgstr "固定图片"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系统（例如正在安装的系统）"
@@ -3653,6 +3697,9 @@ msgstr ""
 
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "用法：voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
+msgid "Uso: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
+msgstr "用法：voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -5182,6 +5229,9 @@ msgstr "📋 正在复制默认配置文件…"
 
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 编辑 bspwmrc"
+
+msgid "📝 Editar o config do Hyprland"
+msgstr "📝 编辑 Hyprland 的 config"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 编辑 Mango 的 config"

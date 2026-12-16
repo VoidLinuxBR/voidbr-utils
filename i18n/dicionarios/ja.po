@@ -343,6 +343,17 @@ msgstr ""
 "言語とログイン画面。"
 
 msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Hyprland の VoidBR 設定:\n"
+"ウィンドウ・アイランドバー・外観・\n"
+"壁紙・キーボード・ワークスペース・\n"
+"言語とログイン画面。"
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1014,6 +1025,12 @@ msgstr "スクリーンショットと画面録画"
 msgid "Carga do sistema"
 msgstr "システム負荷"
 
+msgid "Carrega o visual VoidBR completo: janelas, barra em ilha, tema e papel de parede. Depois clique em ✅ Aplicar."
+msgstr "VoidBR の外観すべてを読み込みます: ウィンドウ・アイランドバー・テーマ・壁紙。続けて ✅ 適用 をクリックしてください。"
+
+msgid "Carrega os valores de fábrica do Hyprland (janelas, teclado e touchpad). Barra, tema e papel de parede ficam como estão. Depois clique em ✅ Aplicar."
+msgstr "Hyprland の初期値（ウィンドウ・キーボード・タッチパッド）を読み込みます。バー・テーマ・壁紙はそのままです。続けて ✅ 適用 をクリックしてください。"
+
 msgid "Carregando módulos do kernel..."
 msgstr "カーネルモジュールを読み込んでいます..."
 
@@ -1100,6 +1117,9 @@ msgstr "画像のサイズが画面と合わないときの表示方法です。
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新しいワークスペースでのウィンドウの並べ方です。Super+Q（タブ）、Super+S（スタック）、Super+E ですぐに切り替わります。"
+
+msgid "Como mostrar"
+msgstr "表示のしかた"
 
 msgid "Compacta"
 msgstr "コンパクト"
@@ -1792,6 +1812,9 @@ msgstr "X11 のマウスとタッチパッドの設定をすべてのユーザ�
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "COSMIC のキーボードを書き込みます（/etc/rc.conf が変わったときだけ）"
+
+msgid "Gravando e recarregando o Hyprland…"
+msgstr "Hyprland を保存して再読み込みしています…"
 
 msgid "Gravar a tela inteira"
 msgstr "画面全体を録画"
@@ -2685,6 +2708,9 @@ msgstr "番号と名前（1:Web）"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s を VoidBR なしの初期設定に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
+msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
+msgstr "Hyprland が設定を受け付けなかったため、何も変更していません:\n"
+
 msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
 msgstr "LXDE はテーマ・アイコン・カーソル・フォントを次回のログインで適用します (ログアウトして入り直してください)。"
 
@@ -3123,6 +3149,9 @@ msgstr "スマートフォンのような逆方向スクロール。"
 msgid "Rolagem natural"
 msgstr "ナチュラルスクロール"
 
+msgid "Rolagem natural no mouse"
+msgstr "マウスのナチュラルスクロール"
+
 msgid "Rolar sobre as abas"
 msgstr "タブの上でスクロール"
 
@@ -3314,6 +3343,9 @@ msgstr "プロファイル %s を置き換えますか?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 でワークスペースへ移動、Super+Shift+1…0 でウィンドウごと移動します。ショートカットは名前に合わせて変わります。"
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Super+rolagem do mouse passa de uma para outra."
+msgstr "Super+1…0 でワークスペースへ移動、Super+Shift+1…0 でウィンドウごと移動します。Super+マウスホイールで順に切り替えます。"
 
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "Super+1…9 でワークスペースへ移動、Super+Shift+1…9 でウィンドウごと移動します。"
@@ -3562,6 +3594,9 @@ msgstr "パネルを Mac の配置に置き換えます。上部に細いバー�
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "確認せずにキーボードもその言語の既定に変更"
 
+msgid "Trocar a cada"
+msgstr "切り替え間隔"
+
 msgid "Trocar a posição da janela"
 msgstr "ウィンドウの位置を入れ替える"
 
@@ -3592,6 +3627,9 @@ msgstr "自動で切り替える (1 分ごと)"
 msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
 msgstr "自動で切り替える (Cinnamon のスライドショー)"
 
+msgid "Trocar sozinho (imagens de uma pasta)"
+msgstr "自動で切り替える（フォルダーの画像）"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "キーボードも %s から %s（言語の既定）に変更しますか? [y/N]"
 
@@ -3606,6 +3644,12 @@ msgstr "ウィンドウのタイトル"
 
 msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
 msgstr "プロファイルは設定のコピーです (~/.config、ブラウザーとキャッシュを除く)。プロファイルを読み込むとユーザーモードになります。"
+
+msgid "Uma imagem da pasta, sorteada, troca sozinha de tempos em tempos."
+msgstr "フォルダーからランダムに選ばれた画像がときどき自動で切り替わります。"
+
+msgid "Uma imagem fixa"
+msgstr "固定の画像"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 内のシステムを使う（例: インストール中のシステム）"
@@ -3653,6 +3697,9 @@ msgstr ""
 
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "使い方: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
+msgid "Uso: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
+msgstr "使い方: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -5182,6 +5229,9 @@ msgstr "📋 既定のプロファイルをコピーしています…"
 
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 bspwmrc を編集"
+
+msgid "📝 Editar o config do Hyprland"
+msgstr "📝 Hyprland の config を編集"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Mango の config を編集"

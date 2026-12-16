@@ -343,6 +343,17 @@ msgstr ""
 "language and login screen."
 
 msgid ""
+"Ajustes do VoidBR no Hyprland:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"VoidBR settings for Hyprland:\n"
+"windows, island bar, appearance,\n"
+"wallpaper, keyboard, workspaces,\n"
+"language and login screen."
+
+msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
 "e tela de login."
@@ -1014,6 +1025,12 @@ msgstr "Screenshots and screen recording"
 msgid "Carga do sistema"
 msgstr "System load"
 
+msgid "Carrega o visual VoidBR completo: janelas, barra em ilha, tema e papel de parede. Depois clique em ✅ Aplicar."
+msgstr "Loads the full VoidBR look: windows, island bar, theme and wallpaper. Then click ✅ Apply."
+
+msgid "Carrega os valores de fábrica do Hyprland (janelas, teclado e touchpad). Barra, tema e papel de parede ficam como estão. Depois clique em ✅ Aplicar."
+msgstr "Loads Hyprland's factory values (windows, keyboard and touchpad). Bar, theme and wallpaper stay as they are. Then click ✅ Apply."
+
 msgid "Carregando módulos do kernel..."
 msgstr "Loading kernel modules..."
 
@@ -1100,6 +1117,9 @@ msgstr "How the image fills the screen when the size doesn't match."
 
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "How windows are arranged in a new workspace. Super+Q (tabbed), Super+S (stacked) and Super+E switch it right away."
+
+msgid "Como mostrar"
+msgstr "How to show"
 
 msgid "Compacta"
 msgstr "Compact"
@@ -1792,6 +1812,9 @@ msgstr "Saves the X11 mouse and touchpad settings for all users."
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "Writes the COSMIC keyboard (only when /etc/rc.conf changes)"
+
+msgid "Gravando e recarregando o Hyprland…"
+msgstr "Saving and reloading Hyprland…"
 
 msgid "Gravar a tela inteira"
 msgstr "Record the entire screen"
@@ -2685,6 +2708,9 @@ msgstr "Number and name (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s goes back to its factory configuration, with nothing from VoidBR. The current files are kept in ~/.voidbr-skel-backup-<date>."
 
+msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
+msgstr "Hyprland rejected the configuration and nothing was changed:\n"
+
 msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
 msgstr "LXDE applies the theme, icons, cursor and font at the next login (log out and back in)."
 
@@ -3123,6 +3149,9 @@ msgstr "Reversed scrolling, like on a phone."
 msgid "Rolagem natural"
 msgstr "Natural scrolling"
 
+msgid "Rolagem natural no mouse"
+msgstr "Natural scrolling on the mouse"
+
 msgid "Rolar sobre as abas"
 msgstr "Scroll over the tabs"
 
@@ -3314,6 +3343,9 @@ msgstr "Replace the profile %s?"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 goes to the workspace; Super+Shift+1…0 takes the window along. The shortcuts follow the names."
+
+msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Super+rolagem do mouse passa de uma para outra."
+msgstr "Super+1…0 goes to the workspace; Super+Shift+1…0 takes the window along. Super+mouse scroll moves from one to the next."
 
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "Super+1…9 goes to the workspace; Super+Shift+1…9 takes the window along."
@@ -3562,6 +3594,9 @@ msgstr "Replaces the panels with the Mac layout: thin bar at the top and a cente
 msgid "Troca também o teclado para o padrão do idioma, sem perguntar"
 msgstr "Also switch the keyboard to the language's default, without asking"
 
+msgid "Trocar a cada"
+msgstr "Change every"
+
 msgid "Trocar a posição da janela"
 msgstr "Swap the window's position"
 
@@ -3592,6 +3627,9 @@ msgstr "Change automatically (every 1 minute)"
 msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
 msgstr "Change automatically (Cinnamon slideshow)"
 
+msgid "Trocar sozinho (imagens de uma pasta)"
+msgstr "Change by itself (images from a folder)"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "Also switch the keyboard from %s to %s (language default)? [y/N]"
 
@@ -3606,6 +3644,12 @@ msgstr "Window title"
 
 msgid "Um perfil é uma cópia da sua configuração (~/.config, sem navegadores e caches). Carregar um perfil passa para o modo Usuário."
 msgstr "A profile is a copy of your configuration (~/.config, without browsers and caches). Loading a profile switches to User mode."
+
+msgid "Uma imagem da pasta, sorteada, troca sozinha de tempos em tempos."
+msgstr "A random image from the folder changes by itself from time to time."
+
+msgid "Uma imagem fixa"
+msgstr "A fixed image"
 
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Use the system inside DIR (e.g. a system being installed)"
@@ -3653,6 +3697,9 @@ msgstr ""
 
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "Usage: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
+
+msgid "Uso: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
+msgstr "Usage: voidbr-hyprland-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]"
 
 msgid ""
 "Uso: voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
@@ -5182,6 +5229,9 @@ msgstr "📋 Copying the default profile…"
 
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 Edit bspwmrc"
+
+msgid "📝 Editar o config do Hyprland"
+msgstr "📝 Edit the Hyprland config"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Edit the Mango config"
