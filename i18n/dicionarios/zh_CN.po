@@ -106,6 +106,9 @@ msgstr "0 为默认值。"
 msgid "1 hora"
 msgstr "1 小时"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 行：所有工作区排成一行。"
+
 msgid "1 minuto"
 msgstr "1 分钟"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s 的配置恢复为 VoidBR 默认。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "窗口碰到屏幕边缘和其他窗口时会稍作停顿，方便对齐。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "无需点击，鼠标下方的窗口就会接收键盘输入。"
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "鼠标下的窗口在半秒后移到最前。"
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "单个窗口占满整个屏幕。"
@@ -275,6 +284,17 @@ msgid ""
 msgstr ""
 "VoidBR 的 Enlightenment 调整：\n"
 "悬浮岛栏、外观、壁纸、\n"
+"模块和快捷键。"
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR 的 Enlightenment 设置：\n"
+"岛式栏、窗口、外观、\n"
+"壁纸、键盘、工作区、\n"
 "模块和快捷键。"
 
 msgid ""
@@ -848,6 +868,9 @@ msgstr "labwc 的标题栏、边框和菜单。VoidBR 默认为 VoidBR-Labwc（T
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "悬浮岛栏、外观、壁纸、模块和快捷键"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "岛式栏、窗口、外观、壁纸、键盘、工作区、模块和快捷键"
+
 msgid "Barra em ilhas"
 msgstr "岛式栏"
 
@@ -1157,6 +1180,9 @@ msgstr "贴边（全宽，无圆角）"
 msgid "Colocar as categorias no início da grade"
 msgstr "把类别放在网格开头"
 
+msgid "Colunas"
+msgstr "列数"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "100% 时全部不透明。"
 
@@ -1262,6 +1288,9 @@ msgstr "光标"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "VoidBR 默认设置替换掉的文件副本（在更新时或用默认按钮时产生）。恢复后会切换到用户模式。"
 
+msgid "Dar a volta"
+msgstr "循环切换"
+
 msgid "Dash to Dock não está instalado"
 msgstr "未安装 Dash to Dock"
 
@@ -1282,6 +1311,9 @@ msgstr "扩展内部"
 
 msgid "Depois"
 msgstr "稍后"
+
+msgid "Depois da última área vem a primeira."
+msgstr "最后一个工作区之后回到第一个。"
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "正在停用 LVM 卷组 %s..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "语言：%s。\n"
 "要以新语言显示所有内容，请注销并重新登录。"
 
+msgid "Ignorar a palma da mão"
+msgstr "忽略手掌"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 悬浮岛（浮动，圆角）"
 
@@ -2199,6 +2234,9 @@ msgstr "布局"
 
 msgid "Lentas"
 msgstr "慢"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "鼠标悬停时提升窗口"
 
 msgid "Levar a janela junto"
 msgstr "带着窗口一起移动"
@@ -2548,6 +2586,9 @@ msgstr "鼠标"
 
 msgid "Mouse e touchpad"
 msgstr "鼠标和触摸板"
+
+msgid "Mover"
+msgstr "移动"
 
 msgid "Mover Janelas"
 msgstr "移动窗口"
@@ -3104,6 +3145,9 @@ msgstr "按住按键时每秒重复的次数。"
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "固定显示在栏上的工作区数量，即使为空。其他工作区在使用时才出现。"
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "每个显示器上并排的工作区数量。"
+
 msgid "Quantidade"
 msgstr "数量"
 
@@ -3196,6 +3240,9 @@ msgstr "播放/暂停"
 
 msgid "Resetar proporção no Scroller"
 msgstr "重置 Scroller 中的比例"
+
+msgid "Resistência nas bordas"
+msgstr "边缘阻力"
 
 msgid "Resolução da tela"
 msgstr "屏幕分辨率"
@@ -3728,6 +3775,9 @@ msgstr "与下一个交换"
 
 msgid "Trocar com a próxima janela"
 msgstr "与下一个窗口交换"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "将窗口拖到边缘以切换工作区"
 
 msgid "Trocar de área de trabalho"
 msgstr "切换工作区"
@@ -4491,6 +4541,9 @@ msgstr "在 %s 中未找到 Mac 布局"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "已重置工作区布局"
 
+msgid "levantar ao passar o mouse"
+msgstr "悬停时提升窗口"
+
 msgid "ligadas"
 msgstr "已开启"
 
@@ -4766,6 +4819,9 @@ msgstr "两行时钟，登录时不显示概览"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "重新排列网格：先按上面的顺序放类别，其他应用按字母顺序排在后面"
+
+msgid "resistência nas bordas"
+msgstr "边缘阻力"
 
 msgid "rolagem natural"
 msgstr "自然滚动"

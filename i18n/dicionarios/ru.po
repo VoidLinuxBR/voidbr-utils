@@ -106,6 +106,9 @@ msgstr "0 — значение по умолчанию."
 msgid "1 hora"
 msgstr "1 час"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 строка: все столы в один ряд."
+
 msgid "1 minuto"
 msgstr "1 минута"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Настройки %s возвращаются к стандарту VoidBR. Текущие файлы сохраняются в ~/.voidbr-skel-backup-<дата>."
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "Окно ненадолго останавливается у края экрана и других окон, чтобы его было легко выровнять."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Окно под мышью получает ввод с клавиатуры без щелчка."
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "Окно под мышью выходит на передний план через полсекунды."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Единственное окно занимает весь экран."
@@ -275,6 +284,17 @@ msgid ""
 msgstr ""
 "Настройки Enlightenment от VoidBR:\n"
 "панель-остров, внешний вид, обои,\n"
+"модули и сочетания клавиш."
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"Настройки Enlightenment в VoidBR:\n"
+"панель-остров, окна, внешний вид,\n"
+"обои, клавиатура, рабочие столы,\n"
 "модули и сочетания клавиш."
 
 msgid ""
@@ -848,6 +868,9 @@ msgstr "Заголовок, рамки и меню labwc. По умолчани�
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Панель-остров, внешний вид, обои, модули и сочетания клавиш"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "Панель-остров, окна, внешний вид, обои, клавиатура, рабочие столы, модули и сочетания клавиш"
+
 msgid "Barra em ilhas"
 msgstr "Панель-острова"
 
@@ -1157,6 +1180,9 @@ msgstr "У края (во всю ширину, без скруглений)"
 msgid "Colocar as categorias no início da grade"
 msgstr "Поставить категории в начало сетки"
 
+msgid "Colunas"
+msgstr "Столбцы"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "При 100% все непрозрачные."
 
@@ -1262,6 +1288,9 @@ msgstr "Курсор"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "Копии файлов, которые заменил стандарт VoidBR (при обновлениях или кнопками стандартных настроек). Восстановление включает режим «Пользователь»."
 
+msgid "Dar a volta"
+msgstr "По кругу"
+
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock не установлен"
 
@@ -1282,6 +1311,9 @@ msgstr "Внутри расширений"
 
 msgid "Depois"
 msgstr "Позже"
+
+msgid "Depois da última área vem a primeira."
+msgstr "После последнего стола идёт первый."
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Отключение групп томов LVM %s..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "Язык: %s.\n"
 "Чтобы всё отображалось на новом языке, выйдите из сеанса и войдите снова."
 
+msgid "Ignorar a palma da mão"
+msgstr "Игнорировать ладонь"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Остров VoidBR (плавающая, скруглённые углы)"
 
@@ -2199,6 +2234,9 @@ msgstr "Раскладки окон"
 
 msgid "Lentas"
 msgstr "Медленные"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "Поднимать окно при наведении мыши"
 
 msgid "Levar a janela junto"
 msgstr "Перенести окно вместе"
@@ -2548,6 +2586,9 @@ msgstr "Мышь"
 
 msgid "Mouse e touchpad"
 msgstr "Мышь и тачпад"
+
+msgid "Mover"
+msgstr "Перемещение"
 
 msgid "Mover Janelas"
 msgstr "Перемещение окон"
@@ -3104,6 +3145,9 @@ msgstr "Сколько раз в секунду повторяется удер�
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Сколько рабочих столов всегда на панели, даже пустых. Остальные появляются при использовании."
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "Сколько столов в ряд на каждом мониторе."
+
 msgid "Quantidade"
 msgstr "Количество"
 
@@ -3196,6 +3240,9 @@ msgstr "Воспроизведение/пауза"
 
 msgid "Resetar proporção no Scroller"
 msgstr "Сбросить пропорцию в Scroller"
+
+msgid "Resistência nas bordas"
+msgstr "Сопротивление у краёв"
 
 msgid "Resolução da tela"
 msgstr "Разрешение экрана"
@@ -3728,6 +3775,9 @@ msgstr "Поменять со следующим"
 
 msgid "Trocar com a próxima janela"
 msgstr "Поменять со следующим окном"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "Переходить на другой стол, перетаскивая окно к краю"
 
 msgid "Trocar de área de trabalho"
 msgstr "Сменить рабочий стол"
@@ -4491,6 +4541,9 @@ msgstr "раскладка Mac не найдена в %s"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "раскладки рабочих столов сброшены"
 
+msgid "levantar ao passar o mouse"
+msgstr "подъём окна при наведении"
+
 msgid "ligadas"
 msgstr "включены"
 
@@ -4766,6 +4819,9 @@ msgstr "часы в 2 строки и вход без Обзора"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "перестраивает сетку: сначала категории в порядке выше, затем остальные приложения по алфавиту"
+
+msgid "resistência nas bordas"
+msgstr "сопротивление у краёв"
 
 msgid "rolagem natural"
 msgstr "естественная прокрутка"

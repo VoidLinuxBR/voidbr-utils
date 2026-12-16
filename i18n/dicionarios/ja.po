@@ -106,6 +106,9 @@ msgstr "0 が既定です。"
 msgid "1 hora"
 msgstr "1 時間"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 行: すべてのワークスペースを 1 列に並べます。"
+
 msgid "1 minuto"
 msgstr "1 分"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s の設定を VoidBR の既定に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "画面の端やほかのウィンドウに触れると少し止まり、きれいに揃えられます。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "クリックしなくても、マウスの下のウィンドウにキー入力が入ります。"
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "マウスの下のウィンドウが 0.5 秒後に前面に出ます。"
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "1 つだけのウィンドウが画面全体を使います。"
@@ -276,6 +285,17 @@ msgstr ""
 "VoidBR の Enlightenment 調整:\n"
 "アイランドバー、外観、壁紙、\n"
 "モジュール、ショートカット。"
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR の Enlightenment 設定:\n"
+"アイランドバー・ウィンドウ・外観・\n"
+"壁紙・キーボード・ワークスペース・\n"
+"モジュールとショートカット。"
 
 msgid ""
 "Ajustes do GNOME do VoidBR:\n"
@@ -848,6 +868,9 @@ msgstr "labwc のタイトルバー・枠・メニューです。VoidBR の既�
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "アイランドバー、外観、壁紙、モジュール、ショートカット"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "アイランドバー・ウィンドウ・外観・壁紙・キーボード・ワークスペース・モジュールとショートカット"
+
 msgid "Barra em ilhas"
 msgstr "アイランド型バー"
 
@@ -1157,6 +1180,9 @@ msgstr "端に固定（全幅・角なし）"
 msgid "Colocar as categorias no início da grade"
 msgstr "カテゴリーをグリッドの先頭に置く"
 
+msgid "Colunas"
+msgstr "列"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "100% ですべて不透明になります。"
 
@@ -1262,6 +1288,9 @@ msgstr "カーソル"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "VoidBR の既定が置き換えたファイルのコピーです (更新時や既定ボタンで作成)。戻すとユーザーモードになります。"
 
+msgid "Dar a volta"
+msgstr "端でループする"
+
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock がインストールされていません"
 
@@ -1282,6 +1311,9 @@ msgstr "拡張機能の中"
 
 msgid "Depois"
 msgstr "後で"
+
+msgid "Depois da última área vem a primeira."
+msgstr "最後のワークスペースの次は最初に戻ります。"
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM ボリュームグループ %s を無効にしています..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "言語: %s。\n"
 "新しい言語ですべてを表示するには、ログアウトしてもう一度ログインしてください。"
 
+msgid "Ignorar a palma da mão"
+msgstr "手のひらを無視"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR アイランド（フローティング、角丸）"
 
@@ -2199,6 +2234,9 @@ msgstr "レイアウト"
 
 msgid "Lentas"
 msgstr "遅い"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "マウスを乗せるとウィンドウを前面に"
 
 msgid "Levar a janela junto"
 msgstr "ウィンドウごと移動"
@@ -2548,6 +2586,9 @@ msgstr "マウス"
 
 msgid "Mouse e touchpad"
 msgstr "マウスとタッチパッド"
+
+msgid "Mover"
+msgstr "移動"
 
 msgid "Mover Janelas"
 msgstr "ウィンドウの移動"
@@ -3104,6 +3145,9 @@ msgstr "押し続けたキーが 1 秒間に繰り返される回数です。"
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "空でもバーに常に表示するワークスペースの数です。ほかは使うと表示されます。"
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "各モニターで横に並べるワークスペースの数。"
+
 msgid "Quantidade"
 msgstr "数"
 
@@ -3196,6 +3240,9 @@ msgstr "再生/一時停止"
 
 msgid "Resetar proporção no Scroller"
 msgstr "Scroller の比率をリセット"
+
+msgid "Resistência nas bordas"
+msgstr "端での抵抗"
 
 msgid "Resolução da tela"
 msgstr "画面の解像度"
@@ -3728,6 +3775,9 @@ msgstr "次と入れ替え"
 
 msgid "Trocar com a próxima janela"
 msgstr "次のウィンドウと入れ替え"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "ウィンドウを端までドラッグしてワークスペースを切り替え"
 
 msgid "Trocar de área de trabalho"
 msgstr "ワークスペースを切り替え"
@@ -4491,6 +4541,9 @@ msgstr "%s に Mac の配置が見つかりません"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "ワークスペースの配置をリセットしました"
 
+msgid "levantar ao passar o mouse"
+msgstr "マウスを乗せると前面へ"
+
 msgid "ligadas"
 msgstr "オン"
 
@@ -4766,6 +4819,9 @@ msgstr "2 行の時計と、アクティビティ画面なしのログイン"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "グリッドを並べ替えます。先に上の順でカテゴリー、その後にほかのアプリを五十音（アルファベット）順で"
+
+msgid "resistência nas bordas"
+msgstr "端での抵抗"
 
 msgid "rolagem natural"
 msgstr "ナチュラルスクロール"

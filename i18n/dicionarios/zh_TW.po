@@ -106,6 +106,9 @@ msgstr "0 為預設值。"
 msgid "1 hora"
 msgstr "1 小時"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 列：所有工作區排成一列。"
+
 msgid "1 minuto"
 msgstr "1 分鐘"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s 的設定還原為 VoidBR 預設。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "視窗碰到螢幕邊緣和其他視窗時會稍作停頓，方便對齊。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "無需點擊，滑鼠下方的視窗就會接收鍵盤輸入。"
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "滑鼠下的視窗在半秒後移到最前。"
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "單一視窗占滿整個螢幕。"
@@ -276,6 +285,17 @@ msgstr ""
 "VoidBR 的 Enlightenment 調整：\n"
 "懸浮島列、外觀、桌布、\n"
 "模組和快速鍵。"
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR 的 Enlightenment 設定：\n"
+"島式列、視窗、外觀、\n"
+"桌布、鍵盤、工作區、\n"
+"模組和快捷鍵。"
 
 msgid ""
 "Ajustes do GNOME do VoidBR:\n"
@@ -848,6 +868,9 @@ msgstr "labwc 的標題列、邊框和選單。VoidBR 預設為 VoidBR-Labwc（T
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "懸浮島列、外觀、桌布、模組和快速鍵"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "島式列、視窗、外觀、桌布、鍵盤、工作區、模組和快捷鍵"
+
 msgid "Barra em ilhas"
 msgstr "島式列"
 
@@ -1157,6 +1180,9 @@ msgstr "貼邊（全寬，無圓角）"
 msgid "Colocar as categorias no início da grade"
 msgstr "把類別放在網格開頭"
 
+msgid "Colunas"
+msgstr "欄數"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "100% 時全部不透明。"
 
@@ -1262,6 +1288,9 @@ msgstr "游標"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "VoidBR 預設替換掉的檔案副本（在更新時或用預設按鈕時產生）。還原後會切換到使用者模式。"
 
+msgid "Dar a volta"
+msgstr "循環切換"
+
 msgid "Dash to Dock não está instalado"
 msgstr "未安裝 Dash to Dock"
 
@@ -1282,6 +1311,9 @@ msgstr "擴充功能內部"
 
 msgid "Depois"
 msgstr "稍後"
+
+msgid "Depois da última área vem a primeira."
+msgstr "最後一個工作區之後回到第一個。"
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "正在停用 LVM 磁碟區群組 %s..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "語言：%s。\n"
 "要以新語言顯示所有內容，請登出並重新登入。"
 
+msgid "Ignorar a palma da mão"
+msgstr "忽略手掌"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 懸浮島（浮動，圓角）"
 
@@ -2199,6 +2234,9 @@ msgstr "版面配置"
 
 msgid "Lentas"
 msgstr "慢"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "滑鼠停留時提升視窗"
 
 msgid "Levar a janela junto"
 msgstr "帶著視窗一起移動"
@@ -2548,6 +2586,9 @@ msgstr "滑鼠"
 
 msgid "Mouse e touchpad"
 msgstr "滑鼠和觸控板"
+
+msgid "Mover"
+msgstr "移動"
 
 msgid "Mover Janelas"
 msgstr "移動視窗"
@@ -3104,6 +3145,9 @@ msgstr "按住按鍵時每秒重複的次數。"
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "固定顯示在列上的工作區數量，即使為空。其他工作區在使用時才出現。"
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "每個螢幕上並排的工作區數量。"
+
 msgid "Quantidade"
 msgstr "數量"
 
@@ -3196,6 +3240,9 @@ msgstr "播放/暫停"
 
 msgid "Resetar proporção no Scroller"
 msgstr "重設 Scroller 中的比例"
+
+msgid "Resistência nas bordas"
+msgstr "邊緣阻力"
 
 msgid "Resolução da tela"
 msgstr "螢幕解析度"
@@ -3728,6 +3775,9 @@ msgstr "與下一個交換"
 
 msgid "Trocar com a próxima janela"
 msgstr "與下一個視窗交換"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "將視窗拖到邊緣以切換工作區"
 
 msgid "Trocar de área de trabalho"
 msgstr "切換工作區"
@@ -4491,6 +4541,9 @@ msgstr "在 %s 中找不到 Mac 版面"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "已重設工作區版面"
 
+msgid "levantar ao passar o mouse"
+msgstr "停留時提升視窗"
+
 msgid "ligadas"
 msgstr "已開啟"
 
@@ -4766,6 +4819,9 @@ msgstr "兩行時鐘，登入時不顯示概覽"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "重新排列網格：先按上面的順序放類別，其他應用程式按字母順序排在後面"
+
+msgid "resistência nas bordas"
+msgstr "邊緣阻力"
 
 msgid "rolagem natural"
 msgstr "自然捲動"

@@ -106,6 +106,9 @@ msgstr "0 ist der Standard."
 msgid "1 hora"
 msgstr "1 Stunde"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 Reihe: alle Arbeitsflächen in einer Zeile."
+
 msgid "1 minuto"
 msgstr "1 Minute"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Die %s-Konfiguration kehrt zum VoidBR-Standard zurück. Die aktuellen Dateien werden in ~/.voidbr-skel-backup-<Datum> aufbewahrt."
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "Das Fenster hält kurz an Bildschirmrand und anderen Fenstern an, damit es sich leicht ausrichten lässt."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Das Fenster unter der Maus bekommt die Tastatur, ohne Klick."
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "Das Fenster unter der Maus kommt nach einer halben Sekunde nach vorn."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Ein einzelnes Fenster füllt den ganzen Bildschirm."
@@ -275,6 +284,17 @@ msgid ""
 msgstr ""
 "VoidBR-Anpassungen für Enlightenment:\n"
 "Insel-Leiste, Erscheinungsbild, Hintergrundbild,\n"
+"Module und Tastenkürzel."
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"Enlightenment-Einstellungen von VoidBR:\n"
+"Insel-Leiste, Fenster, Erscheinungsbild,\n"
+"Hintergrundbild, Tastatur, Arbeitsflächen,\n"
 "Module und Tastenkürzel."
 
 msgid ""
@@ -848,6 +868,9 @@ msgstr "Titelleiste, Rahmen und Menüs von labwc. Der VoidBR-Standard ist VoidBR
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Insel-Leiste, Erscheinungsbild, Hintergrundbild, Module und Tastenkürzel"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "Insel-Leiste, Fenster, Erscheinungsbild, Hintergrundbild, Tastatur, Arbeitsflächen, Module und Tastenkürzel"
+
 msgid "Barra em ilhas"
 msgstr "Insel-Leiste"
 
@@ -1157,6 +1180,9 @@ msgstr "Am Rand (volle Breite, ohne Ecken)"
 msgid "Colocar as categorias no início da grade"
 msgstr "Kategorien an den Anfang des Rasters stellen"
 
+msgid "Colunas"
+msgstr "Spalten"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "Bei 100 % bleiben alle deckend."
 
@@ -1262,6 +1288,9 @@ msgstr "Mauszeiger"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "Kopien der Dateien, die der VoidBR-Standard ersetzt hat (bei Aktualisierungen oder über die Standard-Knöpfe). Wiederherstellen wechselt in den Benutzermodus."
 
+msgid "Dar a volta"
+msgstr "Am Ende wieder vorn beginnen"
+
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock ist nicht installiert"
 
@@ -1282,6 +1311,9 @@ msgstr "Innerhalb der Erweiterungen"
 
 msgid "Depois"
 msgstr "Später"
+
+msgid "Depois da última área vem a primeira."
+msgstr "Nach der letzten Arbeitsfläche kommt die erste."
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM-Volumegruppen %s werden deaktiviert..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "Sprache: %s.\n"
 "Um alles in der neuen Sprache zu sehen, melden Sie sich ab und wieder an."
 
+msgid "Ignorar a palma da mão"
+msgstr "Handballen ignorieren"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR-Insel (schwebend, abgerundete Ecken)"
 
@@ -2199,6 +2234,9 @@ msgstr "Layouts"
 
 msgid "Lentas"
 msgstr "Langsam"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "Fenster beim Überfahren mit der Maus nach vorn holen"
 
 msgid "Levar a janela junto"
 msgstr "Fenster mitnehmen"
@@ -2548,6 +2586,9 @@ msgstr "Maus"
 
 msgid "Mouse e touchpad"
 msgstr "Maus und Touchpad"
+
+msgid "Mover"
+msgstr "Verschieben"
 
 msgid "Mover Janelas"
 msgstr "Fenster verschieben"
@@ -3104,6 +3145,9 @@ msgstr "Wie oft pro Sekunde eine gehaltene Taste wiederholt wird."
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Wie viele Arbeitsflächen fest in der Leiste stehen, auch leer. Die anderen erscheinen bei Benutzung."
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "Wie viele Arbeitsflächen nebeneinander auf jedem Monitor."
+
 msgid "Quantidade"
 msgstr "Anzahl"
 
@@ -3196,6 +3240,9 @@ msgstr "Wiedergabe/Pause"
 
 msgid "Resetar proporção no Scroller"
 msgstr "Proportion in Scroller zurücksetzen"
+
+msgid "Resistência nas bordas"
+msgstr "Widerstand an den Rändern"
 
 msgid "Resolução da tela"
 msgstr "Bildschirmauflösung"
@@ -3728,6 +3775,9 @@ msgstr "Mit dem nächsten tauschen"
 
 msgid "Trocar com a próxima janela"
 msgstr "Mit dem nächsten Fenster tauschen"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "Arbeitsfläche wechseln, indem man das Fenster an den Rand zieht"
 
 msgid "Trocar de área de trabalho"
 msgstr "Arbeitsfläche wechseln"
@@ -4491,6 +4541,9 @@ msgstr "Mac-Layout nicht gefunden in %s"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "Anordnungen der Arbeitsflächen zurückgesetzt"
 
+msgid "levantar ao passar o mouse"
+msgstr "nach vorn beim Überfahren"
+
 msgid "ligadas"
 msgstr "an"
 
@@ -4766,6 +4819,9 @@ msgstr "Uhr in 2 Zeilen und Anmeldung ohne Übersicht"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "ordnet das Raster neu: zuerst die Kategorien in der obigen Reihenfolge, dann die übrigen Apps alphabetisch"
+
+msgid "resistência nas bordas"
+msgstr "Widerstand an den Rändern"
 
 msgid "rolagem natural"
 msgstr "natürliches Scrollen"

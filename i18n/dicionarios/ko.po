@@ -106,6 +106,9 @@ msgstr "0이 기본값입니다."
 msgid "1 hora"
 msgstr "1시간"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1줄: 모든 작업 공간을 한 줄로."
+
 msgid "1 minuto"
 msgstr "1분"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s 설정이 VoidBR 기본값으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "화면 가장자리나 다른 창에 닿으면 잠깐 멈춰서 쉽게 맞출 수 있습니다."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "클릭하지 않아도 마우스 아래 창이 키보드 입력을 받습니다."
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "마우스 아래의 창이 0.5초 뒤 앞으로 나옵니다."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "창이 하나면 화면 전체를 씁니다."
@@ -276,6 +285,17 @@ msgstr ""
 "VoidBR Enlightenment 조정:\n"
 "아일랜드 바, 모양, 배경 화면,\n"
 "모듈, 단축키."
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"VoidBR의 Enlightenment 설정:\n"
+"섬 모양 바, 창, 모양,\n"
+"배경 화면, 키보드, 작업 공간,\n"
+"모듈과 단축키."
 
 msgid ""
 "Ajustes do GNOME do VoidBR:\n"
@@ -848,6 +868,9 @@ msgstr "labwc의 제목 표시줄, 테두리, 메뉴입니다. VoidBR 기본값�
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "아일랜드 바, 모양, 배경 화면, 모듈, 단축키"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "섬 모양 바, 창, 모양, 배경 화면, 키보드, 작업 공간, 모듈과 단축키"
+
 msgid "Barra em ilhas"
 msgstr "아일랜드 바"
 
@@ -1157,6 +1180,9 @@ msgstr "가장자리에 붙임 (전체 너비, 모서리 없음)"
 msgid "Colocar as categorias no início da grade"
 msgstr "카테고리를 그리드 맨 앞에 두기"
 
+msgid "Colunas"
+msgstr "열"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "100%면 모두 불투명합니다."
 
@@ -1262,6 +1288,9 @@ msgstr "커서"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "VoidBR 기본값이 바꾼 파일의 사본입니다(업데이트 때나 기본값 버튼으로). 되돌리면 사용자 모드로 바뀝니다."
 
+msgid "Dar a volta"
+msgstr "끝에서 처음으로"
+
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock이 설치되어 있지 않습니다"
 
@@ -1282,6 +1311,9 @@ msgstr "확장 내부"
 
 msgid "Depois"
 msgstr "나중에"
+
+msgid "Depois da última área vem a primeira."
+msgstr "마지막 작업 공간 다음은 첫 번째입니다."
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "LVM 볼륨 그룹 %s를 비활성화하는 중..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "언어: %s.\n"
 "모든 것을 새 언어로 보려면 로그아웃한 뒤 다시 로그인하세요."
 
+msgid "Ignorar a palma da mão"
+msgstr "손바닥 무시"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
 
@@ -2199,6 +2234,9 @@ msgstr "레이아웃"
 
 msgid "Lentas"
 msgstr "느리게"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "마우스를 올리면 창을 앞으로"
 
 msgid "Levar a janela junto"
 msgstr "창을 함께 옮기기"
@@ -2548,6 +2586,9 @@ msgstr "마우스"
 
 msgid "Mouse e touchpad"
 msgstr "마우스와 터치패드"
+
+msgid "Mover"
+msgstr "이동"
 
 msgid "Mover Janelas"
 msgstr "창 이동"
@@ -3104,6 +3145,9 @@ msgstr "누르고 있는 키가 1초에 반복되는 횟수입니다."
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "비어 있어도 바에 고정할 작업 공간 수입니다. 나머지는 사용할 때 나타납니다."
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "모니터마다 나란히 놓을 작업 공간 수."
+
 msgid "Quantidade"
 msgstr "개수"
 
@@ -3196,6 +3240,9 @@ msgstr "재생/일시 정지"
 
 msgid "Resetar proporção no Scroller"
 msgstr "Scroller 비율 초기화"
+
+msgid "Resistência nas bordas"
+msgstr "가장자리 저항"
 
 msgid "Resolução da tela"
 msgstr "화면 해상도"
@@ -3728,6 +3775,9 @@ msgstr "다음 창과 바꾸기"
 
 msgid "Trocar com a próxima janela"
 msgstr "다음 창과 바꾸기"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "창을 가장자리로 끌어 작업 공간 전환"
 
 msgid "Trocar de área de trabalho"
 msgstr "작업 공간 전환"
@@ -4491,6 +4541,9 @@ msgstr "%s에서 Mac 배치를 찾을 수 없습니다"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "작업 공간 배치를 초기화했습니다"
 
+msgid "levantar ao passar o mouse"
+msgstr "마우스를 올리면 앞으로"
+
 msgid "ligadas"
 msgstr "켜짐"
 
@@ -4766,6 +4819,9 @@ msgstr "2줄 시계와 현재 활동 없이 로그인"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "그리드를 다시 정렬합니다: 위 순서대로 카테고리를 먼저, 그다음 나머지 앱을 알파벳 순으로"
+
+msgid "resistência nas bordas"
+msgstr "가장자리 저항"
 
 msgid "rolagem natural"
 msgstr "자연스러운 스크롤"

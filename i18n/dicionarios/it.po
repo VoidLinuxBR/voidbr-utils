@@ -106,6 +106,9 @@ msgstr "0 è il valore predefinito."
 msgid "1 hora"
 msgstr "1 ora"
 
+msgid "1 linha: todas as áreas numa fila só."
+msgstr "1 riga: tutte le aree in un'unica fila."
+
 msgid "1 minuto"
 msgstr "1 minuto"
 
@@ -178,8 +181,14 @@ msgstr ""
 msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "La configurazione di %s torna al predefinito di VoidBR. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
 
+msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
+msgstr "La finestra si ferma un attimo quando tocca il bordo dello schermo e le altre finestre, per allinearla facilmente."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "La finestra sotto il mouse riceve la tastiera, senza fare clic."
+
+msgid "A janela sob o mouse vem para a frente depois de meio segundo."
+msgstr "La finestra sotto il mouse viene in primo piano dopo mezzo secondo."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Una finestra da sola occupa tutto lo schermo."
@@ -275,6 +284,17 @@ msgid ""
 msgstr ""
 "Regolazioni di Enlightenment di VoidBR:\n"
 "barra a isola, aspetto, sfondo,\n"
+"moduli e scorciatoie."
+
+msgid ""
+"Ajustes do Enlightenment do VoidBR:\n"
+"barra em ilha, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"módulos e atalhos."
+msgstr ""
+"Impostazioni dell'Enlightenment di VoidBR:\n"
+"barra a isola, finestre, aspetto,\n"
+"sfondo, tastiera, aree di lavoro,\n"
 "moduli e scorciatoie."
 
 msgid ""
@@ -848,6 +868,9 @@ msgstr "Barra del titolo, bordi e menu di labwc. Il predefinito di VoidBR è Voi
 msgid "Barra em ilha, aparência, papel de parede, módulos e atalhos"
 msgstr "Barra a isola, aspetto, sfondo, moduli e scorciatoie"
 
+msgid "Barra em ilha, janelas, aparência, papel de parede, teclado, áreas de trabalho, módulos e atalhos"
+msgstr "Barra a isola, finestre, aspetto, sfondo, tastiera, aree di lavoro, moduli e scorciatoie"
+
 msgid "Barra em ilhas"
 msgstr "Barra a isole"
 
@@ -1157,6 +1180,9 @@ msgstr "Attaccata al bordo (larghezza intera, senza angoli)"
 msgid "Colocar as categorias no início da grade"
 msgstr "Metti le categorie all'inizio della griglia"
 
+msgid "Colunas"
+msgstr "Colonne"
+
 msgid "Com 100%, todas ficam sólidas."
 msgstr "Al 100%, restano tutte opache."
 
@@ -1262,6 +1288,9 @@ msgstr "Cursore"
 msgid "Cópias dos arquivos que o padrão VoidBR substituiu (nas atualizações ou nos botões de padrão). Restaurar passa para o modo Usuário."
 msgstr "Copie dei file sostituiti dal predefinito di VoidBR (negli aggiornamenti o con i pulsanti predefinito). Ripristinare passa alla modalità Utente."
 
+msgid "Dar a volta"
+msgstr "Ricomincia dall'inizio"
+
 msgid "Dash to Dock não está instalado"
 msgstr "Dash to Dock non è installato"
 
@@ -1282,6 +1311,9 @@ msgstr "Dentro le estensioni"
 
 msgid "Depois"
 msgstr "Più tardi"
+
+msgid "Depois da última área vem a primeira."
+msgstr "Dopo l'ultima area viene la prima."
 
 msgid "Desativando os grupos de volumes LVM %s..."
 msgstr "Disattivazione dei gruppi di volumi LVM %s..."
@@ -1990,6 +2022,9 @@ msgstr ""
 "Lingua: %s.\n"
 "Per vedere tutto nella nuova lingua, esci dalla sessione e rientra."
 
+msgid "Ignorar a palma da mão"
+msgstr "Ignora il palmo della mano"
+
 msgid "Ilha VoidBR (flutuante, cantos arredondados)"
 msgstr "Isola VoidBR (fluttuante, angoli arrotondati)"
 
@@ -2199,6 +2234,9 @@ msgstr "Layout"
 
 msgid "Lentas"
 msgstr "Lente"
+
+msgid "Levantar a janela ao passar o mouse"
+msgstr "Porta in primo piano la finestra al passaggio del mouse"
 
 msgid "Levar a janela junto"
 msgstr "Porta con sé la finestra"
@@ -2548,6 +2586,9 @@ msgstr "Mouse"
 
 msgid "Mouse e touchpad"
 msgstr "Mouse e touchpad"
+
+msgid "Mover"
+msgstr "Spostamento"
 
 msgid "Mover Janelas"
 msgstr "Sposta finestre"
@@ -3104,6 +3145,9 @@ msgstr "Quante volte al secondo si ripete il tasto tenuto premuto."
 msgid "Quantas áreas aparecem fixas na barra, mesmo vazias. As outras surgem quando forem usadas."
 msgstr "Quante aree restano fisse nella barra, anche vuote. Le altre compaiono quando vengono usate."
 
+msgid "Quantas áreas lado a lado em cada monitor."
+msgstr "Quante aree affiancate su ogni monitor."
+
 msgid "Quantidade"
 msgstr "Quantità"
 
@@ -3196,6 +3240,9 @@ msgstr "Riproduci/Pausa"
 
 msgid "Resetar proporção no Scroller"
 msgstr "Reimposta la proporzione in Scroller"
+
+msgid "Resistência nas bordas"
+msgstr "Resistenza ai bordi"
 
 msgid "Resolução da tela"
 msgstr "Risoluzione dello schermo"
@@ -3728,6 +3775,9 @@ msgstr "Scambia con la successiva"
 
 msgid "Trocar com a próxima janela"
 msgstr "Scambia con la finestra successiva"
+
+msgid "Trocar de área arrastando a janela até a borda"
+msgstr "Cambia area trascinando la finestra fino al bordo"
 
 msgid "Trocar de área de trabalho"
 msgstr "Cambia area di lavoro"
@@ -4491,6 +4541,9 @@ msgstr "disposizione Mac non trovata in %s"
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "disposizioni delle aree di lavoro ripristinate"
 
+msgid "levantar ao passar o mouse"
+msgstr "primo piano al passaggio del mouse"
+
 msgid "ligadas"
 msgstr "attive"
 
@@ -4766,6 +4819,9 @@ msgstr "orologio su 2 righe e accesso senza Panoramica"
 
 msgid "reorganiza a grade: categorias primeiro, na ordem acima, e os outros apps em ordem alfabética"
 msgstr "riorganizza la griglia: prima le categorie, nell'ordine sopra, poi le altre app in ordine alfabetico"
+
+msgid "resistência nas bordas"
+msgstr "resistenza ai bordi"
 
 msgid "rolagem natural"
 msgstr "scorrimento naturale"
