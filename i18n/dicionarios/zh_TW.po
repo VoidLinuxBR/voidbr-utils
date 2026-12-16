@@ -28,6 +28,9 @@ msgstr " — 其餘已套用：%s。"
 msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
 msgstr "# 由 VoidBR Umbriel Tweaks 產生。請勿編輯，請使用應用程式。\n"
 
+msgid "%H:%M"
+msgstr "%H:%M"
+
 msgid "%a %-d %b"
 msgstr "%-m月%-d日 %a"
 
@@ -793,6 +796,9 @@ msgstr "電池 %i%% · 充電中"
 msgid "Bem-vindo ao VoidBR!"
 msgstr "歡迎使用 VoidBR！"
 
+msgid "Bem-vindo de volta!"
+msgstr "歡迎回來！"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "歡迎回來！現在是 %s"
 
@@ -1552,6 +1558,9 @@ msgstr "上一首"
 
 msgid "Faixa deslizante"
 msgstr "橫向捲動排列"
+
+msgid "Falha ao iniciar a sessão"
+msgstr "無法啟動工作階段"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "執行失敗：xbps-reconfigure -f glibc-locales"
@@ -2682,6 +2691,9 @@ msgstr "主題 %s 不存在。可用主題：%s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "終端機文字保持清晰。"
+
+msgid "Ocultar senha"
+msgstr "隱藏密碼"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "主視窗的位置；其他視窗分享剩餘空間。"
@@ -3856,8 +3868,14 @@ msgstr "登入畫面分頁已停用：%s"
 msgid "abre a grade de apps (nwggrid)"
 msgstr "開啟應用程式格狀畫面（nwggrid）"
 
+msgid "abril"
+msgstr "4月"
+
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "列小工具中的介面卡和裝置"
+
+msgid "agosto"
+msgstr "8月"
 
 msgid "ainda mais próximo da imagem"
 msgstr "更接近圖片"
@@ -4000,6 +4018,9 @@ msgstr "關閉：恢復 GNOME 的資料夾（系統和公用程式）"
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
 
+msgid "dezembro"
+msgstr "12月"
+
 msgid "dock"
 msgstr "Dock"
 
@@ -4011,6 +4032,9 @@ msgstr "文件、試算表、行事曆"
 
 msgid "dois botões"
 msgstr "兩個按鈕"
+
+msgid "domingo"
+msgstr "星期日"
 
 msgid "duplo clique direito"
 msgstr "右鍵按兩下"
@@ -4108,6 +4132,9 @@ msgstr "找不到 feh：桌布未套用"
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "發行版工具（chili-*、voidbr-* 應用程式）"
 
+msgid "fevereiro"
+msgstr "2月"
+
 msgid "fonte mono"
 msgstr "等寬字型"
 
@@ -4135,6 +4162,9 @@ msgstr "工作區指示器"
 msgid "integração com o celular (KDE Connect)"
 msgstr "手機整合（KDE Connect）"
 
+msgid "janeiro"
+msgstr "1月"
+
 msgid "janela"
 msgstr "視窗"
 
@@ -4143,6 +4173,12 @@ msgstr "視窗"
 
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "在所有工作區並排顯示視窗；Super+Shift+方向鍵移動，Super+F 讓視窗浮動，Super+S 切換分割方向"
+
+msgid "julho"
+msgstr "7月"
+
+msgid "junho"
+msgstr "6月"
 
 msgid "kwriteconfig6 não encontrado (pacote kconfig)."
 msgstr "找不到 kwriteconfig6（kconfig 套件）。"
@@ -4186,8 +4222,14 @@ msgstr "快速鍵清單（Super+F1）"
 msgid "lugar do indicador na barra"
 msgstr "指示器在列中的位置"
 
+msgid "maio"
+msgstr "5月"
+
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "標記為桌面環境預設（由 Tweaks 套用環境的預設值）"
+
+msgid "março"
+msgstr "3月"
 
 msgid "matugen falhou:"
 msgstr "matugen 執行失敗："
@@ -4257,6 +4299,9 @@ msgstr "在列中間顯示目前視窗名稱"
 
 msgid "nome inválido: %s"
 msgstr "無效的名稱：%s"
+
+msgid "novembro"
+msgstr "11月"
 
 msgid "não achei o painel do menu do MATE."
 msgstr "找不到 MATE 的選單面板。"
@@ -4342,6 +4387,9 @@ msgstr "網格順序"
 msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
 msgstr "GTK4/libadwaita 應用程式只跟隨樣式和強調色"
 
+msgid "outubro"
+msgstr "10月"
+
 msgid "padrão do SDDM"
 msgstr "SDDM 預設"
 
@@ -4387,8 +4435,14 @@ msgstr "下一個：%s（之後還剩 %s 個）"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "列上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
 
+msgid "quarta-feira"
+msgstr "星期三"
+
 msgid "quase sem cor"
 msgstr "幾乎無色"
+
+msgid "quinta-feira"
+msgstr "星期四"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "網路、藍牙、隨身碟和背景應用程式"
@@ -4410,6 +4464,9 @@ msgstr "自然捲動"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "沿用桌布的真實顏色"
+
+msgid "segunda-feira"
+msgstr "星期一"
 
 msgid "sem compositor"
 msgstr "無合成器"
@@ -4436,6 +4493,12 @@ msgstr "工作階段"
 msgid "sessão iniciada:"
 msgstr "工作階段開始："
 
+msgid "setembro"
+msgstr "9月"
+
+msgid "sexta-feira"
+msgstr "星期五"
+
 msgid "sino da central (Super+N)"
 msgstr "通知中心鈴鐺（Super+N）"
 
@@ -4444,6 +4507,9 @@ msgstr "陰影"
 
 msgid "somente tons de cinza"
 msgstr "僅灰階"
+
+msgid "sábado"
+msgstr "星期六"
 
 msgid "só aparece em notebook"
 msgstr "僅在筆電上顯示"
@@ -4487,6 +4553,9 @@ msgstr "主題和圖示"
 msgid "terminal, configurações, monitor"
 msgstr "終端機、設定、監視器"
 
+msgid "terça-feira"
+msgstr "星期二"
+
 msgid "toda a tela"
 msgstr "全螢幕"
 
@@ -4519,6 +4588,9 @@ msgstr "找不到 voidbr-keyboard：鍵盤未變更（該語言的預設配置�
 
 msgid "wlr-randr não respondeu (o River está rodando?)"
 msgstr "wlr-randr 沒有回應（River 在執行嗎？）"
+
+msgid "{semana}, {dia} de {mes}"
+msgstr "{mes}{dia}日 {semana}"
 
 msgid "À direita"
 msgstr "右側"

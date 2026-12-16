@@ -28,6 +28,9 @@ msgstr " — остальное применено: %s."
 msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
 msgstr "# Создано VoidBR Umbriel Tweaks. Не редактируйте: используйте приложение.\n"
 
+msgid "%H:%M"
+msgstr "%H:%M"
+
 msgid "%a %-d %b"
 msgstr "%a, %-d %b"
 
@@ -793,6 +796,9 @@ msgstr "Батарея %i%% · заряжается"
 msgid "Bem-vindo ao VoidBR!"
 msgstr "Добро пожаловать в VoidBR!"
 
+msgid "Bem-vindo de volta!"
+msgstr "С возвращением!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "С возвращением! Сейчас %s"
 
@@ -1552,6 +1558,9 @@ msgstr "Предыдущий трек"
 
 msgid "Faixa deslizante"
 msgstr "Прокручиваемая лента"
+
+msgid "Falha ao iniciar a sessão"
+msgstr "Не удалось запустить сеанс"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Не удалось выполнить: xbps-reconfigure -f glibc-locales"
@@ -2682,6 +2691,9 @@ msgstr "Тема %s не существует. Доступные темы: %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "Текст терминала остаётся чётким."
+
+msgid "Ocultar senha"
+msgstr "Скрыть пароль"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "Где находится основное окно; остальные делят оставшееся место."
@@ -3856,8 +3868,14 @@ msgstr "вкладка «Экран входа» отключена: %s"
 msgid "abre a grade de apps (nwggrid)"
 msgstr "открывает сетку приложений (nwggrid)"
 
+msgid "abril"
+msgstr "апрель"
+
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "адаптеры и устройства в гаджете панели"
+
+msgid "agosto"
+msgstr "август"
 
 msgid "ainda mais próximo da imagem"
 msgstr "ещё ближе к изображению"
@@ -4000,6 +4018,9 @@ msgstr "выключено: возврат к папкам GNOME (Система
 msgid "destaque colorido, fundo neutro"
 msgstr "цветные акценты, нейтральный фон"
 
+msgid "dezembro"
+msgstr "декабрь"
+
 msgid "dock"
 msgstr "док"
 
@@ -4011,6 +4032,9 @@ msgstr "документы, таблицы, календарь"
 
 msgid "dois botões"
 msgstr "две кнопки"
+
+msgid "domingo"
+msgstr "воскресенье"
 
 msgid "duplo clique direito"
 msgstr "двойной правый щелчок"
@@ -4108,6 +4132,9 @@ msgstr "feh не найден: обои не применены"
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "инструменты дистрибутива (приложения chili-*, voidbr-*)"
 
+msgid "fevereiro"
+msgstr "февраль"
+
 msgid "fonte mono"
 msgstr "моноширинный шрифт"
 
@@ -4135,6 +4162,9 @@ msgstr "индикатор рабочих столов"
 msgid "integração com o celular (KDE Connect)"
 msgstr "связь с телефоном (KDE Connect)"
 
+msgid "janeiro"
+msgstr "январь"
+
 msgid "janela"
 msgstr "окно"
 
@@ -4143,6 +4173,12 @@ msgstr "окна"
 
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "окна рядом на всех рабочих столах; Super+Shift+стрелки перемещают, Super+F делает окно плавающим, Super+S меняет разделение"
+
+msgid "julho"
+msgstr "июль"
+
+msgid "junho"
+msgstr "июнь"
 
 msgid "kwriteconfig6 não encontrado (pacote kconfig)."
 msgstr "kwriteconfig6 не найден (пакет kconfig)."
@@ -4186,8 +4222,14 @@ msgstr "список горячих клавиш (Super+F1)"
 msgid "lugar do indicador na barra"
 msgstr "место индикатора на панели"
 
+msgid "maio"
+msgstr "май"
+
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "отмечает стандарт окружения (Tweaks применяет значения окружения)"
+
+msgid "março"
+msgstr "март"
 
 msgid "matugen falhou:"
 msgstr "Ошибка matugen:"
@@ -4257,6 +4299,9 @@ msgstr "имя активного окна в середине панели"
 
 msgid "nome inválido: %s"
 msgstr "недопустимое имя: %s"
+
+msgid "novembro"
+msgstr "ноябрь"
 
 msgid "não achei o painel do menu do MATE."
 msgstr "не найдена панель меню MATE."
@@ -4342,6 +4387,9 @@ msgstr "порядок сетки"
 msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
 msgstr "приложения GTK4/libadwaita следуют только стилю и цвету акцента"
 
+msgid "outubro"
+msgstr "октябрь"
+
 msgid "padrão do SDDM"
 msgstr "по умолчанию SDDM"
 
@@ -4387,8 +4435,14 @@ msgstr "следующее: %s (после него осталось %s)"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "блок Wi-Fi/громкость/батарея, центр управления и заголовок окна на панели"
 
+msgid "quarta-feira"
+msgstr "среда"
+
 msgid "quase sem cor"
 msgstr "почти без цвета"
+
+msgid "quinta-feira"
+msgstr "четверг"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "сеть, Bluetooth, флешки и фоновые приложения"
@@ -4410,6 +4464,9 @@ msgstr "естественная прокрутка"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "повторяет настоящие цвета обоев"
+
+msgid "segunda-feira"
+msgstr "понедельник"
 
 msgid "sem compositor"
 msgstr "без композитора"
@@ -4436,6 +4493,12 @@ msgstr "сеанс"
 msgid "sessão iniciada:"
 msgstr "сеанс начат:"
 
+msgid "setembro"
+msgstr "сентябрь"
+
+msgid "sexta-feira"
+msgstr "пятница"
+
 msgid "sino da central (Super+N)"
 msgstr "колокольчик центра (Super+N)"
 
@@ -4444,6 +4507,9 @@ msgstr "тень"
 
 msgid "somente tons de cinza"
 msgstr "только оттенки серого"
+
+msgid "sábado"
+msgstr "суббота"
 
 msgid "só aparece em notebook"
 msgstr "показывается только на ноутбуках"
@@ -4487,6 +4553,9 @@ msgstr "тема и значки"
 msgid "terminal, configurações, monitor"
 msgstr "терминал, настройки, монитор"
 
+msgid "terça-feira"
+msgstr "вторник"
+
 msgid "toda a tela"
 msgstr "весь экран"
 
@@ -4519,6 +4588,9 @@ msgstr "voidbr-keyboard не найден: раскладка не измене�
 
 msgid "wlr-randr não respondeu (o River está rodando?)"
 msgstr "wlr-randr не ответил (River запущен?)"
+
+msgid "{semana}, {dia} de {mes}"
+msgstr "{semana}, {dia} {mes}"
 
 msgid "À direita"
 msgstr "Справа"
@@ -5209,6 +5281,54 @@ msgstr "🪟 Рамки"
 
 msgid "🪟 picom parado"
 msgstr "🪟 picom остановлен"
+
+msgctxt "elephant-greeter"
+msgid "abril"
+msgstr "апреля"
+
+msgctxt "elephant-greeter"
+msgid "agosto"
+msgstr "августа"
+
+msgctxt "elephant-greeter"
+msgid "dezembro"
+msgstr "декабря"
+
+msgctxt "elephant-greeter"
+msgid "fevereiro"
+msgstr "февраля"
+
+msgctxt "elephant-greeter"
+msgid "janeiro"
+msgstr "января"
+
+msgctxt "elephant-greeter"
+msgid "julho"
+msgstr "июля"
+
+msgctxt "elephant-greeter"
+msgid "junho"
+msgstr "июня"
+
+msgctxt "elephant-greeter"
+msgid "maio"
+msgstr "мая"
+
+msgctxt "elephant-greeter"
+msgid "março"
+msgstr "марта"
+
+msgctxt "elephant-greeter"
+msgid "novembro"
+msgstr "ноября"
+
+msgctxt "elephant-greeter"
+msgid "outubro"
+msgstr "октября"
+
+msgctxt "elephant-greeter"
+msgid "setembro"
+msgstr "сентября"
 
 msgctxt "voidbr-about"
 msgid "Fechar a janela"

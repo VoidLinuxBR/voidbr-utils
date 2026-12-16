@@ -28,6 +28,9 @@ msgstr " — 其余已应用：%s。"
 msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
 msgstr "# 由 VoidBR Umbriel Tweaks 生成。请勿编辑，请使用应用。\n"
 
+msgid "%H:%M"
+msgstr "%H:%M"
+
 msgid "%a %-d %b"
 msgstr "%-m月%-d日 %a"
 
@@ -793,6 +796,9 @@ msgstr "电池 %i%% · 正在充电"
 msgid "Bem-vindo ao VoidBR!"
 msgstr "欢迎使用 VoidBR！"
 
+msgid "Bem-vindo de volta!"
+msgstr "欢迎回来！"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "欢迎回来！现在是 %s"
 
@@ -1552,6 +1558,9 @@ msgstr "上一曲"
 
 msgid "Faixa deslizante"
 msgstr "横向滚动排列"
+
+msgid "Falha ao iniciar a sessão"
+msgstr "无法启动会话"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "运行失败：xbps-reconfigure -f glibc-locales"
@@ -2682,6 +2691,9 @@ msgstr "主题 %s 不存在。可用主题：%s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "终端文字保持清晰。"
+
+msgid "Ocultar senha"
+msgstr "隐藏密码"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "主窗口的位置；其他窗口分享剩余空间。"
@@ -3856,8 +3868,14 @@ msgstr "登录界面标签页已停用：%s"
 msgid "abre a grade de apps (nwggrid)"
 msgstr "打开应用网格（nwggrid）"
 
+msgid "abril"
+msgstr "4月"
+
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "栏小部件中的适配器和设备"
+
+msgid "agosto"
+msgstr "8月"
 
 msgid "ainda mais próximo da imagem"
 msgstr "更接近图片"
@@ -4000,6 +4018,9 @@ msgstr "关闭：恢复 GNOME 的文件夹（系统和实用工具）"
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色强调，中性背景"
 
+msgid "dezembro"
+msgstr "12月"
+
 msgid "dock"
 msgstr "程序坞"
 
@@ -4011,6 +4032,9 @@ msgstr "文档、表格、日历"
 
 msgid "dois botões"
 msgstr "两个按钮"
+
+msgid "domingo"
+msgstr "星期日"
 
 msgid "duplo clique direito"
 msgstr "右键双击"
@@ -4108,6 +4132,9 @@ msgstr "未找到 feh：壁纸未应用"
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "发行版工具（chili-*、voidbr-* 应用）"
 
+msgid "fevereiro"
+msgstr "2月"
+
 msgid "fonte mono"
 msgstr "等宽字体"
 
@@ -4135,6 +4162,9 @@ msgstr "工作区指示器"
 msgid "integração com o celular (KDE Connect)"
 msgstr "手机互联（KDE Connect）"
 
+msgid "janeiro"
+msgstr "1月"
+
 msgid "janela"
 msgstr "窗口"
 
@@ -4143,6 +4173,12 @@ msgstr "窗口"
 
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "在所有工作区并排显示窗口；Super+Shift+方向键移动，Super+F 让窗口浮动，Super+S 切换分割方向"
+
+msgid "julho"
+msgstr "7月"
+
+msgid "junho"
+msgstr "6月"
 
 msgid "kwriteconfig6 não encontrado (pacote kconfig)."
 msgstr "未找到 kwriteconfig6（kconfig 软件包）。"
@@ -4186,8 +4222,14 @@ msgstr "快捷键列表（Super+F1）"
 msgid "lugar do indicador na barra"
 msgstr "指示器在栏中的位置"
 
+msgid "maio"
+msgstr "5月"
+
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "标记为桌面环境默认（由 Tweaks 应用环境的默认值）"
+
+msgid "março"
+msgstr "3月"
 
 msgid "matugen falhou:"
 msgstr "matugen 运行失败："
@@ -4257,6 +4299,9 @@ msgstr "在栏中间显示当前窗口名称"
 
 msgid "nome inválido: %s"
 msgstr "无效的名称：%s"
+
+msgid "novembro"
+msgstr "11月"
 
 msgid "não achei o painel do menu do MATE."
 msgstr "找不到 MATE 的菜单面板。"
@@ -4342,6 +4387,9 @@ msgstr "网格顺序"
 msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
 msgstr "GTK4/libadwaita 应用只跟随样式和强调色"
 
+msgid "outubro"
+msgstr "10月"
+
 msgid "padrão do SDDM"
 msgstr "SDDM 默认"
 
@@ -4387,8 +4435,14 @@ msgstr "下一个：%s（之后还剩 %s 个）"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "栏上的 Wi-Fi/音量/电池胶囊、控制中心和窗口标题"
 
+msgid "quarta-feira"
+msgstr "星期三"
+
 msgid "quase sem cor"
 msgstr "几乎无色"
+
+msgid "quinta-feira"
+msgstr "星期四"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "网络、蓝牙、U 盘和后台应用"
@@ -4410,6 +4464,9 @@ msgstr "自然滚动"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "沿用壁纸的真实颜色"
+
+msgid "segunda-feira"
+msgstr "星期一"
 
 msgid "sem compositor"
 msgstr "无合成器"
@@ -4436,6 +4493,12 @@ msgstr "会话"
 msgid "sessão iniciada:"
 msgstr "会话开始："
 
+msgid "setembro"
+msgstr "9月"
+
+msgid "sexta-feira"
+msgstr "星期五"
+
 msgid "sino da central (Super+N)"
 msgstr "通知中心铃铛（Super+N）"
 
@@ -4444,6 +4507,9 @@ msgstr "阴影"
 
 msgid "somente tons de cinza"
 msgstr "仅灰度"
+
+msgid "sábado"
+msgstr "星期六"
 
 msgid "só aparece em notebook"
 msgstr "仅在笔记本上显示"
@@ -4487,6 +4553,9 @@ msgstr "主题和图标"
 msgid "terminal, configurações, monitor"
 msgstr "终端、设置、监视器"
 
+msgid "terça-feira"
+msgstr "星期二"
+
 msgid "toda a tela"
 msgstr "全屏"
 
@@ -4519,6 +4588,9 @@ msgstr "未找到 voidbr-keyboard：键盘未更改（该语言的默认布局�
 
 msgid "wlr-randr não respondeu (o River está rodando?)"
 msgstr "wlr-randr 没有响应（River 在运行吗？）"
+
+msgid "{semana}, {dia} de {mes}"
+msgstr "{mes}{dia}日 {semana}"
 
 msgid "À direita"
 msgstr "右侧"

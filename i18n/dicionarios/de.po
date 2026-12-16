@@ -28,6 +28,9 @@ msgstr " — der Rest wurde angewendet: %s."
 msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
 msgstr "# Erzeugt von VoidBR Umbriel Tweaks. Nicht bearbeiten: die App verwenden.\n"
 
+msgid "%H:%M"
+msgstr "%H:%M"
+
 msgid "%a %-d %b"
 msgstr "%a, %-d. %b"
 
@@ -793,6 +796,9 @@ msgstr "Akku %i%% · wird geladen"
 msgid "Bem-vindo ao VoidBR!"
 msgstr "Willkommen bei VoidBR!"
 
+msgid "Bem-vindo de volta!"
+msgstr "Willkommen zurück!"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "Willkommen zurück! Es ist jetzt %s"
 
@@ -1552,6 +1558,9 @@ msgstr "Vorheriger Titel"
 
 msgid "Faixa deslizante"
 msgstr "Verschiebbarer Streifen"
+
+msgid "Falha ao iniciar a sessão"
+msgstr "Sitzung konnte nicht gestartet werden"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "Ausführung fehlgeschlagen: xbps-reconfigure -f glibc-locales"
@@ -2682,6 +2691,9 @@ msgstr "Das Design %s existiert nicht. Verfügbare Designs: %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "Der Terminaltext bleibt scharf."
+
+msgid "Ocultar senha"
+msgstr "Passwort verbergen"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "Wo das Hauptfenster liegt; die anderen teilen sich den Rest."
@@ -3856,8 +3868,14 @@ msgstr "Reiter Anmeldebildschirm deaktiviert: %s"
 msgid "abre a grade de apps (nwggrid)"
 msgstr "öffnet das App-Raster (nwggrid)"
 
+msgid "abril"
+msgstr "April"
+
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "Adapter und Geräte im Leisten-Gadget"
+
+msgid "agosto"
+msgstr "August"
 
 msgid "ainda mais próximo da imagem"
 msgstr "noch näher am Bild"
@@ -4000,6 +4018,9 @@ msgstr "aus: zurück zu den GNOME-Ordnern (System und Dienstprogramme)"
 msgid "destaque colorido, fundo neutro"
 msgstr "farbige Akzente, neutraler Hintergrund"
 
+msgid "dezembro"
+msgstr "Dezember"
+
 msgid "dock"
 msgstr "Dock"
 
@@ -4011,6 +4032,9 @@ msgstr "Dokumente, Tabellen, Kalender"
 
 msgid "dois botões"
 msgstr "zwei Knöpfe"
+
+msgid "domingo"
+msgstr "Sonntag"
 
 msgid "duplo clique direito"
 msgstr "Doppelklick rechts"
@@ -4108,6 +4132,9 @@ msgstr "feh nicht gefunden: Hintergrundbild nicht angewendet"
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "Werkzeuge der Distribution (Apps chili-*, voidbr-*)"
 
+msgid "fevereiro"
+msgstr "Februar"
+
 msgid "fonte mono"
 msgstr "Festbreitenschrift"
 
@@ -4135,6 +4162,9 @@ msgstr "Arbeitsflächen-Anzeige"
 msgid "integração com o celular (KDE Connect)"
 msgstr "Smartphone-Anbindung (KDE Connect)"
 
+msgid "janeiro"
+msgstr "Januar"
+
 msgid "janela"
 msgstr "Fenster"
 
@@ -4143,6 +4173,12 @@ msgstr "Fenster"
 
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "Fenster nebeneinander auf allen Arbeitsflächen; Super+Umschalt+Pfeile verschiebt, Super+F macht das Fenster schwebend, Super+S wechselt die Teilung"
+
+msgid "julho"
+msgstr "Juli"
+
+msgid "junho"
+msgstr "Juni"
 
 msgid "kwriteconfig6 não encontrado (pacote kconfig)."
 msgstr "kwriteconfig6 nicht gefunden (Paket kconfig)."
@@ -4186,8 +4222,14 @@ msgstr "Liste der Tastenkürzel (Super+F1)"
 msgid "lugar do indicador na barra"
 msgstr "Position der Anzeige in der Leiste"
 
+msgid "maio"
+msgstr "Mai"
+
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "markiert den Standard der Umgebung (Tweaks wendet die Werte der Umgebung an)"
+
+msgid "março"
+msgstr "März"
 
 msgid "matugen falhou:"
 msgstr "matugen ist fehlgeschlagen:"
@@ -4257,6 +4299,9 @@ msgstr "Name des aktiven Fensters in der Mitte der Leiste"
 
 msgid "nome inválido: %s"
 msgstr "ungültiger Name: %s"
+
+msgid "novembro"
+msgstr "November"
 
 msgid "não achei o painel do menu do MATE."
 msgstr "das MATE-Menüpanel wurde nicht gefunden."
@@ -4342,6 +4387,9 @@ msgstr "Rasterreihenfolge"
 msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
 msgstr "GTK4/libadwaita-Apps übernehmen nur Stil und Akzentfarbe"
 
+msgid "outubro"
+msgstr "Oktober"
+
 msgid "padrão do SDDM"
 msgstr "SDDM-Standard"
 
@@ -4387,8 +4435,14 @@ msgstr "nächste: %s (danach noch %s)"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "Pille für WLAN/Lautstärke/Akku, Kontrollzentrum und Fenstertitel in der Leiste"
 
+msgid "quarta-feira"
+msgstr "Mittwoch"
+
 msgid "quase sem cor"
 msgstr "fast farblos"
+
+msgid "quinta-feira"
+msgstr "Donnerstag"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "Netzwerk, Bluetooth, USB-Sticks und Hintergrund-Apps"
@@ -4410,6 +4464,9 @@ msgstr "natürliches Scrollen"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "folgt den echten Farben des Hintergrundbilds"
+
+msgid "segunda-feira"
+msgstr "Montag"
 
 msgid "sem compositor"
 msgstr "kein Compositor"
@@ -4436,6 +4493,12 @@ msgstr "Sitzung"
 msgid "sessão iniciada:"
 msgstr "Sitzung gestartet:"
 
+msgid "setembro"
+msgstr "September"
+
+msgid "sexta-feira"
+msgstr "Freitag"
+
 msgid "sino da central (Super+N)"
 msgstr "Glocke der Zentrale (Super+N)"
 
@@ -4444,6 +4507,9 @@ msgstr "Schatten"
 
 msgid "somente tons de cinza"
 msgstr "nur Graustufen"
+
+msgid "sábado"
+msgstr "Samstag"
 
 msgid "só aparece em notebook"
 msgstr "erscheint nur auf Laptops"
@@ -4487,6 +4553,9 @@ msgstr "Design und Symbole"
 msgid "terminal, configurações, monitor"
 msgstr "Terminal, Einstellungen, Systemmonitor"
 
+msgid "terça-feira"
+msgstr "Dienstag"
+
 msgid "toda a tela"
 msgstr "ganzer Bildschirm"
 
@@ -4519,6 +4588,9 @@ msgstr "voidbr-keyboard nicht gefunden: Tastatur nicht geändert (Standard der S
 
 msgid "wlr-randr não respondeu (o River está rodando?)"
 msgstr "wlr-randr hat nicht geantwortet (läuft River?)"
+
+msgid "{semana}, {dia} de {mes}"
+msgstr "{semana}, {dia}. {mes}"
 
 msgid "À direita"
 msgstr "Rechts"

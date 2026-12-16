@@ -28,6 +28,9 @@ msgstr " — ほかは適用しました: %s。"
 msgid "# Gerado pelo VoidBR Umbriel Tweaks. Não edite: use o app.\n"
 msgstr "# VoidBR Umbriel Tweaks が生成。編集しないでください。アプリを使ってください。\n"
 
+msgid "%H:%M"
+msgstr "%H:%M"
+
 msgid "%a %-d %b"
 msgstr "%-m月%-d日(%a)"
 
@@ -793,6 +796,9 @@ msgstr "バッテリー %i%% · 充電中"
 msgid "Bem-vindo ao VoidBR!"
 msgstr "VoidBR へようこそ！"
 
+msgid "Bem-vindo de volta!"
+msgstr "おかえりなさい！"
+
 msgid "Bem-vindo de volta! Agora são %s"
 msgstr "おかえりなさい！現在 %s です"
 
@@ -1552,6 +1558,9 @@ msgstr "前のトラック"
 
 msgid "Faixa deslizante"
 msgstr "横スクロール配置"
+
+msgid "Falha ao iniciar a sessão"
+msgstr "セッションを開始できませんでした"
 
 msgid "Falha ao rodar: xbps-reconfigure -f glibc-locales"
 msgstr "実行に失敗しました: xbps-reconfigure -f glibc-locales"
@@ -2682,6 +2691,9 @@ msgstr "テーマ %s は存在しません。利用可能なテーマ: %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "端末の文字はくっきりしたままです。"
+
+msgid "Ocultar senha"
+msgstr "パスワードを隠す"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "メインウィンドウの位置。ほかのウィンドウは残りを分け合います。"
@@ -3856,8 +3868,14 @@ msgstr "ログイン画面タブを無効化: %s"
 msgid "abre a grade de apps (nwggrid)"
 msgstr "アプリのグリッドを開く（nwggrid）"
 
+msgid "abril"
+msgstr "4月"
+
 msgid "adaptadores e dispositivos no gadget da barra"
 msgstr "バーのガジェットでアダプターとデバイス"
+
+msgid "agosto"
+msgstr "8月"
 
 msgid "ainda mais próximo da imagem"
 msgstr "さらに画像に近い"
@@ -4000,6 +4018,9 @@ msgstr "オフ: GNOME のフォルダー（システム、ユーティリティ�
 msgid "destaque colorido, fundo neutro"
 msgstr "カラフルなアクセント、中間色の背景"
 
+msgid "dezembro"
+msgstr "12月"
+
 msgid "dock"
 msgstr "ドック"
 
@@ -4011,6 +4032,9 @@ msgstr "文書、表計算、カレンダー"
 
 msgid "dois botões"
 msgstr "2 つのボタン"
+
+msgid "domingo"
+msgstr "日曜日"
 
 msgid "duplo clique direito"
 msgstr "右ダブルクリック"
@@ -4108,6 +4132,9 @@ msgstr "feh が見つかりません: 壁紙は適用されませんでした"
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "ディストリビューションのツール（chili-*、voidbr-* アプリ）"
 
+msgid "fevereiro"
+msgstr "2月"
+
 msgid "fonte mono"
 msgstr "等幅フォント"
 
@@ -4135,6 +4162,9 @@ msgstr "ワークスペースの表示"
 msgid "integração com o celular (KDE Connect)"
 msgstr "スマートフォン連携（KDE Connect）"
 
+msgid "janeiro"
+msgstr "1月"
+
 msgid "janela"
 msgstr "ウィンドウ"
 
@@ -4143,6 +4173,12 @@ msgstr "ウィンドウ"
 
 msgid "janelas lado a lado em todas as áreas de trabalho; Super+Shift+setas move, Super+F deixa a janela flutuando, Super+S troca a divisão"
 msgstr "すべてのワークスペースでウィンドウを並べて表示。Super+Shift+矢印で移動、Super+F でフローティング、Super+S で分割方向を切り替え"
+
+msgid "julho"
+msgstr "7月"
+
+msgid "junho"
+msgstr "6月"
 
 msgid "kwriteconfig6 não encontrado (pacote kconfig)."
 msgstr "kwriteconfig6 が見つかりません（kconfig パッケージ）。"
@@ -4186,8 +4222,14 @@ msgstr "ショートカットの一覧（Super+F1）"
 msgid "lugar do indicador na barra"
 msgstr "バー上の表示の位置"
 
+msgid "maio"
+msgstr "5月"
+
 msgid "marca o padrão do ambiente (o Tweaks aplica os valores do ambiente)"
 msgstr "環境の既定を設定 (Tweaks が環境の値を適用)"
+
+msgid "março"
+msgstr "3月"
 
 msgid "matugen falhou:"
 msgstr "matugen が失敗しました:"
@@ -4257,6 +4299,9 @@ msgstr "フォーカス中のウィンドウ名をバーの中央に"
 
 msgid "nome inválido: %s"
 msgstr "無効な名前: %s"
+
+msgid "novembro"
+msgstr "11月"
 
 msgid "não achei o painel do menu do MATE."
 msgstr "MATE のメニューパネルが見つかりません。"
@@ -4342,6 +4387,9 @@ msgstr "グリッドの並び順"
 msgid "os apps GTK4/libadwaita seguem só o estilo e a cor de destaque"
 msgstr "GTK4/libadwaita のアプリはスタイルとアクセントカラーだけに従います"
 
+msgid "outubro"
+msgstr "10月"
+
 msgid "padrão do SDDM"
 msgstr "SDDM の既定"
 
@@ -4387,8 +4435,14 @@ msgstr "次: %s（その後に残り %s 個）"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "バーに Wi-Fi・音量・バッテリーの表示、コントロールセンター、ウィンドウタイトル"
 
+msgid "quarta-feira"
+msgstr "水曜日"
+
 msgid "quase sem cor"
 msgstr "ほぼ無彩色"
+
+msgid "quinta-feira"
+msgstr "木曜日"
 
 msgid "rede, Bluetooth, pendrives e apps em segundo plano"
 msgstr "ネットワーク・Bluetooth・USB メモリー・バックグラウンドアプリ"
@@ -4410,6 +4464,9 @@ msgstr "ナチュラルスクロール"
 
 msgid "segue as cores reais do wallpaper"
 msgstr "壁紙の実際の色に合わせる"
+
+msgid "segunda-feira"
+msgstr "月曜日"
 
 msgid "sem compositor"
 msgstr "コンポジターなし"
@@ -4436,6 +4493,12 @@ msgstr "セッション"
 msgid "sessão iniciada:"
 msgstr "セッション開始:"
 
+msgid "setembro"
+msgstr "9月"
+
+msgid "sexta-feira"
+msgstr "金曜日"
+
 msgid "sino da central (Super+N)"
 msgstr "通知センターのベル（Super+N）"
 
@@ -4444,6 +4507,9 @@ msgstr "影"
 
 msgid "somente tons de cinza"
 msgstr "グレースケールのみ"
+
+msgid "sábado"
+msgstr "土曜日"
 
 msgid "só aparece em notebook"
 msgstr "ノートパソコンでのみ表示"
@@ -4487,6 +4553,9 @@ msgstr "テーマとアイコン"
 msgid "terminal, configurações, monitor"
 msgstr "端末、設定、モニター"
 
+msgid "terça-feira"
+msgstr "火曜日"
+
 msgid "toda a tela"
 msgstr "画面全体"
 
@@ -4519,6 +4588,9 @@ msgstr "voidbr-keyboard が見つかりません: キーボードは変更して
 
 msgid "wlr-randr não respondeu (o River está rodando?)"
 msgstr "wlr-randr が応答しません（River は起動していますか？）"
+
+msgid "{semana}, {dia} de {mes}"
+msgstr "{mes}{dia}日 {semana}"
 
 msgid "À direita"
 msgstr "右"
