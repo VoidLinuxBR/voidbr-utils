@@ -148,6 +148,9 @@ msgstr "VoidBR 的列是 polybar；它在螢幕上的空間隨位置和高度變
 msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
 msgstr "i3 的列（i3bar）高度由字型決定。自動隱藏：按住 Super 鍵時顯示。"
 
+msgid "A barra e a tela de login ficam no Settings do Noctalia."
+msgstr "列與登入畫面在 Noctalia 的設定中調整。"
+
 msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
 msgstr "列上顯示正在使用的工作區和目前的工作區；+ 按鈕開啟下一個空閒工作區。"
 
@@ -420,6 +423,17 @@ msgstr ""
 "版面配置、視窗、\n"
 "語言和地區。"
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"Umbriel 的 VoidBR 設定：\n"
+"版面配置、視窗、外觀、\n"
+"桌布、鍵盤、工作區、\n"
+"語言和地區。"
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 設定：語言、鍵盤、時區和登入畫面"
 
@@ -536,6 +550,9 @@ msgstr "套用時 Awesome 會重新啟動（視窗保持開啟）。"
 
 msgid "Ao passar o mouse por cima"
 msgstr "滑鼠懸停時"
+
+msgid "Ao passar o mouse sobre a janela"
+msgstr "滑鼠移到視窗上時"
 
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "離開 usuario 模式時，目前的設定會儲存到 ~/.config/voidbr/usuario/。"
@@ -1528,6 +1545,9 @@ msgstr "選擇 MangoWM 的視窗佈局（或按 1-8 / Esc）"
 msgid "Escolha o modo de janelas"
 msgstr "選擇視窗佈局"
 
+msgid "Escolha o papel de parede"
+msgstr "選擇桌布"
+
 msgid "Escolhida"
 msgstr "已選"
 
@@ -2000,6 +2020,9 @@ msgstr "來自 %s 的圖片（voidbr-wallpapers）。"
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "%s 中的圖片（voidbr-wallpapers）。E 只使用 .edj：選取的圖片會轉換到 ~/.e/e/backgrounds。"
 
+msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
+msgstr "VoidBR 和 ~/.local/share/backgrounds 中的圖片。"
+
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "來自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的圖片。"
 
@@ -2164,6 +2187,9 @@ msgstr "堆疊版面"
 
 msgid "Layout inicial"
 msgstr "初始版面"
+
+msgid "Layout, janelas, aparência, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "版面配置、視窗、外觀、桌布、鍵盤、工作區、語言和地區"
 
 msgid "Layout, janelas, idioma e região"
 msgstr "版面配置、視窗、語言和地區"
@@ -2700,6 +2726,9 @@ msgstr "中性"
 msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "COSMIC 中工作區會自動出現：末尾總留有一個空的。Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。"
 
+msgid "No Umbriel as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "Umbriel 中工作區會自動出現：末尾總留有一個空的。Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。"
+
 msgid "No fim da pilha"
 msgstr "堆疊底部"
 
@@ -2726,6 +2755,9 @@ msgstr "通知"
 
 msgid "Notificações ativas"
 msgstr "通知已開啟"
+
+msgid "Num Lock"
+msgstr "數字鎖定"
 
 msgid "Num Lock ligado ao entrar"
 msgstr "登入時開啟數字鎖定"
@@ -2780,6 +2812,9 @@ msgstr "LXDE 會在下次登入時套用主題、圖示、游標和字型（請�
 
 msgid "O Mango recusou a configuração e nada foi mudado:\n"
 msgstr "Mango 拒絕了設定，未做任何變更：\n"
+
+msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
+msgstr "Noctalia 從桌布取色，為列、視窗以及 GTK 和 Qt 應用程式著色。"
 
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 按鈕、工作區、本應用程式的按鈕和電源按鈕始終留在列上。"
@@ -3153,6 +3188,9 @@ msgstr "兩行時鐘"
 msgid "Remontando a raiz somente para leitura..."
 msgstr "正在以唯讀模式重新掛載根目錄..."
 
+msgid "Repetir o atalho volta à área anterior"
+msgstr "再按一次快捷鍵回到上一個工作區"
+
 msgid "Reproduzir/Pausar"
 msgstr "播放/暫停"
 
@@ -3321,6 +3359,9 @@ msgstr "無網卡"
 msgid "Sem rádios"
 msgstr "無無線裝置"
 
+msgid "Sempre a janela sob o mouse"
+msgstr "總是滑鼠下的視窗"
+
 msgid "Sempre na barra"
 msgstr "始終在列上"
 
@@ -3426,6 +3467,9 @@ msgstr "Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移
 msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
 msgstr "Super+Alt+H / Super+Alt+L 立即變更，不儲存。"
 
+msgid "Super+N na área em que você já está leva para a de antes."
+msgstr "在目前工作區按 Super+N 會回到之前的工作區。"
+
 msgid "Suspender"
 msgstr "暫停"
 
@@ -3434,6 +3478,9 @@ msgstr "暫停"
 
 msgid "Só a borda (sem barra de título)"
 msgstr "僅邊框（無標題列）"
+
+msgid "Só ao clicar"
+msgstr "僅在點擊時"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "僅與內容同寬"
@@ -3721,6 +3768,9 @@ msgstr "從資料夾中隨機選取的圖片會不時自動更換。"
 msgid "Uma imagem fixa"
 msgstr "固定圖片"
 
+msgid "Uma área vazia também no começo"
+msgstr "開頭也保留一個空工作區"
+
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "使用 DIR 中的系統（例如正在安裝的系統）"
 
@@ -3814,6 +3864,9 @@ msgstr ""
 "用法：voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+msgstr "用法：voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+
 msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 msgstr "用法：voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
@@ -3840,6 +3893,9 @@ msgstr "作用於所有工作區和所有顯示器。"
 
 msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
 msgstr "適用於所有工作區和所有螢幕。使用「Wallpaper (automático)」配色主題時，顏色會跟隨圖片。"
+
+msgid "Vale para todos os monitores. As cores do tema acompanham o papel."
+msgstr "適用於所有螢幕。主題顏色隨桌布變化。"
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
@@ -4684,6 +4740,9 @@ msgstr "下一個：%s（之後還剩 %s 個）"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "列上的 Wi-Fi/音量/電池膠囊、控制中心和視窗標題"
 
+msgid "qual janela recebe o teclado"
+msgstr "哪個視窗接收鍵盤輸入"
+
 msgid "quarta-feira"
 msgstr "星期三"
 
@@ -4789,6 +4848,9 @@ msgstr "鍵盤、滑鼠和邊框"
 
 msgid "tela de bloqueio"
 msgstr "鎖定畫面"
+
+msgid "tema"
+msgstr "主題"
 
 msgid "tema %s não instalado (pacote voidbr-mac-themes)"
 msgstr "未安裝主題 %s（voidbr-mac-themes 套件）"
@@ -5243,6 +5305,9 @@ msgstr "🌐 套用語言"
 msgid "🌐 Idioma e região"
 msgstr "🌐 語言和地區"
 
+msgid "🌗 Automático (pela hora do dia)"
+msgstr "🌗 自動（依時間）"
+
 msgid "🌗 Breeze crepúsculo"
 msgstr "🌗 Breeze 微明"
 
@@ -5327,6 +5392,9 @@ msgstr "📊 面板和 Dock"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 正在複製預設設定檔…"
 
+msgid "📝 Abrindo %s"
+msgstr "📝 正在開啟 %s"
+
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 編輯 bspwmrc"
 
@@ -5335,6 +5403,9 @@ msgstr "📝 編輯 Hyprland 的 config"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 編輯 Mango 的 config"
+
+msgid "📝 Editar o config do Umbriel"
+msgstr "📝 編輯 Umbriel 設定"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 編輯 i3 設定"
@@ -5449,6 +5520,9 @@ msgstr "🔵 已載入 Hyprland 預設值。請按一下 ✅ 套用。"
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 已載入 Plasma 預設值。請按一下 ✅ 套用。"
+
+msgid "🔵 Valores padrão do Umbriel carregados (o tema e o papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 已載入 Umbriel 預設值（主題和桌布保持不變）。請點選 ✅ 套用。"
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 已載入 Umbriel 預設值。請按一下 ✅ 套用。"

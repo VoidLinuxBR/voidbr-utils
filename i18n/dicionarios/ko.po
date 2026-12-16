@@ -148,6 +148,9 @@ msgstr "VoidBR 바는 polybar입니다. 화면의 바 공간은 위치와 높이
 msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
 msgstr "i3 바(i3bar)의 높이는 글꼴로 정해집니다. 자동 숨기기: Super 키를 누르고 있으면 나타납니다."
 
+msgid "A barra e a tela de login ficam no Settings do Noctalia."
+msgstr "바와 로그인 화면은 Noctalia 설정에서 바꿉니다."
+
 msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
 msgstr "바에는 사용 중인 작업 공간과 현재 작업 공간이 표시됩니다. + 버튼은 다음 빈 작업 공간을 엽니다."
 
@@ -420,6 +423,17 @@ msgstr ""
 "레이아웃, 창,\n"
 "언어 및 지역."
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"Umbriel의 VoidBR 설정:\n"
+"레이아웃, 창, 모양,\n"
+"배경 화면, 키보드, 작업 공간,\n"
+"언어 및 지역."
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "VoidBR 설정: 언어, 키보드, 시간대, 로그인 화면"
 
@@ -536,6 +550,9 @@ msgstr "적용하면 Awesome이 다시 시작됩니다 (창은 열린 채로 유
 
 msgid "Ao passar o mouse por cima"
 msgstr "마우스를 올렸을 때"
+
+msgid "Ao passar o mouse sobre a janela"
+msgstr "마우스가 창 위로 지나갈 때"
 
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "usuario 모드를 벗어나면 현재 설정이 ~/.config/voidbr/usuario/에 저장됩니다."
@@ -1528,6 +1545,9 @@ msgstr "MangoWM의 창 배치를 선택하세요 (또는 1-8 / Esc 누르기)"
 msgid "Escolha o modo de janelas"
 msgstr "창 배치 선택"
 
+msgid "Escolha o papel de parede"
+msgstr "배경 화면 선택"
+
 msgid "Escolhida"
 msgstr "선택됨"
 
@@ -2000,6 +2020,9 @@ msgstr "%s의 이미지 (voidbr-wallpapers)."
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "%s의 이미지 (voidbr-wallpapers). E는 .edj만 쓰므로 고른 이미지는 ~/.e/e/backgrounds에 변환됩니다."
 
+msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
+msgstr "VoidBR와 ~/.local/share/backgrounds의 이미지."
+
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "voidbr-wallpapers와 ~/.local/share/backgrounds의 이미지."
 
@@ -2164,6 +2187,9 @@ msgstr "쌓기 레이아웃"
 
 msgid "Layout inicial"
 msgstr "초기 배치"
+
+msgid "Layout, janelas, aparência, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "레이아웃, 창, 모양, 배경 화면, 키보드, 작업 공간, 언어 및 지역"
 
 msgid "Layout, janelas, idioma e região"
 msgstr "레이아웃, 창, 언어 및 지역"
@@ -2700,6 +2726,9 @@ msgstr "중립"
 msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "COSMIC에서는 작업 공간이 저절로 생기며, 끝에는 항상 빈 작업 공간이 하나 남습니다. Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 창을 함께 옮깁니다."
 
+msgid "No Umbriel as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "Umbriel에서는 작업 공간이 저절로 생기며, 끝에는 항상 빈 작업 공간이 하나 남습니다. Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 창을 함께 옮깁니다."
+
 msgid "No fim da pilha"
 msgstr "스택 맨 아래"
 
@@ -2726,6 +2755,9 @@ msgstr "알림"
 
 msgid "Notificações ativas"
 msgstr "알림 켜짐"
+
+msgid "Num Lock"
+msgstr "Num Lock"
 
 msgid "Num Lock ligado ao entrar"
 msgstr "로그인 시 Num Lock 켜기"
@@ -2780,6 +2812,9 @@ msgstr "LXDE는 테마, 아이콘, 커서, 글꼴을 다음 로그인 때 적용
 
 msgid "O Mango recusou a configuração e nada foi mudado:\n"
 msgstr "Mango가 설정을 거부하여 아무것도 바꾸지 않았습니다:\n"
+
+msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
+msgstr "Noctalia는 배경 화면에서 색을 뽑아 바, 창, GTK와 Qt 앱에 입힙니다."
 
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 버튼, 작업 공간, 이 앱의 버튼, 전원 버튼은 항상 바에 있습니다."
@@ -3153,6 +3188,9 @@ msgstr "두 줄 시계"
 msgid "Remontando a raiz somente para leitura..."
 msgstr "루트를 읽기 전용으로 다시 마운트하는 중..."
 
+msgid "Repetir o atalho volta à área anterior"
+msgstr "단축키를 다시 누르면 이전 작업 공간으로"
+
 msgid "Reproduzir/Pausar"
 msgstr "재생/일시 정지"
 
@@ -3321,6 +3359,9 @@ msgstr "어댑터 없음"
 msgid "Sem rádios"
 msgstr "무선 장치 없음"
 
+msgid "Sempre a janela sob o mouse"
+msgstr "항상 마우스 아래의 창"
+
 msgid "Sempre na barra"
 msgstr "항상 바에 표시"
 
@@ -3426,6 +3467,9 @@ msgstr "Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 �
 msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
 msgstr "Super+Alt+H / Super+Alt+L로 저장하지 않고 바로 바꿉니다."
 
+msgid "Super+N na área em que você já está leva para a de antes."
+msgstr "지금 있는 작업 공간에서 Super+N을 누르면 이전 작업 공간으로 갑니다."
+
 msgid "Suspender"
 msgstr "절전"
 
@@ -3434,6 +3478,9 @@ msgstr "절전"
 
 msgid "Só a borda (sem barra de título)"
 msgstr "테두리만 (제목 표시줄 없음)"
+
+msgid "Só ao clicar"
+msgstr "클릭할 때만"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "내용 크기에만 맞춤"
@@ -3721,6 +3768,9 @@ msgstr "폴더에서 무작위로 고른 이미지가 때때로 자동으로 바
 msgid "Uma imagem fixa"
 msgstr "고정 이미지"
 
+msgid "Uma área vazia também no começo"
+msgstr "맨 앞에도 빈 작업 공간"
+
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "DIR 안의 시스템 사용 (예: 설치 중인 시스템)"
 
@@ -3814,6 +3864,9 @@ msgstr ""
 "사용법: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+msgstr "사용법: voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+
 msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 msgstr "사용법: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
@@ -3840,6 +3893,9 @@ msgstr "모든 작업 공간과 모든 모니터에 적용됩니다."
 
 msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
 msgstr "모든 작업 공간과 모든 모니터에 적용됩니다. \"Wallpaper (automático)\" 색상 테마에서는 색상이 이미지를 따라갑니다."
+
+msgid "Vale para todos os monitores. As cores do tema acompanham o papel."
+msgstr "모든 모니터에 적용됩니다. 테마 색상은 배경 화면을 따릅니다."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "모든 사용자에게 적용되며 관리자 암호가 필요합니다. 각 항목은 해당 버튼을 눌렀을 때만 바뀝니다."
@@ -4684,6 +4740,9 @@ msgstr "다음: %s (그 뒤로 %s개 남음)"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "바에 Wi-Fi/음량/배터리 표시, 제어 센터, 창 제목"
 
+msgid "qual janela recebe o teclado"
+msgstr "키보드 입력을 받는 창"
+
 msgid "quarta-feira"
 msgstr "수요일"
 
@@ -4789,6 +4848,9 @@ msgstr "키보드, 마우스, 테두리"
 
 msgid "tela de bloqueio"
 msgstr "잠금 화면"
+
+msgid "tema"
+msgstr "테마"
 
 msgid "tema %s não instalado (pacote voidbr-mac-themes)"
 msgstr "테마 %s이(가) 설치되지 않았습니다 (voidbr-mac-themes 패키지)"
@@ -5243,6 +5305,9 @@ msgstr "🌐 언어 적용"
 msgid "🌐 Idioma e região"
 msgstr "🌐 언어 및 지역"
 
+msgid "🌗 Automático (pela hora do dia)"
+msgstr "🌗 자동(시간대에 따라)"
+
 msgid "🌗 Breeze crepúsculo"
 msgstr "🌗 Breeze 황혼"
 
@@ -5327,6 +5392,9 @@ msgstr "📊 패널과 독"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 기본 프로필을 복사하는 중…"
 
+msgid "📝 Abrindo %s"
+msgstr "📝 %s 여는 중"
+
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 bspwmrc 편집"
 
@@ -5335,6 +5403,9 @@ msgstr "📝 Hyprland config 편집"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Mango config 편집"
+
+msgid "📝 Editar o config do Umbriel"
+msgstr "📝 Umbriel 설정 파일 편집"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 i3 설정 편집"
@@ -5449,6 +5520,9 @@ msgstr "🔵 Hyprland 기본값을 불러왔습니다. ✅ 적용을 누르세�
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Plasma 기본값을 불러왔습니다. ✅ 적용을 누르세요."
+
+msgid "🔵 Valores padrão do Umbriel carregados (o tema e o papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 Umbriel 기본값을 불러왔습니다(테마와 배경 화면은 그대로). ✅ 적용을 누르세요."
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Umbriel 기본값을 불러왔습니다. ✅ 적용을 누르세요."

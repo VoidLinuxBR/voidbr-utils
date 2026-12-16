@@ -148,6 +148,9 @@ msgstr "La barra de VoidBR es polybar; su espacio en la pantalla sigue la posici
 msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
 msgstr "La barra de i3 (i3bar) tiene la altura fijada por la fuente. Ocultar sola: aparece al mantener pulsada la tecla Super."
 
+msgid "A barra e a tela de login ficam no Settings do Noctalia."
+msgstr "La barra y la pantalla de inicio de sesión están en la Configuración de Noctalia."
+
 msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
 msgstr "La barra muestra las áreas en uso y la actual; el botón + abre la siguiente libre."
 
@@ -420,6 +423,17 @@ msgstr ""
 "disposición, ventanas,\n"
 "idioma y región."
 
+msgid ""
+"Ajustes do VoidBR no Umbriel:\n"
+"layout, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"Ajustes de VoidBR en Umbriel:\n"
+"disposición, ventanas, apariencia,\n"
+"fondo de pantalla, teclado, áreas de trabajo,\n"
+"idioma y región."
+
 msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
 msgstr "Ajustes de VoidBR: idioma, teclado, zona horaria y pantalla de inicio de sesión"
 
@@ -536,6 +550,9 @@ msgstr "Al aplicar, Awesome se reinicia (las ventanas siguen abiertas)."
 
 msgid "Ao passar o mouse por cima"
 msgstr "Al pasar el ratón por encima"
+
+msgid "Ao passar o mouse sobre a janela"
+msgstr "Al pasar el ratón sobre la ventana"
 
 msgid "Ao sair do modo usuario, a configuração atual é guardada em ~/.config/voidbr/usuario/."
 msgstr "Al salir del modo usuario, la configuración actual se guarda en ~/.config/voidbr/usuario/."
@@ -1528,6 +1545,9 @@ msgstr "Elija cómo se organizan las ventanas en MangoWM (o pulse 1-8 / Esc)"
 msgid "Escolha o modo de janelas"
 msgstr "Elija la disposición de las ventanas"
 
+msgid "Escolha o papel de parede"
+msgstr "Elija el fondo de pantalla"
+
 msgid "Escolhida"
 msgstr "Elegida"
 
@@ -2000,6 +2020,9 @@ msgstr "Imágenes de %s (voidbr-wallpapers)."
 msgid "Imagens de %s (voidbr-wallpapers). O E só usa .edj: a imagem escolhida é convertida em ~/.e/e/backgrounds."
 msgstr "Imágenes de %s (voidbr-wallpapers). E solo usa .edj: la imagen elegida se convierte en ~/.e/e/backgrounds."
 
+msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
+msgstr "Imágenes de VoidBR y de ~/.local/share/backgrounds."
+
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "Imágenes de voidbr-wallpapers y de ~/.local/share/backgrounds."
 
@@ -2164,6 +2187,9 @@ msgstr "Diseño apilado"
 
 msgid "Layout inicial"
 msgstr "Disposición inicial"
+
+msgid "Layout, janelas, aparência, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "Disposición, ventanas, apariencia, fondo de pantalla, teclado, áreas de trabajo, idioma y región"
 
 msgid "Layout, janelas, idioma e região"
 msgstr "Disposición, ventanas, idioma y región"
@@ -2700,6 +2726,9 @@ msgstr "Neutro"
 msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
 msgstr "En COSMIC las áreas aparecen solas: siempre queda una vacía al final. Super+1…9 va al área; Super+Shift+1…9 lleva la ventana con ella."
 
+msgid "No Umbriel as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "En Umbriel las áreas aparecen solas: siempre queda una vacía al final. Super+1…9 va al área; Super+Shift+1…9 lleva la ventana con ella."
+
 msgid "No fim da pilha"
 msgstr "Al final de la pila"
 
@@ -2726,6 +2755,9 @@ msgstr "Notificaciones"
 
 msgid "Notificações ativas"
 msgstr "Notificaciones activadas"
+
+msgid "Num Lock"
+msgstr "Bloq Num"
 
 msgid "Num Lock ligado ao entrar"
 msgstr "Bloq Num activado al entrar"
@@ -2780,6 +2812,9 @@ msgstr "LXDE aplica el tema, los iconos, el cursor y la fuente en el próximo in
 
 msgid "O Mango recusou a configuração e nada foi mudado:\n"
 msgstr "Mango rechazó la configuración y no se cambió nada:\n"
+
+msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
+msgstr "Noctalia toma los colores del fondo de pantalla y pinta la barra, las ventanas y las apps GTK y Qt."
 
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "El botón VoidBR, las áreas de trabajo, el botón de esta app y el de energía siempre están en la barra."
@@ -3153,6 +3188,9 @@ msgstr "Reloj en dos líneas"
 msgid "Remontando a raiz somente para leitura..."
 msgstr "Remontando la raíz en solo lectura..."
 
+msgid "Repetir o atalho volta à área anterior"
+msgstr "Repetir el atajo vuelve al área anterior"
+
 msgid "Reproduzir/Pausar"
 msgstr "Reproducir/Pausar"
 
@@ -3321,6 +3359,9 @@ msgstr "Sin tarjeta"
 msgid "Sem rádios"
 msgstr "Sin radios"
 
+msgid "Sempre a janela sob o mouse"
+msgstr "Siempre la ventana bajo el ratón"
+
 msgid "Sempre na barra"
 msgstr "Siempre en la barra"
 
@@ -3426,6 +3467,9 @@ msgstr "Super+1…9 va al área; Super+Shift+1…9 lleva la ventana con ella. Lo
 msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
 msgstr "Super+Alt+H / Super+Alt+L lo cambian al momento, sin guardar."
 
+msgid "Super+N na área em que você já está leva para a de antes."
+msgstr "Super+N en el área en la que ya está lleva a la anterior."
+
 msgid "Suspender"
 msgstr "Suspender"
 
@@ -3434,6 +3478,9 @@ msgstr "Suspender"
 
 msgid "Só a borda (sem barra de título)"
 msgstr "Solo el borde (sin barra de título)"
+
+msgid "Só ao clicar"
+msgstr "Solo al hacer clic"
 
 msgid "Só do tamanho do conteúdo"
 msgstr "Solo del tamaño del contenido"
@@ -3721,6 +3768,9 @@ msgstr "Una imagen de la carpeta, al azar, cambia sola de vez en cuando."
 msgid "Uma imagem fixa"
 msgstr "Una imagen fija"
 
+msgid "Uma área vazia também no começo"
+msgstr "Un área vacía también al principio"
+
 msgid "Usa o sistema dentro de DIR (ex.: sistema sendo instalado)"
 msgstr "Usa el sistema dentro de DIR (p. ej., un sistema en instalación)"
 
@@ -3814,6 +3864,9 @@ msgstr ""
 "Uso: voidbr-sway-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                          [--padrao-voidbr | --padrao-sway]"
 
+msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+msgstr "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|aparencia|papel|teclado|areas|regiao]"
+
 msgid "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 msgstr "Uso: voidbr-umbriel-tweaks [--aba layout|janelas|regiao]"
 
@@ -3840,6 +3893,9 @@ msgstr "Vale para todas las áreas de trabajo y todos los monitores."
 
 msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
 msgstr "Vale para todas las áreas de trabajo y todos los monitores. Con el tema de colores \"Wallpaper (automático)\", los colores acompañan la imagen."
+
+msgid "Vale para todos os monitores. As cores do tema acompanham o papel."
+msgstr "Vale para todos los monitores. Los colores del tema siguen al fondo."
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "Se aplican a todos los usuarios y piden la contraseña de administrador. Cada parte cambia solo cuando haces clic en su botón."
@@ -4684,6 +4740,9 @@ msgstr "siguiente: %s (quedan %s después)"
 msgid "pílula de Wi-Fi/volume/bateria, central de controle e título da janela na barra"
 msgstr "píldora de Wi-Fi/volumen/batería, centro de control y título de la ventana en la barra"
 
+msgid "qual janela recebe o teclado"
+msgstr "qué ventana recibe el teclado"
+
 msgid "quarta-feira"
 msgstr "miércoles"
 
@@ -4789,6 +4848,9 @@ msgstr "teclado, ratón y bordes"
 
 msgid "tela de bloqueio"
 msgstr "pantalla de bloqueo"
+
+msgid "tema"
+msgstr "tema"
 
 msgid "tema %s não instalado (pacote voidbr-mac-themes)"
 msgstr "tema %s no instalado (paquete voidbr-mac-themes)"
@@ -5243,6 +5305,9 @@ msgstr "🌐 Aplicar idioma"
 msgid "🌐 Idioma e região"
 msgstr "🌐 Idioma y región"
 
+msgid "🌗 Automático (pela hora do dia)"
+msgstr "🌗 Automático (según la hora del día)"
+
 msgid "🌗 Breeze crepúsculo"
 msgstr "🌗 Breeze crepúsculo"
 
@@ -5327,6 +5392,9 @@ msgstr "📊 Panel y dock"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Copiando el perfil predeterminado…"
 
+msgid "📝 Abrindo %s"
+msgstr "📝 Abriendo %s"
+
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 Editar bspwmrc"
 
@@ -5335,6 +5403,9 @@ msgstr "📝 Editar el config de Hyprland"
 
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Editar el config de Mango"
+
+msgid "📝 Editar o config do Umbriel"
+msgstr "📝 Editar la configuración de Umbriel"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 Editar la configuración de i3"
@@ -5449,6 +5520,9 @@ msgstr "🔵 Valores predeterminados de Hyprland cargados. Haz clic en ✅ Aplic
 
 msgid "🔵 Valores padrão do Plasma carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Valores predeterminados de Plasma cargados. Haz clic en ✅ Aplicar."
+
+msgid "🔵 Valores padrão do Umbriel carregados (o tema e o papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 Valores predeterminados de Umbriel cargados (el tema y el fondo de pantalla se quedan como están). Haga clic en ✅ Aplicar."
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Valores predeterminados de Umbriel cargados. Haz clic en ✅ Aplicar."
