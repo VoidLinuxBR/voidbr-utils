@@ -184,6 +184,9 @@ msgstr "La configuration de %s revient au réglage par défaut de VoidBR. Les fi
 msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
 msgstr "La fenêtre s'arrête un instant contre le bord de l'écran et les autres fenêtres, pour aligner facilement."
 
+msgid "A janela que recebe o foco vem para a frente."
+msgstr "La fenêtre qui reçoit le focus passe au premier plan."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "La fenêtre sous la souris reçoit le clavier, sans cliquer."
 
@@ -196,11 +199,17 @@ msgstr "Une fenêtre seule occupe tout l'écran."
 msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Le dossier ~/.fluxbox est retiré et Fluxbox crée sa configuration d'origine à la prochaine connexion : barre de Fluxbox, sans polybar ni fond d'écran de VoidBR. Pour revenir, utilisez le bouton Par défaut de VoidBR ou lancez voidbr-fluxbox-tweaks --padrao-voidbr dans le terminal. Les fichiers actuels sont gardés dans ~/.voidbr-skel-backup-<date>."
 
+msgid "A roda do mouse sobre o papel de parede passa de uma área para outra."
+msgstr "La molette de la souris sur le fond d'écran passe d'un espace à l'autre."
+
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "L'écran se verrouille aussi avant la mise en veille et avec Super+L."
 
 msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
 msgstr "L'écran où l'on tape le mot de passe au démarrage de l'ordinateur. Il s'applique à tous les utilisateurs et demande le mot de passe administrateur."
+
+msgid "A transparência dos painéis fica na aba 💧 Transparência. Com o Visual Mac, a barra é a do topo e a dock é a de baixo."
+msgstr "La transparence des panneaux se règle dans l'onglet 💧 Transparence. Avec le Look Mac, la barre est celle du haut et le dock celui du bas."
 
 msgid "ARQUIVO"
 msgstr "FICHIER"
@@ -351,6 +360,17 @@ msgstr ""
 
 msgid "Ajustes do VoidBR Hyprland (Tweaks)"
 msgstr "Réglages de VoidBR Hyprland (Tweaks)"
+
+msgid ""
+"Ajustes do VoidBR XFCE:\n"
+"picom, transparências, cortile, janelas, aparência,\n"
+"painel, papel de parede, teclado, áreas de trabalho,\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"Réglages de VoidBR XFCE :\n"
+"picom, transparences, cortile, fenêtres, apparence,\n"
+"panneau, fond d'écran, clavier, espaces de travail,\n"
+"Look Mac (X11 et Wayland), échelle, langue et région."
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
@@ -870,6 +890,9 @@ msgstr "Zone de notification"
 msgid "Barra"
 msgstr "Barre"
 
+msgid "Barra (1º painel)"
+msgstr "Barre (1er panneau)"
+
 msgid "Barra (Dash to Panel)"
 msgstr "Barre (Dash to Panel)"
 
@@ -1215,6 +1238,9 @@ msgstr "Avec une barre de titre, le nom de la fenêtre s'affiche au-dessus."
 msgid "Com mais de um monitor"
 msgstr "Avec plusieurs écrans"
 
+msgid "Com o Visual Mac ligado, o tema dos apps é o dele."
+msgstr "Avec le Look Mac activé, le thème des applis est le sien."
+
 msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
 msgstr "Quand le focus suit la souris, la fenêtre passe au premier plan après une demi-seconde."
 
@@ -1476,6 +1502,9 @@ msgstr "Du jeu de couleurs"
 msgid "Dock"
 msgstr "Dock"
 
+msgid "Dock (2º painel)"
+msgstr "Dock (2e panneau)"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Dock (applications, en bas)"
 
@@ -1503,6 +1532,9 @@ msgid ""
 msgstr ""
 "Effets, transparences, mosaïque et look Mac.\n"
 "0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, janelas, aparência, painel, papel de parede, teclado, áreas de trabalho, escala, Visual Mac, idioma e região"
+msgstr "Effets, transparences, mosaïque, fenêtres, apparence, panneau, fond d'écran, clavier, espaces de travail, échelle, Look Mac, langue et région"
 
 msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
 msgstr "Effets, transparences, mosaïque, cadre, échelle, look Mac, langue et région"
@@ -1626,6 +1658,9 @@ msgstr "Masquer la barre automatiquement"
 
 msgid "Esconder a borda com uma janela só"
 msgstr "Masquer la bordure avec une seule fenêtre"
+
+msgid "Esconder automaticamente"
+msgstr "Masquer automatiquement"
 
 msgid "Esconder o dock sozinho"
 msgstr "Masquer le dock automatiquement"
@@ -2086,6 +2121,9 @@ msgstr "Images de %s (voidbr-wallpapers). E n'utilise que le .edj : l'image choi
 
 msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
 msgstr "Images de VoidBR et de ~/.local/share/backgrounds."
+
+msgid "Imagens do VoidBR, do XFCE e de ~/.local/share/backgrounds."
+msgstr "Images de VoidBR, de XFCE et de ~/.local/share/backgrounds."
 
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "Images de voidbr-wallpapers et de ~/.local/share/backgrounds."
@@ -2895,6 +2933,9 @@ msgstr "Mango a refusé la configuration et rien n'a été modifié :\n"
 msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
 msgstr "Noctalia prend les couleurs du fond d'écran et colore la barre, les fenêtres et les applis GTK et Qt."
 
+msgid "O XFCE lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "XFCE retient le dernier état de la touche : si vous la désactivez, elle démarrera désactivée la prochaine fois."
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "Le bouton VoidBR, les espaces de travail, le bouton de cette application et celui d'alimentation restent toujours dans la barre."
 
@@ -3180,6 +3221,9 @@ msgstr "Attirer la fenêtre de gauche dans cette colonne"
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "Quand vous êtes prêt, tapez exit pour poursuivre le démarrage."
 
+msgid "Quando uma janela encostar"
+msgstr "Quand une fenêtre le touche"
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Combien de fois par seconde une touche maintenue se répète."
 
@@ -3342,6 +3386,9 @@ msgstr "Défilement naturel"
 msgid "Rolagem natural no mouse"
 msgstr "Défilement naturel de la souris"
 
+msgid "Rolar na área de trabalho troca de área"
+msgstr "Faire défiler sur le bureau change d'espace"
+
 msgid "Rolar sobre as abas"
 msgstr "Défiler sur les onglets"
 
@@ -3446,6 +3493,9 @@ msgstr "Pas de carte"
 
 msgid "Sem rádios"
 msgstr "Pas de radio"
+
+msgid "Sempre"
+msgstr "Toujours"
 
 msgid "Sempre a janela sob o mouse"
 msgstr "Toujours la fenêtre sous la souris"
@@ -3717,6 +3767,9 @@ msgstr "Thème de xfwm4"
 
 msgid "Tema dos aplicativos"
 msgstr "Thème des applications"
+
+msgid "Tema dos apps (GTK)"
+msgstr "Thème des applis (GTK)"
 
 msgid "Tema dos apps (GTK3)"
 msgstr "Thème des applications (GTK3)"
@@ -5628,6 +5681,9 @@ msgstr "🔵 Par défaut de Sway"
 msgid "🔵 Padrão Umbriel"
 msgstr "🔵 Par défaut d'Umbriel"
 
+msgid "🔵 Padrão XFCE"
+msgstr "🔵 Par défaut de XFCE"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 Par défaut de labwc"
 
@@ -5648,6 +5704,9 @@ msgstr "🔵 Valeurs par défaut d'Umbriel chargées (le thème et le fond d'éc
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Valeurs par défaut d'Umbriel chargées. Cliquez sur ✅ Appliquer."
+
+msgid "🔵 Valores padrão do XFCE carregados (painéis e papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 Valeurs par défaut de XFCE chargées (les panneaux et le fond d'écran restent tels quels). Cliquez sur ✅ Appliquer."
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Appliquer le fuseau horaire"
@@ -5732,6 +5791,9 @@ msgstr "🧱 Barre"
 
 msgid "🧱 Layout"
 msgstr "🧱 Disposition"
+
+msgid "🧱 Painel"
+msgstr "🧱 Panneau"
 
 msgid "🩵 Azul"
 msgstr "🩵 Bleu"

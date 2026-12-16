@@ -184,6 +184,9 @@ msgstr "%s 的配置恢复为 VoidBR 默认。当前文件保存在 ~/.voidbr-sk
 msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
 msgstr "窗口碰到屏幕边缘和其他窗口时会稍作停顿，方便对齐。"
 
+msgid "A janela que recebe o foco vem para a frente."
+msgstr "获得焦点的窗口会移到最前。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "无需点击，鼠标下方的窗口就会接收键盘输入。"
 
@@ -196,11 +199,17 @@ msgstr "单个窗口占满整个屏幕。"
 msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "~/.fluxbox 文件夹会被移除，Fluxbox 在下次登录时创建出厂配置：Fluxbox 自己的栏，没有 polybar，也没有 VoidBR 壁纸。要恢复，请使用 VoidBR 默认按钮，或在终端运行 voidbr-fluxbox-tweaks --padrao-voidbr。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
 
+msgid "A roda do mouse sobre o papel de parede passa de uma área para outra."
+msgstr "在壁纸上滚动鼠标滚轮可切换工作区。"
+
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "挂起前和按 Super+L 时也会锁屏。"
 
 msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
 msgstr "开机时输入密码的界面。对所有用户生效，需要管理员密码。"
+
+msgid "A transparência dos painéis fica na aba 💧 Transparência. Com o Visual Mac, a barra é a do topo e a dock é a de baixo."
+msgstr "面板透明度在 💧 透明度 标签页。使用 Mac 外观时，栏在顶部，程序坞在底部。"
 
 msgid "ARQUIVO"
 msgstr "文件"
@@ -351,6 +360,17 @@ msgstr ""
 
 msgid "Ajustes do VoidBR Hyprland (Tweaks)"
 msgstr "VoidBR Hyprland 调整（Tweaks）"
+
+msgid ""
+"Ajustes do VoidBR XFCE:\n"
+"picom, transparências, cortile, janelas, aparência,\n"
+"painel, papel de parede, teclado, áreas de trabalho,\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"VoidBR XFCE 设置：\n"
+"picom、透明度、cortile、窗口、外观、\n"
+"面板、壁纸、键盘、工作区、\n"
+"Mac 外观（X11 和 Wayland）、缩放、语言和地区。"
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
@@ -870,6 +890,9 @@ msgstr "系统托盘"
 msgid "Barra"
 msgstr "栏"
 
+msgid "Barra (1º painel)"
+msgstr "栏（第 1 个面板）"
+
 msgid "Barra (Dash to Panel)"
 msgstr "栏（Dash to Panel）"
 
@@ -1215,6 +1238,9 @@ msgstr "带标题栏时，窗口名称显示在上方。"
 msgid "Com mais de um monitor"
 msgstr "多个显示器时"
 
+msgid "Com o Visual Mac ligado, o tema dos apps é o dele."
+msgstr "开启 Mac 外观时，应用主题使用它自己的。"
+
 msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
 msgstr "焦点跟随鼠标时，窗口在半秒后移到最前。"
 
@@ -1476,6 +1502,9 @@ msgstr "来自配色方案"
 msgid "Dock"
 msgstr "程序坞"
 
+msgid "Dock (2º painel)"
+msgstr "程序坞（第 2 个面板）"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "程序坞（应用程序，底部）"
 
@@ -1503,6 +1532,9 @@ msgid ""
 msgstr ""
 "效果、透明度、平铺和 Mac 外观。\n"
 "0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, janelas, aparência, painel, papel de parede, teclado, áreas de trabalho, escala, Visual Mac, idioma e região"
+msgstr "效果、透明度、平铺、窗口、外观、面板、壁纸、键盘、工作区、缩放、Mac 外观、语言和地区"
 
 msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
 msgstr "效果、透明度、平铺、边框、缩放、Mac 外观、语言和区域"
@@ -1626,6 +1658,9 @@ msgstr "自动隐藏栏"
 
 msgid "Esconder a borda com uma janela só"
 msgstr "只有一个窗口时隐藏边框"
+
+msgid "Esconder automaticamente"
+msgstr "自动隐藏"
 
 msgid "Esconder o dock sozinho"
 msgstr "自动隐藏程序坞"
@@ -2086,6 +2121,9 @@ msgstr "%s 中的图片（voidbr-wallpapers）。E 只使用 .edj：选中的图
 
 msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
 msgstr "VoidBR 和 ~/.local/share/backgrounds 中的图片。"
+
+msgid "Imagens do VoidBR, do XFCE e de ~/.local/share/backgrounds."
+msgstr "VoidBR、XFCE 和 ~/.local/share/backgrounds 中的图片。"
 
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "来自 voidbr-wallpapers 和 ~/.local/share/backgrounds 的图片。"
@@ -2895,6 +2933,9 @@ msgstr "Mango 拒绝了配置，未做任何更改：\n"
 msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
 msgstr "Noctalia 从壁纸取色，为栏、窗口以及 GTK 和 Qt 应用着色。"
 
+msgid "O XFCE lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "XFCE 会记住按键的上次状态：若关闭，下次登录也是关闭的。"
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 按钮、工作区、本应用的按钮和电源按钮始终留在栏上。"
 
@@ -3180,6 +3221,9 @@ msgstr "将左侧窗口拉入此列"
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "准备好后，输入 exit 继续启动。"
 
+msgid "Quando uma janela encostar"
+msgstr "窗口靠近时"
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "按住按键时每秒重复的次数。"
 
@@ -3342,6 +3386,9 @@ msgstr "自然滚动"
 msgid "Rolagem natural no mouse"
 msgstr "鼠标自然滚动"
 
+msgid "Rolar na área de trabalho troca de área"
+msgstr "在桌面滚动以切换工作区"
+
 msgid "Rolar sobre as abas"
 msgstr "在标签页上滚动"
 
@@ -3446,6 +3493,9 @@ msgstr "无网卡"
 
 msgid "Sem rádios"
 msgstr "无无线设备"
+
+msgid "Sempre"
+msgstr "总是"
 
 msgid "Sempre a janela sob o mouse"
 msgstr "始终是鼠标下的窗口"
@@ -3717,6 +3767,9 @@ msgstr "xfwm4 主题"
 
 msgid "Tema dos aplicativos"
 msgstr "应用主题"
+
+msgid "Tema dos apps (GTK)"
+msgstr "应用主题（GTK）"
 
 msgid "Tema dos apps (GTK3)"
 msgstr "应用主题（GTK3）"
@@ -5628,6 +5681,9 @@ msgstr "🔵 Sway 默认"
 msgid "🔵 Padrão Umbriel"
 msgstr "🔵 Umbriel 默认"
 
+msgid "🔵 Padrão XFCE"
+msgstr "🔵 XFCE 默认"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 labwc 默认"
 
@@ -5648,6 +5704,9 @@ msgstr "🔵 已载入 Umbriel 默认值（主题和壁纸保持不变）。请�
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 已载入 Umbriel 默认值。请点击 ✅ 应用。"
+
+msgid "🔵 Valores padrão do XFCE carregados (painéis e papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 已载入 XFCE 默认值（面板和壁纸保持不变）。请点击 ✅ 应用。"
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 应用时区"
@@ -5732,6 +5791,9 @@ msgstr "🧱 栏"
 
 msgid "🧱 Layout"
 msgstr "🧱 布局"
+
+msgid "🧱 Painel"
+msgstr "🧱 面板"
 
 msgid "🩵 Azul"
 msgstr "🩵 蓝色"

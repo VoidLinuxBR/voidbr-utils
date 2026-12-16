@@ -184,6 +184,9 @@ msgstr "Настройки %s возвращаются к стандарту Voi
 msgid "A janela para um pouco ao encostar na borda da tela e em outras janelas, para alinhar fácil."
 msgstr "Окно ненадолго останавливается у края экрана и других окон, чтобы его было легко выровнять."
 
+msgid "A janela que recebe o foco vem para a frente."
+msgstr "Окно, получившее фокус, выходит на передний план."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "Окно под мышью получает ввод с клавиатуры без щелчка."
 
@@ -196,11 +199,17 @@ msgstr "Единственное окно занимает весь экран."
 msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Папка ~/.fluxbox удаляется, и при следующем входе Fluxbox создаёт заводские настройки: своя панель Fluxbox, без polybar и без обоев VoidBR. Чтобы вернуться, нажмите кнопку «Стандарт VoidBR» или выполните в терминале voidbr-fluxbox-tweaks --padrao-voidbr. Текущие файлы сохраняются в ~/.voidbr-skel-backup-<дата>."
 
+msgid "A roda do mouse sobre o papel de parede passa de uma área para outra."
+msgstr "Колёсико мыши над обоями переключает рабочие столы."
+
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "Экран также блокируется перед ждущим режимом и по Super+L."
 
 msgid "A tela onde se digita a senha ao ligar o computador. Vale para todos os usuários e pede a senha de administrador."
 msgstr "Экран, на котором вводится пароль при включении компьютера. Действует для всех пользователей и требует пароль администратора."
+
+msgid "A transparência dos painéis fica na aba 💧 Transparência. Com o Visual Mac, a barra é a do topo e a dock é a de baixo."
+msgstr "Прозрачность панелей — на вкладке 💧 Прозрачность. В виде Mac панель — верхняя, а док — нижний."
 
 msgid "ARQUIVO"
 msgstr "ФАЙЛ"
@@ -351,6 +360,17 @@ msgstr ""
 
 msgid "Ajustes do VoidBR Hyprland (Tweaks)"
 msgstr "Настройки VoidBR Hyprland (Tweaks)"
+
+msgid ""
+"Ajustes do VoidBR XFCE:\n"
+"picom, transparências, cortile, janelas, aparência,\n"
+"painel, papel de parede, teclado, áreas de trabalho,\n"
+"Visual Mac (X11 e Wayland), escala, idioma e região."
+msgstr ""
+"Настройки VoidBR XFCE:\n"
+"picom, прозрачность, cortile, окна, внешний вид,\n"
+"панель, обои, клавиатура, рабочие столы,\n"
+"вид Mac (X11 и Wayland), масштаб, язык и регион."
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
@@ -870,6 +890,9 @@ msgstr "Системный лоток"
 msgid "Barra"
 msgstr "Панель"
 
+msgid "Barra (1º painel)"
+msgstr "Панель (1-я)"
+
 msgid "Barra (Dash to Panel)"
 msgstr "Панель (Dash to Panel)"
 
@@ -1215,6 +1238,9 @@ msgstr "С заголовком имя окна показано над ним."
 msgid "Com mais de um monitor"
 msgstr "Если мониторов несколько"
 
+msgid "Com o Visual Mac ligado, o tema dos apps é o dele."
+msgstr "При включённом виде Mac тема приложений — его собственная."
+
 msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
 msgstr "Когда фокус следует за мышью, окно выходит на передний план через полсекунды."
 
@@ -1476,6 +1502,9 @@ msgstr "Из цветовой схемы"
 msgid "Dock"
 msgstr "Док"
 
+msgid "Dock (2º painel)"
+msgstr "Док (2-я панель)"
+
 msgid "Dock (aplicativos, embaixo)"
 msgstr "Док (приложения, внизу)"
 
@@ -1503,6 +1532,9 @@ msgid ""
 msgstr ""
 "Эффекты, прозрачность, мозаика и вид Mac.\n"
 "0123456789  áéíóú çãõ  ABC abc"
+
+msgid "Efeitos, transparências, mosaico, janelas, aparência, painel, papel de parede, teclado, áreas de trabalho, escala, Visual Mac, idioma e região"
+msgstr "Эффекты, прозрачность, мозаика, окна, внешний вид, панель, обои, клавиатура, рабочие столы, масштаб, вид Mac, язык и регион"
 
 msgid "Efeitos, transparências, mosaico, moldura, escala, Visual Mac, idioma e região"
 msgstr "Эффекты, прозрачность, мозаика, рамки, масштаб, вид Mac, язык и регион"
@@ -1626,6 +1658,9 @@ msgstr "Автоматически скрывать панель"
 
 msgid "Esconder a borda com uma janela só"
 msgstr "Скрывать рамку, если окно одно"
+
+msgid "Esconder automaticamente"
+msgstr "Скрывать автоматически"
 
 msgid "Esconder o dock sozinho"
 msgstr "Автоматически скрывать док"
@@ -2086,6 +2121,9 @@ msgstr "Изображения из %s (voidbr-wallpapers). E используе
 
 msgid "Imagens do VoidBR e de ~/.local/share/backgrounds."
 msgstr "Изображения VoidBR и из ~/.local/share/backgrounds."
+
+msgid "Imagens do VoidBR, do XFCE e de ~/.local/share/backgrounds."
+msgstr "Изображения VoidBR, XFCE и из ~/.local/share/backgrounds."
 
 msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
 msgstr "Изображения из voidbr-wallpapers и ~/.local/share/backgrounds."
@@ -2895,6 +2933,9 @@ msgstr "Mango отклонил настройки, ничего не измен�
 msgid "O Noctalia tira as cores do papel de parede e pinta a barra, as janelas e os apps GTK e Qt."
 msgstr "Noctalia берёт цвета из обоев и раскрашивает панель, окна и приложения GTK и Qt."
 
+msgid "O XFCE lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "XFCE запоминает последнее состояние клавиши: если выключить, в следующий раз она будет выключена."
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "Кнопка VoidBR, рабочие столы, кнопка этого приложения и кнопка питания всегда остаются на панели."
 
@@ -3180,6 +3221,9 @@ msgstr "Перетянуть левое окно в этот столбец"
 msgid "Quando estiver pronto, digite exit para continuar a inicialização."
 msgstr "Когда будете готовы, введите exit, чтобы продолжить загрузку."
 
+msgid "Quando uma janela encostar"
+msgstr "Когда окно касается её"
+
 msgid "Quantas vezes por segundo a tecla segurada se repete."
 msgstr "Сколько раз в секунду повторяется удерживаемая клавиша."
 
@@ -3342,6 +3386,9 @@ msgstr "Естественная прокрутка"
 msgid "Rolagem natural no mouse"
 msgstr "Естественная прокрутка мыши"
 
+msgid "Rolar na área de trabalho troca de área"
+msgstr "Прокрутка на рабочем столе переключает столы"
+
 msgid "Rolar sobre as abas"
 msgstr "Прокрутка над вкладками"
 
@@ -3446,6 +3493,9 @@ msgstr "Нет адаптера"
 
 msgid "Sem rádios"
 msgstr "Нет радиомодулей"
+
+msgid "Sempre"
+msgstr "Всегда"
 
 msgid "Sempre a janela sob o mouse"
 msgstr "Всегда окно под мышью"
@@ -3717,6 +3767,9 @@ msgstr "Тема xfwm4"
 
 msgid "Tema dos aplicativos"
 msgstr "Тема приложений"
+
+msgid "Tema dos apps (GTK)"
+msgstr "Тема приложений (GTK)"
 
 msgid "Tema dos apps (GTK3)"
 msgstr "Тема приложений (GTK3)"
@@ -5628,6 +5681,9 @@ msgstr "🔵 Стандарт Sway"
 msgid "🔵 Padrão Umbriel"
 msgstr "🔵 Стандарт Umbriel"
 
+msgid "🔵 Padrão XFCE"
+msgstr "🔵 Как в XFCE"
+
 msgid "🔵 Padrão labwc"
 msgstr "🔵 Стандарт labwc"
 
@@ -5648,6 +5704,9 @@ msgstr "🔵 Загружены значения Umbriel по умолчанию
 
 msgid "🔵 Valores padrão do Umbriel carregados. Clique em ✅ Aplicar."
 msgstr "🔵 Значения Umbriel по умолчанию загружены. Нажмите ✅ Применить."
+
+msgid "🔵 Valores padrão do XFCE carregados (painéis e papel de parede ficam como estão). Clique em ✅ Aplicar."
+msgstr "🔵 Загружены значения XFCE по умолчанию (панели и обои не меняются). Нажмите ✅ Применить."
 
 msgid "🕒 Aplicar fuso horário"
 msgstr "🕒 Применить часовой пояс"
@@ -5732,6 +5791,9 @@ msgstr "🧱 Панель"
 
 msgid "🧱 Layout"
 msgstr "🧱 Раскладка окон"
+
+msgid "🧱 Painel"
+msgstr "🧱 Панель"
 
 msgid "🩵 Azul"
 msgstr "🩵 Голубой"
