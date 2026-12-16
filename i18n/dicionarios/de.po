@@ -326,6 +326,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"VoidBR-Einstellungen für COSMIC:\n"
+"Erscheinungsbild, Leiste und Dock, Fenster,\n"
+"Hintergrundbild, Tastatur, Arbeitsflächen,\n"
+"Sprache und Region."
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -565,6 +576,9 @@ msgstr "Erscheinungsbild, Fenster, Panel, Hintergrundbild, Arbeitsflächen, Tast
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "Erscheinungsbild, Leiste und Dock, Fenster, Sprache und Region"
 
+msgid "Aparência, painel e dock, janelas, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "Erscheinungsbild, Leiste und Dock, Fenster, Hintergrundbild, Tastatur, Arbeitsflächen, Sprache und Region"
+
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "Erscheinungsbild, Leiste, Fenster, Sprache und Anmeldebildschirm"
 
@@ -634,6 +648,9 @@ msgstr "Dateien (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR-Standarddateien nach %s verschoben"
 
+msgid "Arrumação"
+msgstr "Anordnung"
+
 msgid "Arrumação (rivertile)"
 msgstr "Anordnung (rivertile)"
 
@@ -642,6 +659,9 @@ msgstr "Fensteranordnung (nebeneinander, scrollend, Raster…): Super+L oder Kli
 
 msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
 msgstr "Die Rahmenfarben folgen dem Farbdesign von VoidBR, wie Leiste, Terminal und Benachrichtigungen (Super+Umschalt+T)."
+
+msgid "As mesmas em todos os monitores"
+msgstr "Dieselben auf allen Monitoren"
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Die Ordner von lxsession, lxpanel, Openbox und pcmanfm werden entfernt, und LXDE nutzt die Werksdateien des Systems (/etc/xdg). Gilt ab der nächsten Anmeldung. Zum Zurückkehren den Knopf VoidBR-Standard verwenden oder im Terminal voidbr-lxde-tweaks --padrao-voidbr ausführen. Die aktuellen Dateien werden in ~/.voidbr-skel-backup-<Datum> aufbewahrt."
@@ -1129,6 +1149,9 @@ msgstr "Mit Titelleiste"
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "Mit Titelleiste steht der Fenstername darüber."
 
+msgid "Com mais de um monitor"
+msgstr "Mit mehreren Monitoren"
+
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "Wie das Bild den Bildschirm füllt, wenn die Größe nicht passt."
 
@@ -1285,6 +1308,9 @@ msgstr "Beim Tippen deaktivieren"
 msgid "Desligar o computador"
 msgstr "Ausschalten"
 
+msgid "Destacar a janela em foco"
+msgstr "Fokussiertes Fenster hervorheben"
+
 msgid "Detectando dispositivos..."
 msgstr "Geräte werden erkannt..."
 
@@ -1414,6 +1440,12 @@ msgstr "Mit Reitern"
 
 msgid "Em cima"
 msgstr "Oben"
+
+msgid "Em coluna (passa para cima e para baixo)"
+msgstr "In einer Spalte (nach oben und unten wechseln)"
+
+msgid "Em linha (passa para os lados)"
+msgstr "In einer Reihe (seitwärts wechseln)"
 
 msgid "Em uso agora: <b>%s</b>"
 msgstr "Derzeit verwendet: <b>%s</b>"
@@ -2665,6 +2697,9 @@ msgstr "Keine Bilder in %s"
 msgid "Neutro"
 msgstr "Neutral"
 
+msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "In COSMIC entstehen Arbeitsflächen von selbst: am Ende bleibt immer eine leere. Super+1…9 wechselt zur Arbeitsfläche; Super+Umschalt+1…9 nimmt das Fenster mit."
+
 msgid "No fim da pilha"
 msgstr "Am Ende des Stapels"
 
@@ -3301,6 +3336,9 @@ msgstr "Passwort"
 msgid "Senha incorreta. Tente novamente."
 msgstr "Falsches Passwort. Bitte erneut versuchen."
 
+msgid "Separadas em cada monitor"
+msgstr "Getrennt auf jedem Monitor"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Durch Komma getrennt, in der Reihenfolge. Fehlende behalten nur die Nummer. Z. B.: Web, Code, Chat"
 
@@ -3713,6 +3751,9 @@ msgstr ""
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Aufruf: %s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
+msgstr "Aufruf: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
 
 msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
 msgstr "Aufruf: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
@@ -4208,6 +4249,9 @@ msgstr "aus: zurück zu den GNOME-Ordnern (System und Dienstprogramme)"
 msgid "destaque colorido, fundo neutro"
 msgstr "farbige Akzente, neutraler Hintergrund"
 
+msgid "destaque da janela em foco"
+msgstr "Hervorhebung des fokussierten Fensters"
+
 msgid "dezembro"
 msgstr "Dezember"
 
@@ -4324,6 +4368,9 @@ msgstr "Werkzeuge der Distribution (Apps chili-*, voidbr-*)"
 
 msgid "fevereiro"
 msgstr "Februar"
+
+msgid "foco segue o mouse"
+msgstr "Fokus folgt der Maus"
 
 msgid "fonte mono"
 msgstr "Festbreitenschrift"
@@ -4773,6 +4820,9 @@ msgstr "Touchpad"
 msgid "um toque leve no touchpad vale como clique"
 msgstr "leichtes Antippen des Touchpads zählt als Klick"
 
+msgid "uma borda na cor de destaque em volta dela"
+msgstr "ein Rahmen in der Akzentfarbe ringsum"
+
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "Aufruf: %s {on|off|toggle|status|reset|start}"
 
@@ -4985,6 +5035,9 @@ msgstr "☀️ Breeze Hell"
 
 msgid "☀️ Claro"
 msgstr "☀️ Hell"
+
+msgid "⚙️ Configurações do COSMIC"
+msgstr "⚙️ COSMIC-Einstellungen"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment-Einstellungen"

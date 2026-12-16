@@ -326,6 +326,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"COSMIC 的 VoidBR 設定：\n"
+"外觀、面板和 Dock、視窗、\n"
+"桌布、鍵盤、工作區、\n"
+"語言和地區。"
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -565,6 +576,9 @@ msgstr "外觀、視窗、面板、桌布、工作區、鍵盤和滑鼠"
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "外觀、面板和 Dock、視窗、語言和地區"
 
+msgid "Aparência, painel e dock, janelas, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "外觀、面板和 Dock、視窗、桌布、鍵盤、工作區、語言和地區"
+
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "外觀、面板、視窗、語言和登入畫面"
 
@@ -634,6 +648,9 @@ msgstr "檔案（Thunar）"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR 預設檔案已移到 %s"
 
+msgid "Arrumação"
+msgstr "排列"
+
 msgid "Arrumação (rivertile)"
 msgstr "版面配置（rivertile）"
 
@@ -642,6 +659,9 @@ msgstr "視窗排列（並排、捲動、格狀…）：Super+L 或點選列上�
 
 msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
 msgstr "邊框顏色跟隨 VoidBR 配色主題，與列、終端機和通知相同（Super+Shift+T）。"
+
+msgid "As mesmas em todos os monitores"
+msgstr "所有螢幕相同"
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "lxsession、lxpanel、Openbox 和 pcmanfm 的資料夾會被移除，LXDE 使用系統的原廠設定（/etc/xdg）。下次登入時生效。要還原，請使用 VoidBR 預設按鈕，或在終端機執行 voidbr-lxde-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
@@ -1129,6 +1149,9 @@ msgstr "含標題列"
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "含標題列時，視窗名稱顯示在上方。"
 
+msgid "Com mais de um monitor"
+msgstr "多個螢幕時"
+
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "圖片尺寸與螢幕不符時的填滿方式。"
 
@@ -1285,6 +1308,9 @@ msgstr "打字時停用"
 msgid "Desligar o computador"
 msgstr "關機"
 
+msgid "Destacar a janela em foco"
+msgstr "突顯聚焦視窗"
+
 msgid "Detectando dispositivos..."
 msgstr "正在偵測裝置..."
 
@@ -1414,6 +1440,12 @@ msgstr "分頁"
 
 msgid "Em cima"
 msgstr "頂部"
+
+msgid "Em coluna (passa para cima e para baixo)"
+msgstr "縱向排列（上下切換）"
+
+msgid "Em linha (passa para os lados)"
+msgstr "橫向排列（左右切換）"
 
 msgid "Em uso agora: <b>%s</b>"
 msgstr "目前使用：<b>%s</b>"
@@ -2665,6 +2697,9 @@ msgstr "%s 中沒有圖片"
 msgid "Neutro"
 msgstr "中性"
 
+msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "COSMIC 中工作區會自動出現：末尾總留有一個空的。Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。"
+
 msgid "No fim da pilha"
 msgstr "堆疊底部"
 
@@ -3301,6 +3336,9 @@ msgstr "密碼"
 msgid "Senha incorreta. Tente novamente."
 msgstr "密碼錯誤，請再試一次。"
 
+msgid "Separadas em cada monitor"
+msgstr "每個螢幕分開"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "以逗號分隔，依順序。缺少的只顯示編號。例如：Web, 程式碼, 聊天"
 
@@ -3713,6 +3751,9 @@ msgstr ""
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "用法：%s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
+msgstr "用法：voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
 
 msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
 msgstr "用法：voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
@@ -4208,6 +4249,9 @@ msgstr "關閉：恢復 GNOME 的資料夾（系統和公用程式）"
 msgid "destaque colorido, fundo neutro"
 msgstr "彩色強調，中性背景"
 
+msgid "destaque da janela em foco"
+msgstr "聚焦視窗的突顯"
+
 msgid "dezembro"
 msgstr "12月"
 
@@ -4324,6 +4368,9 @@ msgstr "發行版工具（chili-*、voidbr-* 應用程式）"
 
 msgid "fevereiro"
 msgstr "2月"
+
+msgid "foco segue o mouse"
+msgstr "焦點跟隨滑鼠"
 
 msgid "fonte mono"
 msgstr "等寬字型"
@@ -4773,6 +4820,9 @@ msgstr "觸控板"
 msgid "um toque leve no touchpad vale como clique"
 msgstr "輕觸觸控板即視為點選"
 
+msgid "uma borda na cor de destaque em volta dela"
+msgstr "周圍加上強調色邊框"
+
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "用法：%s {on|off|toggle|status|reset|start}"
 
@@ -4985,6 +5035,9 @@ msgstr "☀️ Breeze 淺色"
 
 msgid "☀️ Claro"
 msgstr "☀️ 淺色"
+
+msgid "⚙️ Configurações do COSMIC"
+msgstr "⚙️ COSMIC 設定"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 設定"

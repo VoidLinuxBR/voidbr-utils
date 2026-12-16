@@ -326,6 +326,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no COSMIC:\n"
+"aparência, painel e dock, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e região."
+msgstr ""
+"VoidBR settings for COSMIC:\n"
+"appearance, panel and dock, windows,\n"
+"wallpaper, keyboard, workspaces,\n"
+"language and region."
+
+msgid ""
+"Ajustes do VoidBR no COSMIC:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -565,6 +576,9 @@ msgstr "Appearance, windows, panel, wallpaper, workspaces, keyboard and mouse"
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "Appearance, panel and dock, windows, language and region"
 
+msgid "Aparência, painel e dock, janelas, papel de parede, teclado, áreas de trabalho, idioma e região"
+msgstr "Appearance, panel and dock, windows, wallpaper, keyboard, workspaces, language and region"
+
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "Appearance, panel, windows, language and login screen"
 
@@ -634,6 +648,9 @@ msgstr "Files (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR default files moved to %s"
 
+msgid "Arrumação"
+msgstr "Arrangement"
+
 msgid "Arrumação (rivertile)"
 msgstr "Layout (rivertile)"
 
@@ -642,6 +659,9 @@ msgstr "Window arrangement (side by side, scrolling, grid…): Super+L or click 
 
 msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
 msgstr "Border colors follow the VoidBR color theme, the same as the bar, the terminal and the notifications (Super+Shift+T)."
+
+msgid "As mesmas em todos os monitores"
+msgstr "The same on all monitors"
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "The lxsession, lxpanel, Openbox and pcmanfm folders are removed, and LXDE uses the system's factory ones (/etc/xdg). Takes effect at the next login. To go back, use the VoidBR default button or run voidbr-lxde-tweaks --padrao-voidbr in the terminal. The current files are kept in ~/.voidbr-skel-backup-<date>."
@@ -1129,6 +1149,9 @@ msgstr "With title bar"
 msgid "Com barra de título mostra o nome da janela em cima dela."
 msgstr "With a title bar, the window name shows above it."
 
+msgid "Com mais de um monitor"
+msgstr "With more than one monitor"
+
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "How the image fills the screen when the size doesn't match."
 
@@ -1285,6 +1308,9 @@ msgstr "Disable while typing"
 msgid "Desligar o computador"
 msgstr "Shut down"
 
+msgid "Destacar a janela em foco"
+msgstr "Highlight the focused window"
+
 msgid "Detectando dispositivos..."
 msgstr "Detecting devices..."
 
@@ -1414,6 +1440,12 @@ msgstr "Tabbed"
 
 msgid "Em cima"
 msgstr "Top"
+
+msgid "Em coluna (passa para cima e para baixo)"
+msgstr "In a column (move up and down)"
+
+msgid "Em linha (passa para os lados)"
+msgstr "In a row (move sideways)"
 
 msgid "Em uso agora: <b>%s</b>"
 msgstr "In use now: <b>%s</b>"
@@ -2665,6 +2697,9 @@ msgstr "No images in %s"
 msgid "Neutro"
 msgstr "Neutral"
 
+msgid "No COSMIC as áreas aparecem sozinhas: sempre sobra uma vazia no fim. Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "In COSMIC, workspaces appear by themselves: there is always an empty one at the end. Super+1…9 goes to the workspace; Super+Shift+1…9 takes the window along."
+
 msgid "No fim da pilha"
 msgstr "At the bottom of the stack"
 
@@ -3301,6 +3336,9 @@ msgstr "Password"
 msgid "Senha incorreta. Tente novamente."
 msgstr "Incorrect password. Try again."
 
+msgid "Separadas em cada monitor"
+msgstr "Separate on each monitor"
+
 msgid "Separados por vírgula, na ordem. O que faltar fica só com o número. Ex.: Web, Código, Chat"
 msgstr "Comma-separated, in order. Any missing ones keep just the number. E.g.: Web, Code, Chat"
 
@@ -3713,6 +3751,9 @@ msgstr ""
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Usage: %s river|layout|papel|inatividade|barra|tudo|args"
+
+msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
+msgstr "Usage: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao]"
 
 msgid "Uso: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
 msgstr "Usage: voidbr-cosmic-tweaks [--aba aparencia|painel|janelas|regiao]"
@@ -4208,6 +4249,9 @@ msgstr "off: back to the GNOME folders (System and Utilities)"
 msgid "destaque colorido, fundo neutro"
 msgstr "colorful accents, neutral background"
 
+msgid "destaque da janela em foco"
+msgstr "focused window highlight"
+
 msgid "dezembro"
 msgstr "December"
 
@@ -4324,6 +4368,9 @@ msgstr "distro tools (chili-*, voidbr-* apps)"
 
 msgid "fevereiro"
 msgstr "February"
+
+msgid "foco segue o mouse"
+msgstr "focus follows the mouse"
 
 msgid "fonte mono"
 msgstr "monospace font"
@@ -4773,6 +4820,9 @@ msgstr "touchpad"
 msgid "um toque leve no touchpad vale como clique"
 msgstr "a light tap on the touchpad counts as a click"
 
+msgid "uma borda na cor de destaque em volta dela"
+msgstr "a border in the accent color around it"
+
 msgid "uso: %s {on|off|toggle|status|reset|start}"
 msgstr "usage: %s {on|off|toggle|status|reset|start}"
 
@@ -4985,6 +5035,9 @@ msgstr "☀️ Breeze Light"
 
 msgid "☀️ Claro"
 msgstr "☀️ Light"
+
+msgid "⚙️ Configurações do COSMIC"
+msgstr "⚙️ COSMIC Settings"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment settings"
