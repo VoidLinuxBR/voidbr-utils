@@ -49,11 +49,23 @@ msgstr "%s (copiata negli appunti)"
 msgid "%s não encontrado"
 msgstr "%s non trovato"
 
+msgid "%s não encontrado (pacote awesome)."
+msgstr "%s non trovato (pacchetto awesome)."
+
+msgid "%s não encontrado (pacote bspwm)."
+msgstr "%s non trovato (pacchetto bspwm)."
+
+msgid "%s não encontrado (pacote i3)."
+msgstr "%s non trovato (pacchetto i3)."
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s non trovato (pacchetto river)."
 
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s non trovato: usa Predefinito di VoidBR per ricrearlo."
+
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s non esiste (usa il predefinito di VoidBR)."
 
 msgid "%s — não instalada"
 msgstr "%s — non installata"
@@ -75,6 +87,9 @@ msgstr "0 disattiva la sfocatura."
 
 msgid "0 é o normal do libinput."
 msgstr "0 è il valore normale di libinput."
+
+msgid "0 é o normal."
+msgstr "0 è il normale."
 
 msgid "0 é o padrão."
 msgstr "0 è il valore predefinito."
@@ -115,11 +130,23 @@ msgstr ""
 "Ctrl+Shift+T  attiva/disattiva   •   Ctrl+Shift+frecce  cambia disposizione\n"
 "Ctrl+Shift+PagSu/PagGiù  alterna disposizioni   •   Ctrl+Shift+Backspace  ripristina proporzioni"
 
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "La barra di VoidBR è polybar (~/.config/polybar/config.ini)."
+
+msgid "A barra do VoidBR é a polybar; o espaço dela na tela acompanha a posição e a altura."
+msgstr "La barra di VoidBR è polybar; il suo spazio sullo schermo segue posizione e altezza."
+
+msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
+msgstr "L'altezza della barra di i3 (i3bar) dipende dal carattere. Nascondi da sola: compare tenendo premuto il tasto Super."
+
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "La barra scompare e ricompare quando il mouse tocca il bordo."
 
 msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
 msgstr "La barra, lo sfondo e la schermata di accesso sono nelle impostazioni di Noctalia."
+
+msgid "A borda e o espaço valem para as janelas novas; as abertas mudam ao reiniciar o i3 (Super+Shift+R)."
+msgstr "Bordo e spazio valgono per le nuove finestre; quelle aperte cambiano riavviando i3 (Super+Shift+R)."
 
 msgid "A configuração atual fica guardada em %s."
 msgstr "La configurazione attuale viene salvata in %s."
@@ -133,11 +160,17 @@ msgstr ""
 "\n"
 "Per tornare al predefinito in seguito, usa ↩️ Predefinito di VoidBR o 🔵 Predefinito di %s."
 
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "La configurazione di %s torna al predefinito di VoidBR. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "La finestra sotto il mouse riceve la tastiera, senza fare clic."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "Una finestra da sola occupa tutto lo schermo."
+
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "La cartella ~/.fluxbox viene rimossa e Fluxbox crea la configurazione di fabbrica al prossimo accesso: barra di Fluxbox, senza polybar né sfondo di VoidBR. Per tornare, usa il pulsante Predefinito di VoidBR o esegui voidbr-fluxbox-tweaks --padrao-voidbr nel terminale. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
 
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "Lo schermo si blocca anche prima della sospensione e con Super+L."
@@ -163,8 +196,17 @@ msgstr "Apri il gestore di file"
 msgid "Abrir lançador de aplicativos"
 msgstr "Apri il lanciatore di applicazioni"
 
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "Apri il lanciatore di app (rofi)"
+
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "Apri il lanciatore di comandi (rofi run)"
+
 msgid "Abrir na área de trabalho"
 msgstr "Apri sul desktop"
+
+msgid "Abrir navegador"
+msgstr "Apri il browser"
 
 msgid "Abrir o Brave"
 msgstr "Apri Brave"
@@ -180,6 +222,9 @@ msgstr "Apri VoidBR Umbriel Tweaks"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Apri il lanciatore di applicazioni di Noctalia"
+
+msgid "Abrir o menu"
+msgstr "Apri il menu"
 
 msgid "Abrir o menu dos modos de janelas"
 msgstr "Apri il menu delle disposizioni delle finestre"
@@ -343,17 +388,32 @@ msgstr ""
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "Alterna la colonna tra schede e impilamento"
 
+msgid "Alternar a divisão"
+msgstr "Alterna la divisione"
+
 msgid "Alternar a extensão principal da coluna"
 msgstr "Alterna la larghezza principale della colonna"
 
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "Alterna la larghezza principale della colonna (inverso)"
 
+msgid "Alternar decorações da janela"
+msgstr "Alterna le decorazioni della finestra"
+
 msgid "Alternar direção da divisão (dwindle)"
 msgstr "Cambia direzione della divisione (dwindle)"
 
 msgid "Alternar entre as abas"
 msgstr "Passa da una scheda all'altra"
+
+msgid "Alternar entre janelas"
+msgstr "Passa da una finestra all'altra"
+
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "Passa da una finestra all'altra (ordine inverso)"
+
+msgid "Alternar foco: flutuantes / encaixadas"
+msgstr "Alterna il focus: flottanti / affiancate"
 
 msgid "Alternar janela flutuante"
 msgstr "Attiva/disattiva finestra fluttuante"
@@ -415,6 +475,9 @@ msgstr "Animazione all'apertura/chiusura"
 msgid "Animações"
 msgstr "Animazioni"
 
+msgid "Ao aplicar, o Awesome reinicia (as janelas continuam abertas)."
+msgstr "Applicando, Awesome si riavvia (le finestre restano aperte)."
+
 msgid "Ao passar o mouse por cima"
 msgstr "Al passaggio del mouse"
 
@@ -436,11 +499,23 @@ msgstr "Eliminare il backup %s?"
 msgid "Apagar o perfil %s?"
 msgstr "Eliminare il profilo %s?"
 
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "Compare quando il mouse tocca il bordo dello schermo."
+
 msgid "Aparência"
 msgstr "Aspetto"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "Aspetto (GTK, icone, cursore)"
+
+msgid "Aparência, janelas, barra, papel de parede, teclado e mouse"
+msgstr "Aspetto, finestre, barra, sfondo, tastiera e mouse"
+
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "Aspetto, finestre, barra, sfondo, aree di lavoro, tastiera e mouse"
+
+msgid "Aparência, janelas, painel, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "Aspetto, finestre, pannello, sfondo, aree di lavoro, tastiera e mouse"
 
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "Aspetto, pannello e dock, finestre, lingua e regione"
@@ -463,8 +538,14 @@ msgstr "Applica con setxkbmap"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "Applica alla sessione grafica la tastiera salvata in /etc/rc.conf"
 
+msgid "Aplica o papel de parede e o teclado dos VoidBR Tweaks na sessão X11."
+msgstr "Applica lo sfondo e la tastiera di VoidBR Tweaks nella sessione X11."
+
 msgid "Aplicado: "
 msgstr "Applicato: "
+
+msgid "Aplicado: %s."
+msgstr "Applicato: %s."
 
 msgid "Aplicando configurações do kernel..."
 msgstr "Applicazione delle impostazioni del kernel..."
@@ -477,6 +558,9 @@ msgstr "Applicazioni"
 
 msgid "App: %s"
 msgstr "Applicazione: %s"
+
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "Le app già aperte potrebbero dover essere riaperte."
 
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "Le app che seguono il sistema (Firefox…) si aprono in scuro."
@@ -505,6 +589,9 @@ msgstr "File predefiniti di VoidBR spostati in %s"
 msgid "Arrumação (rivertile)"
 msgstr "Disposizione (rivertile)"
 
+msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Le cartelle di lxsession, lxpanel, Openbox e pcmanfm vengono rimosse e LXDE usa quelle di fabbrica del sistema (/etc/xdg). Vale al prossimo accesso. Per tornare, usa il pulsante Predefinito di VoidBR o esegui voidbr-lxde-tweaks --padrao-voidbr nel terminale. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
+
 msgid "Atalhos"
 msgstr "Scorciatoie"
 
@@ -525,6 +612,9 @@ msgstr "Scorciatoie di River"
 
 msgid "Atalhos do Umbriel"
 msgstr "Scorciatoie di Umbriel"
+
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "Scorciatoie di VoidBR Fluxbox"
 
 msgid "Atalhos do VoidBR Hyprland"
 msgstr "Scorciatoie di VoidBR Hyprland"
@@ -625,6 +715,9 @@ msgstr "Automatico: usa picom quando c'è accelerazione 3D (macchina reale o VM 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "Breve avviso al centro dello schermo con l'area attuale."
 
+msgid "Azul Nord (VoidBR bspwm)"
+msgstr "Blu Nord (VoidBR bspwm)"
+
 msgid "Azul Tokyo Night"
 msgstr "Blu Tokyo Night"
 
@@ -642,6 +735,9 @@ msgstr "Area di notifica"
 
 msgid "Bandeja do sistema"
 msgstr "Area di notifica"
+
+msgid "Barra"
+msgstr "Barra"
 
 msgid "Barra (Dash to Panel)"
 msgstr "Barra (Dash to Panel)"
@@ -733,6 +829,9 @@ msgstr "Bordo"
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "Bordo della finestra attiva e tag corrente nella barra."
 
+msgid "Borda da janela em foco."
+msgstr "Bordo della finestra attiva."
+
 msgid "Bordas"
 msgstr "Bordi"
 
@@ -783,6 +882,9 @@ msgstr "Pulsante minimizza"
 
 msgid "Botões"
 msgstr "Pulsanti"
+
+msgid "Botões da barra de título"
+msgstr "Pulsanti della barra del titolo"
 
 msgid "Botões da janela"
 msgstr "Pulsanti della finestra"
@@ -1165,6 +1267,12 @@ msgstr "Distribuzione bilanciata"
 msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
 msgstr "Distanza tra la finestra e il bordo dello schermo quando si aggancia o si sposta con la tastiera."
 
+msgid "Dividir na horizontal"
+msgstr "Dividi in orizzontale"
+
+msgid "Dividir na vertical"
+msgstr "Dividi in verticale"
+
 msgid "Divisão Vertical"
 msgstr "Divisione verticale"
 
@@ -1235,8 +1343,26 @@ msgstr "Impilato"
 msgid "Encaixar a janela nas bordas"
 msgstr "Aggancia la finestra ai bordi"
 
+msgid "Encaixar na metade direita"
+msgstr "Aggancia alla metà destra"
+
+msgid "Encaixar na metade esquerda"
+msgstr "Aggancia alla metà sinistra"
+
+msgid "Encaixar na metade inferior"
+msgstr "Aggancia alla metà inferiore"
+
+msgid "Encaixar na metade superior"
+msgstr "Aggancia alla metà superiore"
+
+msgid "Encaixe de Janelas"
+msgstr "Aggancio delle finestre"
+
 msgid "Encerrar a sessão"
 msgstr "Esci dalla sessione"
+
+msgid "Encerrar processo em foco (xkill)"
+msgstr "Termina il processo attivo (xkill)"
 
 msgid "Encerrar sessão"
 msgstr "Esci dalla sessione"
@@ -1246,6 +1372,9 @@ msgstr "Termina la sessione di Hyprland"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Termina la sessione di Sway"
+
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "Arrotola/srotola la finestra (shade)"
 
 msgid "Entrar"
 msgstr "Accedi"
@@ -1496,11 +1625,26 @@ msgstr "Attiva la finestra successiva"
 msgid "Focar a próxima janela da área temporária"
 msgstr "Attiva la finestra successiva dell'area temporanea"
 
+msgid "Focar o contêiner pai"
+msgstr "Metti a fuoco il contenitore padre"
+
 msgid "Foco"
 msgstr "Focus"
 
+msgid "Foco abaixo"
+msgstr "Focus in basso"
+
+msgid "Foco acima"
+msgstr "Focus in alto"
+
 msgid "Foco segue o mouse"
 msgstr "Il focus segue il mouse"
+
+msgid "Foco à direita"
+msgstr "Focus a destra"
+
+msgid "Foco à esquerda"
+msgstr "Focus a sinistra"
 
 msgid "Fonte"
 msgstr "Carattere"
@@ -1517,6 +1661,9 @@ msgstr "Carattere del titolo"
 msgid "Fonte do título e dos menus"
 msgstr "Carattere del titolo e dei menu"
 
+msgid "Fonte dos apps"
+msgstr "Carattere delle app"
+
 msgid "Fonte monoespaçada"
 msgstr "Carattere a spaziatura fissa"
 
@@ -1525,6 +1672,9 @@ msgstr "Caratteri e finestre"
 
 msgid "Forge: mosaico ligado"
 msgstr "Forge: affiancamento attivo"
+
+msgid "Forçar o fechamento"
+msgstr "Forza la chiusura"
 
 msgid "Fundo"
 msgstr "Sfondo"
@@ -1586,6 +1736,9 @@ msgstr "Scrive le righe XKB_DEFAULT_ nell'environment di labwc e ricarica se è 
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "Scrive il fuso in /etc/rc.conf e /etc/localtime (richiede root). Es.: America/Porto_Velho, porto_velho"
+
+msgid "Grava o mouse e o touchpad do X11 para todos os usuários."
+msgstr "Salva il mouse e il touchpad di X11 per tutti gli utenti."
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "Salva la tastiera di COSMIC (solo quando cambia /etc/rc.conf)"
@@ -1764,6 +1917,9 @@ msgstr "Vai al tag (area di lavoro)"
 msgid "Ir para a tag 1 a 9"
 msgstr "Vai al tag da 1 a 9"
 
+msgid "Ir para a área %s"
+msgstr "Vai all'area %s"
+
 msgid "Ir para a área de trabalho"
 msgstr "Vai all'area di lavoro"
 
@@ -1863,6 +2019,9 @@ msgstr "Layout delle nuove aree"
 msgid "Layout em abas"
 msgstr "Layout a schede"
 
+msgid "Layout em pilha"
+msgstr "Layout a pila"
+
 msgid "Layout empilhado"
 msgstr "Layout impilato"
 
@@ -1932,8 +2091,14 @@ msgstr "Manda la finestra al tag"
 msgid "Mandar a janela para a tag 1 a 9"
 msgstr "Manda la finestra al tag da 1 a 9"
 
+msgid "Mandar a janela para a área %s"
+msgstr "Manda la finestra all'area %s"
+
 msgid "Mandar a janela para a área de trabalho"
 msgstr "Manda la finestra all'area di lavoro"
+
+msgid "Mandar para a área"
+msgstr "Manda all'area"
 
 msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Mango, barra, tema e scorciatoie tornano al predefinito di VoidBR (i file di /etc/skel) e la modalità di configurazione torna VoidBR. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
@@ -1951,8 +2116,14 @@ msgstr ""
 "Mantenere queste impostazioni?\n"
 "Ripristino delle precedenti tra %s s..."
 
+msgid "Matar janela em foco (kill)"
+msgstr "Uccidi la finestra attiva (kill)"
+
 msgid "Maximizado"
 msgstr "Massimizzato"
+
+msgid "Maximizar"
+msgstr "Ingrandisci"
 
 msgid "Maximizar / encaixar"
 msgstr "Massimizza / aggancia"
@@ -1965,6 +2136,9 @@ msgstr "Massimizza / ripristina la finestra"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "Massimizza la finestra fino ai bordi"
+
+msgid "Maximizar janela"
+msgstr "Ingrandisci la finestra"
 
 msgid "Maximizar/Restaurar janela"
 msgstr "Massimizza/Ripristina finestra"
@@ -1981,11 +2155,17 @@ msgstr "Menu Whisker"
 msgid "Menu da janela"
 msgstr "Menu della finestra"
 
+msgid "Menu das áreas de trabalho"
+msgstr "Menu delle aree di lavoro"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "Menu delle applicazioni (Super+Spazio)"
 
 msgid "Menu de aplicativos (rofi)"
 msgstr "Menu delle applicazioni (rofi)"
+
+msgid "Menu de aplicativos (root menu)"
+msgstr "Menu delle app (root menu)"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "Menu di screenshot e registrazione; durante la registrazione: ferma e salva"
@@ -1993,8 +2173,17 @@ msgstr "Menu di screenshot e registrazione; durante la registrazione: ferma e sa
 msgid "Menu de desligar"
 msgstr "Menu di spegnimento"
 
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "Menu di alimentazione (spegni/riavvia/esci)"
+
 msgid "Menu de energia (sair, desligar…)"
 msgstr "Menu alimentazione (esci, spegni…)"
+
+msgid "Menu de janelas/workspace"
+msgstr "Menu finestre/area di lavoro"
+
+msgid "Menu do Fluxbox"
+msgstr "Menu di Fluxbox"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "Menu di VoidBR (come il clic destro)"
@@ -2058,6 +2247,9 @@ msgstr "Disposizione delle finestre %s"
 
 msgid "Modo de janelas: %s"
 msgstr "Disposizione delle finestre: %s"
+
+msgid "Modo de redimensionar"
+msgstr "Modalità ridimensionamento"
 
 msgid "Modo escuro"
 msgstr "Modalità scura"
@@ -2176,6 +2368,9 @@ msgstr "Mostra o nascondi questa guida alle scorciatoie"
 msgid "Mostrar senha"
 msgstr "Mostra password"
 
+msgid "Mostrar/esconder a moldura"
+msgstr "Mostra/nascondi la cornice"
+
 msgid "Mouse"
 msgstr "Mouse"
 
@@ -2274,6 +2469,18 @@ msgstr "Sposta il focus in alto"
 
 msgid "Mover o foco para outro monitor"
 msgstr "Sposta il focus su un altro monitor"
+
+msgid "Mover para baixo"
+msgstr "Sposta in basso"
+
+msgid "Mover para cima"
+msgstr "Sposta in alto"
+
+msgid "Mover à direita"
+msgstr "Sposta a destra"
+
+msgid "Mover à esquerda"
+msgstr "Sposta a sinistra"
 
 msgid "Mudo"
 msgstr "Muto"
@@ -2410,11 +2617,23 @@ msgstr "Luminosità"
 msgid "Número e nome (1:Web)"
 msgstr "Numero e nome (1:Web)"
 
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s torna alla configurazione di fabbrica, senza nulla di VoidBR. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
+
+msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
+msgstr "LXDE applica tema, icone, cursore e carattere al prossimo accesso (esci e rientra)."
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "Il pulsante VoidBR, le aree di lavoro, il pulsante di questa app e quello di spegnimento restano sempre nella barra."
 
 msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
 msgstr "Il pulsante ☕ (mantieni attivo) della barra li sospende entrambi finché è acceso."
+
+msgid "O bspwmrc e o sxhkdrc viram os de exemplo do pacote bspwm (Super+Enter abre o terminal), sem polybar e sem papel de parede do VoidBR. Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-bspwm-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "bspwmrc e sxhkdrc diventano quelli d'esempio del pacchetto bspwm (Super+Invio apre il terminale), senza polybar né sfondo di VoidBR. Vale al prossimo accesso. Per tornare, usa il pulsante Predefinito di VoidBR o esegui voidbr-bspwm-tweaks --padrao-voidbr nel terminale. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
+
+msgid "O config vira o de fábrica do pacote i3 (/etc/i3/config): Alt como tecla principal, i3bar simples, sem papel de parede do VoidBR. Vale na hora (o i3 recarrega). Para voltar, use o botão Padrão VoidBR ou rode voidbr-i3-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "La configurazione diventa quella di fabbrica del pacchetto i3 (/etc/i3/config): Alt come tasto principale, i3bar semplice, senza sfondo di VoidBR. Vale subito (i3 si ricarica). Per tornare, usa il pulsante Predefinito di VoidBR o esegui voidbr-i3-tweaks --padrao-voidbr nel terminale. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
 
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Il config torna a quello originale di Sway: scorciatoie, finestre e la swaybar di Sway, senza quelli di VoidBR. Tastiera, touchpad, cursore e sfondo restano."
@@ -2445,6 +2664,9 @@ msgstr "Il profilo salvato prima con questo nome viene sostituito dalla configur
 
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "L'intero profilo torna al predefinito (barra, moduli, scorciatoie, tema, colori e sfondo). Il profilo attuale viene conservato e può essere scelto di nuovo in Impostazioni → Profili. Enlightenment si riavvia; le finestre restano aperte."
+
+msgid "O rc.lua vira o de fábrica do pacote awesome (/etc/xdg/awesome/rc.lua), sem o tema e o papel de parede do VoidBR. Vale na hora (o Awesome reinicia). Para voltar, use o botão Padrão VoidBR ou rode voidbr-awesome-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "rc.lua diventa quello di fabbrica del pacchetto awesome (/etc/xdg/awesome/rc.lua), senza tema e sfondo di VoidBR. Vale subito (Awesome si riavvia). Per tornare, usa il pulsante Predefinito di VoidBR o esegui voidbr-awesome-tweaks --padrao-voidbr nel terminale. I file attuali vengono conservati in ~/.voidbr-skel-backup-<data>."
 
 msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
 msgstr "Il rc.xml torna a quello originale di labwc: scorciatoie, tema e menu di labwc, senza quelli di VoidBR. Tastiera, barra e sfondo restano."
@@ -2560,6 +2782,9 @@ msgstr "Per cambiare le scorciatoie: menu ☰ → Impostazioni di Enlightenment 
 msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
 msgstr "Per cambiare le scorciatoie: menu ☰ → Modifica l'init di River. Valgono dal prossimo accesso."
 
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "Per cambiare le scorciatoie: menu ☰ → %s."
+
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "Per cambiare la tastiera del sistema usa: sudo voidbr-keyboard <KEYMAP>"
 
@@ -2656,6 +2881,9 @@ msgstr "Traccia successiva"
 msgid "Próxima janela"
 msgstr "Finestra successiva"
 
+msgid "Próxima área de trabalho"
+msgstr "Area di lavoro successiva"
+
 msgid "Puxar a janela da direita para esta coluna"
 msgstr "Porta la finestra di destra in questa colonna"
 
@@ -2686,8 +2914,20 @@ msgstr "Ricarica la configurazione"
 msgid "Recarregar configuração"
 msgstr "Ricarica la configurazione"
 
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Ricarica la configurazione di Fluxbox"
+
 msgid "Recarregar configuração do Sway"
 msgstr "Ricarica la configurazione di Sway"
+
+msgid "Recarregar o Fluxbox"
+msgstr "Ricarica Fluxbox"
+
+msgid "Recarregar o Openbox"
+msgstr "Ricarica Openbox"
+
+msgid "Recarregar o config"
+msgstr "Ricarica la configurazione"
 
 msgid "Recurso do GNOME ainda experimental. Depois de ligar e Aplicar, as escalas novas entram na lista (se não entrarem, saia e entre de novo). Apps antigos (X11) podem ficar um pouco borrados."
 msgstr "Funzione di GNOME ancora sperimentale. Dopo averla attivata e premuto Applica, le nuove scale entrano nell'elenco (altrimenti esci dalla sessione e rientra). Le app vecchie (X11) possono risultare un po' sfocate."
@@ -2716,11 +2956,17 @@ msgstr "Ridimensiona la finestra"
 msgid "Reiniciar"
 msgstr "Riavvia"
 
+msgid "Reiniciar o Fluxbox"
+msgstr "Riavvia Fluxbox"
+
 msgid "Reiniciar o Sway"
 msgstr "Riavvia Sway"
 
 msgid "Reiniciar o computador"
 msgstr "Riavvia"
+
+msgid "Reiniciar o i3"
+msgstr "Riavvia i3"
 
 msgid "Relógio e calendário"
 msgstr "Orologio e calendario"
@@ -2817,6 +3063,9 @@ msgstr "Esci / riavvia / spegni"
 
 msgid "Sair agora"
 msgstr "Esci ora"
+
+msgid "Sair do Fluxbox"
+msgstr "Esci da Fluxbox"
 
 msgid "Sair do River"
 msgstr "Esci da River"
@@ -2962,6 +3211,9 @@ msgstr "Ombra delle finestre"
 msgid "Sombras"
 msgstr "Ombre"
 
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "Sceglie a caso una delle immagini di VoidBR; inizia da quella scelta sopra."
+
 msgid "Substituir"
 msgstr "Sostituisci"
 
@@ -3098,6 +3350,9 @@ msgstr "Schermo o area"
 msgid "Tela sempre ligada"
 msgstr "Schermo sempre acceso"
 
+msgid "Telas virtuais para separar as janelas."
+msgstr "Schermi virtuali per separare le finestre."
+
 msgid "Tema"
 msgstr "Tema"
 
@@ -3112,6 +3367,9 @@ msgstr "Tema applicato: %s. I nuovi terminali e le nuove app GTK si apriranno co
 
 msgid "Tema da tela de login"
 msgstr "Tema della schermata di accesso"
+
+msgid "Tema das bordas e títulos"
+msgstr "Tema di bordi e titoli"
 
 msgid "Tema das janelas"
 msgstr "Tema delle finestre"
@@ -3166,6 +3424,12 @@ msgstr "Togli la finestra dalla scheda, verso sinistra"
 
 msgid "Tocar para clicar"
 msgstr "Tocca per fare clic"
+
+msgid "Todas as configurações do Cinnamon (dconf /org/cinnamon/) voltam aos valores de fábrica, na hora: tema, painel, applets e papel de parede. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "Tutte le impostazioni di Cinnamon (dconf /org/cinnamon/) tornano ai valori di fabbrica, subito: tema, pannello, applet e sfondo. Per tornare, usa il pulsante Predefinito di VoidBR. Le impostazioni attuali vengono conservate in ~/.voidbr-skel-backup-<data>."
+
+msgid "Todas as configurações do MATE (dconf /org/mate/) voltam aos valores de fábrica, na hora: tema, painéis, papel de parede e atalhos. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "Tutte le impostazioni di MATE (dconf /org/mate/) tornano ai valori di fabbrica, subito: tema, pannelli, sfondo e scorciatoie. Per tornare, usa il pulsante Predefinito di VoidBR. Le impostazioni attuali vengono conservate in ~/.voidbr-skel-backup-<data>."
 
 msgid "Todos"
 msgstr "Tutte"
@@ -3224,6 +3488,12 @@ msgstr "Cambia lo sfondo"
 msgid "Trocar o papel de parede sozinho"
 msgstr "Cambia lo sfondo automaticamente"
 
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "Cambia da solo (ogni minuto)"
+
+msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
+msgstr "Cambia da solo (presentazione di immagini di Cinnamon)"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "Cambiare anche la tastiera da %s a %s (predefinita della lingua)? [s/N]"
 
@@ -3259,6 +3529,13 @@ msgstr "Usa una mia immagine come sfondo"
 
 msgid "Uso:"
 msgstr "Uso:"
+
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
@@ -3354,6 +3631,12 @@ msgstr "Disattivato di fabbrica. Attivandolo qui vale subito e ai prossimi acces
 msgid "Verde"
 msgstr "Verde"
 
+msgid "Verde Void (VoidBR Awesome)"
+msgstr "Verde Void (VoidBR Awesome)"
+
+msgid "Verde-musgo (VoidBR i3)"
+msgstr "Verde muschio (VoidBR i3)"
+
 msgid "Verificando sistemas de arquivos..."
 msgstr "Controllo dei filesystem..."
 
@@ -3371,6 +3654,9 @@ msgstr "Aspetto delle app GTK (Firefox, Gparted, questa app…), applicato da E.
 
 msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
 msgstr "Aspetto delle app GTK (Firefox, Thunar, questa app…) e della schermata di blocco."
+
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "Aspetto delle app GTK (Firefox, gestore file, questa app…)."
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "Aspetto delle app GTK (Thunar, Firefox, questa app…). Vale anche per le app X11 tramite xsettingsd e compare in nwg-look."
@@ -3405,11 +3691,32 @@ msgstr "VoidBR: titolo della finestra"
 msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
 msgstr "Riporta la configurazione di Mango, della barra e del tema al predefinito di VoidBR (con backup)."
 
+msgid "Volta ao Awesome original: o rc.lua de fábrica do pacote, sem nada do VoidBR."
+msgstr "Torna ad Awesome originale: l'rc.lua di fabbrica del pacchetto, senza nulla di VoidBR."
+
+msgid "Volta ao Cinnamon original: os valores de fábrica do Cinnamon, sem nada do VoidBR."
+msgstr "Torna a Cinnamon originale: i valori di fabbrica di Cinnamon, senza nulla di VoidBR."
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "Torna all'Enlightenment originale: barra, tema e colori di E, senza nulla di VoidBR."
 
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "Torna a Fluxbox originale: la configurazione di fabbrica, con la barra di Fluxbox, senza polybar né nulla di VoidBR."
+
+msgid "Volta ao LXDE original: painel, Openbox e papel de parede de fábrica, sem nada do VoidBR."
+msgstr "Torna a LXDE originale: pannello, Openbox e sfondo di fabbrica, senza nulla di VoidBR."
+
+msgid "Volta ao MATE original: os valores de fábrica do MATE, sem nada do VoidBR."
+msgstr "Torna a MATE originale: i valori di fabbrica di MATE, senza nulla di VoidBR."
+
 msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
 msgstr "Torna al River originale: l'init di esempio del pacchetto river, senza barra, sfondo né niente di VoidBR."
+
+msgid "Volta ao bspwm original: o bspwmrc e o sxhkdrc de exemplo do pacote, sem polybar nem nada do VoidBR."
+msgstr "Torna a bspwm originale: bspwmrc e sxhkdrc d'esempio del pacchetto, senza polybar né nulla di VoidBR."
+
+msgid "Volta ao i3 original: o config de fábrica do pacote i3, sem nada do VoidBR."
+msgstr "Torna a i3 originale: la configurazione di fabbrica del pacchetto i3, senza nulla di VoidBR."
 
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "Torna all'aspetto VoidBR completo: barra e dock a isola, centro di controllo, colori Tokyo Night."
@@ -3419,6 +3726,27 @@ msgstr "Torna all'aspetto completo di VoidBR: barra a isola, scorciatoie, tema e
 
 msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
 msgstr "Torna all'aspetto completo di VoidBR: barra a isola, colori Tokyo Night, scorciatoie e sfondo."
+
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: stile Tokyo Night, polybar, scorciatoie e sfondo."
+
+msgid "Volta ao visual VoidBR completo: polybar, atalhos, cores e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: polybar, scorciatoie, colori e sfondo."
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painel, atalhos e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: tema Tokyo Night, pannello, scorciatoie e sfondo."
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painéis, dock e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: tema Tokyo Night, pannelli, dock e sfondo."
+
+msgid "Volta ao visual VoidBR completo: tema Void, barra, atalhos e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: tema Void, barra, scorciatoie e sfondo."
+
+msgid "Volta ao visual VoidBR completo: tema verde-musgo, i3bar, atalhos e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: tema verde muschio, i3bar, scorciatoie e sfondo."
+
+msgid "Volta ao visual VoidBR completo: tema, painel, applets e papel de parede."
+msgstr "Torna all'aspetto completo di VoidBR: tema, pannello, applet e sfondo."
 
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "Riporta il config a quello originale di Sway (scorciatoie, finestre e la swaybar di Sway, niente di VoidBR). Tastiera, touchpad, cursore e sfondo restano."
@@ -3434,6 +3762,9 @@ msgstr "Ritorno al predefinito di Sway…"
 
 msgid "Voltando ao padrão do labwc…"
 msgstr "Ritorno al predefinito di labwc…"
+
+msgid "Voltar ao %s original?"
+msgstr "Tornare a %s originale?"
 
 msgid "Voltar ao River original?"
 msgstr "Tornare al River originale?"
@@ -3488,6 +3819,27 @@ msgstr "il bordo della finestra in primo piano"
 
 msgid "a mesma de Configurações › Aparência"
 msgstr "la stessa di Impostazioni › Aspetto"
+
+msgid "a opção --rolagem-natural precisa ser on ou off"
+msgstr "l'opzione --rolagem-natural deve essere on o off"
+
+msgid "a opção --toque precisa ser on ou off"
+msgstr "l'opzione --toque deve essere on o off"
+
+msgid "a opção --velocidade precisa ficar entre -1.00 e 1.00"
+msgstr "l'opzione --velocidade deve essere tra -1.00 e 1.00"
+
+msgid "a seção <%s> não está no %s."
+msgstr "la sezione <%s> non è in %s."
+
+msgid "a seção Global não está no %s."
+msgstr "la sezione Global non è in %s."
+
+msgid "a seção [%s] não está no %s."
+msgstr "la sezione [%s] non è in %s."
+
+msgid "a seção [bar/main] não está no %s."
+msgstr "la sezione [bar/main] non è in %s."
 
 msgid "aba %s desligada: %s"
 msgstr "scheda %s disattivata: %s"
@@ -3618,6 +3970,12 @@ msgstr "colori più intensi"
 msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
 msgstr "colori, stile di Plasma e cursore insieme (come in Impostazioni › Tema globale)"
 
+msgid "dconf load falhou"
+msgstr "dconf load non riuscito"
+
+msgid "dconf reset falhou em %s"
+msgstr "dconf reset non riuscito su %s"
+
 msgid "densidade"
 msgstr "densità"
 
@@ -3720,6 +4078,9 @@ msgstr "stile della barra"
 msgid "estilo global"
 msgstr "tema globale"
 
+msgid "execute como root (o Tweaks usa o pkexec)"
+msgstr "eseguire come root (Tweaks usa pkexec)"
+
 msgid "execute como usuário normal, não como root"
 msgstr "esegui come utente normale, non come root"
 
@@ -3741,6 +4102,9 @@ msgstr "manca il NOME"
 msgid "favoritos do VoidBR na barra"
 msgstr "preferiti di VoidBR nella barra"
 
+msgid "feh não encontrado: papel de parede não aplicado"
+msgstr "feh non trovato: sfondo non applicato"
+
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "strumenti della distro (app chili-*, voidbr-*)"
 
@@ -3749,6 +4113,9 @@ msgstr "carattere a spaziatura fissa"
 
 msgid "fonte voltou ao padrão do sistema"
 msgstr "carattere tornato al predefinito di sistema"
+
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings non è riuscito a salvare %s %s"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "cronologia di ciò che è stato copiato (E 0.28)"
@@ -3855,6 +4222,12 @@ msgstr "mostra la data della configurazione salvata (esce con errore se non c'è
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "mostra la modalità attuale (voidbr, padrao o usuario)"
 
+msgid "mouse e touchpad"
+msgstr "mouse e touchpad"
+
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "mouse e touchpad non salvati (password annullata o errore): %s"
+
 msgid "mudo"
 msgstr "muto"
 
@@ -3885,11 +4258,23 @@ msgstr "nome della finestra attiva al centro della barra"
 msgid "nome inválido: %s"
 msgstr "nome non valido: %s"
 
+msgid "não achei o painel do menu do MATE."
+msgstr "non ho trovato il pannello del menu di MATE."
+
+msgid "não consegui ler %s: %s"
+msgstr "impossibile leggere %s: %s"
+
+msgid "não consegui ler o dconf do /etc/skel."
+msgstr "impossibile leggere il dconf di /etc/skel."
+
 msgid "não definido"
 msgstr "non impostato"
 
 msgid "não foi possível concluir"
 msgstr "impossibile completare"
+
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "impossibile salvare il mouse e il touchpad: %s"
 
 msgid "não foi possível restaurar o padrão VoidBR"
 msgstr "impossibile ripristinare il predefinito di VoidBR"
@@ -3915,6 +4300,9 @@ msgstr "Plasma non ha risposto (plasmashell)"
 msgid "o backup %s não existe"
 msgstr "il backup %s non esiste"
 
+msgid "o bloco bar { } não está no %s."
+msgstr "il blocco bar { } non è in %s."
+
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "il contenuto segue il dito, come sul telefono"
 
@@ -3938,6 +4326,9 @@ msgstr "il profilo %s esiste già (usa --substituir)"
 
 msgid "o perfil %s não existe"
 msgstr "il profilo %s non esiste"
+
+msgid "o seu rc.lua não lê o voidbr-tweaks.lua; para ter estas opções, use o botão Padrão VoidBR (o atual fica no backup)."
+msgstr "il tuo rc.lua non legge voidbr-tweaks.lua; per avere queste opzioni, usa il pulsante Predefinito di VoidBR (quello attuale va nel backup)."
 
 msgid "opção inválida: %s"
 msgstr "opzione non valida: %s"
@@ -3977,6 +4368,9 @@ msgstr "profilo \"%s\" non trovato in %s"
 
 msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
 msgstr "profili della tua configurazione (~/.config, senza browser e cache); caricare passa alla modalità usuario"
+
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "pkexec non trovato (pacchetto polkit)."
 
 msgid "player na barra (MPRIS)"
 msgstr "lettore nella barra (MPRIS)"
@@ -4132,6 +4526,9 @@ msgstr "A destra"
 msgid "À direita (Windows/Linux)"
 msgstr "A destra (Windows/Linux)"
 
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "A destra (riduci, ingrandisci, chiudi)"
+
 msgid "À direita, sem o ícone do app"
 msgstr "A destra, senza l'icona dell'app"
 
@@ -4141,11 +4538,17 @@ msgstr "A sinistra"
 msgid "À esquerda (estilo Mac)"
 msgstr "A sinistra (stile Mac)"
 
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "A sinistra (chiudi, riduci, ingrandisci)"
+
 msgid "Área %d de %d"
 msgstr "Area %d di %d"
 
 msgid "Área de Trabalho Especial"
 msgstr "Area di lavoro speciale"
+
+msgid "Área de trabalho anterior"
+msgstr "Area di lavoro precedente"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "Area di lavoro precedente / successiva"
@@ -4222,6 +4625,9 @@ msgstr "— quello attuale —"
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "«Misura le estensioni una alla volta»: a ogni accesso resta attiva una sola estensione. Esci dalla sessione, rientra e fai di nuovo clic finché non compare la tabella; alla fine le tue estensioni tornano da sole."
 
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ %s aperto nell'editor. Vale dopo aver salvato e ricaricato %s."
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Impostazioni di Enlightenment: fai clic sulla scrivania → Impostazioni → Pannello delle impostazioni."
 
@@ -4270,6 +4676,9 @@ msgstr "⌨️ Tastiera e touchpad"
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ Tastiera, mouse e scorciatoie"
 
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ Tastiera, mouse e touchpad"
+
 msgid "⌨️ Touchpad"
 msgstr "⌨️ Touchpad"
 
@@ -4294,6 +4703,9 @@ msgstr "⏳ Conservazione dei file attuali in %s…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ Ripristino della configurazione di VoidBR…"
 
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ Ripristino delle impostazioni originali di %s…"
+
 msgid "☀️ Breeze claro"
 msgstr "☀️ Breeze chiaro"
 
@@ -4305,6 +4717,9 @@ msgstr "⚙️ Impostazioni di Enlightenment"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s non trovato (pacchetto voidbr-utils)."
+
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s non esiste."
 
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>Temi non installati.</b> Installa il pacchetto <b>voidbr-mac-themes</b> per usare l'aspetto Mac."
@@ -4441,6 +4856,9 @@ msgstr "✔ Profilo attuale: %s"
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ Profilo attuale: %s — Enlightenment non è in esecuzione: le modifiche valgono dal prossimo accesso."
 
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ Pronto — %s non è in esecuzione: le modifiche valgono al prossimo accesso."
+
 msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
 msgstr "✔ Fatto — River non è in esecuzione: le modifiche valgono dal prossimo accesso."
 
@@ -4573,8 +4991,32 @@ msgstr "📊 Pannello e dock"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 Copia del profilo predefinito…"
 
+msgid "📝 Editar o bspwmrc"
+msgstr "📝 Modifica bspwmrc"
+
+msgid "📝 Editar o config do i3"
+msgstr "📝 Modifica la configurazione di i3"
+
 msgid "📝 Editar o init do River"
 msgstr "📝 Modifica l'init di River"
+
+msgid "📝 Editar o painel (lxpanel)"
+msgstr "📝 Modifica il pannello (lxpanel)"
+
+msgid "📝 Editar o rc.lua (atalhos e o resto)"
+msgstr "📝 Modifica rc.lua (scorciatoie e il resto)"
+
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 Modifica startup (~/.fluxbox/startup)"
+
+msgid "📝 Editar os atalhos (lxde-rc.xml do Openbox)"
+msgstr "📝 Modifica le scorciatoie (lxde-rc.xml di Openbox)"
+
+msgid "📝 Editar os atalhos (sxhkdrc)"
+msgstr "📝 Modifica le scorciatoie (sxhkdrc)"
+
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 Modifica le scorciatoie (~/.fluxbox/keys)"
 
 msgid "🔄 Atualizar"
 msgstr "🔄 Aggiorna"
@@ -4597,6 +5039,9 @@ msgstr "🔐 Schermata di accesso"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 Schermata di accesso: in attesa della password di amministratore…"
 
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 Vale per tutti gli utenti: chiede la password di amministratore. Cambia subito e resta salvato per i prossimi accessi."
+
 msgid "🔒 Esta aba grava em /etc: ao aplicar, o sistema pede a sua senha."
 msgstr "🔒 Questa scheda scrive in /etc: quando applichi, il sistema chiede la tua password."
 
@@ -4614,6 +5059,9 @@ msgstr "🔴 Rosso"
 
 msgid "🔵 Azul"
 msgstr "🔵 Blu"
+
+msgid "🔵 Padrão %s"
+msgstr "🔵 Predefinito %s"
 
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 Predefinito (blu Mac)"

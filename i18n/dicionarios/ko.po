@@ -49,11 +49,23 @@ msgstr "%s (클립보드에 복사됨)"
 msgid "%s não encontrado"
 msgstr "%s을(를) 찾을 수 없습니다"
 
+msgid "%s não encontrado (pacote awesome)."
+msgstr "%s을(를) 찾을 수 없음 (awesome 패키지)."
+
+msgid "%s não encontrado (pacote bspwm)."
+msgstr "%s을(를) 찾을 수 없음 (bspwm 패키지)."
+
+msgid "%s não encontrado (pacote i3)."
+msgstr "%s을(를) 찾을 수 없음 (i3 패키지)."
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s을(를) 찾을 수 없습니다 (river 패키지)."
 
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s을(를) 찾을 수 없습니다. VoidBR 기본값으로 다시 만드세요."
+
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s이(가) 없습니다 (VoidBR 기본값을 사용하세요)."
 
 msgid "%s — não instalada"
 msgstr "%s — 설치되지 않음"
@@ -75,6 +87,9 @@ msgstr "0이면 흐림 효과를 끕니다."
 
 msgid "0 é o normal do libinput."
 msgstr "0이 libinput 기본값입니다."
+
+msgid "0 é o normal."
+msgstr "0이 기본입니다."
 
 msgid "0 é o padrão."
 msgstr "0이 기본값입니다."
@@ -115,11 +130,23 @@ msgstr ""
 "Ctrl+Shift+T  켜기/끄기   •   Ctrl+Shift+화살표  배치 변경\n"
 "Ctrl+Shift+PgUp/PgDn  배치 전환   •   Ctrl+Shift+BackSpace  비율 초기화"
 
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "VoidBR 바는 polybar입니다 (~/.config/polybar/config.ini)."
+
+msgid "A barra do VoidBR é a polybar; o espaço dela na tela acompanha a posição e a altura."
+msgstr "VoidBR 바는 polybar입니다. 화면의 바 공간은 위치와 높이를 따릅니다."
+
+msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
+msgstr "i3 바(i3bar)의 높이는 글꼴로 정해집니다. 자동 숨기기: Super 키를 누르고 있으면 나타납니다."
+
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "마우스가 가장자리에 닿으면 바가 나타났다가 다시 숨습니다."
 
 msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
 msgstr "바, 배경 화면, 로그인 화면은 Noctalia 설정에 있습니다."
+
+msgid "A borda e o espaço valem para as janelas novas; as abertas mudam ao reiniciar o i3 (Super+Shift+R)."
+msgstr "테두리와 간격은 새 창에 적용됩니다. 열린 창은 i3를 다시 시작하면(Super+Shift+R) 바뀝니다."
 
 msgid "A configuração atual fica guardada em %s."
 msgstr "현재 설정은 %s에 보관됩니다."
@@ -133,11 +160,17 @@ msgstr ""
 "\n"
 "나중에 기본값으로 돌아가려면 ↩️ VoidBR 기본값 또는 🔵 %s 기본값을 사용하세요."
 
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s 설정이 VoidBR 기본값으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "클릭하지 않아도 마우스 아래 창이 키보드 입력을 받습니다."
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "창이 하나면 화면 전체를 씁니다."
+
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "~/.fluxbox 폴더가 빠지고, 다음 로그인 때 Fluxbox가 출고 설정을 만듭니다: Fluxbox 자체 바, polybar와 VoidBR 배경 화면 없음. 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-fluxbox-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "일시 중지하기 전과 Super+L을 누를 때도 화면이 잠깁니다."
@@ -163,8 +196,17 @@ msgstr "파일 관리자 열기"
 msgid "Abrir lançador de aplicativos"
 msgstr "앱 실행기 열기"
 
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "앱 실행기 열기 (rofi)"
+
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "명령 실행기 열기 (rofi run)"
+
 msgid "Abrir na área de trabalho"
 msgstr "바탕 화면으로 시작"
+
+msgid "Abrir navegador"
+msgstr "브라우저 열기"
 
 msgid "Abrir o Brave"
 msgstr "Brave 열기"
@@ -180,6 +222,9 @@ msgstr "VoidBR Umbriel Tweaks 열기"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Noctalia 앱 실행기 열기"
+
+msgid "Abrir o menu"
+msgstr "메뉴 열기"
 
 msgid "Abrir o menu dos modos de janelas"
 msgstr "창 배치 메뉴 열기"
@@ -343,17 +388,32 @@ msgstr ""
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "열을 탭과 쌓기 사이에서 전환"
 
+msgid "Alternar a divisão"
+msgstr "분할 전환"
+
 msgid "Alternar a extensão principal da coluna"
 msgstr "열의 기본 너비 전환"
 
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "열의 기본 너비 전환 (역방향)"
 
+msgid "Alternar decorações da janela"
+msgstr "창 장식 전환"
+
 msgid "Alternar direção da divisão (dwindle)"
 msgstr "분할 방향 전환 (dwindle)"
 
 msgid "Alternar entre as abas"
 msgstr "탭 간 전환"
+
+msgid "Alternar entre janelas"
+msgstr "창 전환"
+
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "창 전환 (역순)"
+
+msgid "Alternar foco: flutuantes / encaixadas"
+msgstr "포커스 전환: 떠 있는 창 / 타일 창"
 
 msgid "Alternar janela flutuante"
 msgstr "창 띄우기 전환"
@@ -415,6 +475,9 @@ msgstr "열기/닫기 애니메이션"
 msgid "Animações"
 msgstr "애니메이션"
 
+msgid "Ao aplicar, o Awesome reinicia (as janelas continuam abertas)."
+msgstr "적용하면 Awesome이 다시 시작됩니다 (창은 열린 채로 유지)."
+
 msgid "Ao passar o mouse por cima"
 msgstr "마우스를 올렸을 때"
 
@@ -436,11 +499,23 @@ msgstr "백업 %s을(를) 삭제할까요?"
 msgid "Apagar o perfil %s?"
 msgstr "프로필 %s을(를) 삭제할까요?"
 
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "마우스가 화면 가장자리에 닿으면 나타납니다."
+
 msgid "Aparência"
 msgstr "모양"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "모양 (GTK, 아이콘, 커서)"
+
+msgid "Aparência, janelas, barra, papel de parede, teclado e mouse"
+msgstr "모양, 창, 바, 배경 화면, 키보드와 마우스"
+
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "모양, 창, 바, 배경 화면, 작업 공간, 키보드와 마우스"
+
+msgid "Aparência, janelas, painel, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "모양, 창, 패널, 배경 화면, 작업 공간, 키보드와 마우스"
 
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "모양, 패널과 독, 창, 언어 및 지역"
@@ -463,8 +538,14 @@ msgstr "setxkbmap으로 적용합니다"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "/etc/rc.conf에 저장된 키보드를 그래픽 세션에 적용합니다"
 
+msgid "Aplica o papel de parede e o teclado dos VoidBR Tweaks na sessão X11."
+msgstr "VoidBR Tweaks의 배경 화면과 키보드를 X11 세션에 적용합니다."
+
 msgid "Aplicado: "
 msgstr "적용됨: "
+
+msgid "Aplicado: %s."
+msgstr "적용됨: %s."
 
 msgid "Aplicando configurações do kernel..."
 msgstr "커널 설정을 적용하는 중..."
@@ -477,6 +558,9 @@ msgstr "응용 프로그램"
 
 msgid "App: %s"
 msgstr "앱: %s"
+
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "이미 열려 있던 앱은 다시 열어야 할 수 있습니다."
 
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "시스템을 따르는 앱(Firefox…)이 어둡게 열립니다."
@@ -505,6 +589,9 @@ msgstr "VoidBR 기본 파일을 %s(으)로 옮겼습니다"
 msgid "Arrumação (rivertile)"
 msgstr "배치 (rivertile)"
 
+msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "lxsession, lxpanel, Openbox, pcmanfm 폴더가 빠지고, LXDE는 시스템의 출고 설정(/etc/xdg)을 씁니다. 다음 로그인 때 적용됩니다. 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-lxde-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
 msgid "Atalhos"
 msgstr "단축키"
 
@@ -525,6 +612,9 @@ msgstr "River 단축키"
 
 msgid "Atalhos do Umbriel"
 msgstr "Umbriel 단축키"
+
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "VoidBR Fluxbox 단축키"
 
 msgid "Atalhos do VoidBR Hyprland"
 msgstr "VoidBR Hyprland 단축키"
@@ -625,6 +715,9 @@ msgstr "자동: 3D 가속이 있으면(실제 컴퓨터 또는 virgl이 있는 V
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "화면 가운데에 현재 작업 공간을 잠깐 보여 줍니다."
 
+msgid "Azul Nord (VoidBR bspwm)"
+msgstr "Nord 파랑 (VoidBR bspwm)"
+
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night 파랑"
 
@@ -642,6 +735,9 @@ msgstr "트레이"
 
 msgid "Bandeja do sistema"
 msgstr "시스템 트레이"
+
+msgid "Barra"
+msgstr "바"
 
 msgid "Barra (Dash to Panel)"
 msgstr "바 (Dash to Panel)"
@@ -733,6 +829,9 @@ msgstr "테두리 두께"
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "포커스된 창의 테두리와 바의 현재 태그."
 
+msgid "Borda da janela em foco."
+msgstr "포커스된 창의 테두리."
+
 msgid "Bordas"
 msgstr "테두리"
 
@@ -783,6 +882,9 @@ msgstr "최소화 단추"
 
 msgid "Botões"
 msgstr "단추"
+
+msgid "Botões da barra de título"
+msgstr "제목 표시줄 버튼"
 
 msgid "Botões da janela"
 msgstr "창 버튼"
@@ -1165,6 +1267,12 @@ msgstr "균등 배치"
 msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
 msgstr "키보드로 붙이거나 옮길 때 창과 화면 가장자리 사이의 거리입니다."
 
+msgid "Dividir na horizontal"
+msgstr "가로로 분할"
+
+msgid "Dividir na vertical"
+msgstr "세로로 분할"
+
 msgid "Divisão Vertical"
 msgstr "세로 분할"
 
@@ -1235,8 +1343,26 @@ msgstr "쌓기"
 msgid "Encaixar a janela nas bordas"
 msgstr "창을 가장자리에 붙이기"
 
+msgid "Encaixar na metade direita"
+msgstr "오른쪽 절반에 맞추기"
+
+msgid "Encaixar na metade esquerda"
+msgstr "왼쪽 절반에 맞추기"
+
+msgid "Encaixar na metade inferior"
+msgstr "아래쪽 절반에 맞추기"
+
+msgid "Encaixar na metade superior"
+msgstr "위쪽 절반에 맞추기"
+
+msgid "Encaixe de Janelas"
+msgstr "창 맞추기"
+
 msgid "Encerrar a sessão"
 msgstr "로그아웃"
+
+msgid "Encerrar processo em foco (xkill)"
+msgstr "포커스된 프로세스 종료 (xkill)"
 
 msgid "Encerrar sessão"
 msgstr "로그아웃"
@@ -1246,6 +1372,9 @@ msgstr "Hyprland 세션 종료"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Sway 세션 종료"
+
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "창 말아 올리기/펼치기 (shade)"
 
 msgid "Entrar"
 msgstr "로그인"
@@ -1496,11 +1625,26 @@ msgstr "다음 창에 포커스"
 msgid "Focar a próxima janela da área temporária"
 msgstr "임시 영역의 다음 창에 포커스"
 
+msgid "Focar o contêiner pai"
+msgstr "상위 컨테이너에 포커스"
+
 msgid "Foco"
 msgstr "포커스"
 
+msgid "Foco abaixo"
+msgstr "아래로 포커스"
+
+msgid "Foco acima"
+msgstr "위로 포커스"
+
 msgid "Foco segue o mouse"
 msgstr "포커스가 마우스를 따라감"
+
+msgid "Foco à direita"
+msgstr "오른쪽으로 포커스"
+
+msgid "Foco à esquerda"
+msgstr "왼쪽으로 포커스"
 
 msgid "Fonte"
 msgstr "글꼴"
@@ -1517,6 +1661,9 @@ msgstr "제목 글꼴"
 msgid "Fonte do título e dos menus"
 msgstr "제목과 메뉴 글꼴"
 
+msgid "Fonte dos apps"
+msgstr "앱 글꼴"
+
 msgid "Fonte monoespaçada"
 msgstr "고정폭 글꼴"
 
@@ -1525,6 +1672,9 @@ msgstr "글꼴과 창"
 
 msgid "Forge: mosaico ligado"
 msgstr "Forge: 타일 켜기"
+
+msgid "Forçar o fechamento"
+msgstr "강제로 닫기"
 
 msgid "Fundo"
 msgstr "배경"
@@ -1586,6 +1736,9 @@ msgstr "labwc environment에 XKB_DEFAULT_ 줄을 쓰고 바뀌었으면 다시 �
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "시간대를 /etc/rc.conf와 /etc/localtime에 저장 (root 필요). 예: America/Porto_Velho, porto_velho"
+
+msgid "Grava o mouse e o touchpad do X11 para todos os usuários."
+msgstr "X11 마우스와 터치패드 설정을 모든 사용자에게 저장합니다."
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "COSMIC 키보드를 기록합니다 (/etc/rc.conf가 바뀔 때만)"
@@ -1764,6 +1917,9 @@ msgstr "태그(작업 공간)로 이동"
 msgid "Ir para a tag 1 a 9"
 msgstr "태그 1~9로 이동"
 
+msgid "Ir para a área %s"
+msgstr "작업 공간 %s(으)로 이동"
+
 msgid "Ir para a área de trabalho"
 msgstr "작업 공간으로 이동"
 
@@ -1863,6 +2019,9 @@ msgstr "새 작업 공간 레이아웃"
 msgid "Layout em abas"
 msgstr "탭 레이아웃"
 
+msgid "Layout em pilha"
+msgstr "쌓기 배치"
+
 msgid "Layout empilhado"
 msgstr "쌓기 레이아웃"
 
@@ -1932,8 +2091,14 @@ msgstr "창을 태그로 보내기"
 msgid "Mandar a janela para a tag 1 a 9"
 msgstr "창을 태그 1~9로 보내기"
 
+msgid "Mandar a janela para a área %s"
+msgstr "창을 작업 공간 %s(으)로 보내기"
+
 msgid "Mandar a janela para a área de trabalho"
 msgstr "창을 작업 공간으로 보내기"
+
+msgid "Mandar para a área"
+msgstr "작업 공간으로 보내기"
 
 msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Mango, 바, 테마, 단축키가 VoidBR 기본값(/etc/skel의 파일)으로 돌아가고, 설정 모드도 VoidBR로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
@@ -1951,7 +2116,13 @@ msgstr ""
 "이 설정을 유지할까요?\n"
 "%s초 후 이전 설정으로 돌아갑니다..."
 
+msgid "Matar janela em foco (kill)"
+msgstr "포커스된 창 강제 종료 (kill)"
+
 msgid "Maximizado"
+msgstr "최대화"
+
+msgid "Maximizar"
 msgstr "최대화"
 
 msgid "Maximizar / encaixar"
@@ -1965,6 +2136,9 @@ msgstr "창 최대화 / 복원"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "창을 가장자리까지 최대화"
+
+msgid "Maximizar janela"
+msgstr "창 최대화"
 
 msgid "Maximizar/Restaurar janela"
 msgstr "창 최대화/복원"
@@ -1981,11 +2155,17 @@ msgstr "Whisker 메뉴"
 msgid "Menu da janela"
 msgstr "창 메뉴"
 
+msgid "Menu das áreas de trabalho"
+msgstr "작업 공간 메뉴"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "응용 프로그램 메뉴 (Super+Space)"
 
 msgid "Menu de aplicativos (rofi)"
 msgstr "앱 메뉴 (rofi)"
+
+msgid "Menu de aplicativos (root menu)"
+msgstr "앱 메뉴 (root menu)"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "스크린샷 및 녹화 메뉴; 녹화 중: 중지 후 저장"
@@ -1993,8 +2173,17 @@ msgstr "스크린샷 및 녹화 메뉴; 녹화 중: 중지 후 저장"
 msgid "Menu de desligar"
 msgstr "전원 메뉴"
 
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "전원 메뉴 (끄기/다시 시작/로그아웃)"
+
 msgid "Menu de energia (sair, desligar…)"
 msgstr "전원 메뉴 (로그아웃, 시스템 종료…)"
+
+msgid "Menu de janelas/workspace"
+msgstr "창/작업 공간 메뉴"
+
+msgid "Menu do Fluxbox"
+msgstr "Fluxbox 메뉴"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR 메뉴 (오른쪽 클릭과 같음)"
@@ -2058,6 +2247,9 @@ msgstr "창 배치 %s"
 
 msgid "Modo de janelas: %s"
 msgstr "창 배치: %s"
+
+msgid "Modo de redimensionar"
+msgstr "크기 조정 모드"
 
 msgid "Modo escuro"
 msgstr "어두운 모드"
@@ -2176,6 +2368,9 @@ msgstr "이 단축키 안내 표시 또는 숨기기"
 msgid "Mostrar senha"
 msgstr "비밀번호 표시"
 
+msgid "Mostrar/esconder a moldura"
+msgstr "테두리 보이기/숨기기"
+
 msgid "Mouse"
 msgstr "마우스"
 
@@ -2274,6 +2469,18 @@ msgstr "포커스를 위로"
 
 msgid "Mover o foco para outro monitor"
 msgstr "다른 모니터로 포커스 이동"
+
+msgid "Mover para baixo"
+msgstr "아래로 이동"
+
+msgid "Mover para cima"
+msgstr "위로 이동"
+
+msgid "Mover à direita"
+msgstr "오른쪽으로 이동"
+
+msgid "Mover à esquerda"
+msgstr "왼쪽으로 이동"
 
 msgid "Mudo"
 msgstr "음소거"
@@ -2410,11 +2617,23 @@ msgstr "밝기"
 msgid "Número e nome (1:Web)"
 msgstr "번호와 이름 (1:Web)"
 
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s이(가) VoidBR 없이 출고 설정으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
+msgstr "LXDE는 테마, 아이콘, 커서, 글꼴을 다음 로그인 때 적용합니다 (로그아웃 후 다시 로그인)."
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 버튼, 작업 공간, 이 앱의 버튼, 전원 버튼은 항상 바에 있습니다."
 
 msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
 msgstr "바의 ☕ 버튼(깨어 있기)이 켜져 있는 동안 둘 다 멈춥니다."
+
+msgid "O bspwmrc e o sxhkdrc viram os de exemplo do pacote bspwm (Super+Enter abre o terminal), sem polybar e sem papel de parede do VoidBR. Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-bspwm-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "bspwmrc와 sxhkdrc가 bspwm 패키지의 예제로 바뀝니다 (Super+Enter로 터미널 열기). polybar와 VoidBR 배경 화면은 없습니다. 다음 로그인 때 적용됩니다. 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-bspwm-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+msgid "O config vira o de fábrica do pacote i3 (/etc/i3/config): Alt como tecla principal, i3bar simples, sem papel de parede do VoidBR. Vale na hora (o i3 recarrega). Para voltar, use o botão Padrão VoidBR ou rode voidbr-i3-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "설정이 i3 패키지의 출고 설정(/etc/i3/config)으로 바뀝니다: 주 키는 Alt, 단순한 i3bar, VoidBR 배경 화면 없음. 바로 적용됩니다 (i3가 다시 불러옴). 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-i3-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config가 Sway 원래 상태로 돌아갑니다: Sway 자체의 단축키, 창, swaybar이며 VoidBR 것은 없습니다. 키보드, 터치패드, 커서, 배경 화면은 그대로입니다."
@@ -2445,6 +2664,9 @@ msgstr "이 이름으로 전에 저장한 프로필은 현재 설정으로 바�
 
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "프로필 전체가 기본값으로 돌아갑니다 (바, 모듈, 단축키, 테마, 색, 배경 화면). 현재 프로필은 보관되며 설정 → 프로필에서 다시 고를 수 있습니다. Enlightenment가 다시 시작되며 창은 열린 채로 유지됩니다."
+
+msgid "O rc.lua vira o de fábrica do pacote awesome (/etc/xdg/awesome/rc.lua), sem o tema e o papel de parede do VoidBR. Vale na hora (o Awesome reinicia). Para voltar, use o botão Padrão VoidBR ou rode voidbr-awesome-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "rc.lua가 awesome 패키지의 출고 설정(/etc/xdg/awesome/rc.lua)으로 바뀝니다. VoidBR 테마와 배경 화면은 없습니다. 바로 적용됩니다 (Awesome이 다시 시작). 되돌리려면 VoidBR 기본값 버튼을 쓰거나 터미널에서 voidbr-awesome-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
 msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
 msgstr "rc.xml이 labwc 원래 상태로 돌아갑니다: labwc 자체의 단축키, 테마, 메뉴이며 VoidBR 것은 없습니다. 키보드, 바, 배경 화면은 그대로입니다."
@@ -2560,6 +2782,9 @@ msgstr "단축키 변경: 메뉴 ☰ → Enlightenment 설정 → 입력 → 키
 msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
 msgstr "단축키 변경: 메뉴 ☰ → River init 편집. 다음 로그인부터 적용됩니다."
 
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "단축키를 바꾸려면: 메뉴 ☰ → %s."
+
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "시스템 키보드를 바꾸려면: sudo voidbr-keyboard <KEYMAP>"
 
@@ -2656,6 +2881,9 @@ msgstr "다음 트랙"
 msgid "Próxima janela"
 msgstr "다음 창"
 
+msgid "Próxima área de trabalho"
+msgstr "다음 작업 공간"
+
 msgid "Puxar a janela da direita para esta coluna"
 msgstr "오른쪽 창을 이 열로 가져오기"
 
@@ -2686,8 +2914,20 @@ msgstr "설정 다시 불러오기"
 msgid "Recarregar configuração"
 msgstr "설정 다시 불러오기"
 
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Fluxbox 설정 다시 불러오기"
+
 msgid "Recarregar configuração do Sway"
 msgstr "Sway 설정 다시 불러오기"
+
+msgid "Recarregar o Fluxbox"
+msgstr "Fluxbox 다시 불러오기"
+
+msgid "Recarregar o Openbox"
+msgstr "Openbox 다시 불러오기"
+
+msgid "Recarregar o config"
+msgstr "설정 다시 불러오기"
 
 msgid "Recurso do GNOME ainda experimental. Depois de ligar e Aplicar, as escalas novas entram na lista (se não entrarem, saia e entre de novo). Apps antigos (X11) podem ficar um pouco borrados."
 msgstr "아직 실험 중인 GNOME 기능입니다. 켜고 적용하면 새 배율이 목록에 추가됩니다 (추가되지 않으면 로그아웃한 뒤 다시 로그인하세요). 오래된 앱(X11)은 조금 흐릿해 보일 수 있습니다."
@@ -2716,11 +2956,17 @@ msgstr "창 크기 조절"
 msgid "Reiniciar"
 msgstr "다시 시작"
 
+msgid "Reiniciar o Fluxbox"
+msgstr "Fluxbox 다시 시작"
+
 msgid "Reiniciar o Sway"
 msgstr "Sway 다시 시작"
 
 msgid "Reiniciar o computador"
 msgstr "다시 시작"
+
+msgid "Reiniciar o i3"
+msgstr "i3 다시 시작"
 
 msgid "Relógio e calendário"
 msgstr "시계와 달력"
@@ -2817,6 +3063,9 @@ msgstr "로그아웃 / 다시 시작 / 시스템 종료"
 
 msgid "Sair agora"
 msgstr "지금 로그아웃"
+
+msgid "Sair do Fluxbox"
+msgstr "Fluxbox 종료"
 
 msgid "Sair do River"
 msgstr "River 종료"
@@ -2962,6 +3211,9 @@ msgstr "창 그림자"
 msgid "Sombras"
 msgstr "그림자"
 
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "VoidBR 이미지 중 하나를 무작위로 고릅니다. 위에서 고른 이미지부터 시작합니다."
+
 msgid "Substituir"
 msgstr "바꾸기"
 
@@ -3098,6 +3350,9 @@ msgstr "화면 또는 영역"
 msgid "Tela sempre ligada"
 msgstr "화면 항상 켜짐"
 
+msgid "Telas virtuais para separar as janelas."
+msgstr "창을 나누어 두는 가상 화면."
+
 msgid "Tema"
 msgstr "테마"
 
@@ -3112,6 +3367,9 @@ msgstr "테마를 적용했습니다: %s. 새로 여는 터미널과 GTK 앱에 
 
 msgid "Tema da tela de login"
 msgstr "로그인 화면 테마"
+
+msgid "Tema das bordas e títulos"
+msgstr "테두리와 제목 테마"
 
 msgid "Tema das janelas"
 msgstr "창 테마"
@@ -3166,6 +3424,12 @@ msgstr "창을 탭에서 왼쪽으로 빼기"
 
 msgid "Tocar para clicar"
 msgstr "탭하여 클릭"
+
+msgid "Todas as configurações do Cinnamon (dconf /org/cinnamon/) voltam aos valores de fábrica, na hora: tema, painel, applets e papel de parede. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "Cinnamon의 모든 설정(dconf /org/cinnamon/)이 바로 출고값으로 돌아갑니다: 테마, 패널, 애플릿, 배경 화면. 되돌리려면 VoidBR 기본값 버튼을 쓰세요. 현재 설정은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+msgid "Todas as configurações do MATE (dconf /org/mate/) voltam aos valores de fábrica, na hora: tema, painéis, papel de parede e atalhos. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "MATE의 모든 설정(dconf /org/mate/)이 바로 출고값으로 돌아갑니다: 테마, 패널, 배경 화면, 단축키. 되돌리려면 VoidBR 기본값 버튼을 쓰세요. 현재 설정은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
 msgid "Todos"
 msgstr "전체"
@@ -3224,6 +3488,12 @@ msgstr "배경 화면 바꾸기"
 msgid "Trocar o papel de parede sozinho"
 msgstr "배경 화면 자동으로 바꾸기"
 
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "자동으로 바꾸기 (1분마다)"
+
+msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
+msgstr "자동으로 바꾸기 (Cinnamon 슬라이드 쇼)"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "키보드도 %s에서 %s(언어 기본값)(으)로 바꿀까요? [y/N]"
 
@@ -3259,6 +3529,13 @@ msgstr "내 이미지를 배경으로 사용"
 
 msgid "Uso:"
 msgstr "사용법:"
+
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"사용법: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "사용법: %s river|layout|papel|inatividade|barra|tudo|args"
@@ -3354,6 +3631,12 @@ msgstr "기본값은 꺼짐입니다. 여기서 켜면 지금부터, 그리고 �
 msgid "Verde"
 msgstr "초록"
 
+msgid "Verde Void (VoidBR Awesome)"
+msgstr "Void 초록 (VoidBR Awesome)"
+
+msgid "Verde-musgo (VoidBR i3)"
+msgstr "이끼색 (VoidBR i3)"
+
 msgid "Verificando sistemas de arquivos..."
 msgstr "파일 시스템을 검사하는 중..."
 
@@ -3371,6 +3654,9 @@ msgstr "GTK 앱(Firefox, Gparted, 이 앱…)의 모양. E가 적용합니다."
 
 msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
 msgstr "GTK 앱(Firefox, Thunar, 이 앱…)과 잠금 화면의 모양."
+
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "GTK 앱(Firefox, 파일 관리자, 이 앱…)의 모양."
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용되고 nwg-look에도 보입니다."
@@ -3405,11 +3691,32 @@ msgstr "VoidBR: 창 제목"
 msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
 msgstr "Mango, 바, 테마 설정을 VoidBR 기본값으로 되돌립니다(백업 포함)."
 
+msgid "Volta ao Awesome original: o rc.lua de fábrica do pacote, sem nada do VoidBR."
+msgstr "원래 Awesome으로: 패키지의 출고 rc.lua, VoidBR 없음."
+
+msgid "Volta ao Cinnamon original: os valores de fábrica do Cinnamon, sem nada do VoidBR."
+msgstr "원래 Cinnamon으로: Cinnamon의 출고값, VoidBR 없음."
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "원래 Enlightenment로 돌아갑니다. E 자체의 바, 테마, 색을 쓰고 VoidBR 요소는 없습니다."
 
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "원래 Fluxbox로: 출고 설정, Fluxbox 자체 바, polybar와 VoidBR 없음."
+
+msgid "Volta ao LXDE original: painel, Openbox e papel de parede de fábrica, sem nada do VoidBR."
+msgstr "원래 LXDE로: 출고 패널, Openbox, 배경 화면, VoidBR 없음."
+
+msgid "Volta ao MATE original: os valores de fábrica do MATE, sem nada do VoidBR."
+msgstr "원래 MATE로: MATE의 출고값, VoidBR 없음."
+
 msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
 msgstr "원래 River로 돌아갑니다. river 패키지의 예제 init으로, 바나 배경 화면 등 VoidBR의 것은 없습니다."
+
+msgid "Volta ao bspwm original: o bspwmrc e o sxhkdrc de exemplo do pacote, sem polybar nem nada do VoidBR."
+msgstr "원래 bspwm으로: 패키지 예제 bspwmrc와 sxhkdrc, polybar와 VoidBR 없음."
+
+msgid "Volta ao i3 original: o config de fábrica do pacote i3, sem nada do VoidBR."
+msgstr "원래 i3로: i3 패키지의 출고 설정, VoidBR 없음."
 
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "VoidBR 전체 모양으로 돌아갑니다. 아일랜드 바와 독, 제어 센터, Tokyo Night 색상."
@@ -3419,6 +3726,27 @@ msgstr "VoidBR 모양 전체로 돌아갑니다: 섬 모양 바, 단축키, 테�
 
 msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
 msgstr "VoidBR 모양으로 완전히 돌아갑니다. 섬 모양 바, Tokyo Night 색상, 단축키, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "VoidBR 전체 모양으로: Tokyo Night 스타일, polybar, 단축키, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: polybar, atalhos, cores e papel de parede."
+msgstr "VoidBR 전체 모양으로: polybar, 단축키, 색상, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painel, atalhos e papel de parede."
+msgstr "VoidBR 전체 모양으로: Tokyo Night 테마, 패널, 단축키, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painéis, dock e papel de parede."
+msgstr "VoidBR 전체 모양으로: Tokyo Night 테마, 패널, 독, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: tema Void, barra, atalhos e papel de parede."
+msgstr "VoidBR 전체 모양으로: Void 테마, 바, 단축키, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: tema verde-musgo, i3bar, atalhos e papel de parede."
+msgstr "VoidBR 전체 모양으로: 이끼색 테마, i3bar, 단축키, 배경 화면."
+
+msgid "Volta ao visual VoidBR completo: tema, painel, applets e papel de parede."
+msgstr "VoidBR 전체 모양으로: 테마, 패널, 애플릿, 배경 화면."
 
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config를 Sway 원래 상태로 되돌립니다 (Sway 자체의 단축키, 창, swaybar, VoidBR 것 없음). 키보드, 터치패드, 커서, 배경 화면은 그대로입니다."
@@ -3434,6 +3762,9 @@ msgstr "Sway 기본값으로 되돌리는 중…"
 
 msgid "Voltando ao padrão do labwc…"
 msgstr "labwc 기본값으로 되돌리는 중…"
+
+msgid "Voltar ao %s original?"
+msgstr "원래의 %s(으)로 돌아갈까요?"
 
 msgid "Voltar ao River original?"
 msgstr "원래 River로 돌아갈까요?"
@@ -3488,6 +3819,27 @@ msgstr "포커스된 창의 테두리"
 
 msgid "a mesma de Configurações › Aparência"
 msgstr "설정 › 모양과 같음"
+
+msgid "a opção --rolagem-natural precisa ser on ou off"
+msgstr "--rolagem-natural 옵션은 on 또는 off여야 합니다"
+
+msgid "a opção --toque precisa ser on ou off"
+msgstr "--toque 옵션은 on 또는 off여야 합니다"
+
+msgid "a opção --velocidade precisa ficar entre -1.00 e 1.00"
+msgstr "--velocidade 옵션은 -1.00에서 1.00 사이여야 합니다"
+
+msgid "a seção <%s> não está no %s."
+msgstr "<%s> 섹션이 %s에 없습니다."
+
+msgid "a seção Global não está no %s."
+msgstr "%s에 Global 섹션이 없습니다."
+
+msgid "a seção [%s] não está no %s."
+msgstr "[%s] 섹션이 %s에 없습니다."
+
+msgid "a seção [bar/main] não está no %s."
+msgstr "%s에 [bar/main] 섹션이 없습니다."
 
 msgid "aba %s desligada: %s"
 msgstr "탭 %s 꺼짐: %s"
@@ -3618,6 +3970,12 @@ msgstr "더 진한 색"
 msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
 msgstr "색, Plasma 스타일, 커서를 함께 (설정 › 전역 테마와 같음)"
 
+msgid "dconf load falhou"
+msgstr "dconf load 실패"
+
+msgid "dconf reset falhou em %s"
+msgstr "%s에서 dconf reset 실패"
+
 msgid "densidade"
 msgstr "밀도"
 
@@ -3720,6 +4078,9 @@ msgstr "바 스타일"
 msgid "estilo global"
 msgstr "전역 테마"
 
+msgid "execute como root (o Tweaks usa o pkexec)"
+msgstr "root로 실행하세요 (Tweaks는 pkexec 사용)"
+
 msgid "execute como usuário normal, não como root"
 msgstr "root가 아닌 일반 사용자로 실행하세요"
 
@@ -3741,6 +4102,9 @@ msgstr "NAME이 없습니다"
 msgid "favoritos do VoidBR na barra"
 msgstr "바의 VoidBR 즐겨찾기"
 
+msgid "feh não encontrado: papel de parede não aplicado"
+msgstr "feh를 찾을 수 없음: 배경 화면이 적용되지 않음"
+
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "배포판 도구 (chili-*, voidbr-* 앱)"
 
@@ -3749,6 +4113,9 @@ msgstr "고정폭 글꼴"
 
 msgid "fonte voltou ao padrão do sistema"
 msgstr "글꼴을 시스템 기본값으로 되돌렸습니다"
+
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings가 %s %s을(를) 저장하지 못함"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "복사한 내용 기록 (E 0.28)"
@@ -3855,6 +4222,12 @@ msgstr "저장한 설정의 날짜 표시 (없으면 오류로 종료)"
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "현재 모드 표시 (voidbr, padrao 또는 usuario)"
 
+msgid "mouse e touchpad"
+msgstr "마우스와 터치패드"
+
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "마우스와 터치패드가 저장되지 않음 (암호 취소 또는 오류): %s"
+
 msgid "mudo"
 msgstr "음소거"
 
@@ -3885,11 +4258,23 @@ msgstr "포커스된 창 이름을 바 가운데에"
 msgid "nome inválido: %s"
 msgstr "잘못된 이름: %s"
 
+msgid "não achei o painel do menu do MATE."
+msgstr "MATE 메뉴 패널을 찾지 못했습니다."
+
+msgid "não consegui ler %s: %s"
+msgstr "%s을(를) 읽지 못함: %s"
+
+msgid "não consegui ler o dconf do /etc/skel."
+msgstr "/etc/skel의 dconf를 읽지 못했습니다."
+
 msgid "não definido"
 msgstr "설정 안 됨"
 
 msgid "não foi possível concluir"
 msgstr "마치지 못했습니다"
+
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "마우스와 터치패드를 저장하지 못함: %s"
 
 msgid "não foi possível restaurar o padrão VoidBR"
 msgstr "VoidBR 기본값으로 되돌리지 못했습니다"
@@ -3915,6 +4300,9 @@ msgstr "Plasma가 응답하지 않았습니다 (plasmashell)"
 msgid "o backup %s não existe"
 msgstr "백업 %s이(가) 없습니다"
 
+msgid "o bloco bar { } não está no %s."
+msgstr "%s에 bar { } 블록이 없습니다."
+
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "휴대폰처럼 내용이 손가락을 따라 움직임"
 
@@ -3938,6 +4326,9 @@ msgstr "프로필 %s이(가) 이미 있습니다(--substituir 사용)"
 
 msgid "o perfil %s não existe"
 msgstr "프로필 %s이(가) 없습니다"
+
+msgid "o seu rc.lua não lê o voidbr-tweaks.lua; para ter estas opções, use o botão Padrão VoidBR (o atual fica no backup)."
+msgstr "rc.lua가 voidbr-tweaks.lua를 읽지 않습니다. 이 옵션을 쓰려면 VoidBR 기본값 버튼을 쓰세요 (현재 파일은 백업에 들어감)."
 
 msgid "opção inválida: %s"
 msgstr "잘못된 옵션: %s"
@@ -3977,6 +4368,9 @@ msgstr "프로필 \"%s\"을(를) %s에서 찾을 수 없습니다"
 
 msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
 msgstr "설정 프로필(~/.config, 브라우저와 캐시 제외). 불러오면 usuario 모드로 바뀝니다"
+
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "pkexec를 찾을 수 없음 (polkit 패키지)."
 
 msgid "player na barra (MPRIS)"
 msgstr "바에 플레이어 표시 (MPRIS)"
@@ -4132,6 +4526,9 @@ msgstr "오른쪽"
 msgid "À direita (Windows/Linux)"
 msgstr "오른쪽 (Windows/Linux)"
 
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "오른쪽 (최소화, 최대화, 닫기)"
+
 msgid "À direita, sem o ícone do app"
 msgstr "오른쪽, 앱 아이콘 없음"
 
@@ -4141,11 +4538,17 @@ msgstr "왼쪽"
 msgid "À esquerda (estilo Mac)"
 msgstr "왼쪽 (Mac 스타일)"
 
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "왼쪽 (닫기, 최소화, 최대화)"
+
 msgid "Área %d de %d"
 msgstr "작업 공간 %d / %d"
 
 msgid "Área de Trabalho Especial"
 msgstr "특수 작업 공간"
+
+msgid "Área de trabalho anterior"
+msgstr "이전 작업 공간"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "이전 / 다음 작업 공간"
@@ -4222,6 +4625,9 @@ msgstr "— 현재 것 —"
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "“확장을 하나씩 측정”: 로그인할 때마다 확장 하나만 켜집니다. 로그아웃 후 다시 로그인해 표가 나올 때까지 다시 누르세요. 끝나면 확장이 저절로 돌아옵니다."
 
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ %s을(를) 편집기에서 열었습니다. 저장하고 %s을(를) 다시 불러오면 적용됩니다."
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment 설정: 바탕 화면 클릭 → 설정 → 설정 패널."
 
@@ -4270,6 +4676,9 @@ msgstr "⌨️ 키보드와 터치패드"
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ 키보드, 마우스, 단축키"
 
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ 키보드, 마우스, 터치패드"
+
 msgid "⌨️ Touchpad"
 msgstr "⌨️ 터치패드"
 
@@ -4294,6 +4703,9 @@ msgstr "⏳ 현재 파일을 %s에 보관하는 중…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR 설정으로 되돌리는 중…"
 
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ %s의 원래 기본값으로 되돌리는 중…"
+
 msgid "☀️ Breeze claro"
 msgstr "☀️ Breeze 밝게"
 
@@ -4305,6 +4717,9 @@ msgstr "⚙️ Enlightenment 설정"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s을(를) 찾을 수 없습니다 (voidbr-utils 패키지)."
+
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s이(가) 없습니다."
 
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>테마가 설치되지 않았습니다.</b> Mac 스타일을 쓰려면 <b>voidbr-mac-themes</b> 패키지를 설치하세요."
@@ -4441,6 +4856,9 @@ msgstr "✔ 현재 프로필: %s"
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 현재 프로필: %s — Enlightenment가 실행 중이 아닙니다. 변경 사항은 다음 로그인 때 적용됩니다."
 
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 준비됨 — %s이(가) 실행 중이 아님: 변경 사항은 다음 로그인 때 적용됩니다."
+
 msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 완료 — River가 실행 중이 아닙니다. 변경 사항은 다음 로그인부터 적용됩니다."
 
@@ -4573,8 +4991,32 @@ msgstr "📊 패널과 독"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 기본 프로필을 복사하는 중…"
 
+msgid "📝 Editar o bspwmrc"
+msgstr "📝 bspwmrc 편집"
+
+msgid "📝 Editar o config do i3"
+msgstr "📝 i3 설정 편집"
+
 msgid "📝 Editar o init do River"
 msgstr "📝 River init 편집"
+
+msgid "📝 Editar o painel (lxpanel)"
+msgstr "📝 패널 편집 (lxpanel)"
+
+msgid "📝 Editar o rc.lua (atalhos e o resto)"
+msgstr "📝 rc.lua 편집 (단축키 등)"
+
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 startup 편집 (~/.fluxbox/startup)"
+
+msgid "📝 Editar os atalhos (lxde-rc.xml do Openbox)"
+msgstr "📝 단축키 편집 (Openbox의 lxde-rc.xml)"
+
+msgid "📝 Editar os atalhos (sxhkdrc)"
+msgstr "📝 단축키 편집 (sxhkdrc)"
+
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 단축키 편집 (~/.fluxbox/keys)"
 
 msgid "🔄 Atualizar"
 msgstr "🔄 새로 고침"
@@ -4597,6 +5039,9 @@ msgstr "🔐 로그인 화면"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 로그인 화면: 관리자 암호를 기다리는 중…"
 
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 모든 사용자에게 적용: 관리자 암호가 필요합니다. 바로 바뀌고 다음 로그인에도 저장됩니다."
+
 msgid "🔒 Esta aba grava em /etc: ao aplicar, o sistema pede a sua senha."
 msgstr "🔒 이 탭은 /etc에 기록합니다. 적용하면 암호를 묻습니다."
 
@@ -4614,6 +5059,9 @@ msgstr "🔴 빨강"
 
 msgid "🔵 Azul"
 msgstr "🔵 파랑"
+
+msgid "🔵 Padrão %s"
+msgstr "🔵 %s 기본값"
 
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 기본값 (Mac 파랑)"

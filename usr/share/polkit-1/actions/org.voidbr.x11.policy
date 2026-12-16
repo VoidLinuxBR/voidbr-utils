@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- Usado pela aba "Teclado, mouse e touchpad" dos Tweaks X11 (pkexec voidbr-x11-input) -->
+<policyconfig>
+  <vendor>VoidBR</vendor>
+  <vendor_url>https://voidbr.org</vendor_url>
+  <action id="org.voidbr.x11-input">
+    <description>Change the mouse and touchpad for all users</description>
+    <description xml:lang="pt_BR">Trocar o mouse e o touchpad de todos os usuários</description>
+    <description xml:lang="es">Cambiar el ratón y el touchpad de todos los usuarios</description>
+    <description xml:lang="fr">Changer la souris et le pavé tactile de tous les utilisateurs</description>
+    <description xml:lang="it">Cambiare il mouse e il touchpad di tutti gli utenti</description>
+    <description xml:lang="de">Maus und Touchpad für alle Benutzer ändern</description>
+    <description xml:lang="ru">Изменить мышь и тачпад для всех пользователей</description>
+    <description xml:lang="ja">すべてのユーザーのマウスとタッチパッドを変更</description>
+    <description xml:lang="ko">모든 사용자의 마우스와 터치패드 변경</description>
+    <description xml:lang="zh_CN">更改所有用户的鼠标和触摸板</description>
+    <description xml:lang="zh_TW">變更所有使用者的滑鼠和觸控板</description>
+    <message>Authentication is required to change the mouse and touchpad</message>
+    <message xml:lang="pt_BR">É preciso a senha de administrador para trocar o mouse e o touchpad</message>
+    <message xml:lang="es">Se necesita la contraseña de administrador para cambiar el ratón y el touchpad</message>
+    <message xml:lang="fr">Le mot de passe administrateur est nécessaire pour changer la souris et le pavé tactile</message>
+    <message xml:lang="it">È necessaria la password di amministratore per cambiare il mouse e il touchpad</message>
+    <message xml:lang="de">Zum Ändern von Maus und Touchpad ist das Administratorpasswort nötig</message>
+    <message xml:lang="ru">Для изменения мыши и тачпада нужен пароль администратора</message>
+    <message xml:lang="ja">マウスとタッチパッドを変更するには管理者のパスワードが必要です</message>
+    <message xml:lang="ko">마우스와 터치패드를 변경하려면 관리자 암호가 필요합니다</message>
+    <message xml:lang="zh_CN">更改鼠标和触摸板需要管理员密码</message>
+    <message xml:lang="zh_TW">變更滑鼠和觸控板需要管理員密碼</message>
+    <icon_name>input-mouse</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/local/bin/voidbr-x11-input</annotate>
+  </action>
+</policyconfig>

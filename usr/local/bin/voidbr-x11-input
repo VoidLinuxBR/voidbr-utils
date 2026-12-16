@@ -1,0 +1,117 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-x11-input
+#  Grava o mouse e o touchpad do X11 (driver libinput) para todos os usuários:
+#  /etc/X11/xorg.conf.d/30-voidbr-input.conf. Tocar para clicar e rolagem
+#  natural no touchpad; velocidade do ponteiro no mouse e no touchpad.
+#  Usado pelos VoidBR Tweaks dos sabores X11 (pkexec voidbr-x11-input ...).
+#  Vale no próximo login (o Tweaks aplica na sessão aberta pelo xinput).
+#  Void Linux / VoidBR focused
+#  Created: ter 15 dez 2026 20:43:51 -04
+#  Altered: ter 15 dez 2026 20:43:51 -04
+#  Updated: ter 15 dez 2026 20:43:51 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-x11-input
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261215"
+# caminho (pode ser trocado por variável de ambiente para testes)
+: "${VOIDBR_X11_INPUT_CONF:=/etc/X11/xorg.conf.d/30-voidbr-input.conf}"
+
+uso() {
+	printf '%s %s\n' "$APP" "$_VERSION_"
+	printf '%s\n' "$(gettext "Grava o mouse e o touchpad do X11 para todos os usuários.")"
+	printf '  %s --toque on|off --rolagem-natural on|off --velocidade -1.00..1.00\n' "$APP"
+}
+
+erro() {
+	printf '%s: %s\n' "$APP" "$1" >&2
+}
+
+main() {
+	local toque="" natural="" vel="" a
+	while (($#)); do
+		a="$1"
+		shift
+		case "$a" in
+		-h | --help) uso; return 0 ;;
+		-V | --version) printf '%s %s\n' "$APP" "$_VERSION_"; return 0 ;;
+		--toque) toque="${1:-}"; shift ;;
+		--rolagem-natural) natural="${1:-}"; shift ;;
+		--velocidade) vel="${1:-}"; shift ;;
+		*) erro "$(printf "$(gettext "opção inválida: %s")" "$a")"; uso >&2; return 2 ;;
+		esac
+	done
+	# valores fixos: o script roda como root pelo pkexec, nada de texto livre
+	[[ "$toque" == on || "$toque" == off ]] || { erro "$(gettext "a opção --toque precisa ser on ou off")"; return 2; }
+	[[ "$natural" == on || "$natural" == off ]] || { erro "$(gettext "a opção --rolagem-natural precisa ser on ou off")"; return 2; }
+	if [[ ! "$vel" =~ ^-?[01](\.[0-9]{1,2})?$ ]] || ! awk -v v="$vel" 'BEGIN{exit !(v>=-1 && v<=1)}'; then
+		erro "$(gettext "a opção --velocidade precisa ficar entre -1.00 e 1.00")"
+		return 2
+	fi
+	if ((EUID != 0)); then
+		erro "$(gettext "execute como root (o Tweaks usa o pkexec)")"
+		return 1
+	fi
+	mkdir -p "${VOIDBR_X11_INPUT_CONF%/*}" || return 1
+	cat >"$VOIDBR_X11_INPUT_CONF.tmp" <<-FIM || return 1
+		# Gerado pelos VoidBR Tweaks (voidbr-x11-input) - vale para todos os usuários
+		# Para mudar: Tweaks -> Teclado, mouse e touchpad (ou apague este arquivo)
+		# Sem a linha Driver: só vale se o dispositivo já usa o libinput.
+
+		Section "InputClass"
+		    Identifier "voidbr-touchpad"
+		    MatchIsTouchpad "on"
+		    Option "Tapping" "$toque"
+		    Option "NaturalScrolling" "$natural"
+		    Option "AccelSpeed" "$vel"
+		EndSection
+
+		Section "InputClass"
+		    Identifier "voidbr-pointer"
+		    MatchIsPointer "on"
+		    Option "AccelSpeed" "$vel"
+		EndSection
+	FIM
+	chmod 644 "$VOIDBR_X11_INPUT_CONF.tmp" && mv -f "$VOIDBR_X11_INPUT_CONF.tmp" "$VOIDBR_X11_INPUT_CONF"
+}
+
+main "$@"

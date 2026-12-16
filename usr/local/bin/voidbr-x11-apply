@@ -1,0 +1,129 @@
+#!/usr/bin/env bash
+# -*- coding: utf-8 -*-
+# shellcheck shell=bash disable=SC1091,SC2034,SC2059
+#
+#  voidbr-x11-apply
+#  Aplica, na sessão X11 do usuário, o papel de parede e a repetição do
+#  teclado escolhidos nos VoidBR Tweaks dos sabores X11 (Fluxbox, i3, bspwm,
+#  Awesome): lê ~/.config/voidbr/x11-tweaks.conf. Chamado no login pelo
+#  startup/config de cada sabor e pelo Tweaks ao clicar em Aplicar.
+#  Sem o arquivo (ou sem uma das variáveis), não mexe naquela parte.
+#  Void Linux / VoidBR focused
+#  Created: ter 15 dez 2026 20:43:51 -04
+#  Altered: ter 15 dez 2026 20:43:51 -04
+#  Updated: ter 15 dez 2026 20:43:51 -04
+#
+#  Copyright (c) 2019-2026, Vilmar Catafesta <vcatafesta@gmail.com>
+#  Copyright (c) 2019-2026, VoidBR Development Team <https://github.com/voidlinuxbr>
+#  All rights reserved.
+#
+#  Redistribution and use in source and binary forms, with or without
+#  modification, are permitted provided that the following conditions
+#  are met:
+#  1. Redistributions of source code must retain the above copyright
+#     notice, this list of conditions and the following disclaimer.
+#  2. Redistributions in binary form must reproduce the above copyright
+#     notice, this list of conditions and the following disclaimer in the
+#     documentation and/or other materials provided with the distribution.
+#
+#  THIS SOFTWARE IS PROVIDED BY Vilmar Catafesta ''AS IS'' AND ANY EXPRESS OR
+#  IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+#  OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+#  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+#  INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+#  NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+#  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+#  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+#  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+#  THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+##############################################################################
+# Idioma das mensagens: segue o locale da sessão; sem locale (ou C/POSIX), pt_BR.
+_lang="${LC_ALL:-${LC_MESSAGES:-${LANG:-}}}"
+_lang="${_lang%%.*}"
+case "$_lang" in
+'' | C | POSIX) _lang=pt_BR ;;
+esac
+export LANGUAGE="${LANGUAGE:-$_lang}"
+unset _lang
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-x11-apply
+
+# sem gettext instalado: devolve o texto original (pt_BR)
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+declare APP="${0##*/}"
+declare _VERSION_="0.01.00-20261215"
+: "${XDG_CONFIG_HOME:=$HOME/.config}"
+declare CONF="$XDG_CONFIG_HOME/voidbr/x11-tweaks.conf"
+
+uso() {
+	printf '%s %s\n' "$APP" "$_VERSION_"
+	printf '%s\n' "$(gettext "Aplica o papel de parede e o teclado dos VoidBR Tweaks na sessão X11.")"
+	printf '  %s [tudo|papel|teclado]\n' "$APP"
+}
+
+# lê só as variáveis VOIDBR_* do arquivo (sem executar o arquivo)
+ler_conf() {
+	local linha nome valor
+	[[ -r "$CONF" ]] || return 0
+	while IFS= read -r linha || [[ -n "$linha" ]]; do
+		[[ "$linha" =~ ^[[:space:]]*(VOIDBR_[A-Z_]+)=(.*)$ ]] || continue
+		nome="${BASH_REMATCH[1]}"
+		valor="${BASH_REMATCH[2]}"
+		# o Tweaks grava com aspas simples (shlex.quote)
+		if [[ "$valor" == \'*\' ]]; then
+			valor="${valor:1:${#valor}-2}"
+			valor="${valor//\'\"\'\"\'/\'}"
+		fi
+		printf -v "$nome" '%s' "$valor"
+	done <"$CONF"
+}
+
+papel() {
+	[[ -n "${VOIDBR_WALL:-}" && -n "${DISPLAY:-}" ]] || return 0
+	# a troca automática anterior (se houver) para antes de escolher de novo
+	pkill -u "$UID" -f "voidbr-change-wallpaper" 2>/dev/null
+	if [[ "${VOIDBR_WALL_SLIDESHOW:-0}" == 1 ]] && type -P voidbr-change-wallpaper >/dev/null; then
+		setsid -f voidbr-change-wallpaper "$VOIDBR_WALL" >/dev/null 2>&1
+		return 0
+	fi
+	type -P feh >/dev/null || {
+		printf '%s\n' "$(gettext "feh não encontrado: papel de parede não aplicado")" >&2
+		return 1
+	}
+	local modo
+	case "${VOIDBR_WALL_MODE:-fill}" in
+	fit) modo=--bg-max ;;
+	center) modo=--bg-center ;;
+	stretch) modo=--bg-scale ;;
+	tile) modo=--bg-tile ;;
+	*) modo=--bg-fill ;;
+	esac
+	feh --no-fehbg "$modo" "$VOIDBR_WALL"
+}
+
+teclado() {
+	[[ -n "${VOIDBR_REPEAT_DELAY:-}" && -n "${DISPLAY:-}" ]] || return 0
+	type -P xset >/dev/null || return 0
+	xset r rate "$VOIDBR_REPEAT_DELAY" "${VOIDBR_REPEAT_RATE:-25}"
+}
+
+main() {
+	case "${1:-tudo}" in
+	-h | --help) uso; return 0 ;;
+	-V | --version) printf '%s %s\n' "$APP" "$_VERSION_"; return 0 ;;
+	esac
+	ler_conf
+	case "${1:-tudo}" in
+	papel) papel ;;
+	teclado) teclado ;;
+	tudo) teclado; papel ;;
+	*)
+		printf '%s: %s\n' "$APP" "$(printf "$(gettext "opção inválida: %s")" "$1")" >&2
+		uso >&2
+		return 2
+		;;
+	esac
+}
+
+main "$@"

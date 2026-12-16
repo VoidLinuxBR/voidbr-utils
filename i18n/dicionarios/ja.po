@@ -49,11 +49,23 @@ msgstr "%s（クリップボードにコピーしました）"
 msgid "%s não encontrado"
 msgstr "%s が見つかりません"
 
+msgid "%s não encontrado (pacote awesome)."
+msgstr "%s が見つかりません (awesome パッケージ)。"
+
+msgid "%s não encontrado (pacote bspwm)."
+msgstr "%s が見つかりません (bspwm パッケージ)。"
+
+msgid "%s não encontrado (pacote i3)."
+msgstr "%s が見つかりません (i3 パッケージ)。"
+
 msgid "%s não encontrado (pacote river)."
 msgstr "%s が見つかりません（river パッケージ）。"
 
 msgid "%s não encontrado: use o Padrão VoidBR para recriar."
 msgstr "%s が見つかりません。「VoidBR の既定」で作り直してください。"
+
+msgid "%s não existe (use o Padrão VoidBR)."
+msgstr "%s がありません (VoidBR の既定を使ってください)。"
 
 msgid "%s — não instalada"
 msgstr "%s — 未インストール"
@@ -75,6 +87,9 @@ msgstr "0 でぼかしをオフにします。"
 
 msgid "0 é o normal do libinput."
 msgstr "0 が libinput の標準です。"
+
+msgid "0 é o normal."
+msgstr "0 が標準です。"
 
 msgid "0 é o padrão."
 msgstr "0 が既定です。"
@@ -115,11 +130,23 @@ msgstr ""
 "Ctrl+Shift+T  オン / オフ   •   Ctrl+Shift+矢印  配置を変更\n"
 "Ctrl+Shift+PgUp/PgDn  配置を切り替え   •   Ctrl+Shift+BackSpace  比率をリセット"
 
+msgid "A barra do VoidBR é a polybar (~/.config/polybar/config.ini)."
+msgstr "VoidBR のバーは polybar です (~/.config/polybar/config.ini)。"
+
+msgid "A barra do VoidBR é a polybar; o espaço dela na tela acompanha a posição e a altura."
+msgstr "VoidBR のバーは polybar です。画面上の領域は位置と高さに合わせて変わります。"
+
+msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
+msgstr "i3 のバー (i3bar) の高さはフォントで決まります。自動で隠す: Super キーを押している間だけ表示されます。"
+
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "マウスが端に触れるとバーが現れ、離れると隠れます。"
 
 msgid "A barra, o papel de parede e a tela de login ficam no Settings do Noctalia."
 msgstr "バー・壁紙・ログイン画面は Noctalia の設定にあります。"
+
+msgid "A borda e o espaço valem para as janelas novas; as abertas mudam ao reiniciar o i3 (Super+Shift+R)."
+msgstr "枠と間隔は新しいウィンドウに適用されます。開いているウィンドウは i3 の再起動 (Super+Shift+R) で変わります。"
 
 msgid "A configuração atual fica guardada em %s."
 msgstr "現在の設定は %s に保存されます。"
@@ -133,11 +160,17 @@ msgstr ""
 "\n"
 "後で既定に戻すには、↩️ VoidBR の既定 または 🔵 %s の既定 を使ってください。"
 
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s の設定を VoidBR の既定に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
+
 msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
 msgstr "クリックしなくても、マウスの下のウィンドウにキー入力が入ります。"
 
 msgid "A janela sozinha ocupa a tela inteira."
 msgstr "1 つだけのウィンドウが画面全体を使います。"
+
+msgid "A pasta ~/.fluxbox sai, e o Fluxbox cria a configuração de fábrica no próximo login: barra do próprio Fluxbox, sem polybar, sem papel de parede do VoidBR. Para voltar, use o botão Padrão VoidBR ou rode voidbr-fluxbox-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "~/.fluxbox フォルダーを取り除き、次回のログインで Fluxbox が初期設定を作ります: Fluxbox 自身のバー、polybar と VoidBR の壁紙なし。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-fluxbox-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
 msgid "A tela bloqueia também antes de suspender e por Super+L."
 msgstr "サスペンド前と Super+L でも画面をロックします。"
@@ -163,8 +196,17 @@ msgstr "ファイルマネージャーを開く"
 msgid "Abrir lançador de aplicativos"
 msgstr "アプリケーションランチャーを開く"
 
+msgid "Abrir lançador de aplicativos (rofi)"
+msgstr "アプリランチャーを開く (rofi)"
+
+msgid "Abrir lançador de comandos (rofi run)"
+msgstr "コマンドランチャーを開く (rofi run)"
+
 msgid "Abrir na área de trabalho"
 msgstr "デスクトップで開始"
+
+msgid "Abrir navegador"
+msgstr "ブラウザーを開く"
 
 msgid "Abrir o Brave"
 msgstr "Brave を開く"
@@ -180,6 +222,9 @@ msgstr "VoidBR Umbriel Tweaks を開く"
 
 msgid "Abrir o lançador de aplicativos do Noctalia"
 msgstr "Noctalia のアプリランチャーを開く"
+
+msgid "Abrir o menu"
+msgstr "メニューを開く"
 
 msgid "Abrir o menu dos modos de janelas"
 msgstr "ウィンドウ配置メニューを開く"
@@ -343,17 +388,32 @@ msgstr ""
 msgid "Alternar a coluna entre abas e empilhamento"
 msgstr "列をタブ表示と積み重ねで切り替え"
 
+msgid "Alternar a divisão"
+msgstr "分割を切り替え"
+
 msgid "Alternar a extensão principal da coluna"
 msgstr "列の基本幅を切り替え"
 
 msgid "Alternar a extensão principal da coluna (inverso)"
 msgstr "列の基本幅を切り替え（逆順）"
 
+msgid "Alternar decorações da janela"
+msgstr "ウィンドウの装飾を切り替え"
+
 msgid "Alternar direção da divisão (dwindle)"
 msgstr "分割方向の切り替え（dwindle）"
 
 msgid "Alternar entre as abas"
 msgstr "タブを切り替え"
+
+msgid "Alternar entre janelas"
+msgstr "ウィンドウを切り替え"
+
+msgid "Alternar entre janelas (ordem inversa)"
+msgstr "ウィンドウを切り替え (逆順)"
+
+msgid "Alternar foco: flutuantes / encaixadas"
+msgstr "フォーカスを切り替え: フローティング / タイル"
 
 msgid "Alternar janela flutuante"
 msgstr "ウィンドウのフローティングを切り替え"
@@ -415,6 +475,9 @@ msgstr "開く / 閉じるときのアニメーション"
 msgid "Animações"
 msgstr "アニメーション"
 
+msgid "Ao aplicar, o Awesome reinicia (as janelas continuam abertas)."
+msgstr "適用すると Awesome が再起動します (ウィンドウは開いたままです)。"
+
 msgid "Ao passar o mouse por cima"
 msgstr "マウスを重ねたとき"
 
@@ -436,11 +499,23 @@ msgstr "バックアップ %s を削除しますか?"
 msgid "Apagar o perfil %s?"
 msgstr "プロファイル %s を削除しますか?"
 
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "マウスが画面の端に触れると表示されます。"
+
 msgid "Aparência"
 msgstr "外観"
 
 msgid "Aparência (GTK, ícones, cursor)"
 msgstr "外観（GTK・アイコン・カーソル）"
+
+msgid "Aparência, janelas, barra, papel de parede, teclado e mouse"
+msgstr "外観・ウィンドウ・バー・壁紙・キーボード・マウス"
+
+msgid "Aparência, janelas, barra, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "外観・ウィンドウ・バー・壁紙・ワークスペース・キーボード・マウス"
+
+msgid "Aparência, janelas, painel, papel de parede, áreas de trabalho, teclado e mouse"
+msgstr "外観・ウィンドウ・パネル・壁紙・ワークスペース・キーボード・マウス"
 
 msgid "Aparência, painel e dock, janelas, idioma e região"
 msgstr "外観、パネルとドック、ウィンドウ、言語と地域"
@@ -463,8 +538,14 @@ msgstr "setxkbmap で適用します"
 msgid "Aplica na sessão gráfica o teclado gravado no /etc/rc.conf"
 msgstr "/etc/rc.conf に保存されたキーボードをグラフィカルセッションに適用します"
 
+msgid "Aplica o papel de parede e o teclado dos VoidBR Tweaks na sessão X11."
+msgstr "VoidBR Tweaks の壁紙とキーボードを X11 セッションに適用します。"
+
 msgid "Aplicado: "
 msgstr "適用しました: "
+
+msgid "Aplicado: %s."
+msgstr "適用しました: %s。"
 
 msgid "Aplicando configurações do kernel..."
 msgstr "カーネルの設定を適用しています..."
@@ -477,6 +558,9 @@ msgstr "アプリケーション"
 
 msgid "App: %s"
 msgstr "アプリ: %s"
+
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "すでに開いているアプリは、開き直す必要がある場合があります。"
 
 msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
 msgstr "システムに合わせるアプリ（Firefox…）はダークで開きます。"
@@ -505,6 +589,9 @@ msgstr "VoidBR の既定ファイルを %s に移動しました"
 msgid "Arrumação (rivertile)"
 msgstr "配置（rivertile）"
 
+msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "lxsession・lxpanel・Openbox・pcmanfm のフォルダーを取り除き、LXDE はシステムの初期設定 (/etc/xdg) を使います。次回のログインで有効になります。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-lxde-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
+
 msgid "Atalhos"
 msgstr "ショートカット"
 
@@ -525,6 +612,9 @@ msgstr "River のショートカット"
 
 msgid "Atalhos do Umbriel"
 msgstr "Umbriel のショートカット"
+
+msgid "Atalhos do VoidBR Fluxbox"
+msgstr "VoidBR Fluxbox のショートカット"
 
 msgid "Atalhos do VoidBR Hyprland"
 msgstr "VoidBR Hyprland のショートカット"
@@ -625,6 +715,9 @@ msgstr "自動: 3D アクセラレーションがあるとき（実機または 
 msgid "Aviso rápido no meio da tela com a área atual."
 msgstr "画面の中央に現在のワークスペースを短く表示します。"
 
+msgid "Azul Nord (VoidBR bspwm)"
+msgstr "Nord ブルー (VoidBR bspwm)"
+
 msgid "Azul Tokyo Night"
 msgstr "Tokyo Night ブルー"
 
@@ -642,6 +735,9 @@ msgstr "トレイ"
 
 msgid "Bandeja do sistema"
 msgstr "システムトレイ"
+
+msgid "Barra"
+msgstr "バー"
 
 msgid "Barra (Dash to Panel)"
 msgstr "バー（Dash to Panel）"
@@ -733,6 +829,9 @@ msgstr "枠の太さ"
 msgid "Borda da janela em foco e tag atual na barra."
 msgstr "フォーカス中のウィンドウの枠とバーの現在のタグ。"
 
+msgid "Borda da janela em foco."
+msgstr "フォーカスのあるウィンドウの枠。"
+
 msgid "Bordas"
 msgstr "枠"
 
@@ -783,6 +882,9 @@ msgstr "最小化ボタン"
 
 msgid "Botões"
 msgstr "ボタン"
+
+msgid "Botões da barra de título"
+msgstr "タイトルバーのボタン"
 
 msgid "Botões da janela"
 msgstr "ウィンドウのボタン"
@@ -1165,6 +1267,12 @@ msgstr "均等配置"
 msgid "Distância entre a janela e a borda da tela ao encaixar ou mover com o teclado."
 msgstr "スナップやキーボードでの移動時の、ウィンドウと画面の端との距離です。"
 
+msgid "Dividir na horizontal"
+msgstr "横に分割"
+
+msgid "Dividir na vertical"
+msgstr "縦に分割"
+
 msgid "Divisão Vertical"
 msgstr "縦分割"
 
@@ -1235,8 +1343,26 @@ msgstr "スタック"
 msgid "Encaixar a janela nas bordas"
 msgstr "ウィンドウを端にスナップ"
 
+msgid "Encaixar na metade direita"
+msgstr "右半分にスナップ"
+
+msgid "Encaixar na metade esquerda"
+msgstr "左半分にスナップ"
+
+msgid "Encaixar na metade inferior"
+msgstr "下半分にスナップ"
+
+msgid "Encaixar na metade superior"
+msgstr "上半分にスナップ"
+
+msgid "Encaixe de Janelas"
+msgstr "ウィンドウのスナップ"
+
 msgid "Encerrar a sessão"
 msgstr "ログアウト"
+
+msgid "Encerrar processo em foco (xkill)"
+msgstr "フォーカス中のプロセスを終了 (xkill)"
 
 msgid "Encerrar sessão"
 msgstr "ログアウト"
@@ -1246,6 +1372,9 @@ msgstr "Hyprland セッションを終了"
 
 msgid "Encerrar sessão do Sway"
 msgstr "Sway のセッションを終了"
+
+msgid "Enrolar/desenrolar janela (shade)"
+msgstr "ウィンドウを巻き上げ/戻す (shade)"
 
 msgid "Entrar"
 msgstr "ログイン"
@@ -1496,11 +1625,26 @@ msgstr "次のウィンドウにフォーカス"
 msgid "Focar a próxima janela da área temporária"
 msgstr "スクラッチパッドの次のウィンドウにフォーカス"
 
+msgid "Focar o contêiner pai"
+msgstr "親コンテナーにフォーカス"
+
 msgid "Foco"
 msgstr "フォーカス"
 
+msgid "Foco abaixo"
+msgstr "下にフォーカス"
+
+msgid "Foco acima"
+msgstr "上にフォーカス"
+
 msgid "Foco segue o mouse"
 msgstr "マウスに合わせてフォーカス"
+
+msgid "Foco à direita"
+msgstr "右にフォーカス"
+
+msgid "Foco à esquerda"
+msgstr "左にフォーカス"
 
 msgid "Fonte"
 msgstr "フォント"
@@ -1517,6 +1661,9 @@ msgstr "タイトルのフォント"
 msgid "Fonte do título e dos menus"
 msgstr "タイトルとメニューのフォント"
 
+msgid "Fonte dos apps"
+msgstr "アプリのフォント"
+
 msgid "Fonte monoespaçada"
 msgstr "等幅フォント"
 
@@ -1525,6 +1672,9 @@ msgstr "フォントとウィンドウ"
 
 msgid "Forge: mosaico ligado"
 msgstr "Forge: タイル表示をオン"
+
+msgid "Forçar o fechamento"
+msgstr "強制的に閉じる"
 
 msgid "Fundo"
 msgstr "背景"
@@ -1586,6 +1736,9 @@ msgstr "labwc の environment に XKB_DEFAULT_ 行を書き込み、変わって
 
 msgid "Grava o fuso no /etc/rc.conf e no /etc/localtime (requer root). Ex.: America/Porto_Velho, porto_velho"
 msgstr "タイムゾーンを /etc/rc.conf と /etc/localtime に保存（root が必要）。例: America/Porto_Velho, porto_velho"
+
+msgid "Grava o mouse e o touchpad do X11 para todos os usuários."
+msgstr "X11 のマウスとタッチパッドの設定をすべてのユーザーに保存します。"
 
 msgid "Grava o teclado do COSMIC (só quando o /etc/rc.conf muda)"
 msgstr "COSMIC のキーボードを書き込みます（/etc/rc.conf が変わったときだけ）"
@@ -1764,6 +1917,9 @@ msgstr "タグ（ワークスペース）へ移動"
 msgid "Ir para a tag 1 a 9"
 msgstr "タグ 1〜9 へ移動"
 
+msgid "Ir para a área %s"
+msgstr "ワークスペース %s へ移動"
+
 msgid "Ir para a área de trabalho"
 msgstr "ワークスペースへ移動"
 
@@ -1863,6 +2019,9 @@ msgstr "新しいワークスペースのレイアウト"
 msgid "Layout em abas"
 msgstr "タブレイアウト"
 
+msgid "Layout em pilha"
+msgstr "スタックレイアウト"
+
 msgid "Layout empilhado"
 msgstr "スタックレイアウト"
 
@@ -1932,8 +2091,14 @@ msgstr "ウィンドウをタグへ送る"
 msgid "Mandar a janela para a tag 1 a 9"
 msgstr "ウィンドウをタグ 1〜9 へ送る"
 
+msgid "Mandar a janela para a área %s"
+msgstr "ウィンドウをワークスペース %s へ送る"
+
 msgid "Mandar a janela para a área de trabalho"
 msgstr "ウィンドウをワークスペースへ送る"
+
+msgid "Mandar para a área"
+msgstr "ワークスペースへ送る"
 
 msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Mango・バー・テーマ・ショートカットを VoidBR の既定 (/etc/skel のファイル) に戻し、設定モードも VoidBR に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
@@ -1951,7 +2116,13 @@ msgstr ""
 "この設定を保持しますか?\n"
 "%s 秒後に元の設定に戻します..."
 
+msgid "Matar janela em foco (kill)"
+msgstr "フォーカス中のウィンドウを強制終了 (kill)"
+
 msgid "Maximizado"
+msgstr "最大化"
+
+msgid "Maximizar"
 msgstr "最大化"
 
 msgid "Maximizar / encaixar"
@@ -1965,6 +2136,9 @@ msgstr "ウィンドウの最大化 / 元に戻す"
 
 msgid "Maximizar a janela até as bordas"
 msgstr "ウィンドウを端まで最大化"
+
+msgid "Maximizar janela"
+msgstr "ウィンドウを最大化"
 
 msgid "Maximizar/Restaurar janela"
 msgstr "ウィンドウの最大化/復元"
@@ -1981,11 +2155,17 @@ msgstr "Whisker メニュー"
 msgid "Menu da janela"
 msgstr "ウィンドウメニュー"
 
+msgid "Menu das áreas de trabalho"
+msgstr "ワークスペースメニュー"
+
 msgid "Menu de aplicativos (Super+Espaço)"
 msgstr "アプリケーションメニュー (Super+Space)"
 
 msgid "Menu de aplicativos (rofi)"
 msgstr "アプリケーションメニュー（rofi）"
+
+msgid "Menu de aplicativos (root menu)"
+msgstr "アプリメニュー (root menu)"
 
 msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
 msgstr "スクリーンショットと録画のメニュー（録画中: 停止して保存）"
@@ -1993,8 +2173,17 @@ msgstr "スクリーンショットと録画のメニュー（録画中: 停止�
 msgid "Menu de desligar"
 msgstr "電源メニュー"
 
+msgid "Menu de energia (desligar/reiniciar/logout)"
+msgstr "電源メニュー (シャットダウン/再起動/ログアウト)"
+
 msgid "Menu de energia (sair, desligar…)"
 msgstr "電源メニュー（ログアウト、シャットダウン…）"
+
+msgid "Menu de janelas/workspace"
+msgstr "ウィンドウ/ワークスペースメニュー"
+
+msgid "Menu do Fluxbox"
+msgstr "Fluxbox メニュー"
 
 msgid "Menu do VoidBR (igual ao clique direito)"
 msgstr "VoidBR のメニュー（右クリックと同じ）"
@@ -2058,6 +2247,9 @@ msgstr "ウィンドウ配置 %s"
 
 msgid "Modo de janelas: %s"
 msgstr "ウィンドウ配置: %s"
+
+msgid "Modo de redimensionar"
+msgstr "サイズ変更モード"
 
 msgid "Modo escuro"
 msgstr "ダークモード"
@@ -2176,6 +2368,9 @@ msgstr "このショートカット一覧を表示 / 非表示"
 msgid "Mostrar senha"
 msgstr "パスワードを表示"
 
+msgid "Mostrar/esconder a moldura"
+msgstr "枠の表示/非表示"
+
 msgid "Mouse"
 msgstr "マウス"
 
@@ -2274,6 +2469,18 @@ msgstr "フォーカスを上へ"
 
 msgid "Mover o foco para outro monitor"
 msgstr "別のモニターへフォーカスを移動"
+
+msgid "Mover para baixo"
+msgstr "下へ移動"
+
+msgid "Mover para cima"
+msgstr "上へ移動"
+
+msgid "Mover à direita"
+msgstr "右へ移動"
+
+msgid "Mover à esquerda"
+msgstr "左へ移動"
 
 msgid "Mudo"
 msgstr "ミュート"
@@ -2410,11 +2617,23 @@ msgstr "明るさ"
 msgid "Número e nome (1:Web)"
 msgstr "番号と名前（1:Web）"
 
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s を VoidBR なしの初期設定に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
+
+msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
+msgstr "LXDE はテーマ・アイコン・カーソル・フォントを次回のログインで適用します (ログアウトして入り直してください)。"
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR ボタン・ワークスペース・このアプリのボタン・電源ボタンは常にバーに表示されます。"
 
 msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
 msgstr "バーの ☕ ボタン（スリープ防止）がオンの間は両方とも止まります。"
+
+msgid "O bspwmrc e o sxhkdrc viram os de exemplo do pacote bspwm (Super+Enter abre o terminal), sem polybar e sem papel de parede do VoidBR. Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-bspwm-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "bspwmrc と sxhkdrc を bspwm パッケージの例に置き換えます (Super+Enter で端末が開きます)。polybar と VoidBR の壁紙はありません。次回のログインで有効になります。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-bspwm-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
+
+msgid "O config vira o de fábrica do pacote i3 (/etc/i3/config): Alt como tecla principal, i3bar simples, sem papel de parede do VoidBR. Vale na hora (o i3 recarrega). Para voltar, use o botão Padrão VoidBR ou rode voidbr-i3-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "設定を i3 パッケージの初期設定 (/etc/i3/config) にします: Alt がメインキー、シンプルな i3bar、VoidBR の壁紙なし。すぐに有効になります (i3 が再読み込み)。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-i3-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config が Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻ります。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
@@ -2445,6 +2664,9 @@ msgstr "この名前で以前に保存したプロファイルは、今の設定
 
 msgid "O perfil volta inteiro ao padrão (barra, módulos, atalhos, tema, cores e papel de parede). O perfil atual fica guardado e pode ser escolhido de novo em Configurações → Perfis. O Enlightenment reinicia; as janelas continuam abertas."
 msgstr "プロファイル全体を既定に戻します（バー、モジュール、ショートカット、テーマ、色、壁紙）。現在のプロファイルは保存され、設定 → プロファイルでまた選べます。Enlightenment は再起動しますが、ウィンドウは開いたままです。"
+
+msgid "O rc.lua vira o de fábrica do pacote awesome (/etc/xdg/awesome/rc.lua), sem o tema e o papel de parede do VoidBR. Vale na hora (o Awesome reinicia). Para voltar, use o botão Padrão VoidBR ou rode voidbr-awesome-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "rc.lua を awesome パッケージの初期設定 (/etc/xdg/awesome/rc.lua) にします。VoidBR のテーマと壁紙はありません。すぐに有効になります (Awesome が再起動)。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-awesome-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
 msgid "O rc.xml volta ao original do labwc: atalhos, tema e menus do próprio labwc, sem os do VoidBR. Teclado, barra e papel de parede continuam."
 msgstr "rc.xml が labwc 本来のもの（labwc 自身のショートカット・テーマ・メニュー、VoidBR のものなし）に戻ります。キーボード・バー・壁紙はそのままです。"
@@ -2560,6 +2782,9 @@ msgstr "ショートカットの変更: メニュー ☰ → Enlightenment の�
 msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
 msgstr "ショートカットの変更: メニュー ☰ → River の init を編集。次回のログインから有効です。"
 
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "ショートカットを変更するには: メニュー ☰ → %s。"
+
 msgid "Para trocar o teclado do sistema use: sudo voidbr-keyboard <KEYMAP>"
 msgstr "システムのキーボードを変えるには: sudo voidbr-keyboard <KEYMAP>"
 
@@ -2656,6 +2881,9 @@ msgstr "次のトラック"
 msgid "Próxima janela"
 msgstr "次のウィンドウ"
 
+msgid "Próxima área de trabalho"
+msgstr "次のワークスペース"
+
 msgid "Puxar a janela da direita para esta coluna"
 msgstr "右のウィンドウをこの列に取り込む"
 
@@ -2686,8 +2914,20 @@ msgstr "設定を再読み込み"
 msgid "Recarregar configuração"
 msgstr "設定を再読み込み"
 
+msgid "Recarregar configuração do Fluxbox"
+msgstr "Fluxbox の設定を再読み込み"
+
 msgid "Recarregar configuração do Sway"
 msgstr "Sway の設定を再読み込み"
+
+msgid "Recarregar o Fluxbox"
+msgstr "Fluxbox を再読み込み"
+
+msgid "Recarregar o Openbox"
+msgstr "Openbox を再読み込み"
+
+msgid "Recarregar o config"
+msgstr "設定を再読み込み"
 
 msgid "Recurso do GNOME ainda experimental. Depois de ligar e Aplicar, as escalas novas entram na lista (se não entrarem, saia e entre de novo). Apps antigos (X11) podem ficar um pouco borrados."
 msgstr "GNOME のまだ実験的な機能です。オンにして適用すると新しい拡大率が一覧に加わります（加わらない場合はログアウトしてもう一度ログインしてください）。古いアプリ（X11）は少しぼやけることがあります。"
@@ -2716,11 +2956,17 @@ msgstr "ウィンドウのサイズを変更"
 msgid "Reiniciar"
 msgstr "再起動"
 
+msgid "Reiniciar o Fluxbox"
+msgstr "Fluxbox を再起動"
+
 msgid "Reiniciar o Sway"
 msgstr "Sway を再起動"
 
 msgid "Reiniciar o computador"
 msgstr "再起動"
+
+msgid "Reiniciar o i3"
+msgstr "i3 を再起動"
 
 msgid "Relógio e calendário"
 msgstr "時計とカレンダー"
@@ -2817,6 +3063,9 @@ msgstr "ログアウト / 再起動 / シャットダウン"
 
 msgid "Sair agora"
 msgstr "今すぐログアウト"
+
+msgid "Sair do Fluxbox"
+msgstr "Fluxbox を終了"
 
 msgid "Sair do River"
 msgstr "River を終了"
@@ -2962,6 +3211,9 @@ msgstr "ウィンドウの影"
 msgid "Sombras"
 msgstr "影"
 
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "VoidBR の画像からランダムに選びます。最初は上で選んだ画像です。"
+
 msgid "Substituir"
 msgstr "置き換える"
 
@@ -3098,6 +3350,9 @@ msgstr "画面または範囲"
 msgid "Tela sempre ligada"
 msgstr "画面を常にオン"
 
+msgid "Telas virtuais para separar as janelas."
+msgstr "ウィンドウを分けるための仮想画面。"
+
 msgid "Tema"
 msgstr "テーマ"
 
@@ -3112,6 +3367,9 @@ msgstr "テーマを適用しました: %s。新しく開く端末と GTK アプ
 
 msgid "Tema da tela de login"
 msgstr "ログイン画面のテーマ"
+
+msgid "Tema das bordas e títulos"
+msgstr "枠とタイトルのテーマ"
 
 msgid "Tema das janelas"
 msgstr "ウィンドウのテーマ"
@@ -3166,6 +3424,12 @@ msgstr "ウィンドウをタブから左へ出す"
 
 msgid "Tocar para clicar"
 msgstr "タップでクリック"
+
+msgid "Todas as configurações do Cinnamon (dconf /org/cinnamon/) voltam aos valores de fábrica, na hora: tema, painel, applets e papel de parede. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "Cinnamon のすべての設定 (dconf /org/cinnamon/) をすぐに初期値へ戻します: テーマ・パネル・アプレット・壁紙。戻すには VoidBR の既定ボタンを使ってください。今の設定は ~/.voidbr-skel-backup-<日付> に保存されます。"
+
+msgid "Todas as configurações do MATE (dconf /org/mate/) voltam aos valores de fábrica, na hora: tema, painéis, papel de parede e atalhos. Para voltar, use o botão Padrão VoidBR. As configurações atuais ficam guardadas em ~/.voidbr-skel-backup-<data>."
+msgstr "MATE のすべての設定 (dconf /org/mate/) をすぐに初期値へ戻します: テーマ・パネル・壁紙・ショートカット。戻すには VoidBR の既定ボタンを使ってください。今の設定は ~/.voidbr-skel-backup-<日付> に保存されます。"
 
 msgid "Todos"
 msgstr "すべて"
@@ -3224,6 +3488,12 @@ msgstr "壁紙を変更"
 msgid "Trocar o papel de parede sozinho"
 msgstr "壁紙を自動的に切り替える"
 
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "自動で切り替える (1 分ごと)"
+
+msgid "Trocar sozinho (apresentação de imagens do Cinnamon)"
+msgstr "自動で切り替える (Cinnamon のスライドショー)"
+
 msgid "Trocar também o teclado de %s para %s (padrão do idioma)? [s/N]"
 msgstr "キーボードも %s から %s（言語の既定）に変更しますか? [y/N]"
 
@@ -3259,6 +3529,13 @@ msgstr "自分の画像を背景にする"
 
 msgid "Uso:"
 msgstr "使い方:"
+
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"使い方: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
 
 msgid "Uso: %s river|layout|papel|inatividade|barra|tudo|args"
 msgstr "使い方: %s river|layout|papel|inatividade|barra|tudo|args"
@@ -3354,6 +3631,12 @@ msgstr "初期状態はオフです。ここでオンにすると、今すぐと
 msgid "Verde"
 msgstr "グリーン"
 
+msgid "Verde Void (VoidBR Awesome)"
+msgstr "Void グリーン (VoidBR Awesome)"
+
+msgid "Verde-musgo (VoidBR i3)"
+msgstr "モスグリーン (VoidBR i3)"
+
 msgid "Verificando sistemas de arquivos..."
 msgstr "ファイルシステムを検査しています..."
 
@@ -3371,6 +3654,9 @@ msgstr "GTK アプリ（Firefox、Gparted、このアプリ…）の外観。E �
 
 msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
 msgstr "GTK アプリ（Firefox・Thunar・このアプリ…）とロック画面の見た目。"
+
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "GTK アプリ (Firefox・ファイルマネージャー・このアプリ…) の見た目。"
 
 msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
 msgstr "GTK アプリ（Thunar・Firefox・このアプリ…）の見た目です。xsettingsd 経由で X11 アプリにも反映され、nwg-look にも表示されます。"
@@ -3405,11 +3691,32 @@ msgstr "VoidBR: ウィンドウタイトル"
 msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
 msgstr "Mango・バー・テーマの設定を VoidBR の既定に戻します (バックアップあり)。"
 
+msgid "Volta ao Awesome original: o rc.lua de fábrica do pacote, sem nada do VoidBR."
+msgstr "元の Awesome に戻します: パッケージの初期 rc.lua、VoidBR なし。"
+
+msgid "Volta ao Cinnamon original: os valores de fábrica do Cinnamon, sem nada do VoidBR."
+msgstr "元の Cinnamon に戻します: Cinnamon の初期値、VoidBR なし。"
+
 msgid "Volta ao Enlightenment original: barra, tema e cores do próprio E, sem nada do VoidBR."
 msgstr "元の Enlightenment に戻します。E 本来のバー・テーマ・色で、VoidBR の要素はありません。"
 
+msgid "Volta ao Fluxbox original: a configuração de fábrica, com a barra do próprio Fluxbox, sem a polybar nem nada do VoidBR."
+msgstr "元の Fluxbox に戻します: 初期設定、Fluxbox 自身のバー、polybar と VoidBR なし。"
+
+msgid "Volta ao LXDE original: painel, Openbox e papel de parede de fábrica, sem nada do VoidBR."
+msgstr "元の LXDE に戻します: 初期のパネル・Openbox・壁紙、VoidBR なし。"
+
+msgid "Volta ao MATE original: os valores de fábrica do MATE, sem nada do VoidBR."
+msgstr "元の MATE に戻します: MATE の初期値、VoidBR なし。"
+
 msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
 msgstr "元の River に戻します。river パッケージの例の init で、バーや壁紙など VoidBR のものは何もありません。"
+
+msgid "Volta ao bspwm original: o bspwmrc e o sxhkdrc de exemplo do pacote, sem polybar nem nada do VoidBR."
+msgstr "元の bspwm に戻します: パッケージの例の bspwmrc と sxhkdrc、polybar と VoidBR なし。"
+
+msgid "Volta ao i3 original: o config de fábrica do pacote i3, sem nada do VoidBR."
+msgstr "元の i3 に戻します: i3 パッケージの初期設定、VoidBR なし。"
 
 msgid "Volta ao visual VoidBR completo: barra e dock em ilha, central de controle, cores Tokyo Night."
 msgstr "VoidBR の外観に戻します。アイランドのバーとドック、コントロールセンター、Tokyo Night の配色。"
@@ -3419,6 +3726,27 @@ msgstr "VoidBR の外観すべてに戻します: アイランドバー・ショ
 
 msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
 msgstr "VoidBR の見た目に完全に戻します。アイランドバー・Tokyo Night の色・ショートカット・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: estilo Tokyo Night, polybar, atalhos e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: Tokyo Night スタイル・polybar・ショートカット・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: polybar, atalhos, cores e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: polybar・ショートカット・色・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painel, atalhos e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: Tokyo Night テーマ・パネル・ショートカット・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: tema Tokyo Night, painéis, dock e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: Tokyo Night テーマ・パネル・ドック・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: tema Void, barra, atalhos e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: Void テーマ・バー・ショートカット・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: tema verde-musgo, i3bar, atalhos e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: モスグリーンのテーマ・i3bar・ショートカット・壁紙。"
+
+msgid "Volta ao visual VoidBR completo: tema, painel, applets e papel de parede."
+msgstr "VoidBR の完全な見た目に戻します: テーマ・パネル・アプレット・壁紙。"
 
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config を Sway 本来のもの（Sway 自身のショートカット・ウィンドウ・swaybar、VoidBR のものなし）に戻します。キーボード・タッチパッド・カーソル・壁紙はそのままです。"
@@ -3434,6 +3762,9 @@ msgstr "Sway の既定に戻しています…"
 
 msgid "Voltando ao padrão do labwc…"
 msgstr "labwc の既定に戻しています…"
+
+msgid "Voltar ao %s original?"
+msgstr "元の %s に戻しますか？"
 
 msgid "Voltar ao River original?"
 msgstr "元の River に戻しますか？"
@@ -3488,6 +3819,27 @@ msgstr "フォーカス中のウィンドウの枠"
 
 msgid "a mesma de Configurações › Aparência"
 msgstr "設定 › 外観 と同じ"
+
+msgid "a opção --rolagem-natural precisa ser on ou off"
+msgstr "--rolagem-natural オプションは on か off にしてください"
+
+msgid "a opção --toque precisa ser on ou off"
+msgstr "--toque オプションは on か off にしてください"
+
+msgid "a opção --velocidade precisa ficar entre -1.00 e 1.00"
+msgstr "--velocidade オプションは -1.00 から 1.00 の間にしてください"
+
+msgid "a seção <%s> não está no %s."
+msgstr "<%s> セクションが %s にありません。"
+
+msgid "a seção Global não está no %s."
+msgstr "Global セクションが %s にありません。"
+
+msgid "a seção [%s] não está no %s."
+msgstr "[%s] セクションが %s にありません。"
+
+msgid "a seção [bar/main] não está no %s."
+msgstr "[bar/main] セクションが %s にありません。"
 
 msgid "aba %s desligada: %s"
 msgstr "タブ %s を無効化: %s"
@@ -3618,6 +3970,12 @@ msgstr "より鮮やかな色"
 msgid "cores, tema do Plasma e cursor juntos (como em Configurações › Estilo global)"
 msgstr "色・Plasma のスタイル・カーソルをまとめて（設定 › グローバルテーマ と同じ）"
 
+msgid "dconf load falhou"
+msgstr "dconf load に失敗しました"
+
+msgid "dconf reset falhou em %s"
+msgstr "%s で dconf reset に失敗しました"
+
 msgid "densidade"
 msgstr "密度"
 
@@ -3720,6 +4078,9 @@ msgstr "バーのスタイル"
 msgid "estilo global"
 msgstr "グローバルテーマ"
 
+msgid "execute como root (o Tweaks usa o pkexec)"
+msgstr "root で実行してください (Tweaks は pkexec を使います)"
+
 msgid "execute como usuário normal, não como root"
 msgstr "root ではなく一般ユーザーで実行してください"
 
@@ -3741,6 +4102,9 @@ msgstr "NAME がありません"
 msgid "favoritos do VoidBR na barra"
 msgstr "バーの VoidBR のお気に入り"
 
+msgid "feh não encontrado: papel de parede não aplicado"
+msgstr "feh が見つかりません: 壁紙は適用されませんでした"
+
 msgid "ferramentas da distro (apps chili-*, voidbr-*)"
 msgstr "ディストリビューションのツール（chili-*、voidbr-* アプリ）"
 
@@ -3749,6 +4113,9 @@ msgstr "等幅フォント"
 
 msgid "fonte voltou ao padrão do sistema"
 msgstr "フォントをシステムの既定に戻しました"
+
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings で %s %s を保存できませんでした"
 
 msgid "histórico do que foi copiado (E 0.28)"
 msgstr "コピーした内容の履歴 (E 0.28)"
@@ -3855,6 +4222,12 @@ msgstr "保存した設定の日付を表示 (ない場合はエラーで終了)
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "現在のモードを表示 (voidbr、padrao、usuario)"
 
+msgid "mouse e touchpad"
+msgstr "マウスとタッチパッド"
+
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "マウスとタッチパッドは保存されませんでした (パスワードの取り消しまたはエラー): %s"
+
 msgid "mudo"
 msgstr "ミュート"
 
@@ -3885,11 +4258,23 @@ msgstr "フォーカス中のウィンドウ名をバーの中央に"
 msgid "nome inválido: %s"
 msgstr "無効な名前: %s"
 
+msgid "não achei o painel do menu do MATE."
+msgstr "MATE のメニューパネルが見つかりません。"
+
+msgid "não consegui ler %s: %s"
+msgstr "%s を読めませんでした: %s"
+
+msgid "não consegui ler o dconf do /etc/skel."
+msgstr "/etc/skel の dconf を読めませんでした。"
+
 msgid "não definido"
 msgstr "未設定"
 
 msgid "não foi possível concluir"
 msgstr "完了できませんでした"
+
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "マウスとタッチパッドを保存できませんでした: %s"
 
 msgid "não foi possível restaurar o padrão VoidBR"
 msgstr "VoidBR の既定に戻せませんでした"
@@ -3915,6 +4300,9 @@ msgstr "Plasma が応答しませんでした（plasmashell）"
 msgid "o backup %s não existe"
 msgstr "バックアップ %s はありません"
 
+msgid "o bloco bar { } não está no %s."
+msgstr "bar { } ブロックが %s にありません。"
+
 msgid "o conteúdo acompanha o dedo, como no celular"
 msgstr "スマートフォンのように内容が指の動きに従う"
 
@@ -3938,6 +4326,9 @@ msgstr "プロファイル %s はすでにあります (--substituir を使っ�
 
 msgid "o perfil %s não existe"
 msgstr "プロファイル %s はありません"
+
+msgid "o seu rc.lua não lê o voidbr-tweaks.lua; para ter estas opções, use o botão Padrão VoidBR (o atual fica no backup)."
+msgstr "rc.lua が voidbr-tweaks.lua を読み込みません。これらのオプションを使うには VoidBR の既定ボタンを使ってください (今の rc.lua はバックアップに入ります)。"
 
 msgid "opção inválida: %s"
 msgstr "無効なオプション: %s"
@@ -3977,6 +4368,9 @@ msgstr "プロファイル「%s」が %s に見つかりません"
 
 msgid "perfis da sua configuração (~/.config, sem navegadores e caches); carregar passa para o modo usuario"
 msgstr "設定のプロファイル (~/.config、ブラウザーとキャッシュを除く)。読み込むと usuario モードになります"
+
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "pkexec が見つかりません (polkit パッケージ)。"
 
 msgid "player na barra (MPRIS)"
 msgstr "バーにプレーヤー (MPRIS)"
@@ -4132,6 +4526,9 @@ msgstr "右"
 msgid "À direita (Windows/Linux)"
 msgstr "右側（Windows/Linux）"
 
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "右側 (最小化・最大化・閉じる)"
+
 msgid "À direita, sem o ícone do app"
 msgstr "右側、アプリのアイコンなし"
 
@@ -4141,11 +4538,17 @@ msgstr "左"
 msgid "À esquerda (estilo Mac)"
 msgstr "左側（Mac 風）"
 
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "左側 (閉じる・最小化・最大化)"
+
 msgid "Área %d de %d"
 msgstr "ワークスペース %d / %d"
 
 msgid "Área de Trabalho Especial"
 msgstr "特殊ワークスペース"
+
+msgid "Área de trabalho anterior"
+msgstr "前のワークスペース"
 
 msgid "Área de trabalho anterior / próxima"
 msgstr "前 / 次のワークスペース"
@@ -4222,6 +4625,9 @@ msgstr "— 現在のもの —"
 msgid "“Medir extensões uma a uma”: a cada login uma extensão fica ligada sozinha. Saia e entre na sessão e clique de novo até aparecer a tabela; no fim as suas extensões voltam sozinhas."
 msgstr "「拡張機能を 1 つずつ計測」: ログインのたびに拡張機能が 1 つだけ有効になります。ログアウトしてログインし、表が出るまでもう一度クリックしてください。最後に拡張機能は自動で元に戻ります。"
 
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ %s をエディターで開きました。保存して %s を再読み込みすると有効になります。"
+
 msgid "ℹ️ Configurações do Enlightenment: clique na área de trabalho → Configurações → Painel de configurações."
 msgstr "ℹ️ Enlightenment の設定: デスクトップをクリック → 設定 → 設定パネル。"
 
@@ -4270,6 +4676,9 @@ msgstr "⌨️ キーボードとタッチパッド"
 msgid "⌨️ Teclado, mouse e atalhos"
 msgstr "⌨️ キーボード・マウス・ショートカット"
 
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ キーボード・マウス・タッチパッド"
+
 msgid "⌨️ Touchpad"
 msgstr "⌨️ タッチパッド"
 
@@ -4294,6 +4703,9 @@ msgstr "⏳ 今のファイルを %s に保存しています…"
 msgid "⏳ Voltando as configurações do VoidBR…"
 msgstr "⏳ VoidBR の設定に戻しています…"
 
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ %s を元の既定に戻しています…"
+
 msgid "☀️ Breeze claro"
 msgstr "☀️ Breeze ライト"
 
@@ -4305,6 +4717,9 @@ msgstr "⚙️ Enlightenment の設定"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s が見つかりません（voidbr-utils パッケージ）。"
+
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s はありません。"
 
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>テーマがインストールされていません。</b>Mac 風を使うには <b>voidbr-mac-themes</b> パッケージをインストールしてください。"
@@ -4441,6 +4856,9 @@ msgstr "✔ 現在のプロファイル: %s"
 msgid "✔ Perfil atual: %s — o Enlightenment não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 現在のプロファイル: %s — Enlightenment が起動していません。変更は次回ログイン時に反映されます。"
 
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 準備完了 — %s は動いていません: 変更は次回のログインで有効になります。"
+
 msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
 msgstr "✔ 完了 — River が起動していません。変更は次回のログインから有効です。"
 
@@ -4573,8 +4991,32 @@ msgstr "📊 パネルとドック"
 msgid "📋 Copiando o perfil padrão…"
 msgstr "📋 既定のプロファイルをコピーしています…"
 
+msgid "📝 Editar o bspwmrc"
+msgstr "📝 bspwmrc を編集"
+
+msgid "📝 Editar o config do i3"
+msgstr "📝 i3 の設定を編集"
+
 msgid "📝 Editar o init do River"
 msgstr "📝 River の init を編集"
+
+msgid "📝 Editar o painel (lxpanel)"
+msgstr "📝 パネルを編集 (lxpanel)"
+
+msgid "📝 Editar o rc.lua (atalhos e o resto)"
+msgstr "📝 rc.lua を編集 (ショートカットなど)"
+
+msgid "📝 Editar o startup (~/.fluxbox/startup)"
+msgstr "📝 startup を編集 (~/.fluxbox/startup)"
+
+msgid "📝 Editar os atalhos (lxde-rc.xml do Openbox)"
+msgstr "📝 ショートカットを編集 (Openbox の lxde-rc.xml)"
+
+msgid "📝 Editar os atalhos (sxhkdrc)"
+msgstr "📝 ショートカットを編集 (sxhkdrc)"
+
+msgid "📝 Editar os atalhos (~/.fluxbox/keys)"
+msgstr "📝 ショートカットを編集 (~/.fluxbox/keys)"
 
 msgid "🔄 Atualizar"
 msgstr "🔄 更新"
@@ -4597,6 +5039,9 @@ msgstr "🔐 ログイン画面"
 msgid "🔐 Tela de login: esperando a senha de administrador…"
 msgstr "🔐 ログイン画面: 管理者のパスワードを待っています…"
 
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 すべてのユーザーに適用: 管理者のパスワードが必要です。すぐに変わり、次回以降のログインにも保存されます。"
+
 msgid "🔒 Esta aba grava em /etc: ao aplicar, o sistema pede a sua senha."
 msgstr "🔒 このタブは /etc に書き込みます。適用するとパスワードを求められます。"
 
@@ -4614,6 +5059,9 @@ msgstr "🔴 赤"
 
 msgid "🔵 Azul"
 msgstr "🔵 青"
+
+msgid "🔵 Padrão %s"
+msgstr "🔵 %s の既定"
 
 msgid "🔵 Padrão (azul do Mac)"
 msgstr "🔵 既定（Mac の青）"

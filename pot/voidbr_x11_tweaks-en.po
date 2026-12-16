@@ -1,0 +1,532 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_x11_tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_x11_tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:38-0400\n"
+"PO-Revision-Date: 2026-12-15 17:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Clique para focar"
+msgstr "Click to focus"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Ao passar o mouse por cima"
+msgstr "On mouse hover"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Em cima"
+msgstr "Top"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Embaixo"
+msgstr "Bottom"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Preencher (corta as sobras)"
+msgstr "Fill (crops the excess)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Ajustar (mostra inteira)"
+msgstr "Fit (shows the whole image)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Centralizar (tamanho original)"
+msgstr "Center (original size)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Esticar"
+msgstr "Stretch"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:94
+msgid "Lado a lado"
+msgstr "Side by side"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night blue"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Ciano"
+msgstr "Cyan"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Roxo"
+msgstr "Purple"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Verde"
+msgstr "Green"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Laranja"
+msgstr "Orange"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Amarelo"
+msgstr "Yellow"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:97
+msgid "Vermelho"
+msgstr "Red"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:98
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "On the right (minimize, maximize, close)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:99
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "On the left (close, minimize, maximize)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "aparência"
+msgstr "appearance"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "janelas"
+msgstr "windows"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "barra"
+msgstr "bar"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "áreas de trabalho"
+msgstr "workspaces"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "papel de parede"
+msgstr "wallpaper"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "teclado"
+msgstr "keyboard"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "mouse e touchpad"
+msgstr "mouse and touchpad"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:480
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "pkexec not found (polkit package)."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:484
+#, python-format
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "could not save the mouse and touchpad: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:487
+#, python-format
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "mouse and touchpad not saved (password cancelled or error): %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:513
+#, python-format
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings could not save %s %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:541
+msgid "dconf load falhou"
+msgstr "dconf load failed"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:547
+#, python-format
+msgid "dconf reset falhou em %s"
+msgstr "dconf reset failed on %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:683
+#, python-format
+msgid "não consegui ler %s: %s"
+msgstr "could not read %s: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:695
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ Applying: %s…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:708
+#, python-format
+msgid "Aplicado: %s."
+msgstr "Applied: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:736
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ Keeping the current files in %s…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:767
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ Restoring the VoidBR settings…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:782
+#, python-format
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ Restoring the original %s defaults…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:809 usr/lib/voidbr/voidbr_x11_tweaks.py:810
+#, python-format
+msgid "%s (atual)"
+msgstr "%s (current)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:840
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "Smaller font (Ctrl -)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:841
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "Normal size (Ctrl 0)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:842
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "Larger font (Ctrl +)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:855
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ About / Credits"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:891
+msgid "🎨 Aparência"
+msgstr "🎨 Appearance"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:892
+msgid "🪟 Janelas"
+msgstr "🪟 Windows"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:893
+msgid "🧱 Barra"
+msgstr "🧱 Bar"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:894
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ Wallpaper"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:895
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ Workspaces"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:896
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ Keyboard, mouse and touchpad"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:918
+msgid "🌐 Idioma e região"
+msgstr "🌐 Language and region"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:922
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "Language and region tab turned off: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:934
+msgid "🔐 Tela de login"
+msgstr "🔐 Login screen"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:939
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "Login screen tab disabled: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:949
+#, python-format
+msgid "🔵 Padrão %s"
+msgstr "🔵 %s default"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:953
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR default"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:958
+msgid "✅ Aplicar"
+msgstr "✅ Apply"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1060
+msgid "Tema"
+msgstr "Theme"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1061
+msgid "Tema GTK"
+msgstr "GTK theme"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1062
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "Look of GTK apps (Firefox, file manager, this app…)."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1063
+msgid "Ícones"
+msgstr "Icons"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1064
+msgid "Cursor"
+msgstr "Cursor"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1065
+msgid "Tamanho do cursor"
+msgstr "Cursor size"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1066
+msgid "Fonte dos apps"
+msgstr "App font"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1068
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "Apps that were already open may need to be opened again."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1073
+msgid "Janelas"
+msgstr "Windows"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1074
+msgid "Tema das bordas e títulos"
+msgstr "Border and title theme"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1075
+msgid "Cor de destaque"
+msgstr "Accent color"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1076
+msgid "Borda da janela em foco."
+msgstr "Border of the focused window."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1077
+msgid "Largura da borda"
+msgstr "Border width"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1078
+msgid "Espaço entre as janelas"
+msgstr "Gap between windows"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1079
+msgid "Foco"
+msgstr "Focus"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1080
+msgid "Botões da barra de título"
+msgstr "Title bar buttons"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1087
+msgid "Barra"
+msgstr "Bar"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1088
+msgid "Posição na tela"
+msgstr "Position on screen"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1090
+msgid "Altura"
+msgstr "Height"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1091
+msgid "Esconder sozinha"
+msgstr "Auto-hide"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1092
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "Shows up when the mouse touches the edge of the screen."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1098
+msgid "Papel de parede"
+msgstr "Wallpaper"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1100
+msgid "Imagem"
+msgstr "Image"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1101
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "Images from %s (voidbr-wallpapers)."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1103
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 Choose another image…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1107
+msgid "Modo"
+msgstr "Mode"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1108
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "Change automatically (every 1 minute)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1109
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "Picks one of the VoidBR images at random; starts with the one chosen above."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1113
+msgid "Áreas de trabalho"
+msgstr "Workspaces"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1114
+msgid "Quantidade"
+msgstr "Number"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1115
+msgid "Telas virtuais para separar as janelas."
+msgstr "Virtual screens to keep windows apart."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1119
+msgid "Teclado"
+msgstr "Keyboard"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1120
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ The keyboard layout is the system one, the same as the terminal and the login screen: change it in the 🌐 Language and region tab."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1122
+msgid "Atraso para repetir a tecla"
+msgstr "Key repeat delay"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1123
+msgid "Velocidade da repetição"
+msgstr "Repeat rate"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1125
+msgid "Mouse e touchpad"
+msgstr "Mouse and touchpad"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Tocar para clicar"
+msgstr "Tap to click"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Só para touchpads."
+msgstr "Touchpads only."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1127
+msgid "Rolagem natural"
+msgstr "Natural scrolling"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1128
+msgid "Rolagem invertida, como no celular."
+msgstr "Reversed scrolling, like on a phone."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1129
+msgid "Velocidade do ponteiro"
+msgstr "Pointer speed"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1130
+msgid "0 é o normal."
+msgstr "0 is the default."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1132
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 Applies to all users: asks for the administrator password. Changes right away and stays saved for the next logins."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1136
+msgid "Atalhos"
+msgstr "Shortcuts"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1158
+#, python-format
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "To change the shortcuts: menu ☰ → %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1204
+msgid "✔ Pronto."
+msgstr "✔ Done."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1205
+#, python-format
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ Ready — %s is not running: changes take effect at the next login."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1243
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ Nothing changed."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1247
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr "✅ Applied: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1249
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ Applied: %s. Takes effect at the next login."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1255
+msgid "Restaurar o padrão VoidBR?"
+msgstr "Restore the VoidBR default?"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1257
+#, python-format
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "The %s configuration goes back to the VoidBR default. The current files are kept in ~/.voidbr-skel-backup-<date>."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1260
+#, python-format
+msgid "Voltar ao %s original?"
+msgstr "Go back to the original %s?"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1262
+#, python-format
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s goes back to its factory configuration, with nothing from VoidBR. The current files are kept in ~/.voidbr-skel-backup-<date>."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Restaurar"
+msgstr "Restore"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1301
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ %s default restored and applied. Backup in %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1303
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ %s default restored; takes effect at the next login. Backup in %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1308
+msgid "Imagem do papel de parede"
+msgstr "Wallpaper image"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1310
+msgid "Imagens"
+msgstr "Images"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1334
+#, python-format
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s does not exist."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1338
+#, python-format
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ %s opened in the editor. It takes effect after saving and reloading %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1341
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ Could not open the editor: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1407
+#, python-format
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"Usage: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1417
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "%s default restored. Backup in %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1419
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "%s default restored. Backup in %s (takes effect at the next login)"

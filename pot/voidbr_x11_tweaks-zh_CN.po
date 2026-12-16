@@ -1,0 +1,532 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_x11_tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_x11_tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:38-0400\n"
+"PO-Revision-Date: 2026-12-15 17:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Clique para focar"
+msgstr "点击聚焦"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Ao passar o mouse por cima"
+msgstr "鼠标悬停时"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Em cima"
+msgstr "顶部"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Embaixo"
+msgstr "底部"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Preencher (corta as sobras)"
+msgstr "填充（裁掉多余部分）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Ajustar (mostra inteira)"
+msgstr "适应（显示完整图片）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Centralizar (tamanho original)"
+msgstr "居中（原始大小）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Esticar"
+msgstr "拉伸"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:94
+msgid "Lado a lado"
+msgstr "并排"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night 蓝"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Ciano"
+msgstr "青色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Roxo"
+msgstr "紫色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Verde"
+msgstr "绿色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Laranja"
+msgstr "橙色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Amarelo"
+msgstr "黄色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:97
+msgid "Vermelho"
+msgstr "红色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:98
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "在右侧（最小化、最大化、关闭）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:99
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "在左侧（关闭、最小化、最大化）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "aparência"
+msgstr "外观"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "janelas"
+msgstr "窗口"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "barra"
+msgstr "栏"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "áreas de trabalho"
+msgstr "工作区"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "papel de parede"
+msgstr "壁纸"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "teclado"
+msgstr "键盘"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "mouse e touchpad"
+msgstr "鼠标和触摸板"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:480
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "未找到 pkexec（polkit 软件包）。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:484
+#, python-format
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "无法保存鼠标和触摸板：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:487
+#, python-format
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "鼠标和触摸板未保存（取消了密码或出错）：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:513
+#, python-format
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings 无法保存 %s %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:541
+msgid "dconf load falhou"
+msgstr "dconf load 失败"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:547
+#, python-format
+msgid "dconf reset falhou em %s"
+msgstr "dconf reset 在 %s 失败"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:683
+#, python-format
+msgid "não consegui ler %s: %s"
+msgstr "无法读取 %s：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:695
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ 正在应用：%s…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:708
+#, python-format
+msgid "Aplicado: %s."
+msgstr "已应用：%s。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:736
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ 正在把当前文件保存到 %s…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:767
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ 正在恢复 VoidBR 配置…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:782
+#, python-format
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ 正在恢复 %s 的原始默认设置…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:809 usr/lib/voidbr/voidbr_x11_tweaks.py:810
+#, python-format
+msgid "%s (atual)"
+msgstr "%s（当前）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:840
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "缩小字体（Ctrl -）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:841
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "正常大小（Ctrl 0）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:842
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "放大字体（Ctrl +）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:855
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 关于 / 致谢"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:891
+msgid "🎨 Aparência"
+msgstr "🎨 外观"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:892
+msgid "🪟 Janelas"
+msgstr "🪟 窗口"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:893
+msgid "🧱 Barra"
+msgstr "🧱 栏"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:894
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 壁纸"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:895
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ 工作区"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:896
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ 键盘、鼠标和触摸板"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:918
+msgid "🌐 Idioma e região"
+msgstr "🌐 语言和地区"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:922
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "“语言和地区”标签页已关闭：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:934
+msgid "🔐 Tela de login"
+msgstr "🔐 登录界面"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:939
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "登录界面标签页已停用：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:949
+#, python-format
+msgid "🔵 Padrão %s"
+msgstr "🔵 %s 默认"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:953
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 默认"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:958
+msgid "✅ Aplicar"
+msgstr "✅ 应用"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1060
+msgid "Tema"
+msgstr "主题"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1061
+msgid "Tema GTK"
+msgstr "GTK 主题"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1062
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "GTK 应用（Firefox、文件管理器、本应用…）的外观。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1063
+msgid "Ícones"
+msgstr "图标"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1064
+msgid "Cursor"
+msgstr "光标"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1065
+msgid "Tamanho do cursor"
+msgstr "光标大小"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1066
+msgid "Fonte dos apps"
+msgstr "应用字体"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1068
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "已经打开的应用可能需要重新打开。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1073
+msgid "Janelas"
+msgstr "窗口"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1074
+msgid "Tema das bordas e títulos"
+msgstr "边框和标题主题"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1075
+msgid "Cor de destaque"
+msgstr "强调色"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1076
+msgid "Borda da janela em foco."
+msgstr "焦点窗口的边框。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1077
+msgid "Largura da borda"
+msgstr "边框宽度"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1078
+msgid "Espaço entre as janelas"
+msgstr "窗口间距"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1079
+msgid "Foco"
+msgstr "焦点"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1080
+msgid "Botões da barra de título"
+msgstr "标题栏按钮"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1087
+msgid "Barra"
+msgstr "栏"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1088
+msgid "Posição na tela"
+msgstr "屏幕位置"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1090
+msgid "Altura"
+msgstr "高度"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1091
+msgid "Esconder sozinha"
+msgstr "自动隐藏"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1092
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "鼠标碰到屏幕边缘时显示。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1098
+msgid "Papel de parede"
+msgstr "壁纸"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1100
+msgid "Imagem"
+msgstr "图片"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1101
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "来自 %s 的图片（voidbr-wallpapers）。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1103
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 选择其他图片…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1107
+msgid "Modo"
+msgstr "模式"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1108
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "自动更换（每 1 分钟）"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1109
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "从 VoidBR 图片中随机选择；从上面选择的那张开始。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1113
+msgid "Áreas de trabalho"
+msgstr "工作区"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1114
+msgid "Quantidade"
+msgstr "数量"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1115
+msgid "Telas virtuais para separar as janelas."
+msgstr "用来分开窗口的虚拟屏幕。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1119
+msgid "Teclado"
+msgstr "键盘"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1120
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 键盘布局使用系统设置，与终端和登录界面相同：请在 🌐 语言和地区 标签页中更改。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1122
+msgid "Atraso para repetir a tecla"
+msgstr "按键重复延迟"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1123
+msgid "Velocidade da repetição"
+msgstr "重复速度"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1125
+msgid "Mouse e touchpad"
+msgstr "鼠标和触摸板"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Tocar para clicar"
+msgstr "轻触点击"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Só para touchpads."
+msgstr "仅限触摸板。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1127
+msgid "Rolagem natural"
+msgstr "自然滚动"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1128
+msgid "Rolagem invertida, como no celular."
+msgstr "反向滚动，像手机一样。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1129
+msgid "Velocidade do ponteiro"
+msgstr "指针速度"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1130
+msgid "0 é o normal."
+msgstr "0 为默认值。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1132
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 对所有用户生效：需要管理员密码。立即更改，并为以后的登录保存。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1136
+msgid "Atalhos"
+msgstr "快捷键"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1158
+#, python-format
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "要修改快捷键：菜单 ☰ → %s。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1204
+msgid "✔ Pronto."
+msgstr "✔ 完成。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1205
+#, python-format
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 就绪 — %s 未在运行：更改将在下次登录时生效。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1243
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 没有任何更改。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1247
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr "✅ 已应用：%s。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1249
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ 已应用：%s。下次登录时生效。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1255
+msgid "Restaurar o padrão VoidBR?"
+msgstr "恢复 VoidBR 默认？"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1257
+#, python-format
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s 的配置恢复为 VoidBR 默认。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1260
+#, python-format
+msgid "Voltar ao %s original?"
+msgstr "恢复为原版 %s？"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1262
+#, python-format
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s 恢复为出厂配置，不含任何 VoidBR 内容。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Cancelar"
+msgstr "取消"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Restaurar"
+msgstr "恢复"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1301
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ 已恢复并应用 %s 默认。备份在 %s。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1303
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ 已恢复 %s 默认；下次登录时生效。备份在 %s。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1308
+msgid "Imagem do papel de parede"
+msgstr "壁纸图片"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1310
+msgid "Imagens"
+msgstr "图片"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1334
+#, python-format
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s 不存在。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1338
+#, python-format
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ 已在编辑器中打开 %s。保存并重新加载 %s 后生效。"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1341
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ 无法打开编辑器：%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1407
+#, python-format
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"用法：%s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1417
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "已恢复 %s 默认。备份在 %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1419
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "已恢复 %s 默认。备份在 %s（下次登录时生效）"

@@ -1,0 +1,39 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-x11-input package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-x11-input\n"
+"POT-Creation-Date: 2026-12-15 17:38-0400\n"
+"PO-Revision-Date: 2026-12-15 17:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-x11-input:61
+msgid "Grava o mouse e o touchpad do X11 para todos os usuários."
+msgstr "為所有使用者儲存 X11 的滑鼠和觸控板設定。"
+
+#: usr/local/bin/voidbr-x11-input:80
+msgid "opção inválida: %s"
+msgstr "無效的選項：%s"
+
+#: usr/local/bin/voidbr-x11-input:84
+msgid "a opção --toque precisa ser on ou off"
+msgstr "--toque 選項必須是 on 或 off"
+
+#: usr/local/bin/voidbr-x11-input:85
+msgid "a opção --rolagem-natural precisa ser on ou off"
+msgstr "--rolagem-natural 選項必須是 on 或 off"
+
+#: usr/local/bin/voidbr-x11-input:87
+msgid "a opção --velocidade precisa ficar entre -1.00 e 1.00"
+msgstr "--velocidade 選項必須在 -1.00 到 1.00 之間"
+
+#: usr/local/bin/voidbr-x11-input:91
+msgid "execute como root (o Tweaks usa o pkexec)"
+msgstr "請以 root 執行（Tweaks 使用 pkexec）"

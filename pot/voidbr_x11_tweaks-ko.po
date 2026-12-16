@@ -1,0 +1,532 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr_x11_tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr_x11_tweaks\n"
+"POT-Creation-Date: 2026-12-15 17:38-0400\n"
+"PO-Revision-Date: 2026-12-15 17:38-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Clique para focar"
+msgstr "클릭하여 포커스"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:90
+msgid "Ao passar o mouse por cima"
+msgstr "마우스를 올렸을 때"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Em cima"
+msgstr "위"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:91
+msgid "Embaixo"
+msgstr "아래"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Preencher (corta as sobras)"
+msgstr "채우기 (넘치는 부분 자름)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:92
+msgid "Ajustar (mostra inteira)"
+msgstr "맞춤 (전체 표시)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Centralizar (tamanho original)"
+msgstr "가운데 (원래 크기)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:93
+msgid "Esticar"
+msgstr "늘이기"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:94
+msgid "Lado a lado"
+msgstr "나란히"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night 파랑"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Ciano"
+msgstr "청록"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:95
+msgid "Roxo"
+msgstr "보라"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Verde"
+msgstr "초록"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Laranja"
+msgstr "주황"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:96
+msgid "Amarelo"
+msgstr "노랑"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:97
+msgid "Vermelho"
+msgstr "빨강"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:98
+msgid "À direita (minimizar, maximizar, fechar)"
+msgstr "오른쪽 (최소화, 최대화, 닫기)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:99
+msgid "À esquerda (fechar, minimizar, maximizar)"
+msgstr "왼쪽 (닫기, 최소화, 최대화)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "aparência"
+msgstr "모양"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "janelas"
+msgstr "창"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:111
+msgid "barra"
+msgstr "바"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "áreas de trabalho"
+msgstr "작업 공간"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:112
+msgid "papel de parede"
+msgstr "배경 화면"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "teclado"
+msgstr "키보드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:113
+msgid "mouse e touchpad"
+msgstr "마우스와 터치패드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:480
+msgid "pkexec não encontrado (pacote polkit)."
+msgstr "pkexec를 찾을 수 없음 (polkit 패키지)."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:484
+#, python-format
+msgid "não foi possível gravar o mouse e touchpad: %s"
+msgstr "마우스와 터치패드를 저장하지 못함: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:487
+#, python-format
+msgid "mouse e touchpad não gravados (senha cancelada ou erro): %s"
+msgstr "마우스와 터치패드가 저장되지 않음 (암호 취소 또는 오류): %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:513
+#, python-format
+msgid "gsettings não conseguiu gravar %s %s"
+msgstr "gsettings가 %s %s을(를) 저장하지 못함"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:541
+msgid "dconf load falhou"
+msgstr "dconf load 실패"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:547
+#, python-format
+msgid "dconf reset falhou em %s"
+msgstr "%s에서 dconf reset 실패"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:683
+#, python-format
+msgid "não consegui ler %s: %s"
+msgstr "%s을(를) 읽지 못함: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:695
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ 적용 중: %s…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:708
+#, python-format
+msgid "Aplicado: %s."
+msgstr "적용됨: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:736
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ 현재 파일을 %s에 보관하는 중…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:767
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ VoidBR 설정으로 되돌리는 중…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:782
+#, python-format
+msgid "⏳ Voltando o padrão original do %s…"
+msgstr "⏳ %s의 원래 기본값으로 되돌리는 중…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:809 usr/lib/voidbr/voidbr_x11_tweaks.py:810
+#, python-format
+msgid "%s (atual)"
+msgstr "%s (현재)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:840
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "글꼴 작게 (Ctrl -)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:841
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "기본 크기 (Ctrl 0)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:842
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "글꼴 크게 (Ctrl +)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:855
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 정보 / 만든 사람"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:891
+msgid "🎨 Aparência"
+msgstr "🎨 모양"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:892
+msgid "🪟 Janelas"
+msgstr "🪟 창"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:893
+msgid "🧱 Barra"
+msgstr "🧱 바"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:894
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 배경 화면"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:895
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ 작업 공간"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:896
+msgid "⌨️ Teclado, mouse e touchpad"
+msgstr "⌨️ 키보드, 마우스, 터치패드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:918
+msgid "🌐 Idioma e região"
+msgstr "🌐 언어 및 지역"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:922
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "언어 및 지역 탭 꺼짐: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:934
+msgid "🔐 Tela de login"
+msgstr "🔐 로그인 화면"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:939
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "로그인 화면 탭 비활성화: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:949
+#, python-format
+msgid "🔵 Padrão %s"
+msgstr "🔵 %s 기본값"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:953
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 기본값"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:958
+msgid "✅ Aplicar"
+msgstr "✅ 적용"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1060
+msgid "Tema"
+msgstr "테마"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1061
+msgid "Tema GTK"
+msgstr "GTK 테마"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1062
+msgid "Visual dos apps GTK (Firefox, gerenciador de arquivos, este app…)."
+msgstr "GTK 앱(Firefox, 파일 관리자, 이 앱…)의 모양."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1063
+msgid "Ícones"
+msgstr "아이콘"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1064
+msgid "Cursor"
+msgstr "커서"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1065
+msgid "Tamanho do cursor"
+msgstr "커서 크기"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1066
+msgid "Fonte dos apps"
+msgstr "앱 글꼴"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1068
+msgid "Apps que já estavam abertos podem precisar ser abertos de novo."
+msgstr "이미 열려 있던 앱은 다시 열어야 할 수 있습니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1073
+msgid "Janelas"
+msgstr "창"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1074
+msgid "Tema das bordas e títulos"
+msgstr "테두리와 제목 테마"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1075
+msgid "Cor de destaque"
+msgstr "강조 색상"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1076
+msgid "Borda da janela em foco."
+msgstr "포커스된 창의 테두리."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1077
+msgid "Largura da borda"
+msgstr "테두리 너비"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1078
+msgid "Espaço entre as janelas"
+msgstr "창 사이 간격"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1079
+msgid "Foco"
+msgstr "포커스"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1080
+msgid "Botões da barra de título"
+msgstr "제목 표시줄 버튼"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1087
+msgid "Barra"
+msgstr "바"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1088
+msgid "Posição na tela"
+msgstr "화면 위치"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1090
+msgid "Altura"
+msgstr "높이"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1091
+msgid "Esconder sozinha"
+msgstr "자동으로 숨기기"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1092
+msgid "Aparece quando o mouse encosta na borda da tela."
+msgstr "마우스가 화면 가장자리에 닿으면 나타납니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1098
+msgid "Papel de parede"
+msgstr "배경 화면"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1100
+msgid "Imagem"
+msgstr "이미지"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1101
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "%s의 이미지 (voidbr-wallpapers)."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1103
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 다른 이미지 선택…"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1107
+msgid "Modo"
+msgstr "모드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1108
+msgid "Trocar sozinho (a cada 1 minuto)"
+msgstr "자동으로 바꾸기 (1분마다)"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1109
+msgid "Sorteia uma das imagens do VoidBR; começa pela escolhida acima."
+msgstr "VoidBR 이미지 중 하나를 무작위로 고릅니다. 위에서 고른 이미지부터 시작합니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1113
+msgid "Áreas de trabalho"
+msgstr "작업 공간"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1114
+msgid "Quantidade"
+msgstr "개수"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1115
+msgid "Telas virtuais para separar as janelas."
+msgstr "창을 나누어 두는 가상 화면."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1119
+msgid "Teclado"
+msgstr "키보드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1120
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 키보드 배열은 시스템 설정으로, 터미널과 로그인 화면과 같습니다. 🌐 언어 및 지역 탭에서 바꾸세요."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1122
+msgid "Atraso para repetir a tecla"
+msgstr "키 반복 지연"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1123
+msgid "Velocidade da repetição"
+msgstr "반복 속도"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1125
+msgid "Mouse e touchpad"
+msgstr "마우스와 터치패드"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Tocar para clicar"
+msgstr "탭하여 클릭"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1126
+msgid "Só para touchpads."
+msgstr "터치패드 전용."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1127
+msgid "Rolagem natural"
+msgstr "자연스러운 스크롤"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1128
+msgid "Rolagem invertida, como no celular."
+msgstr "휴대폰처럼 반대 방향 스크롤."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1129
+msgid "Velocidade do ponteiro"
+msgstr "포인터 속도"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1130
+msgid "0 é o normal."
+msgstr "0이 기본입니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1132
+msgid "🔑 Vale para todos os usuários: pede a senha de administrador. Muda na hora e fica gravado para os próximos logins."
+msgstr "🔑 모든 사용자에게 적용: 관리자 암호가 필요합니다. 바로 바뀌고 다음 로그인에도 저장됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1136
+msgid "Atalhos"
+msgstr "단축키"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1158
+#, python-format
+msgid "Para mudar os atalhos: menu ☰ → %s."
+msgstr "단축키를 바꾸려면: 메뉴 ☰ → %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1204
+msgid "✔ Pronto."
+msgstr "✔ 완료."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1205
+#, python-format
+msgid "✔ Pronto — o %s não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 준비됨 — %s이(가) 실행 중이 아님: 변경 사항은 다음 로그인 때 적용됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1243
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 바뀐 것이 없습니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1247
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr "✅ 적용됨: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1249
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ 적용됨: %s. 다음 로그인부터 적용됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1255
+msgid "Restaurar o padrão VoidBR?"
+msgstr "VoidBR 기본값으로 되돌릴까요?"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1257
+#, python-format
+msgid "A configuração do %s volta ao padrão do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s 설정이 VoidBR 기본값으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1260
+#, python-format
+msgid "Voltar ao %s original?"
+msgstr "원래의 %s(으)로 돌아갈까요?"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1262
+#, python-format
+msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "%s이(가) VoidBR 없이 출고 설정으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Cancelar"
+msgstr "취소"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1264
+msgid "Restaurar"
+msgstr "되돌리기"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1301
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ %s 기본값으로 되돌리고 적용했습니다. 백업: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1303
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ %s 기본값으로 되돌렸습니다. 다음 로그인부터 적용됩니다. 백업: %s."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1308
+msgid "Imagem do papel de parede"
+msgstr "배경 화면 이미지"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1310
+msgid "Imagens"
+msgstr "이미지"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1334
+#, python-format
+msgid "⚠️ %s não existe."
+msgstr "⚠️ %s이(가) 없습니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1338
+#, python-format
+msgid "ℹ️ %s aberto no editor. Vale depois de salvar e recarregar o %s."
+msgstr "ℹ️ %s을(를) 편집기에서 열었습니다. 저장하고 %s을(를) 다시 불러오면 적용됩니다."
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1341
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ 편집기를 열 수 없습니다: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1407
+#, python-format
+msgid ""
+"Uso: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+msgstr ""
+"사용법: %s [--aba aparencia|janelas|barra|papel|areas|teclado|regiao|login]\n"
+"       %s --padrao-voidbr | --padrao-%s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1417
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "%s 기본값으로 되돌렸습니다. 백업: %s"
+
+#: usr/lib/voidbr/voidbr_x11_tweaks.py:1419
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "%s 기본값으로 되돌렸습니다. 백업: %s (다음 로그인부터 적용)"
