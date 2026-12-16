@@ -214,6 +214,9 @@ msgstr "Opens the theme in a window without leaving the session. Close the windo
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "Open applications (fuzzel)"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "Open new windows in the center"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "Open file manager"
 
@@ -304,6 +307,17 @@ msgid ""
 msgstr ""
 "VoidBR GNOME tweaks:\n"
 "island bar, appearance, wallpaper,\n"
+"categories, extensions and login time."
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"VoidBR GNOME settings:\n"
+"island bar, windows, appearance,\n"
+"wallpaper, keyboard, workspaces,\n"
 "categories, extensions and login time."
 
 msgid ""
@@ -685,6 +699,9 @@ msgstr "Files (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR default files moved to %s"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "Dragging the window to the side fills half the screen; to the top, it maximizes."
+
 msgid "Arrumação"
 msgstr "Arrangement"
 
@@ -876,6 +893,9 @@ msgstr "Island bar"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "Island bar, appearance, wallpaper, categories, extensions and login time"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "Island bar, windows, appearance, wallpaper, keyboard, workspaces, categories, extensions and login time"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "With a title bar, the window name shows above it."
 
 msgid "Com mais de um monitor"
 msgstr "With more than one monitor"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "With focus following the mouse, the window comes to the front after half a second."
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "How the image fills the screen when the size doesn't match."
@@ -1523,6 +1546,9 @@ msgstr "Snap to the bottom half"
 msgid "Encaixar na metade superior"
 msgstr "Snap to the top half"
 
+msgid "Encaixar nas bordas"
+msgstr "Snap to the edges"
+
 msgid "Encaixe de Janelas"
 msgstr "Window snapping"
 
@@ -1846,6 +1872,9 @@ msgstr "App font"
 
 msgid "Fonte monoespaçada"
 msgstr "Monospace font"
+
+msgid "Fontes"
+msgstr "Fonts"
 
 msgid "Fontes e janelas"
 msgstr "Fonts and windows"
@@ -2238,6 +2267,9 @@ msgstr "Slow"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "Raise the window on mouse hover"
 
+msgid "Levantar a janela em foco"
+msgstr "Raise the focused window"
+
 msgid "Levar a janela junto"
 msgstr "Take the window along"
 
@@ -2252,6 +2284,9 @@ msgstr "On"
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "On: the bar is centered and as wide as its icons. Off: it takes the full screen width."
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "On: GNOME creates and removes workspaces by itself, always with an empty one at the end."
 
 msgid "Lilás"
 msgstr "Lilac"
@@ -2845,6 +2880,9 @@ msgstr "Number and name (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s goes back to its factory configuration, with nothing from VoidBR. The current files are kept in ~/.voidbr-skel-backup-<date>."
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME remembers the last state of the key: if you turn it off, it starts off next time."
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland rejected the configuration and nothing was changed:\n"
 
@@ -2952,6 +2990,9 @@ msgstr "Organize apps by category"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "The replaced files are in %s"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "The other monitors stay fixed when you switch workspaces."
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "The icons grow with it; 8 px are the gap to the edge."
@@ -3532,6 +3573,9 @@ msgstr "Only on click"
 msgid "Só do tamanho do conteúdo"
 msgstr "Only as wide as its content"
 
+msgid "Só no monitor principal"
+msgstr "Only on the main monitor"
+
 msgid "Só o botão fechar"
 msgstr "Close button only"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "Usage: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"Usage: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "Usage: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "User"
 
 msgid "Utilitários"
 msgstr "Utilities"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "Applies when automatic workspaces are off."
 
 msgid "Vale no próximo login."
 msgstr "Takes effect at the next login."
@@ -4283,6 +4337,9 @@ msgstr "corners"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "loads the Shell theme (islands)"
 
+msgid "centralizar janelas novas"
+msgstr "center new windows"
+
 msgid "clique abre o htop"
 msgstr "click opens htop"
 
@@ -4390,6 +4447,9 @@ msgstr "eet failed on %s: %s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet not found (efl package)."
+
+msgid "encaixar nas bordas"
+msgstr "snap to edges"
 
 msgid "energia"
 msgstr "power"
@@ -4540,6 +4600,9 @@ msgstr "Mac layout not found in %s"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "workspace layouts reset"
+
+msgid "levantar a janela em foco"
+msgstr "raise the focused window"
 
 msgid "levantar ao passar o mouse"
 msgstr "raise on mouse hover"
@@ -5009,6 +5072,9 @@ msgstr "Scratchpad"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "Usable area at this scale: %s × %s"
+
+msgid "Áreas automáticas"
+msgstr "Automatic workspaces"
 
 msgid "Áreas de Trabalho"
 msgstr "Workspaces"

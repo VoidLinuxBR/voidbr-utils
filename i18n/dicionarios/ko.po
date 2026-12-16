@@ -214,6 +214,9 @@ msgstr "세션을 벗어나지 않고 창에서 테마를 엽니다. 돌아가�
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "애플리케이션 열기 (fuzzel)"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "새 창을 가운데에 열기"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "파일 관리자 열기"
 
@@ -305,6 +308,17 @@ msgstr ""
 "VoidBR GNOME 조정:\n"
 "아일랜드 바, 모양, 배경 화면,\n"
 "카테고리, 확장, 로그인 시간."
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"VoidBR의 GNOME 설정:\n"
+"섬 모양 바, 창, 모양,\n"
+"배경 화면, 키보드, 작업 공간,\n"
+"카테고리, 확장 기능, 로그인 시간."
 
 msgid ""
 "Ajustes do Mango do VoidBR:\n"
@@ -685,6 +699,9 @@ msgstr "파일 (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR 기본 파일을 %s(으)로 옮겼습니다"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "창을 가장자리로 끌면 화면 절반을, 위쪽으로 끌면 최대화합니다."
+
 msgid "Arrumação"
 msgstr "배치"
 
@@ -876,6 +893,9 @@ msgstr "아일랜드 바"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "아일랜드 바, 모양, 배경 화면, 카테고리, 확장, 로그인 시간"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "섬 모양 바, 창, 모양, 배경 화면, 키보드, 작업 공간, 카테고리, 확장 기능, 로그인 시간"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "제목 표시줄이 있으면 창 위에 이름이 보입니다."
 
 msgid "Com mais de um monitor"
 msgstr "모니터가 둘 이상일 때"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "포커스가 마우스를 따라갈 때 0.5초 뒤 창이 앞으로 나옵니다."
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "이미지 크기가 맞지 않을 때 화면을 채우는 방식입니다."
@@ -1523,6 +1546,9 @@ msgstr "아래쪽 절반에 맞추기"
 msgid "Encaixar na metade superior"
 msgstr "위쪽 절반에 맞추기"
 
+msgid "Encaixar nas bordas"
+msgstr "가장자리에 맞추기"
+
 msgid "Encaixe de Janelas"
 msgstr "창 맞추기"
 
@@ -1846,6 +1872,9 @@ msgstr "앱 글꼴"
 
 msgid "Fonte monoespaçada"
 msgstr "고정폭 글꼴"
+
+msgid "Fontes"
+msgstr "글꼴"
 
 msgid "Fontes e janelas"
 msgstr "글꼴과 창"
@@ -2238,6 +2267,9 @@ msgstr "느리게"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "마우스를 올리면 창을 앞으로"
 
+msgid "Levantar a janela em foco"
+msgstr "포커스된 창을 앞으로"
+
 msgid "Levar a janela junto"
 msgstr "창을 함께 옮기기"
 
@@ -2252,6 +2284,9 @@ msgstr "켜짐"
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "켜기: 바가 가운데에 아이콘 크기만큼 표시됩니다. 끄기: 화면 너비 전체를 차지합니다."
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "켜짐: GNOME이 작업 공간을 알아서 만들고 지우며, 끝에는 항상 빈 작업 공간이 있습니다."
 
 msgid "Lilás"
 msgstr "라일락"
@@ -2845,6 +2880,9 @@ msgstr "번호와 이름 (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s이(가) VoidBR 없이 출고 설정으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME은 키의 마지막 상태를 기억합니다. 끄면 다음에도 꺼진 채로 시작합니다."
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland가 설정을 거부하여 아무것도 바꾸지 않았습니다:\n"
 
@@ -2952,6 +2990,9 @@ msgstr "앱을 카테고리별로 정리"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "바뀐 파일은 %s에 있습니다"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "작업 공간을 바꿔도 다른 모니터는 그대로입니다."
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "아이콘도 함께 커집니다. 가장자리까지 간격은 8 px입니다."
@@ -3532,6 +3573,9 @@ msgstr "클릭할 때만"
 msgid "Só do tamanho do conteúdo"
 msgstr "내용 크기에만 맞춤"
 
+msgid "Só no monitor principal"
+msgstr "주 모니터에서만"
+
 msgid "Só o botão fechar"
 msgstr "닫기 버튼만"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "사용법: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"사용법: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "사용법: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "사용자"
 
 msgid "Utilitários"
 msgstr "유틸리티"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "자동 작업 공간이 꺼져 있을 때 적용됩니다."
 
 msgid "Vale no próximo login."
 msgstr "다음 로그인부터 적용됩니다."
@@ -4283,6 +4337,9 @@ msgstr "모서리"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "Shell 테마(아일랜드)를 불러옵니다"
 
+msgid "centralizar janelas novas"
+msgstr "새 창 가운데 배치"
+
 msgid "clique abre o htop"
 msgstr "클릭하면 htop"
 
@@ -4390,6 +4447,9 @@ msgstr "%s에서 eet 실패: %s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet를 찾을 수 없습니다 (efl 패키지)."
+
+msgid "encaixar nas bordas"
+msgstr "가장자리 맞추기"
 
 msgid "energia"
 msgstr "전원"
@@ -4540,6 +4600,9 @@ msgstr "%s에서 Mac 배치를 찾을 수 없습니다"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "작업 공간 배치를 초기화했습니다"
+
+msgid "levantar a janela em foco"
+msgstr "포커스된 창 앞으로"
 
 msgid "levantar ao passar o mouse"
 msgstr "마우스를 올리면 앞으로"
@@ -5009,6 +5072,9 @@ msgstr "임시 영역"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "이 배율에서 사용 가능한 영역: %s × %s"
+
+msgid "Áreas automáticas"
+msgstr "자동 작업 공간"
 
 msgid "Áreas de Trabalho"
 msgstr "작업 공간"

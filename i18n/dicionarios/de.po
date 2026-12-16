@@ -214,6 +214,9 @@ msgstr "Öffnet das Design in einem Fenster, ohne die Sitzung zu verlassen. Zum 
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "Anwendungen öffnen (fuzzel)"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "Neue Fenster in der Mitte öffnen"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "Dateimanager öffnen"
 
@@ -304,6 +307,17 @@ msgid ""
 msgstr ""
 "GNOME-Anpassungen von VoidBR:\n"
 "Insel-Leiste, Erscheinungsbild, Hintergrundbild,\n"
+"Kategorien, Erweiterungen und Anmeldezeit."
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"GNOME-Einstellungen von VoidBR:\n"
+"Insel-Leiste, Fenster, Erscheinungsbild,\n"
+"Hintergrundbild, Tastatur, Arbeitsflächen,\n"
 "Kategorien, Erweiterungen und Anmeldezeit."
 
 msgid ""
@@ -685,6 +699,9 @@ msgstr "Dateien (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR-Standarddateien nach %s verschoben"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "Ein Fenster an den Rand ziehen füllt den halben Bildschirm; nach oben maximiert es."
+
 msgid "Arrumação"
 msgstr "Anordnung"
 
@@ -876,6 +893,9 @@ msgstr "Insel-Leiste"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "Insel-Leiste, Erscheinungsbild, Hintergrundbild, Kategorien, Erweiterungen und Anmeldezeit"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "Insel-Leiste, Fenster, Erscheinungsbild, Hintergrundbild, Tastatur, Arbeitsflächen, Kategorien, Erweiterungen und Anmeldezeit"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "Mit Titelleiste steht der Fenstername darüber."
 
 msgid "Com mais de um monitor"
 msgstr "Mit mehreren Monitoren"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "Wenn der Fokus der Maus folgt, kommt das Fenster nach einer halben Sekunde nach vorn."
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "Wie das Bild den Bildschirm füllt, wenn die Größe nicht passt."
@@ -1523,6 +1546,9 @@ msgstr "In die untere Hälfte einrasten"
 msgid "Encaixar na metade superior"
 msgstr "In die obere Hälfte einrasten"
 
+msgid "Encaixar nas bordas"
+msgstr "An den Rändern einrasten"
+
 msgid "Encaixe de Janelas"
 msgstr "Fenster einrasten"
 
@@ -1846,6 +1872,9 @@ msgstr "Schriftart der Apps"
 
 msgid "Fonte monoespaçada"
 msgstr "Festbreitenschrift"
+
+msgid "Fontes"
+msgstr "Schriften"
 
 msgid "Fontes e janelas"
 msgstr "Schriften und Fenster"
@@ -2238,6 +2267,9 @@ msgstr "Langsam"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "Fenster beim Überfahren mit der Maus nach vorn holen"
 
+msgid "Levantar a janela em foco"
+msgstr "Fokussiertes Fenster nach vorn holen"
+
 msgid "Levar a janela junto"
 msgstr "Fenster mitnehmen"
 
@@ -2252,6 +2284,9 @@ msgstr "An"
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "An: Die Leiste ist zentriert und so breit wie ihre Symbole. Aus: Sie nimmt die ganze Bildschirmbreite ein."
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "Ein: GNOME legt Arbeitsflächen selbst an und entfernt sie, immer mit einer leeren am Ende."
 
 msgid "Lilás"
 msgstr "Flieder"
@@ -2845,6 +2880,9 @@ msgstr "Nummer und Name (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s kehrt zur Werkskonfiguration zurück, ohne etwas von VoidBR. Die aktuellen Dateien werden in ~/.voidbr-skel-backup-<Datum> aufbewahrt."
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME merkt sich den letzten Zustand der Taste: Schalten Sie sie aus, startet sie beim nächsten Mal ausgeschaltet."
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland hat die Konfiguration abgelehnt, es wurde nichts geändert:\n"
 
@@ -2952,6 +2990,9 @@ msgstr "Apps nach Kategorie ordnen"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "Die ersetzten Dateien liegen in %s"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "Die anderen Monitore bleiben beim Wechsel der Arbeitsfläche gleich."
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "Die Symbole wachsen mit; 8 px sind der Abstand zum Rand."
@@ -3532,6 +3573,9 @@ msgstr "Nur beim Klicken"
 msgid "Só do tamanho do conteúdo"
 msgstr "Nur so breit wie der Inhalt"
 
+msgid "Só no monitor principal"
+msgstr "Nur auf dem Hauptmonitor"
+
 msgid "Só o botão fechar"
 msgstr "Nur der Schließen-Knopf"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "Aufruf: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"Aufruf: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "Aufruf: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "Benutzer"
 
 msgid "Utilitários"
 msgstr "Dienstprogramme"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "Gilt bei ausgeschalteten automatischen Arbeitsflächen."
 
 msgid "Vale no próximo login."
 msgstr "Gilt ab der nächsten Anmeldung."
@@ -4283,6 +4337,9 @@ msgstr "Ecken"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "lädt das Shell-Design (Inseln)"
 
+msgid "centralizar janelas novas"
+msgstr "neue Fenster zentrieren"
+
 msgid "clique abre o htop"
 msgstr "Klick öffnet htop"
 
@@ -4390,6 +4447,9 @@ msgstr "eet ist bei %s fehlgeschlagen: %s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet nicht gefunden (Paket efl)."
+
+msgid "encaixar nas bordas"
+msgstr "Einrasten an den Rändern"
 
 msgid "energia"
 msgstr "Energie"
@@ -4540,6 +4600,9 @@ msgstr "Mac-Layout nicht gefunden in %s"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "Anordnungen der Arbeitsflächen zurückgesetzt"
+
+msgid "levantar a janela em foco"
+msgstr "fokussiertes Fenster nach vorn"
 
 msgid "levantar ao passar o mouse"
 msgstr "nach vorn beim Überfahren"
@@ -5009,6 +5072,9 @@ msgstr "Ablage"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "Nutzbare Fläche bei dieser Skalierung: %s × %s"
+
+msgid "Áreas automáticas"
+msgstr "Automatische Arbeitsflächen"
 
 msgid "Áreas de Trabalho"
 msgstr "Arbeitsflächen"

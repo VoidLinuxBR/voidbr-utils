@@ -214,6 +214,9 @@ msgstr "在視窗中開啟主題，不會離開工作階段。關閉視窗即可
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "開啟應用程式（fuzzel）"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "在中央開啟新視窗"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "開啟檔案管理員"
 
@@ -305,6 +308,17 @@ msgstr ""
 "VoidBR 的 GNOME 調整：\n"
 "島式列、外觀、桌布、\n"
 "類別、擴充功能和登入耗時。"
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"VoidBR 的 GNOME 設定：\n"
+"島式列、視窗、外觀、\n"
+"桌布、鍵盤、工作區、\n"
+"分類、擴充功能和登入耗時。"
 
 msgid ""
 "Ajustes do Mango do VoidBR:\n"
@@ -685,6 +699,9 @@ msgstr "檔案（Thunar）"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR 預設檔案已移到 %s"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "將視窗拖到側邊佔半個螢幕；拖到頂端則最大化。"
+
 msgid "Arrumação"
 msgstr "排列"
 
@@ -876,6 +893,9 @@ msgstr "島式列"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "島式列、外觀、桌布、類別、擴充功能和登入耗時"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "島式列、視窗、外觀、桌布、鍵盤、工作區、分類、擴充功能和登入耗時"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "含標題列時，視窗名稱顯示在上方。"
 
 msgid "Com mais de um monitor"
 msgstr "多個螢幕時"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "焦點跟隨滑鼠時，視窗在半秒後移到最前。"
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "圖片尺寸與螢幕不符時的填滿方式。"
@@ -1523,6 +1546,9 @@ msgstr "貼靠到下半邊"
 msgid "Encaixar na metade superior"
 msgstr "貼靠到上半邊"
 
+msgid "Encaixar nas bordas"
+msgstr "貼齊邊緣"
+
 msgid "Encaixe de Janelas"
 msgstr "視窗貼靠"
 
@@ -1846,6 +1872,9 @@ msgstr "應用程式字型"
 
 msgid "Fonte monoespaçada"
 msgstr "等寬字型"
+
+msgid "Fontes"
+msgstr "字型"
 
 msgid "Fontes e janelas"
 msgstr "字型和視窗"
@@ -2238,6 +2267,9 @@ msgstr "慢"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "滑鼠停留時提升視窗"
 
+msgid "Levantar a janela em foco"
+msgstr "提升聚焦視窗"
+
 msgid "Levar a janela junto"
 msgstr "帶著視窗一起移動"
 
@@ -2252,6 +2284,9 @@ msgstr "開啟"
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "開啟：列置中，寬度與圖示相同。關閉：佔滿整個螢幕寬度。"
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "開啟：GNOME 自動建立和刪除工作區，末尾總有一個空的。"
 
 msgid "Lilás"
 msgstr "淡紫色"
@@ -2845,6 +2880,9 @@ msgstr "編號和名稱（1:Web）"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s 還原為原廠設定，不含任何 VoidBR 內容。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME 會記住按鍵的上次狀態：若關閉，下次登入也是關閉的。"
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland 拒絕了設定，未做任何變更：\n"
 
@@ -2952,6 +2990,9 @@ msgstr "依類別整理應用程式"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "被替換的檔案在 %s"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "切換工作區時，其他螢幕保持不變。"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "圖示隨之放大；距邊緣的間隙為 8 px。"
@@ -3532,6 +3573,9 @@ msgstr "僅在點擊時"
 msgid "Só do tamanho do conteúdo"
 msgstr "僅與內容同寬"
 
+msgid "Só no monitor principal"
+msgstr "僅在主螢幕"
+
 msgid "Só o botão fechar"
 msgstr "僅關閉按鈕"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "用法：voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"用法：voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "用法：voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "使用者"
 
 msgid "Utilitários"
 msgstr "公用程式"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "在關閉自動工作區時生效。"
 
 msgid "Vale no próximo login."
 msgstr "下次登入時生效。"
@@ -4283,6 +4337,9 @@ msgstr "圓角"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "載入 Shell 主題（島式）"
 
+msgid "centralizar janelas novas"
+msgstr "新視窗置中"
+
 msgid "clique abre o htop"
 msgstr "按一下開啟 htop"
 
@@ -4390,6 +4447,9 @@ msgstr "eet 處理 %s 失敗：%s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "找不到 eet（efl 套件）。"
+
+msgid "encaixar nas bordas"
+msgstr "貼齊邊緣"
 
 msgid "energia"
 msgstr "電源"
@@ -4540,6 +4600,9 @@ msgstr "在 %s 中找不到 Mac 版面"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "已重設工作區版面"
+
+msgid "levantar a janela em foco"
+msgstr "提升聚焦視窗"
 
 msgid "levantar ao passar o mouse"
 msgstr "停留時提升視窗"
@@ -5009,6 +5072,9 @@ msgstr "暫存區"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "此縮放下的可用區域：%s × %s"
+
+msgid "Áreas automáticas"
+msgstr "自動工作區"
 
 msgid "Áreas de Trabalho"
 msgstr "工作區"

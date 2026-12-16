@@ -214,6 +214,9 @@ msgstr "Открывает тему в окне, не выходя из сеан
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "Открыть приложения (fuzzel)"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "Открывать новые окна по центру"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "Открыть файловый менеджер"
 
@@ -304,6 +307,17 @@ msgid ""
 msgstr ""
 "Настройки GNOME в VoidBR:\n"
 "панель-острова, внешний вид, обои,\n"
+"категории, расширения и время входа."
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"Настройки GNOME в VoidBR:\n"
+"панель-острова, окна, внешний вид,\n"
+"обои, клавиатура, рабочие столы,\n"
 "категории, расширения и время входа."
 
 msgid ""
@@ -685,6 +699,9 @@ msgstr "Файлы (Thunar)"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "Файлы стандарта VoidBR перемещены в %s"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "Окно, перетащенное к краю, занимает пол-экрана; к верху — разворачивается."
+
 msgid "Arrumação"
 msgstr "Расположение"
 
@@ -876,6 +893,9 @@ msgstr "Панель-острова"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "Панель-острова, внешний вид, обои, категории, расширения и время входа"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "Панель-острова, окна, внешний вид, обои, клавиатура, рабочие столы, категории, расширения и время входа"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "С заголовком имя окна показано над ним."
 
 msgid "Com mais de um monitor"
 msgstr "Если мониторов несколько"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "Когда фокус следует за мышью, окно выходит на передний план через полсекунды."
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "Как изображение занимает экран, если размер не совпадает."
@@ -1523,6 +1546,9 @@ msgstr "Прикрепить к нижней половине"
 msgid "Encaixar na metade superior"
 msgstr "Прикрепить к верхней половине"
 
+msgid "Encaixar nas bordas"
+msgstr "Прилипание к краям"
+
 msgid "Encaixe de Janelas"
 msgstr "Прикрепление окон"
 
@@ -1846,6 +1872,9 @@ msgstr "Шрифт приложений"
 
 msgid "Fonte monoespaçada"
 msgstr "Моноширинный шрифт"
+
+msgid "Fontes"
+msgstr "Шрифты"
 
 msgid "Fontes e janelas"
 msgstr "Шрифты и окна"
@@ -2238,6 +2267,9 @@ msgstr "Медленные"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "Поднимать окно при наведении мыши"
 
+msgid "Levantar a janela em foco"
+msgstr "Поднимать окно в фокусе"
+
 msgid "Levar a janela junto"
 msgstr "Перенести окно вместе"
 
@@ -2252,6 +2284,9 @@ msgstr "Вкл."
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "Вкл.: панель по центру, по размеру значков. Выкл.: занимает всю ширину экрана."
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "Включено: GNOME сам создаёт и удаляет столы, в конце всегда есть пустой."
 
 msgid "Lilás"
 msgstr "Сиреневый"
@@ -2845,6 +2880,9 @@ msgstr "Номер и имя (1:Web)"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s возвращается к заводским настройкам, без VoidBR. Текущие файлы сохраняются в ~/.voidbr-skel-backup-<дата>."
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME запоминает последнее состояние клавиши: если выключить, в следующий раз она будет выключена."
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland отклонил настройки, ничего не изменено:\n"
 
@@ -2952,6 +2990,9 @@ msgstr "Упорядочить приложения по категориям"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "Заменённые файлы находятся в %s"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "Остальные мониторы не меняются при переключении стола."
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "Значки растут вместе с ним; 8 px — отступ до края."
@@ -3532,6 +3573,9 @@ msgstr "Только по щелчку"
 msgid "Só do tamanho do conteúdo"
 msgstr "Только по размеру содержимого"
 
+msgid "Só no monitor principal"
+msgstr "Только на основном мониторе"
+
 msgid "Só o botão fechar"
 msgstr "Только кнопка закрытия"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "Использование: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"Использование: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "Использование: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "Пользователь"
 
 msgid "Utilitários"
 msgstr "Утилиты"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "Действует, когда автоматические столы выключены."
 
 msgid "Vale no próximo login."
 msgstr "Начнёт действовать при следующем входе."
@@ -4283,6 +4337,9 @@ msgstr "углы"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "загружает тему Shell (острова)"
 
+msgid "centralizar janelas novas"
+msgstr "центрирование новых окон"
+
 msgid "clique abre o htop"
 msgstr "щелчок открывает htop"
 
@@ -4390,6 +4447,9 @@ msgstr "eet завершился ошибкой на %s: %s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet не найден (пакет efl)."
+
+msgid "encaixar nas bordas"
+msgstr "прилипание к краям"
 
 msgid "energia"
 msgstr "питание"
@@ -4540,6 +4600,9 @@ msgstr "раскладка Mac не найдена в %s"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "раскладки рабочих столов сброшены"
+
+msgid "levantar a janela em foco"
+msgstr "подъём окна в фокусе"
 
 msgid "levantar ao passar o mouse"
 msgstr "подъём окна при наведении"
@@ -5009,6 +5072,9 @@ msgstr "Временная область"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "Полезная область при этом масштабе: %s × %s"
+
+msgid "Áreas automáticas"
+msgstr "Автоматические рабочие столы"
 
 msgid "Áreas de Trabalho"
 msgstr "Рабочие столы"

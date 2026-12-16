@@ -214,6 +214,9 @@ msgstr "セッションを終了せずにテーマをウィンドウで開きま
 msgid "Abrir aplicativos (fuzzel)"
 msgstr "アプリケーションを開く（fuzzel）"
 
+msgid "Abrir as janelas novas no centro"
+msgstr "新しいウィンドウを中央に開く"
+
 msgid "Abrir gerenciador de arquivos"
 msgstr "ファイルマネージャーを開く"
 
@@ -305,6 +308,17 @@ msgstr ""
 "VoidBR の GNOME 調整:\n"
 "アイランド型バー、外観、壁紙、\n"
 "カテゴリー、拡張機能、ログイン時間。"
+
+msgid ""
+"Ajustes do GNOME do VoidBR:\n"
+"barra em ilhas, janelas, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"categorias, extensões e tempo do login."
+msgstr ""
+"VoidBR の GNOME 設定:\n"
+"アイランドバー・ウィンドウ・外観・\n"
+"壁紙・キーボード・ワークスペース・\n"
+"カテゴリ・拡張機能・ログイン時間。"
 
 msgid ""
 "Ajustes do Mango do VoidBR:\n"
@@ -685,6 +699,9 @@ msgstr "ファイル（Thunar）"
 msgid "Arquivos do padrão VoidBR movidos para %s"
 msgstr "VoidBR の既定ファイルを %s に移動しました"
 
+msgid "Arrastar a janela até a borda ocupa meia tela; até o topo, maximiza."
+msgstr "ウィンドウを端へドラッグすると画面の半分に、上端へドラッグすると最大化します。"
+
 msgid "Arrumação"
 msgstr "並べ方"
 
@@ -876,6 +893,9 @@ msgstr "アイランド型バー"
 
 msgid "Barra em ilhas, aparência, papel de parede, categorias, extensões e tempo do login"
 msgstr "アイランド型バー、外観、壁紙、カテゴリー、拡張機能、ログイン時間"
+
+msgid "Barra em ilhas, janelas, aparência, papel de parede, teclado, áreas de trabalho, categorias, extensões e tempo do login"
+msgstr "アイランドバー・ウィンドウ・外観・壁紙・キーボード・ワークスペース・カテゴリ・拡張機能・ログイン時間"
 
 msgid ""
 "Barra no topo (Dash to Panel desligado), tema Adwaita, destaque azul, relógio de uma linha, Visão Geral no login, pastas do GNOME na grade de apps e nenhuma extensão ligada.\n"
@@ -1194,6 +1214,9 @@ msgstr "タイトルバーありだと、ウィンドウ名が上に表示され
 
 msgid "Com mais de um monitor"
 msgstr "モニターが複数あるとき"
+
+msgid "Com o foco seguindo o mouse, a janela vem para a frente depois de meio segundo."
+msgstr "フォーカスがマウスに追従するとき、0.5 秒後にウィンドウが前面に出ます。"
 
 msgid "Como a imagem ocupa a tela quando o tamanho não bate."
 msgstr "画像のサイズが画面と合わないときの表示方法です。"
@@ -1523,6 +1546,9 @@ msgstr "下半分にスナップ"
 msgid "Encaixar na metade superior"
 msgstr "上半分にスナップ"
 
+msgid "Encaixar nas bordas"
+msgstr "端にスナップ"
+
 msgid "Encaixe de Janelas"
 msgstr "ウィンドウのスナップ"
 
@@ -1846,6 +1872,9 @@ msgstr "アプリのフォント"
 
 msgid "Fonte monoespaçada"
 msgstr "等幅フォント"
+
+msgid "Fontes"
+msgstr "フォント"
 
 msgid "Fontes e janelas"
 msgstr "フォントとウィンドウ"
@@ -2238,6 +2267,9 @@ msgstr "遅い"
 msgid "Levantar a janela ao passar o mouse"
 msgstr "マウスを乗せるとウィンドウを前面に"
 
+msgid "Levantar a janela em foco"
+msgstr "フォーカスしたウィンドウを前面に"
+
 msgid "Levar a janela junto"
 msgstr "ウィンドウごと移動"
 
@@ -2252,6 +2284,9 @@ msgstr "オン"
 
 msgid "Ligado: a barra fica centralizada, do tamanho dos ícones. Desligado: ocupa a largura toda da tela."
 msgstr "オン: バーは中央に、アイコンの幅だけ表示。オフ: 画面の幅いっぱいに表示。"
+
+msgid "Ligado: o GNOME cria e apaga as áreas sozinho, sempre com uma vazia no fim."
+msgstr "オン: GNOME がワークスペースを自動で作成・削除し、最後には常に空きが 1 つあります。"
 
 msgid "Lilás"
 msgstr "ライラック"
@@ -2845,6 +2880,9 @@ msgstr "番号と名前（1:Web）"
 msgid "O %s volta à configuração de fábrica, sem nada do VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "%s を VoidBR なしの初期設定に戻します。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
 
+msgid "O GNOME lembra a última posição da tecla: se você desligar, ele entra desligado da próxima vez."
+msgstr "GNOME はキーの最後の状態を覚えています。オフにすると次回もオフで始まります。"
+
 msgid "O Hyprland recusou a configuração e nada foi mudado:\n"
 msgstr "Hyprland が設定を受け付けなかったため、何も変更していません:\n"
 
@@ -2952,6 +2990,9 @@ msgstr "アプリをカテゴリー別に整理"
 
 msgid "Os arquivos substituídos estão em %s"
 msgstr "置き換えられたファイルは %s にあります"
+
+msgid "Os outros monitores ficam fixos ao trocar de área."
+msgstr "ワークスペースを切り替えても、ほかのモニターはそのままです。"
 
 msgid "Os ícones crescem junto; 8 px são o espaço até a borda."
 msgstr "アイコンも一緒に大きくなります。端までの余白は 8 px です。"
@@ -3532,6 +3573,9 @@ msgstr "クリックしたときだけ"
 msgid "Só do tamanho do conteúdo"
 msgstr "内容に合わせたサイズのみ"
 
+msgid "Só no monitor principal"
+msgstr "メインモニターのみ"
+
 msgid "Só o botão fechar"
 msgstr "閉じるボタンだけ"
 
@@ -3868,6 +3912,13 @@ msgstr ""
 "使い方: voidbr-gnome-tweaks [--aba barra|aparencia|papel|categorias|extensoes|diagnostico|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
 
+msgid ""
+"Uso: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+msgstr ""
+"使い方: voidbr-gnome-tweaks [--aba barra|janelas|aparencia|papel|teclado|areas|categorias|extensoes|diagnostico|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-classico | --padrao-gnome]"
+
 msgid "Uso: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 msgstr "使い方: voidbr-hyprland-tweaks [--aba aparencia|touchpad|regiao|login]"
 
@@ -3928,6 +3979,9 @@ msgstr "ユーザー"
 
 msgid "Utilitários"
 msgstr "ユーティリティ"
+
+msgid "Vale com as áreas automáticas desligadas."
+msgstr "自動ワークスペースがオフのときに有効です。"
 
 msgid "Vale no próximo login."
 msgstr "次回のログインから有効です。"
@@ -4283,6 +4337,9 @@ msgstr "角"
 msgid "carrega o tema do Shell (ilhas)"
 msgstr "Shell のテーマ（アイランド）を読み込みます"
 
+msgid "centralizar janelas novas"
+msgstr "新しいウィンドウを中央に"
+
 msgid "clique abre o htop"
 msgstr "クリックで htop"
 
@@ -4390,6 +4447,9 @@ msgstr "%s で eet が失敗しました: %s"
 
 msgid "eet não encontrado (pacote efl)."
 msgstr "eet が見つかりません（efl パッケージ）。"
+
+msgid "encaixar nas bordas"
+msgstr "端へのスナップ"
 
 msgid "energia"
 msgstr "電源"
@@ -4540,6 +4600,9 @@ msgstr "%s に Mac の配置が見つかりません"
 
 msgid "layouts das áreas de trabalho reiniciados"
 msgstr "ワークスペースの配置をリセットしました"
+
+msgid "levantar a janela em foco"
+msgstr "フォーカスしたウィンドウを前面に"
 
 msgid "levantar ao passar o mouse"
 msgstr "マウスを乗せると前面へ"
@@ -5009,6 +5072,9 @@ msgstr "スクラッチパッド"
 
 msgid "Área útil com essa escala: %s × %s"
 msgstr "この倍率での有効領域: %s × %s"
+
+msgid "Áreas automáticas"
+msgstr "自動ワークスペース"
 
 msgid "Áreas de Trabalho"
 msgstr "ワークスペース"
