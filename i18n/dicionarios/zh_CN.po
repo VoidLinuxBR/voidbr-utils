@@ -373,6 +373,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Plasma 的 VoidBR 设置：\n"
+"外观、面板、窗口、\n"
+"壁纸、键盘、工作区、\n"
+"语言和登录界面。"
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -557,6 +568,9 @@ msgstr "外观、面板和程序坞、窗口、语言和地区"
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "外观、面板、窗口、语言和登录界面"
 
+msgid "Aparência, painel, janelas, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "外观、面板、窗口、壁纸、键盘、工作区、语言和登录界面"
+
 msgid "Aparência, touchpad, idioma e tela de login"
 msgstr "外观、触摸板、语言和登录界面"
 
@@ -631,6 +645,9 @@ msgstr "边框颜色跟随 VoidBR 配色主题，与栏、终端和通知相同�
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "lxsession、lxpanel、Openbox 和 pcmanfm 的文件夹会被移除，LXDE 使用系统的出厂配置（/etc/xdg）。下次登录时生效。要恢复，请使用 VoidBR 默认按钮，或在终端运行 voidbr-lxde-tweaks --padrao-voidbr。当前文件保存在 ~/.voidbr-skel-backup-<日期>。"
+
+msgid "As áreas a mais são apagadas do fim da lista; as janelas delas passam para a anterior."
+msgstr "多余的工作区从列表末尾删除；其中的窗口移到前一个工作区。"
 
 msgid "Atalhos"
 msgstr "快捷键"
@@ -1118,6 +1135,9 @@ msgstr "图片尺寸与屏幕不符时的填充方式。"
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新工作区中窗口的排列方式。Super+Q（标签）、Super+S（堆叠）和 Super+E 可立即切换。"
 
+msgid "Como as áreas ficam arrumadas no seletor e na Visão geral."
+msgstr "工作区在切换器和概览中的排列方式。"
+
 msgid "Como mostrar"
 msgstr "显示方式"
 
@@ -1192,6 +1212,9 @@ msgstr "颜色和主题"
 
 msgid "Cores tiradas do wallpaper (Esc cancela)"
 msgstr "从壁纸提取的颜色（Esc 取消）"
+
+msgid "Ctrl+F1…F4 vai direto para a área; Meta+W mostra todas."
+msgstr "Ctrl+F1…F4 直接切换到工作区；Meta+W 显示全部。"
 
 msgid "Cursor"
 msgstr "光标"
@@ -1472,6 +1495,9 @@ msgstr "选择 MangoWM 的窗口布局（或按 1-8 / Esc）"
 
 msgid "Escolha o modo de janelas"
 msgstr "选择窗口布局"
+
+msgid "Escolhida"
+msgstr "已选"
 
 msgid "Escolhido: %s (é o que está em uso)."
 msgstr "已选择：%s（就是当前使用的）。"
@@ -2133,6 +2159,9 @@ msgstr "开启：栏居中，宽度与图标相同。关闭：占满整个屏幕
 
 msgid "Lilás"
 msgstr "淡紫色"
+
+msgid "Linhas"
+msgstr "行数"
 
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "列出时区（如提供文本，只列出包含该文本的时区）"
@@ -3221,6 +3250,9 @@ msgstr "Scroller：堆叠窗口"
 msgid "Seleções, botões principais e chaves ligadas."
 msgstr "选区、主要按钮和开启的开关。"
 
+msgid "Sem %s encontrado agora (fora do Plasma, ou não está conectado)."
+msgstr "现在找不到 %s（不在 Plasma 中，或未连接）。"
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf 中没有 XKB_LAYOUT：会话使用其默认键盘"
 
@@ -3717,6 +3749,9 @@ msgstr ""
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
+msgstr "用法：voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
 
 msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
 msgstr "用法：voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
@@ -4419,6 +4454,9 @@ msgstr "显示已保存配置的日期（没有时以错误退出）"
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "显示当前模式（voidbr、padrao 或 usuario）"
 
+msgid "mouse"
+msgstr "鼠标"
+
 msgid "mouse e touchpad"
 msgstr "鼠标和触摸板"
 
@@ -4445,6 +4483,12 @@ msgstr "没有更改"
 
 msgid "navegador, e-mail, mensagens"
 msgstr "浏览器、电子邮件、消息"
+
+msgid "nenhum mouse encontrado (o Plasma precisa estar aberto)"
+msgstr "未找到鼠标（需要在 Plasma 中运行）"
+
+msgid "nenhum touchpad encontrado (o Plasma precisa estar aberto)"
+msgstr "未找到触摸板（需要在 Plasma 中运行）"
 
 msgid "nenhuma extensão"
 msgstr "无扩展"
@@ -4944,6 +4988,9 @@ msgstr "☀️ 浅色"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment 设置"
+
+msgid "⚙️ Configurações do sistema"
+msgstr "⚙️ 系统设置"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ 未找到 %s（voidbr-utils 软件包）。"

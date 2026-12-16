@@ -373,6 +373,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Plasma の VoidBR 設定:\n"
+"外観・パネル・ウィンドウ・\n"
+"壁紙・キーボード・ワークスペース・\n"
+"言語とログイン画面。"
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -557,6 +568,9 @@ msgstr "外観、パネルとドック、ウィンドウ、言語と地域"
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "外観、パネル、ウィンドウ、言語、ログイン画面"
 
+msgid "Aparência, painel, janelas, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "外観・パネル・ウィンドウ・壁紙・キーボード・ワークスペース・言語とログイン画面"
+
 msgid "Aparência, touchpad, idioma e tela de login"
 msgstr "外観、タッチパッド、言語、ログイン画面"
 
@@ -631,6 +645,9 @@ msgstr "枠の色は VoidBR の配色テーマに従います。バー・端末�
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "lxsession・lxpanel・Openbox・pcmanfm のフォルダーを取り除き、LXDE はシステムの初期設定 (/etc/xdg) を使います。次回のログインで有効になります。戻すには VoidBR の既定ボタンを使うか、端末で voidbr-lxde-tweaks --padrao-voidbr を実行してください。今のファイルは ~/.voidbr-skel-backup-<日付> に保存されます。"
+
+msgid "As áreas a mais são apagadas do fim da lista; as janelas delas passam para a anterior."
+msgstr "余分なワークスペースはリストの最後から削除され、そのウィンドウは一つ前に移ります。"
 
 msgid "Atalhos"
 msgstr "ショートカット"
@@ -1118,6 +1135,9 @@ msgstr "画像のサイズが画面と合わないときの表示方法です。
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "新しいワークスペースでのウィンドウの並べ方です。Super+Q（タブ）、Super+S（スタック）、Super+E ですぐに切り替わります。"
 
+msgid "Como as áreas ficam arrumadas no seletor e na Visão geral."
+msgstr "切り替え表示と概要でのワークスペースの並べ方。"
+
 msgid "Como mostrar"
 msgstr "表示のしかた"
 
@@ -1192,6 +1212,9 @@ msgstr "色とテーマ"
 
 msgid "Cores tiradas do wallpaper (Esc cancela)"
 msgstr "壁紙から取った色（Esc でキャンセル）"
+
+msgid "Ctrl+F1…F4 vai direto para a área; Meta+W mostra todas."
+msgstr "Ctrl+F1…F4 でそのワークスペースへ直接移動、Meta+W ですべて表示します。"
 
 msgid "Cursor"
 msgstr "カーソル"
@@ -1472,6 +1495,9 @@ msgstr "MangoWM のウィンドウ配置を選択（1〜8 / Esc キーでも可�
 
 msgid "Escolha o modo de janelas"
 msgstr "ウィンドウ配置を選択"
+
+msgid "Escolhida"
+msgstr "選択中"
 
 msgid "Escolhido: %s (é o que está em uso)."
 msgstr "選択: %s（使用中のテーマです）。"
@@ -2133,6 +2159,9 @@ msgstr "オン: バーは中央に、アイコンの幅だけ表示。オフ: �
 
 msgid "Lilás"
 msgstr "ライラック"
+
+msgid "Linhas"
+msgstr "行数"
 
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "タイムゾーンを一覧表示（文字列を指定するとそれを含むものだけ）"
@@ -3221,6 +3250,9 @@ msgstr "Scroller: ウィンドウを重ねる"
 msgid "Seleções, botões principais e chaves ligadas."
 msgstr "選択・主要なボタン・オンのスイッチ。"
 
+msgid "Sem %s encontrado agora (fora do Plasma, ou não está conectado)."
+msgstr "%s が今は見つかりません（Plasma の外、または未接続）。"
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "/etc/rc.conf に XKB_LAYOUT がありません: セッションは既定のキーボードを使います"
 
@@ -3717,6 +3749,9 @@ msgstr ""
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "使い方: voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
+msgstr "使い方: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
 
 msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
 msgstr "使い方: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
@@ -4419,6 +4454,9 @@ msgstr "保存した設定の日付を表示 (ない場合はエラーで終了)
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "現在のモードを表示 (voidbr、padrao、usuario)"
 
+msgid "mouse"
+msgstr "マウス"
+
 msgid "mouse e touchpad"
 msgstr "マウスとタッチパッド"
 
@@ -4445,6 +4483,12 @@ msgstr "変更なし"
 
 msgid "navegador, e-mail, mensagens"
 msgstr "ブラウザー、メール、メッセージ"
+
+msgid "nenhum mouse encontrado (o Plasma precisa estar aberto)"
+msgstr "マウスが見つかりません（Plasma を起動している必要があります）"
+
+msgid "nenhum touchpad encontrado (o Plasma precisa estar aberto)"
+msgstr "タッチパッドが見つかりません（Plasma を起動している必要があります）"
 
 msgid "nenhuma extensão"
 msgstr "拡張機能なし"
@@ -4944,6 +4988,9 @@ msgstr "☀️ ライト"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Enlightenment の設定"
+
+msgid "⚙️ Configurações do sistema"
+msgstr "⚙️ システム設定"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ %s が見つかりません（voidbr-utils パッケージ）。"

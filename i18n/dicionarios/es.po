@@ -373,6 +373,17 @@ msgstr ""
 
 msgid ""
 "Ajustes do VoidBR no Plasma:\n"
+"aparência, painel, janelas,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"Ajustes de VoidBR en Plasma:\n"
+"apariencia, panel, ventanas,\n"
+"fondo de pantalla, teclado, áreas de trabajo,\n"
+"idioma y pantalla de inicio de sesión."
+
+msgid ""
+"Ajustes do VoidBR no Plasma:\n"
 "idioma, teclado e fuso horário\n"
 "do sistema."
 msgstr ""
@@ -557,6 +568,9 @@ msgstr "Apariencia, panel y dock, ventanas, idioma y región"
 msgid "Aparência, painel, janelas, idioma e tela de login"
 msgstr "Apariencia, panel, ventanas, idioma y pantalla de inicio de sesión"
 
+msgid "Aparência, painel, janelas, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "Apariencia, panel, ventanas, fondo de pantalla, teclado, áreas de trabajo, idioma y pantalla de inicio de sesión"
+
 msgid "Aparência, touchpad, idioma e tela de login"
 msgstr "Apariencia, touchpad, idioma y pantalla de inicio de sesión"
 
@@ -631,6 +645,9 @@ msgstr "Los colores de los bordes siguen el tema de colores de VoidBR, el mismo 
 
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Las carpetas de lxsession, lxpanel, Openbox y pcmanfm se eliminan y LXDE usa las de fábrica del sistema (/etc/xdg). Vale en el próximo inicio de sesión. Para volver, use el botón Predeterminado de VoidBR o ejecute voidbr-lxde-tweaks --padrao-voidbr en la terminal. Los archivos actuales se guardan en ~/.voidbr-skel-backup-<fecha>."
+
+msgid "As áreas a mais são apagadas do fim da lista; as janelas delas passam para a anterior."
+msgstr "Las áreas de más se borran del final de la lista; sus ventanas pasan a la anterior."
 
 msgid "Atalhos"
 msgstr "Atajos"
@@ -1118,6 +1135,9 @@ msgstr "Cómo ocupa la imagen la pantalla cuando el tamaño no coincide."
 msgid "Como as janelas se arrumam numa área de trabalho nova. Super+Q (abas), Super+S (empilhado) e Super+E trocam na hora."
 msgstr "Cómo se acomodan las ventanas en un área de trabajo nueva. Super+Q (pestañas), Super+S (apilado) y Super+E lo cambian al momento."
 
+msgid "Como as áreas ficam arrumadas no seletor e na Visão geral."
+msgstr "Cómo se ordenan las áreas en el selector y en la Vista general."
+
 msgid "Como mostrar"
 msgstr "Cómo mostrar"
 
@@ -1192,6 +1212,9 @@ msgstr "Colores y tema"
 
 msgid "Cores tiradas do wallpaper (Esc cancela)"
 msgstr "Colores tomados del fondo (Esc cancela)"
+
+msgid "Ctrl+F1…F4 vai direto para a área; Meta+W mostra todas."
+msgstr "Ctrl+F1…F4 va directo al área; Meta+W las muestra todas."
 
 msgid "Cursor"
 msgstr "Cursor"
@@ -1472,6 +1495,9 @@ msgstr "Elija cómo se organizan las ventanas en MangoWM (o pulse 1-8 / Esc)"
 
 msgid "Escolha o modo de janelas"
 msgstr "Elija la disposición de las ventanas"
+
+msgid "Escolhida"
+msgstr "Elegida"
 
 msgid "Escolhido: %s (é o que está em uso)."
 msgstr "Elegido: %s (es el que está en uso)."
@@ -2133,6 +2159,9 @@ msgstr "Activado: la barra queda centrada, del tamaño de los iconos. Desactivad
 
 msgid "Lilás"
 msgstr "Lila"
+
+msgid "Linhas"
+msgstr "Filas"
 
 msgid "Lista os fusos (só os que contêm TEXTO, se informado)"
 msgstr "Lista las zonas horarias (solo las que contienen TEXTO, si se indica)"
@@ -3221,6 +3250,9 @@ msgstr "Scroller: apilar ventana"
 msgid "Seleções, botões principais e chaves ligadas."
 msgstr "Selecciones, botones principales e interruptores activados."
 
+msgid "Sem %s encontrado agora (fora do Plasma, ou não está conectado)."
+msgstr "No se encontró %s ahora (fuera de Plasma, o no está conectado)."
+
 msgid "Sem XKB_LAYOUT no /etc/rc.conf: a sessão usa o teclado padrão dela"
 msgstr "Sin XKB_LAYOUT en /etc/rc.conf: la sesión usa su teclado predeterminado"
 
@@ -3717,6 +3749,9 @@ msgstr ""
 
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "Uso: voidbr-mango-tweaks [--aba regiao|login]"
+
+msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
+msgstr "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|papel|teclado|areas|regiao|login]"
 
 msgid "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
 msgstr "Uso: voidbr-plasma-tweaks [--aba aparencia|painel|janelas|regiao|login]"
@@ -4419,6 +4454,9 @@ msgstr "muestra la fecha de la configuración guardada (sale con error si no hay
 msgid "mostra o modo atual (voidbr, padrao ou usuario)"
 msgstr "muestra el modo actual (voidbr, padrao o usuario)"
 
+msgid "mouse"
+msgstr "ratón"
+
 msgid "mouse e touchpad"
 msgstr "ratón y touchpad"
 
@@ -4445,6 +4483,12 @@ msgstr "no cambió nada"
 
 msgid "navegador, e-mail, mensagens"
 msgstr "navegador, correo, mensajería"
+
+msgid "nenhum mouse encontrado (o Plasma precisa estar aberto)"
+msgstr "no se encontró ningún ratón (Plasma debe estar abierto)"
+
+msgid "nenhum touchpad encontrado (o Plasma precisa estar aberto)"
+msgstr "no se encontró ningún touchpad (Plasma debe estar abierto)"
 
 msgid "nenhuma extensão"
 msgstr "ninguna extensión"
@@ -4944,6 +4988,9 @@ msgstr "☀️ Claro"
 
 msgid "⚙️ Configurações do Enlightenment"
 msgstr "⚙️ Configuración de Enlightenment"
+
+msgid "⚙️ Configurações do sistema"
+msgstr "⚙️ Configuración del sistema"
 
 msgid "⚠️ %s não encontrado (pacote voidbr-utils)."
 msgstr "⚠️ No se encontró %s (paquete voidbr-utils)."
