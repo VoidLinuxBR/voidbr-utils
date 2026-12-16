@@ -5291,6 +5291,9 @@ msgstr "⚠️ %s n'existe pas."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>Thèmes non installés.</b> Installez le paquet <b>voidbr-mac-themes</b> pour utiliser le look Mac."
 
+msgid "⚠️ Arquivo não encontrado: %s"
+msgstr "⚠️ Fichier introuvable : %s"
+
 msgid "⚠️ Dash to Panel não instalado: instale o pacote voidbr-gnome-shell-extension-dash-to-panel."
 msgstr "⚠️ Dash to Panel non installé : installez le paquet voidbr-gnome-shell-extension-dash-to-panel."
 
@@ -5579,11 +5582,17 @@ msgstr "📝 Modifier le config de Hyprland"
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Modifier le config de Mango"
 
+msgid "📝 Editar o config do Sway"
+msgstr "📝 Modifier la configuration de Sway"
+
 msgid "📝 Editar o config do Umbriel"
 msgstr "📝 Modifier la configuration d'Umbriel"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 Modifier la configuration d'i3"
+
+msgid "📝 Editar o config do labwc"
+msgstr "📝 Modifier la configuration de labwc"
 
 msgid "📝 Editar o init do River"
 msgstr "📝 Modifier l'init de River"

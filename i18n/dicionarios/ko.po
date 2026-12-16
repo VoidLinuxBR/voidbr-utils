@@ -5291,6 +5291,9 @@ msgstr "⚠️ %s이(가) 없습니다."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>테마가 설치되지 않았습니다.</b> Mac 스타일을 쓰려면 <b>voidbr-mac-themes</b> 패키지를 설치하세요."
 
+msgid "⚠️ Arquivo não encontrado: %s"
+msgstr "⚠️ 파일을 찾을 수 없음: %s"
+
 msgid "⚠️ Dash to Panel não instalado: instale o pacote voidbr-gnome-shell-extension-dash-to-panel."
 msgstr "⚠️ Dash to Panel이 설치되지 않았습니다. voidbr-gnome-shell-extension-dash-to-panel 패키지를 설치하세요."
 
@@ -5579,11 +5582,17 @@ msgstr "📝 Hyprland config 편집"
 msgid "📝 Editar o config do Mango"
 msgstr "📝 Mango config 편집"
 
+msgid "📝 Editar o config do Sway"
+msgstr "📝 Sway 설정 파일 편집"
+
 msgid "📝 Editar o config do Umbriel"
 msgstr "📝 Umbriel 설정 파일 편집"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 i3 설정 편집"
+
+msgid "📝 Editar o config do labwc"
+msgstr "📝 labwc 설정 파일 편집"
 
 msgid "📝 Editar o init do River"
 msgstr "📝 River init 편집"

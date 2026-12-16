@@ -5291,6 +5291,9 @@ msgstr "⚠️ %s 不存在。"
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>未安裝主題。</b>要使用 Mac 外觀，請安裝 <b>voidbr-mac-themes</b> 套件。"
 
+msgid "⚠️ Arquivo não encontrado: %s"
+msgstr "⚠️ 找不到檔案：%s"
+
 msgid "⚠️ Dash to Panel não instalado: instale o pacote voidbr-gnome-shell-extension-dash-to-panel."
 msgstr "⚠️ 未安裝 Dash to Panel：請安裝 voidbr-gnome-shell-extension-dash-to-panel 套件。"
 
@@ -5579,11 +5582,17 @@ msgstr "📝 編輯 Hyprland 的 config"
 msgid "📝 Editar o config do Mango"
 msgstr "📝 編輯 Mango 的 config"
 
+msgid "📝 Editar o config do Sway"
+msgstr "📝 編輯 Sway 設定"
+
 msgid "📝 Editar o config do Umbriel"
 msgstr "📝 編輯 Umbriel 設定"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 編輯 i3 設定"
+
+msgid "📝 Editar o config do labwc"
+msgstr "📝 編輯 labwc 設定"
 
 msgid "📝 Editar o init do River"
 msgstr "📝 編輯 River 的 init"
