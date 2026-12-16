@@ -16,6 +16,9 @@ msgstr "（目前）"
 msgid " Algumas mudanças valem no próximo login."
 msgstr " 部分變更將在下次登入時生效。"
 
+msgid " — o Mango não está rodando: as mudanças valem no próximo login."
+msgstr " — Mango 未執行：變更將在下次登入時生效。"
+
 msgid " — o Sway não está rodando: as mudanças valem no próximo login."
 msgstr " — Sway 未執行：變更將在下次登入時生效。"
 
@@ -85,6 +88,9 @@ msgstr "--restaurar 僅適用於 usuario 模式"
 msgid "--sair: encerra a sessão na hora, sem deixar o ambiente gravar por cima"
 msgstr "--sair：立即結束工作階段，不讓桌面環境覆寫"
 
+msgid "0 deixa os cantos retos."
+msgstr "0 為直角。"
+
 msgid "0 desliga o desfoque."
 msgstr "0 關閉模糊。"
 
@@ -141,6 +147,9 @@ msgstr "VoidBR 的列是 polybar；它在螢幕上的空間隨位置和高度變
 
 msgid "A barra do i3 (i3bar) tem altura fixa pela fonte. Esconder sozinha: aparece ao segurar a tecla Super."
 msgstr "i3 的列（i3bar）高度由字型決定。自動隱藏：按住 Super 鍵時顯示。"
+
+msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
+msgstr "列上顯示正在使用的工作區和目前的工作區；+ 按鈕開啟下一個空閒工作區。"
 
 msgid "A barra some e volta quando o mouse encosta na borda."
 msgstr "滑鼠碰到邊緣時列會出現，離開後隱藏。"
@@ -273,6 +282,17 @@ msgstr ""
 "VoidBR 的 GNOME 調整：\n"
 "島式列、外觀、桌布、\n"
 "類別、擴充功能和登入耗時。"
+
+msgid ""
+"Ajustes do Mango do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
+msgstr ""
+"VoidBR 的 Mango 設定：\n"
+"視窗、島式列、外觀、\n"
+"桌布、鍵盤、工作區、\n"
+"語言和登入畫面。"
 
 msgid ""
 "Ajustes do River do VoidBR:\n"
@@ -592,6 +612,12 @@ msgstr "VoidBR 預設檔案已移到 %s"
 msgid "Arrumação (rivertile)"
 msgstr "版面配置（rivertile）"
 
+msgid "Arrumação das janelas (lado a lado, rolagem, grade…): Super+L ou clique no ícone de layout na barra."
+msgstr "視窗排列（並排、捲動、格狀…）：Super+L 或點選列上的版面配置圖示。"
+
+msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
+msgstr "邊框顏色跟隨 VoidBR 配色主題，與列、終端機和通知相同（Super+Shift+T）。"
+
 msgid "As pastas do lxsession, lxpanel, Openbox e pcmanfm saem, e o LXDE usa as de fábrica do sistema (/etc/xdg). Vale no próximo login. Para voltar, use o botão Padrão VoidBR ou rode voidbr-lxde-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "lxsession、lxpanel、Openbox 和 pcmanfm 的資料夾會被移除，LXDE 使用系統的原廠設定（/etc/xdg）。下次登入時生效。要還原，請使用 VoidBR 預設按鈕，或在終端機執行 voidbr-lxde-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
 
@@ -844,6 +870,9 @@ msgstr "邊框"
 msgid "Bordas das janelas"
 msgstr "視窗邊框"
 
+msgid "Bordas e cantos"
+msgstr "邊框和圓角"
+
 msgid "Botão de aplicativos"
 msgstr "應用程式按鈕"
 
@@ -1057,6 +1086,9 @@ msgstr "貼邊（全寬，無圓角）"
 msgid "Colocar as categorias no início da grade"
 msgstr "把類別放在網格開頭"
 
+msgid "Com 100%, todas ficam sólidas."
+msgstr "100% 時全部不透明。"
+
 msgid "Com barra de título"
 msgstr "含標題列"
 
@@ -1086,6 +1118,9 @@ msgstr "已連線"
 
 msgid "Conectado"
 msgstr "已連線"
+
+msgid "Conferindo e gravando a configuração do Mango…"
+msgstr "正在檢查並儲存 Mango 設定…"
 
 msgid "Conferindo e gravando a configuração do Sway…"
 msgstr "正在檢查並儲存 Sway 設定…"
@@ -1182,6 +1217,9 @@ msgstr "模糊"
 
 msgid "Desfoque (blur)"
 msgstr "模糊（blur）"
+
+msgid "Desfoque atrás das janelas transparentes"
+msgstr "透明視窗背後模糊"
 
 msgid "Desfoque atrás de painéis e menus"
 msgstr "面板和選單背後模糊"
@@ -1402,6 +1440,9 @@ msgstr "介面縮放"
 
 msgid "Escala da interface…"
 msgstr "介面縮放…"
+
+msgid "Escala e posição dos monitores: botão de telas na barra (ferramentas)."
+msgstr "螢幕的縮放和位置：列上的螢幕按鈕（工具）。"
 
 msgid "Escolha a imagem."
 msgstr "請選擇圖片。"
@@ -1980,11 +2021,17 @@ msgstr "開啟的視窗"
 msgid "Janelas de fundo"
 msgstr "背景視窗"
 
+msgid "Janelas e áreas de trabalho deslizam ao abrir e trocar."
+msgstr "開啟和切換時視窗與工作區會滑動。"
+
 msgid "Janelas novas entram"
 msgstr "新視窗位置"
 
 msgid "Janelas, barra em ilha, aparência, papel de parede, teclado e áreas de trabalho"
 msgstr "視窗、島式列、外觀、桌布、鍵盤和工作區"
+
+msgid "Janelas, barra em ilha, aparência, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "視窗、島式列、外觀、桌布、鍵盤、工作區、語言和登入畫面"
 
 msgid "Janelas…"
 msgstr "視窗…"
@@ -2091,6 +2138,9 @@ msgstr "夜間模式：已關閉"
 msgid "Luz noturna: ligada (18:30 - 06:30)"
 msgstr "夜間模式：開啟（18:30 - 06:30）"
 
+msgid "Mais bonito, mas usa mais a placa de vídeo."
+msgstr "更美觀，但更耗顯示卡。"
+
 msgid "Mais de um fuso combina com '%s'. Escolha um:"
 msgstr "有多個時區符合 '%s'。請選擇一個："
 
@@ -2111,6 +2161,9 @@ msgstr "傳送到工作區"
 
 msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "Mango、列、主題和快速鍵還原為 VoidBR 預設（/etc/skel 中的檔案），設定模式也還原為 VoidBR。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+msgid "Mango, barra, tema, atalhos e cores voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais também ficam em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango、列、主題、快速鍵和顏色還原為 VoidBR 預設（/etc/skel 中的檔案），設定模式也還原為 VoidBR。目前的檔案也會保存在 ~/.voidbr-skel-backup-<日期>。"
 
 msgid "Manter as configurações"
 msgstr "保留設定"
@@ -2518,6 +2571,9 @@ msgstr "模組"
 msgid "Módulos da direita"
 msgstr "右側模組"
 
+msgid "Música tocando"
+msgstr "正在播放"
+
 msgid "NOME"
 msgstr "名稱"
 
@@ -2632,6 +2688,9 @@ msgstr "%s 還原為原廠設定，不含任何 VoidBR 內容。目前的檔案�
 msgid "O LXDE aplica o tema, os ícones, o cursor e a fonte no próximo login (saia e entre de novo)."
 msgstr "LXDE 會在下次登入時套用主題、圖示、游標和字型（請登出後重新登入）。"
 
+msgid "O Mango recusou a configuração e nada foi mudado:\n"
+msgstr "Mango 拒絕了設定，未做任何變更：\n"
+
 msgid "O botão VoidBR, as áreas de trabalho, o botão deste app e o de energia ficam sempre na barra."
 msgstr "VoidBR 按鈕、工作區、本應用程式的按鈕和電源按鈕始終留在列上。"
 
@@ -2643,6 +2702,9 @@ msgstr "bspwmrc 和 sxhkdrc 換成 bspwm 套件的範例（Super+Enter 開啟終
 
 msgid "O config vira o de fábrica do pacote i3 (/etc/i3/config): Alt como tecla principal, i3bar simples, sem papel de parede do VoidBR. Vale na hora (o i3 recarrega). Para voltar, use o botão Padrão VoidBR ou rode voidbr-i3-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
 msgstr "設定換成 i3 套件的原廠設定（/etc/i3/config）：Alt 作為主鍵、簡單的 i3bar、沒有 VoidBR 桌布。立即生效（i3 重新載入）。要還原，請使用 VoidBR 預設按鈕，或在終端機執行 voidbr-i3-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+msgid "O config volta ao original do Mango: atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR. Teclado, touchpad e cursor continuam."
+msgstr "config 還原為 Mango 原版：Mango 自己的快速鍵和視窗，不含 VoidBR 的列和外觀。鍵盤、觸控板和游標保持不變。"
 
 msgid "O config volta ao original do Sway: atalhos, janelas e a swaybar do próprio Sway, sem os do VoidBR. Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "config 將還原為 Sway 原版：Sway 自己的快速鍵、視窗和 swaybar，不含 VoidBR 的。鍵盤、觸控板、游標和桌布保持不變。"
@@ -2667,6 +2729,9 @@ msgstr "VoidBR 選單、標籤、時鐘和電源按鈕始終保留。"
 
 msgid "O menu de aplicativos, as áreas de trabalho e o botão de energia ficam sempre na barra."
 msgstr "應用程式選單、工作區和電源按鈕始終留在列上。"
+
+msgid "O menu, o botão VoidBR, as áreas de trabalho, as ferramentas e o botão de energia ficam sempre na barra."
+msgstr "選單、VoidBR 按鈕、工作區、工具和電源按鈕始終留在列上。"
 
 msgid "O perfil salvo antes com esse nome é trocado pela configuração atual."
 msgstr "之前以此名稱儲存的設定檔會被目前的設定替換。"
@@ -2697,6 +2762,9 @@ msgstr "隱藏密碼"
 
 msgid "Onde fica a janela principal; as outras se dividem no resto."
 msgstr "主視窗的位置；其他視窗分享剩餘空間。"
+
+msgid "Opacidade das janelas sem foco"
+msgstr "未聚焦視窗的不透明度"
 
 msgid "Opacidade do fundo"
 msgstr "背景不透明度"
@@ -2914,6 +2982,12 @@ msgstr "固定顯示在列上的工作區數量，即使為空。其他工作區
 msgid "Quantidade"
 msgstr "數量"
 
+msgid "Quantidade de áreas"
+msgstr "工作區數量"
+
+msgid "Recarregando o Mango…"
+msgstr "正在重新載入 Mango…"
+
 msgid "Recarregando o Sway…"
 msgstr "正在重新載入 Sway…"
 
@@ -3021,6 +3095,9 @@ msgstr "還原 %s 預設設定？"
 
 msgid "Restaurar o padrão VoidBR?"
 msgstr "還原 VoidBR 預設？"
+
+msgid "Restaurar o padrão do Mango?"
+msgstr "還原 Mango 預設？"
 
 msgid "Restaurar o padrão do Sway?"
 msgstr "還原 Sway 預設？"
@@ -3220,6 +3297,9 @@ msgstr "浮動視窗下方的陰影。"
 msgid "Sombra nas janelas"
 msgstr "視窗陰影"
 
+msgid "Sombra nas janelas flutuantes e na barra."
+msgstr "浮動視窗和列帶陰影。"
+
 msgid "Sombras"
 msgstr "陰影"
 
@@ -3234,6 +3314,9 @@ msgstr "替換設定檔 %s？"
 
 msgid "Super+1…0 vai para a área; Super+Shift+1…0 leva a janela junto. Os atalhos acompanham os nomes."
 msgstr "Super+1…0 切換到工作區；Super+Shift+1…0 帶著視窗一起移動。快速鍵隨名稱更新。"
+
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。"
 
 msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto. Os atalhos acompanham a quantidade."
 msgstr "Super+1…9 切換到工作區；Super+Shift+1…9 帶著視窗一起移動。快速鍵隨數量更新。"
@@ -3455,6 +3538,9 @@ msgstr "設為主視窗"
 msgid "Touchpad"
 msgstr "觸控板"
 
+msgid "Touchpad e mouse: algumas opções só valem no próximo login."
+msgstr "觸控板和滑鼠：部分選項在下次登入時才生效。"
+
 msgid "Touchpad…"
 msgstr "觸控板…"
 
@@ -3575,6 +3661,13 @@ msgstr ""
 "用法：voidbr-labwc-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
 "                           [--padrao-voidbr | --padrao-labwc]"
 
+msgid ""
+"Uso: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-mango]"
+msgstr ""
+"用法：voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                            [--padrao-voidbr | --padrao-mango]"
+
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"
 
@@ -3621,6 +3714,9 @@ msgstr "適用於所有工作區，也適用於鎖定畫面。"
 
 msgid "Vale para todas as áreas de trabalho e todos os monitores."
 msgstr "作用於所有工作區和所有顯示器。"
+
+msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
+msgstr "適用於所有工作區和所有螢幕。使用「Wallpaper (automático)」配色主題時，顏色會跟隨圖片。"
 
 msgid "Valem para todos os usuários e pedem a senha de administrador. Cada parte muda só quando você clica no botão dela."
 msgstr "對所有使用者生效，需要管理員密碼。每一項只有在點擊它自己的按鈕時才會變更。"
@@ -3736,6 +3832,9 @@ msgstr "恢復完整的 VoidBR 外觀：懸浮島列和 Dock、控制中心、To
 msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores Tokyo Night."
 msgstr "還原完整的 VoidBR 外觀：島式列、快速鍵、主題和 Tokyo Night 配色。"
 
+msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores."
+msgstr "還原完整的 VoidBR 外觀：島式列、快速鍵、主題和配色。"
+
 msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
 msgstr "還原完整的 VoidBR 外觀：島式列、Tokyo Night 配色、快速鍵和桌布。"
 
@@ -3760,6 +3859,9 @@ msgstr "還原完整的 VoidBR 外觀：苔綠主題、i3bar、快速鍵和桌�
 msgid "Volta ao visual VoidBR completo: tema, painel, applets e papel de parede."
 msgstr "還原完整的 VoidBR 外觀：主題、面板、小程式和桌布。"
 
+msgid "Volta o config ao original do Mango (atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR). Teclado, touchpad e cursor continuam."
+msgstr "將 config 還原為 Mango 原版（Mango 自己的快速鍵和視窗，不含 VoidBR 的列和外觀）。鍵盤、觸控板和游標保持不變。"
+
 msgid "Volta o config ao original do Sway (atalhos, janelas e a swaybar do próprio Sway, sem nada do VoidBR). Teclado, touchpad, cursor e papel de parede continuam."
 msgstr "將 config 還原為 Sway 原版（Sway 自己的快速鍵、視窗和 swaybar，不含 VoidBR 的內容）。鍵盤、觸控板、游標和桌布保持不變。"
 
@@ -3768,6 +3870,9 @@ msgstr "將 rc.xml 還原為 labwc 原版（labwc 自己的快速鍵和視窗，
 
 msgid "Voltando ao padrão VoidBR…"
 msgstr "正在還原 VoidBR 預設…"
+
+msgid "Voltando ao padrão do Mango…"
+msgstr "正在還原 Mango 預設…"
 
 msgid "Voltando ao padrão do Sway…"
 msgstr "正在還原 Sway 預設…"
@@ -3975,6 +4080,9 @@ msgstr "VoidBR 的 config.toml 和 noctalia.toml（副本在 *.bak-voidbr）"
 
 msgid "configuração própria; com --restaurar, volta a configuração guardada"
 msgstr "自訂設定；加上 --restaurar 時還原已儲存的設定"
+
+msgid "controle do player (Spotify, navegador…)"
+msgstr "播放器控制（Spotify、瀏覽器…）"
 
 msgid "cor da borda"
 msgstr "邊框顏色"
@@ -4293,6 +4401,9 @@ msgstr "瀏覽器、電子郵件、訊息"
 
 msgid "nenhuma extensão"
 msgstr "無擴充功能"
+
+msgid "nome da janela em foco"
+msgstr "聚焦視窗的名稱"
 
 msgid "nome da janela em foco no meio da barra"
 msgstr "在列中間顯示目前視窗名稱"
@@ -4811,6 +4922,9 @@ msgstr "⚠️ 無法開啟編輯器：%s"
 msgid "⚠️ Não consegui sair da sessão sozinho. Saia pelo menu do sistema e entre de novo."
 msgstr "⚠️ 無法自動登出。請從系統選單登出並重新登入。"
 
+msgid "⚠️ Não foi possível abrir: %s"
+msgstr "⚠️ 無法開啟：%s"
+
 msgid "⚠️ O fuso horário não mudou: %s"
 msgstr "⚠️ 時區未變更：%s"
 
@@ -4997,6 +5111,9 @@ msgstr "🍎 Mac 外觀"
 msgid "🎨 Aparência"
 msgstr "🎨 外觀"
 
+msgid "🎨 Cores das bordas e do tema…"
+msgstr "🎨 邊框和主題顏色…"
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ 正在測試 %s：關閉測試視窗即可返回。"
 
@@ -5065,6 +5182,9 @@ msgstr "📋 正在複製預設設定檔…"
 
 msgid "📝 Editar o bspwmrc"
 msgstr "📝 編輯 bspwmrc"
+
+msgid "📝 Editar o config do Mango"
+msgstr "📝 編輯 Mango 的 config"
 
 msgid "📝 Editar o config do i3"
 msgstr "📝 編輯 i3 設定"
@@ -5150,6 +5270,9 @@ msgstr "🔵 GNOME 預設"
 msgid "🔵 Padrão Hyprland"
 msgstr "🔵 Hyprland 預設"
 
+msgid "🔵 Padrão Mango"
+msgstr "🔵 Mango 預設"
+
 msgid "🔵 Padrão Plasma"
 msgstr "🔵 Plasma 預設"
 
@@ -5185,6 +5308,9 @@ msgstr "🕒 套用時區"
 
 msgid "🖥️ Tela"
 msgstr "🖥️ 螢幕"
+
+msgid "🖼️ Abrir o seletor de papéis (com miniaturas)"
+msgstr "🖼️ 開啟桌布選擇器（附縮圖）"
 
 msgid "🖼️ Convertendo o papel de parede…"
 msgstr "🖼️ 正在轉換桌布…"
