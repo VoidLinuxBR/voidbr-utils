@@ -217,6 +217,9 @@ msgstr "檔案"
 msgid "Abas"
 msgstr "分頁"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "在視窗中開啟所選主題，不做任何變更，也不需要密碼。%d 秒後自動關閉。"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "在視窗中開啟主題，不會離開工作階段。關閉視窗即可返回。"
 
@@ -1554,8 +1557,14 @@ msgstr "橫向排列（左右切換）"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "目前使用：<b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "目前：%(uso)s  ·  已選：%(esc)s"
+
 msgid "Em uso: %s"
 msgstr "目前：%s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "目前：%s（就是所選主題）"
 
 msgid "Embaixo"
 msgstr "底部"
@@ -1637,6 +1646,9 @@ msgstr "選擇視窗佈局"
 
 msgid "Escolha o papel de parede"
 msgstr "選擇桌布"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "選擇登入畫面的背景圖片（AVIF、JPG、PNG、WebP 或 SVG）。"
 
 msgid "Escolhida"
 msgstr "已選"
@@ -2317,6 +2329,9 @@ msgstr "將視窗移到相鄰工作區"
 msgid "Levar janela para outro monitor"
 msgstr "將視窗移到另一個顯示器"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "開啟：登入畫面使用所選圖片。關閉：使用主題本身的背景。"
+
 msgid "Ligado"
 msgstr "開啟"
 
@@ -2815,6 +2830,9 @@ msgstr "列上顯示"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "懸浮島模式下，距螢幕邊緣的 8 px 為透明間隙。"
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "無需套用：所選主題和背景已在使用中。"
 
 msgid "Navegador"
 msgstr "瀏覽器"
@@ -3867,6 +3885,9 @@ msgstr "半透明"
 
 msgid "Trazer a janela para o mouse"
 msgstr "將視窗移到滑鼠處"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "將登入畫面更換為所選主題。需要管理員密碼。登出或重新啟動後顯示。"
 
 msgid "Troca o fuso horário do sistema"
 msgstr "變更系統時區"

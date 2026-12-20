@@ -217,6 +217,9 @@ msgstr "ФАЙЛ"
 msgid "Abas"
 msgstr "Вкладки"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "Открывает выбранную тему в окне, ничего не меняя и не запрашивая пароль. Закроется само через %d с."
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Открывает тему в окне, не выходя из сеанса. Закройте окно, чтобы вернуться."
 
@@ -1554,8 +1557,14 @@ msgstr "В строку (переход вбок)"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "Сейчас используется: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "Сейчас: %(uso)s  ·  Выбрано: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "Сейчас: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "Сейчас: %s (выбрана она же)"
 
 msgid "Embaixo"
 msgstr "Внизу"
@@ -1637,6 +1646,9 @@ msgstr "Выберите расположение окон"
 
 msgid "Escolha o papel de parede"
 msgstr "Выберите обои"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "Выбирает фоновое изображение экрана входа (AVIF, JPG, PNG, WebP или SVG)."
 
 msgid "Escolhida"
 msgstr "Выбрано"
@@ -2317,6 +2329,9 @@ msgstr "Переместить окно на соседний рабочий с�
 msgid "Levar janela para outro monitor"
 msgstr "Переместить окно на другой монитор"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "Вкл.: экран входа использует выбранное изображение. Выкл.: собственный фон темы."
+
 msgid "Ligado"
 msgstr "Вкл."
 
@@ -2815,6 +2830,9 @@ msgstr "Показывать на панели"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "У острова 8 px — прозрачный отступ до края экрана."
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "Нечего применять: выбранные тема и фон уже используются."
 
 msgid "Navegador"
 msgstr "Браузер"
@@ -3867,6 +3885,9 @@ msgstr "Полупрозрачная"
 
 msgid "Trazer a janela para o mouse"
 msgstr "Переместить окно к мыши"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "Меняет экран входа на выбранную тему. Запрашивает пароль администратора. Появится после выхода из сеанса или перезагрузки."
 
 msgid "Troca o fuso horário do sistema"
 msgstr "Смена часового пояса системы"

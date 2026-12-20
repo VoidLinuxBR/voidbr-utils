@@ -217,6 +217,9 @@ msgstr "DATEI"
 msgid "Abas"
 msgstr "Tabs"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "Öffnet das gewählte Design in einem Fenster, ohne etwas zu ändern und ohne Passwort. Schließt sich nach %d s von selbst."
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Öffnet das Design in einem Fenster, ohne die Sitzung zu verlassen. Zum Zurückkehren das Fenster schließen."
 
@@ -1554,8 +1557,14 @@ msgstr "In einer Reihe (seitwärts wechseln)"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "Derzeit verwendet: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "Aktuell: %(uso)s  ·  Gewählt: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "Aktuell: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "Aktuell: %s (das gewählte)"
 
 msgid "Embaixo"
 msgstr "Unten"
@@ -1637,6 +1646,9 @@ msgstr "Fensteranordnung wählen"
 
 msgid "Escolha o papel de parede"
 msgstr "Hintergrundbild wählen"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "Wählt das Hintergrundbild des Anmeldebildschirms (AVIF, JPG, PNG, WebP oder SVG)."
 
 msgid "Escolhida"
 msgstr "Ausgewählt"
@@ -2317,6 +2329,9 @@ msgstr "Fenster auf die benachbarte Arbeitsfläche verschieben"
 msgid "Levar janela para outro monitor"
 msgstr "Fenster auf einen anderen Bildschirm verschieben"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "An: Der Anmeldebildschirm nutzt das gewählte Bild. Aus: Er nutzt den eigenen Hintergrund des Designs."
+
 msgid "Ligado"
 msgstr "An"
 
@@ -2815,6 +2830,9 @@ msgstr "In der Leiste anzeigen"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "Bei der Insel sind 8 px der transparente Abstand zum Bildschirmrand."
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "Nichts anzuwenden: Das gewählte Design und der Hintergrund sind bereits aktiv."
 
 msgid "Navegador"
 msgstr "Browser"
@@ -3867,6 +3885,9 @@ msgstr "Durchscheinend"
 
 msgid "Trazer a janela para o mouse"
 msgstr "Fenster zur Maus holen"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "Ändert den Anmeldebildschirm auf das gewählte Design. Fragt nach dem Administratorpasswort. Erscheint beim Abmelden oder Neustart."
 
 msgid "Troca o fuso horário do sistema"
 msgstr "Zeitzone des Systems ändern"

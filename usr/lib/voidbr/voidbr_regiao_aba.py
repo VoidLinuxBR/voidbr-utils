@@ -2,7 +2,7 @@
 #
 #   voidbr_regiao_aba.py
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Updated: dom 20 dez 2026 06:21:06 -04
+#   Updated: dom 20 dez 2026 06:51:45 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -27,6 +27,8 @@
 #     do menu de energia do voidbr-hyprland-config: hyprshutdown ou, sem ele,
 #     "hyprctl dispatch hl.dsp.exit()". Vale também para a "Tela de login"
 #     (voidbr-sddm-themes), que usa o sair_da_sessao() daqui.
+#   - v1.3 (2026-12-20): esconder_na_aba() aceita uma lista de abas: a barra do
+#     app some também na "Tela de login", que agora tem Testar e Aplicar próprios.
 #
 #   Licença BSD (a mesma dos voidbr-*-tweaks).
 ##############################################################################
@@ -61,7 +63,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gdk, Gtk, GLib  # noqa: E402
 
-VERSAO = "1.2"
+VERSAO = "1.3"
 DOMINIO = "voidbr_regiao_aba"
 _ = gettext.translation(DOMINIO, "/usr/share/locale", fallback=True).gettext
 
@@ -472,13 +474,16 @@ def sair_da_sessao():
 
 def esconder_na_aba(abas, pagina, *widgets):
     """Esconde os widgets (a barra de botões do app) enquanto a aba de índice
-    `pagina` do Gtk.Notebook `abas` estiver aberta."""
-    if pagina is None:
+    `pagina` do Gtk.Notebook `abas` estiver aberta. `pagina` pode ser uma lista
+    de índices (ex.: Idioma e região e Tela de login); None na lista é ignorado."""
+    paginas = set(pagina) if isinstance(pagina, (list, tuple, set)) else {pagina}
+    paginas.discard(None)
+    if not paginas:
         return
 
     def trocar(_nb, _w, n):
         for w in widgets:
-            w.set_visible(n != pagina)
+            w.set_visible(n not in paginas)
     abas.connect("switch-page", trocar)
     trocar(abas, None, abas.get_current_page())
 

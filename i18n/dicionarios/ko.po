@@ -217,6 +217,9 @@ msgstr "파일"
 msgid "Abas"
 msgstr "탭"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "선택한 테마를 창으로 엽니다. 아무것도 바꾸지 않고 비밀번호도 묻지 않습니다. %d초 후 자동으로 닫힙니다."
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "세션을 벗어나지 않고 창에서 테마를 엽니다. 돌아가려면 창을 닫으세요."
 
@@ -1554,8 +1557,14 @@ msgstr "가로로(옆으로 이동)"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "현재 사용 중: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "사용 중: %(uso)s  ·  선택: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "사용 중: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "사용 중: %s (선택한 테마)"
 
 msgid "Embaixo"
 msgstr "아래"
@@ -1637,6 +1646,9 @@ msgstr "창 배치 선택"
 
 msgid "Escolha o papel de parede"
 msgstr "배경 화면 선택"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "로그인 화면의 배경 이미지를 선택합니다 (AVIF, JPG, PNG, WebP 또는 SVG)."
 
 msgid "Escolhida"
 msgstr "선택됨"
@@ -2317,6 +2329,9 @@ msgstr "창을 옆 작업 공간으로 이동"
 msgid "Levar janela para outro monitor"
 msgstr "창을 다른 모니터로 이동"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "켜짐: 로그인 화면에 선택한 이미지를 씁니다. 꺼짐: 테마 자체 배경을 씁니다."
+
 msgid "Ligado"
 msgstr "켜짐"
 
@@ -2815,6 +2830,9 @@ msgstr "바에 표시"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "아일랜드에서는 화면 가장자리까지 8 px가 투명한 간격입니다."
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "적용할 것이 없습니다: 선택한 테마와 배경을 이미 사용 중입니다."
 
 msgid "Navegador"
 msgstr "브라우저"
@@ -3867,6 +3885,9 @@ msgstr "반투명"
 
 msgid "Trazer a janela para o mouse"
 msgstr "창을 마우스 위치로 가져오기"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "로그인 화면을 선택한 테마로 바꿉니다. 관리자 비밀번호를 묻습니다. 로그아웃하거나 다시 시작하면 나타납니다."
 
 msgid "Troca o fuso horário do sistema"
 msgstr "시스템 시간대 변경"

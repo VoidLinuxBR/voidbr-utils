@@ -217,6 +217,9 @@ msgstr "ARCHIVO"
 msgid "Abas"
 msgstr "Pestañas"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "Abre el tema elegido en una ventana, sin cambiar nada y sin pedir contraseña. Se cierra solo en %d s."
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Abre el tema en una ventana, sin salir de la sesión. Cierra la ventana para volver."
 
@@ -1554,8 +1557,14 @@ msgstr "En fila (pasa hacia los lados)"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "En uso ahora: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "En uso: %(uso)s  ·  Elegido: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "En uso: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "En uso: %s (es el elegido)"
 
 msgid "Embaixo"
 msgstr "Abajo"
@@ -1637,6 +1646,9 @@ msgstr "Elija la disposición de las ventanas"
 
 msgid "Escolha o papel de parede"
 msgstr "Elija el fondo de pantalla"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "Elige la imagen de fondo de la pantalla de inicio de sesión (AVIF, JPG, PNG, WebP o SVG)."
 
 msgid "Escolhida"
 msgstr "Elegida"
@@ -2317,6 +2329,9 @@ msgstr "Llevar la ventana al área de trabajo contigua"
 msgid "Levar janela para outro monitor"
 msgstr "Llevar la ventana a otro monitor"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "Activado: la pantalla de inicio de sesión usa la imagen elegida. Desactivado: usa el fondo propio del tema."
+
 msgid "Ligado"
 msgstr "Activado"
 
@@ -2815,6 +2830,9 @@ msgstr "Mostrar en la barra"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "En la isla, 8 px son el espacio transparente hasta el borde de la pantalla."
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "Nada que aplicar: el tema y el fondo elegidos ya están en uso."
 
 msgid "Navegador"
 msgstr "Navegador"
@@ -3867,6 +3885,9 @@ msgstr "Translúcida"
 
 msgid "Trazer a janela para o mouse"
 msgstr "Traer la ventana al ratón"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "Cambia la pantalla de inicio de sesión al tema elegido. Pide la contraseña de administrador. Aparece al cerrar la sesión o reiniciar."
 
 msgid "Troca o fuso horário do sistema"
 msgstr "Cambia la zona horaria del sistema"

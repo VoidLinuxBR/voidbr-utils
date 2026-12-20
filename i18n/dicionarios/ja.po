@@ -217,6 +217,9 @@ msgstr "ファイル"
 msgid "Abas"
 msgstr "タブ"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "選んだテーマをウィンドウで開きます。何も変更せず、パスワードも求めません。%d 秒後に自動で閉じます。"
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "セッションを終了せずにテーマをウィンドウで開きます。戻るにはウィンドウを閉じてください。"
 
@@ -1554,8 +1557,14 @@ msgstr "横並び（左右に移動）"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "現在使用中: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "使用中: %(uso)s  ·  選択: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "使用中: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "使用中: %s (選択中のテーマ)"
 
 msgid "Embaixo"
 msgstr "下"
@@ -1637,6 +1646,9 @@ msgstr "ウィンドウ配置を選択"
 
 msgid "Escolha o papel de parede"
 msgstr "壁紙を選択"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "ログイン画面の背景画像を選びます (AVIF、JPG、PNG、WebP、SVG)。"
 
 msgid "Escolhida"
 msgstr "選択中"
@@ -2317,6 +2329,9 @@ msgstr "ウィンドウを隣のワークスペースへ移動"
 msgid "Levar janela para outro monitor"
 msgstr "ウィンドウを別のモニターへ移動"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "オン: ログイン画面に選んだ画像を使います。オフ: テーマ本来の背景を使います。"
+
 msgid "Ligado"
 msgstr "オン"
 
@@ -2815,6 +2830,9 @@ msgstr "バーに表示"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "アイランドでは、画面の端までの 8 px が透明な余白です。"
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "適用するものはありません: 選んだテーマと背景はすでに使用中です。"
 
 msgid "Navegador"
 msgstr "ブラウザー"
@@ -3867,6 +3885,9 @@ msgstr "半透明"
 
 msgid "Trazer a janela para o mouse"
 msgstr "ウィンドウをマウスの位置へ"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "ログイン画面を選んだテーマに変更します。管理者パスワードを求めます。ログアウトまたは再起動すると表示されます。"
 
 msgid "Troca o fuso horário do sistema"
 msgstr "システムのタイムゾーンを変更"

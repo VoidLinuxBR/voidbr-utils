@@ -217,6 +217,9 @@ msgstr "FILE"
 msgid "Abas"
 msgstr "Tabs"
 
+msgid "Abre o tema escolhido numa janela, sem trocar nada e sem pedir senha. Fecha sozinho em %d s."
+msgstr "Opens the chosen theme in a window, without changing anything and without asking for a password. Closes by itself in %d s."
+
 msgid "Abre o tema numa janela, sem sair da sessão. Feche a janela para voltar."
 msgstr "Opens the theme in a window without leaving the session. Close the window to go back."
 
@@ -1554,8 +1557,14 @@ msgstr "In a row (move sideways)"
 msgid "Em uso agora: <b>%s</b>"
 msgstr "In use now: <b>%s</b>"
 
+msgid "Em uso: %(uso)s  ·  Escolhido: %(esc)s"
+msgstr "In use: %(uso)s  ·  Chosen: %(esc)s"
+
 msgid "Em uso: %s"
 msgstr "In use: %s"
+
+msgid "Em uso: %s (é o escolhido)"
+msgstr "In use: %s (the chosen one)"
 
 msgid "Embaixo"
 msgstr "Bottom"
@@ -1637,6 +1646,9 @@ msgstr "Choose the window layout"
 
 msgid "Escolha o papel de parede"
 msgstr "Choose the wallpaper"
+
+msgid "Escolhe a imagem de fundo da tela de login (AVIF, JPG, PNG, WebP ou SVG)."
+msgstr "Chooses the login screen background image (AVIF, JPG, PNG, WebP or SVG)."
 
 msgid "Escolhida"
 msgstr "Selected"
@@ -2317,6 +2329,9 @@ msgstr "Move the window to the adjacent workspace"
 msgid "Levar janela para outro monitor"
 msgstr "Move window to another monitor"
 
+msgid "Ligada: a tela de login usa a imagem escolhida. Desligada: usa o fundo do próprio tema."
+msgstr "On: the login screen uses the chosen image. Off: it uses the theme's own background."
+
 msgid "Ligado"
 msgstr "On"
 
@@ -2815,6 +2830,9 @@ msgstr "Show on the bar"
 
 msgid "Na ilha, 8 px são o espaço transparente até a borda da tela."
 msgstr "In the island, 8 px are the transparent gap to the screen edge."
+
+msgid "Nada para aplicar: o tema e o fundo escolhidos já estão em uso."
+msgstr "Nothing to apply: the chosen theme and background are already in use."
 
 msgid "Navegador"
 msgstr "Browser"
@@ -3867,6 +3885,9 @@ msgstr "Translucent"
 
 msgid "Trazer a janela para o mouse"
 msgstr "Bring the window to the mouse"
+
+msgid "Troca a tela de login pelo tema escolhido. Pede a senha de administrador. Aparece ao sair da sessão ou reiniciar."
+msgstr "Changes the login screen to the chosen theme. Asks for the administrator password. Appears when you log out or restart."
 
 msgid "Troca o fuso horário do sistema"
 msgstr "Change the system time zone"
