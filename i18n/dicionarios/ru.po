@@ -5541,11 +5541,20 @@ msgstr "🎨 Внешний вид"
 msgid "🎨 Cores das bordas e do tema…"
 msgstr "🎨 Цвета рамок и темы…"
 
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes com %(atalho)s."
+msgstr "👁️ Проверка %(tema)s: закроется сама через %(seg)d с, или закройте раньше с помощью %(atalho)s."
+
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes pelo atalho de fechar janela."
+msgstr "👁️ Проверка %(tema)s: закроется сама через %(seg)d с, или закройте раньше сочетанием клавиш закрытия окна."
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ Проверка %s: закройте окно проверки, чтобы вернуться."
 
 msgid "👁️ Testar"
 msgstr "👁️ Проверить"
+
+msgid "👁️ Teste de %s fechado."
+msgstr "👁️ Проверка %s закрыта."
 
 msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
 msgstr "👤 Резервная копия %s восстановлена. Выйдите из сеанса сейчас (без сохранения) и войдите снова."

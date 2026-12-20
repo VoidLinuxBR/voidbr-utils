@@ -5541,11 +5541,20 @@ msgstr "🎨 外観"
 msgid "🎨 Cores das bordas e do tema…"
 msgstr "🎨 枠とテーマの色…"
 
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes com %(atalho)s."
+msgstr "👁️ %(tema)s をテスト中: %(seg)d 秒後に自動で閉じます。先に閉じるには %(atalho)s。"
+
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes pelo atalho de fechar janela."
+msgstr "👁️ %(tema)s をテスト中: %(seg)d 秒後に自動で閉じます。先に閉じるにはウィンドウを閉じるショートカットを使ってください。"
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ %s をテスト中: 戻るにはテストのウィンドウを閉じてください。"
 
 msgid "👁️ Testar"
 msgstr "👁️ テスト"
+
+msgid "👁️ Teste de %s fechado."
+msgstr "👁️ %s のテストを閉じました。"
 
 msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
 msgstr "👤 バックアップ %s を戻しました。今すぐ (保存せずに) ログアウトして、もう一度ログインしてください。"

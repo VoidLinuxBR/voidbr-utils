@@ -5541,11 +5541,20 @@ msgstr "🎨 Apparence"
 msgid "🎨 Cores das bordas e do tema…"
 msgstr "🎨 Couleurs des bordures et du thème…"
 
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes com %(atalho)s."
+msgstr "👁️ Test de %(tema)s : se ferme tout seul dans %(seg)d s, ou fermez-le avant avec %(atalho)s."
+
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes pelo atalho de fechar janela."
+msgstr "👁️ Test de %(tema)s : se ferme tout seul dans %(seg)d s, ou fermez-le avant avec le raccourci de fermeture de fenêtre."
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ Test de %s : fermez la fenêtre de test pour revenir."
 
 msgid "👁️ Testar"
 msgstr "👁️ Tester"
+
+msgid "👁️ Teste de %s fechado."
+msgstr "👁️ Test de %s fermé."
 
 msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
 msgstr "👤 Sauvegarde %s restaurée. Quittez la session maintenant (sans enregistrer) et reconnectez-vous."

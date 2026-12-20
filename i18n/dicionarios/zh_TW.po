@@ -5541,11 +5541,20 @@ msgstr "🎨 外觀"
 msgid "🎨 Cores das bordas e do tema…"
 msgstr "🎨 邊框和主題顏色…"
 
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes com %(atalho)s."
+msgstr "👁️ 正在測試 %(tema)s：%(seg)d 秒後自動關閉，也可以用 %(atalho)s 提前關閉。"
+
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes pelo atalho de fechar janela."
+msgstr "👁️ 正在測試 %(tema)s：%(seg)d 秒後自動關閉，也可以用關閉視窗的快捷鍵提前關閉。"
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ 正在測試 %s：關閉測試視窗即可返回。"
 
 msgid "👁️ Testar"
 msgstr "👁️ 測試"
+
+msgid "👁️ Teste de %s fechado."
+msgstr "👁️ %s 的測試已關閉。"
 
 msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
 msgstr "👤 備份 %s 已還原。請現在登出（不儲存），然後重新登入。"

@@ -5541,11 +5541,20 @@ msgstr "🎨 모양"
 msgid "🎨 Cores das bordas e do tema…"
 msgstr "🎨 테두리와 테마 색상…"
 
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes com %(atalho)s."
+msgstr "👁️ %(tema)s 테스트 중: %(seg)d초 후 자동으로 닫힙니다. 먼저 닫으려면 %(atalho)s."
+
+msgid "👁️ Testando %(tema)s: fecha sozinho em %(seg)d s, ou feche antes pelo atalho de fechar janela."
+msgstr "👁️ %(tema)s 테스트 중: %(seg)d초 후 자동으로 닫힙니다. 먼저 닫으려면 창 닫기 단축키를 사용하세요."
+
 msgid "👁️ Testando %s: feche a janela do teste para voltar."
 msgstr "👁️ %s 테스트 중: 돌아가려면 테스트 창을 닫으세요."
 
 msgid "👁️ Testar"
 msgstr "👁️ 테스트"
+
+msgid "👁️ Teste de %s fechado."
+msgstr "👁️ %s 테스트를 닫았습니다."
 
 msgid "👤 Backup %s restaurado. Saia da sessão agora (sem salvar) e entre de novo."
 msgstr "👤 백업 %s을(를) 되돌렸습니다. 지금 (저장하지 않고) 로그아웃한 다음 다시 로그인하세요."
