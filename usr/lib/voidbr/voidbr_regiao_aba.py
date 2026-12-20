@@ -2,7 +2,7 @@
 #
 #   voidbr_regiao_aba.py
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Updated: sáb 12 dez 2026 08:50:00 -04
+#   Updated: dom 20 dez 2026 06:21:06 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -22,6 +22,11 @@
 #     aberta, para não haver dois "Aplicar". Botão de aplicar desativado (o
 #     escolhido já é o que está em uso) agora aparece cinza: antes o verde dos
 #     apps escondia que ele estava desligado.
+#   - v1.2 (2026-12-20): "Sair agora" não saía do Hyprland: o "hyprctl dispatch
+#     exit" não funciona mais com a config em Lua. Agora usa o mesmo do Super+M e
+#     do menu de energia do voidbr-hyprland-config: hyprshutdown ou, sem ele,
+#     "hyprctl dispatch hl.dsp.exit()". Vale também para a "Tela de login"
+#     (voidbr-sddm-themes), que usa o sair_da_sessao() daqui.
 #
 #   Licença BSD (a mesma dos voidbr-*-tweaks).
 ##############################################################################
@@ -56,7 +61,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gdk, Gtk, GLib  # noqa: E402
 
-VERSAO = "1.1"
+VERSAO = "1.2"
 DOMINIO = "voidbr_regiao_aba"
 _ = gettext.translation(DOMINIO, "/usr/share/locale", fallback=True).gettext
 
@@ -432,7 +437,10 @@ SAIR = {
     "mate": ["mate-session-save", "--logout"],
     "x-cinnamon": ["cinnamon-session-quit", "--logout", "--no-prompt"],
     "sway": ["swaymsg", "exit"],
-    "hyprland": ["hyprctl", "dispatch", "exit"],
+    # igual ao Super+M e ao menu de energia do voidbr-hyprland-config: o hyprshutdown
+    # (fecha os apps antes) ou o exit do Hyprland com config em Lua; o antigo
+    # "hyprctl dispatch exit" não funciona mais
+    "hyprland": [["hyprshutdown"], ["hyprctl", "dispatch", "hl.dsp.exit()"]],
     "river": ["riverctl", "exit"],
     "labwc": ["labwc", "--exit"],
 }
@@ -442,7 +450,11 @@ def sair_da_sessao():
     """Encerra a sessão gráfica atual. Devolve False se não achou como."""
     desktops = [d.strip().lower() for d in
                 os.environ.get("XDG_CURRENT_DESKTOP", "").split(":") if d.strip()]
-    tentativas = [SAIR[d] for d in desktops if d in SAIR]
+    tentativas = []
+    for d in desktops:
+        cmds = SAIR.get(d)
+        if cmds:  # um comando, ou uma lista deles em ordem de preferência
+            tentativas += cmds if isinstance(cmds[0], list) else [cmds]
     sessao = os.environ.get("XDG_SESSION_ID")
     if sessao:
         tentativas.append(["loginctl", "terminate-session", sessao])
