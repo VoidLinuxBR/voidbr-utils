@@ -2654,6 +2654,15 @@ msgstr "Afficher le mot de passe"
 msgid "Mostrar/esconder a moldura"
 msgstr "Afficher/masquer le cadre"
 
+msgid ""
+"Motivo: %s\n"
+"\n"
+"Nada mudou na tela de login. Tente de novo."
+msgstr ""
+"Raison : %s\n"
+"\n"
+"Rien n'a changé sur l'écran de connexion. Réessayez."
+
 msgid "Mouse"
 msgstr "Souris"
 
@@ -3001,6 +3010,9 @@ msgstr "Le thème %s n'existe pas. Thèmes disponibles : %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "Le texte du terminal reste net."
+
+msgid "OK"
+msgstr "OK"
 
 msgid "Ocultar senha"
 msgstr "Masquer le mot de passe"
@@ -3780,6 +3792,19 @@ msgstr "Thème façon macOS (clair ou sombre), boutons feu tricolore à gauche e
 msgid "Tema personalizado"
 msgstr "Thème personnalisé"
 
+msgid ""
+"Tema: %(tema)s (%(fundo)s).\n"
+"\n"
+"A nova tela de login aparece quando você sair da sessão ou reiniciar o computador.\n"
+"\n"
+"Para ver agora sem sair, use o botão \"👁️ Testar\"."
+msgstr ""
+"Thème : %(tema)s (%(fundo)s).\n"
+"\n"
+"Le nouvel écran de connexion apparaît quand vous fermez la session ou redémarrez l'ordinateur.\n"
+"\n"
+"Pour le voir maintenant sans quitter, utilisez le bouton « 👁️ Tester »."
+
 msgid "Temas"
 msgstr "Thèmes"
 
@@ -4398,6 +4423,12 @@ msgstr "un clic ouvre htop"
 
 msgid "clique abre o mixer, direito tira o som"
 msgstr "un clic ouvre le mélangeur, clic droit coupe le son"
+
+msgid "com a imagem de fundo escolhida"
+msgstr "avec l'image d'arrière-plan choisie"
+
+msgid "com o fundo do próprio tema"
+msgstr "avec l'arrière-plan du thème"
 
 msgid "com som"
 msgstr "avec le son"
@@ -5291,6 +5322,9 @@ msgstr "⚠️ %s n'existe pas."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>Thèmes non installés.</b> Installez le paquet <b>voidbr-mac-themes</b> pour utiliser le look Mac."
 
+msgid "⚠️ A tela de login não foi trocada"
+msgstr "⚠️ L'écran de connexion n'a pas été changé"
+
 msgid "⚠️ Arquivo não encontrado: %s"
 msgstr "⚠️ Fichier introuvable : %s"
 
@@ -5410,6 +5444,9 @@ msgstr "✅ Clavier modifié"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Clavier : %s. Pris en compte à la prochaine connexion."
+
+msgid "✅ Tela de login trocada"
+msgstr "✅ Écran de connexion changé"
 
 msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
 msgstr "✅ Écran de connexion : %s. Il s'affiche à la prochaine connexion ou au redémarrage."

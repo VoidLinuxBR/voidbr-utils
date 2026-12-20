@@ -2654,6 +2654,15 @@ msgstr "顯示密碼"
 msgid "Mostrar/esconder a moldura"
 msgstr "顯示/隱藏邊框"
 
+msgid ""
+"Motivo: %s\n"
+"\n"
+"Nada mudou na tela de login. Tente de novo."
+msgstr ""
+"原因：%s\n"
+"\n"
+"登入畫面沒有任何變更。請再試一次。"
+
 msgid "Mouse"
 msgstr "滑鼠"
 
@@ -3001,6 +3010,9 @@ msgstr "主題 %s 不存在。可用主題：%s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "終端機文字保持清晰。"
+
+msgid "OK"
+msgstr "確定"
 
 msgid "Ocultar senha"
 msgstr "隱藏密碼"
@@ -3780,6 +3792,19 @@ msgstr "macOS 風格主題（淺色或深色），左側紅綠燈按鈕和圓角
 msgid "Tema personalizado"
 msgstr "自訂主題"
 
+msgid ""
+"Tema: %(tema)s (%(fundo)s).\n"
+"\n"
+"A nova tela de login aparece quando você sair da sessão ou reiniciar o computador.\n"
+"\n"
+"Para ver agora sem sair, use o botão \"👁️ Testar\"."
+msgstr ""
+"主題：%(tema)s（%(fundo)s）。\n"
+"\n"
+"登出或重新啟動電腦後會顯示新的登入畫面。\n"
+"\n"
+"若想現在查看而不登出，請使用「👁️ 測試」按鈕。"
+
 msgid "Temas"
 msgstr "主題"
 
@@ -4398,6 +4423,12 @@ msgstr "按一下開啟 htop"
 
 msgid "clique abre o mixer, direito tira o som"
 msgstr "按一下開啟混音器，右鍵靜音"
+
+msgid "com a imagem de fundo escolhida"
+msgstr "使用所選的背景圖片"
+
+msgid "com o fundo do próprio tema"
+msgstr "使用主題本身的背景"
 
 msgid "com som"
 msgstr "含聲音"
@@ -5291,6 +5322,9 @@ msgstr "⚠️ %s 不存在。"
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>未安裝主題。</b>要使用 Mac 外觀，請安裝 <b>voidbr-mac-themes</b> 套件。"
 
+msgid "⚠️ A tela de login não foi trocada"
+msgstr "⚠️ 登入畫面未更換"
+
 msgid "⚠️ Arquivo não encontrado: %s"
 msgstr "⚠️ 找不到檔案：%s"
 
@@ -5410,6 +5444,9 @@ msgstr "✅ 鍵盤已變更"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 鍵盤：%s。下次登入時生效。"
+
+msgid "✅ Tela de login trocada"
+msgstr "✅ 登入畫面已更換"
 
 msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
 msgstr "✅ 登入畫面：%s。下次登入或重新啟動後顯示。"

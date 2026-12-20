@@ -2654,6 +2654,15 @@ msgstr "비밀번호 표시"
 msgid "Mostrar/esconder a moldura"
 msgstr "테두리 보이기/숨기기"
 
+msgid ""
+"Motivo: %s\n"
+"\n"
+"Nada mudou na tela de login. Tente de novo."
+msgstr ""
+"이유: %s\n"
+"\n"
+"로그인 화면은 바뀌지 않았습니다. 다시 시도하세요."
+
 msgid "Mouse"
 msgstr "마우스"
 
@@ -3001,6 +3010,9 @@ msgstr "테마 %s이(가) 없습니다. 사용 가능한 테마: %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "터미널 글자는 선명하게 유지됩니다."
+
+msgid "OK"
+msgstr "확인"
 
 msgid "Ocultar senha"
 msgstr "비밀번호 숨기기"
@@ -3780,6 +3792,19 @@ msgstr "macOS 스타일 테마(밝게 또는 어둡게), 왼쪽 신호등 버튼
 msgid "Tema personalizado"
 msgstr "사용자 테마"
 
+msgid ""
+"Tema: %(tema)s (%(fundo)s).\n"
+"\n"
+"A nova tela de login aparece quando você sair da sessão ou reiniciar o computador.\n"
+"\n"
+"Para ver agora sem sair, use o botão \"👁️ Testar\"."
+msgstr ""
+"테마: %(tema)s (%(fundo)s)\n"
+"\n"
+"새 로그인 화면은 로그아웃하거나 컴퓨터를 다시 시작하면 나타납니다.\n"
+"\n"
+"로그아웃하지 않고 지금 보려면 \"👁️ 테스트\" 버튼을 사용하세요."
+
 msgid "Temas"
 msgstr "테마"
 
@@ -4398,6 +4423,12 @@ msgstr "클릭하면 htop"
 
 msgid "clique abre o mixer, direito tira o som"
 msgstr "클릭하면 믹서, 오른쪽 클릭은 음소거"
+
+msgid "com a imagem de fundo escolhida"
+msgstr "선택한 배경 이미지"
+
+msgid "com o fundo do próprio tema"
+msgstr "테마 자체 배경"
 
 msgid "com som"
 msgstr "소리 포함"
@@ -5291,6 +5322,9 @@ msgstr "⚠️ %s이(가) 없습니다."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>테마가 설치되지 않았습니다.</b> Mac 스타일을 쓰려면 <b>voidbr-mac-themes</b> 패키지를 설치하세요."
 
+msgid "⚠️ A tela de login não foi trocada"
+msgstr "⚠️ 로그인 화면이 바뀌지 않았습니다"
+
 msgid "⚠️ Arquivo não encontrado: %s"
 msgstr "⚠️ 파일을 찾을 수 없음: %s"
 
@@ -5410,6 +5444,9 @@ msgstr "✅ 키보드를 변경했습니다"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ 키보드: %s. 다음 로그인부터 적용됩니다."
+
+msgid "✅ Tela de login trocada"
+msgstr "✅ 로그인 화면을 바꿨습니다"
 
 msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
 msgstr "✅ 로그인 화면: %s. 다음 로그인이나 다시 시작할 때 나타납니다."

@@ -2654,6 +2654,15 @@ msgstr "Mostrar contraseña"
 msgid "Mostrar/esconder a moldura"
 msgstr "Mostrar/ocultar el marco"
 
+msgid ""
+"Motivo: %s\n"
+"\n"
+"Nada mudou na tela de login. Tente de novo."
+msgstr ""
+"Motivo: %s\n"
+"\n"
+"No cambió nada en la pantalla de inicio de sesión. Inténtalo de nuevo."
+
 msgid "Mouse"
 msgstr "Ratón"
 
@@ -3001,6 +3010,9 @@ msgstr "El tema %s no existe. Temas disponibles: %s"
 
 msgid "O texto do terminal continua nítido."
 msgstr "El texto de la terminal sigue nítido."
+
+msgid "OK"
+msgstr "Aceptar"
 
 msgid "Ocultar senha"
 msgstr "Ocultar contraseña"
@@ -3780,6 +3792,19 @@ msgstr "Tema estilo macOS (claro u oscuro), botones semáforo a la izquierda y e
 msgid "Tema personalizado"
 msgstr "Tema personalizado"
 
+msgid ""
+"Tema: %(tema)s (%(fundo)s).\n"
+"\n"
+"A nova tela de login aparece quando você sair da sessão ou reiniciar o computador.\n"
+"\n"
+"Para ver agora sem sair, use o botão \"👁️ Testar\"."
+msgstr ""
+"Tema: %(tema)s (%(fundo)s).\n"
+"\n"
+"La nueva pantalla de inicio de sesión aparece al cerrar la sesión o reiniciar el equipo.\n"
+"\n"
+"Para verla ahora sin salir, usa el botón \"👁️ Probar\"."
+
 msgid "Temas"
 msgstr "Temas"
 
@@ -4398,6 +4423,12 @@ msgstr "clic abre htop"
 
 msgid "clique abre o mixer, direito tira o som"
 msgstr "clic abre el mezclador, derecho silencia"
+
+msgid "com a imagem de fundo escolhida"
+msgstr "con la imagen de fondo elegida"
+
+msgid "com o fundo do próprio tema"
+msgstr "con el fondo propio del tema"
 
 msgid "com som"
 msgstr "con sonido"
@@ -5291,6 +5322,9 @@ msgstr "⚠️ %s no existe."
 msgid "⚠️ <b>Temas não instalados.</b> Instale o pacote <b>voidbr-mac-themes</b> para usar o Visual Mac."
 msgstr "⚠️ <b>Temas no instalados.</b> Instale el paquete <b>voidbr-mac-themes</b> para usar Visual Mac."
 
+msgid "⚠️ A tela de login não foi trocada"
+msgstr "⚠️ No se cambió la pantalla de inicio de sesión"
+
 msgid "⚠️ Arquivo não encontrado: %s"
 msgstr "⚠️ Archivo no encontrado: %s"
 
@@ -5410,6 +5444,9 @@ msgstr "✅ Teclado cambiado"
 
 msgid "✅ Teclado: %s. Vale a partir do próximo login."
 msgstr "✅ Teclado: %s. Se aplica a partir del próximo inicio de sesión."
+
+msgid "✅ Tela de login trocada"
+msgstr "✅ Pantalla de inicio de sesión cambiada"
 
 msgid "✅ Tela de login: %s. Aparece no próximo login ou ao reiniciar."
 msgstr "✅ Pantalla de inicio de sesión: %s. Aparece en el próximo inicio de sesión o al reiniciar."
